@@ -1,8 +1,8 @@
+import concurrent.futures
 import datetime
 import json
 import os
 import sys
-import time
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -13,86 +13,134 @@ DRY_RUN = os.environ.get("DRY_RUN", "false").lower() == "true"
 TEST_POST = os.environ.get("TEST_POST", "false").lower() == "true"
 
 BASE = "https://site.api.espn.com/apis/site/v2/sports/soccer"
-GRAPH_URL = "https://graph.facebook.com/v21.0"  # version stable
-MAX_CHARS = 4800
-MAX_POSTS = 8
-MAX_SUMMARIES = 180
+GRAPH_URL = "https://graph.facebook.com/v27.0"
+MAX_CHARS = 60000  # Facebook accepte environ 63 000 caracteres par post
+MAX_SUMMARIES = 400  # nombre max de matchs dont on lit les statistiques
+FINISHED_WINDOW_MIN = 150  # un match termine reste affiche ~40 min (depuis le coup d'envoi)
+STATE_FILE = "state_goals.json"
 UNNAMED = "Autres compétitions"
-STATE_FILE = "state.json"
-MIN_INTERVAL_SECONDS = 4 * 60  # 4 minutes minimum entre deux posts normaux
 
-# Championnats prioritaires (toujours en haut)
+# Competitions prioritaires (affichees en haut) : (code ESPN, drapeau, pays, competition)
 PRIORITY = [
-    ("uefa.champions", "🇪🇺", "UEFA Champions League"),
-    ("uefa.europa", "🇪🇺", "UEFA Europa League"),
-    ("uefa.europa.conf", "🇪🇺", "UEFA Conference League"),
-    ("eng.1", "🇬🇧", "Premier League"),
-    ("esp.1", "🇪🇸", "LaLiga"),
-    ("ita.1", "🇮🇹", "Serie A"),
-    ("ger.1", "🇩🇪", "Bundesliga"),
-    ("fra.1", "🇫🇷", "Ligue 1"),
+    ("uefa.champions", "🇪🇺", "Europe", "UEFA Champions League"),
+    ("uefa.europa", "🇪🇺", "Europe", "UEFA Europa League"),
+    ("uefa.europa.conf", "🇪🇺", "Europe", "UEFA Conference League"),
+    ("eng.1", "🇬🇧", "England", "Premier League"),
+    ("esp.1", "🇪🇸", "Spain", "LaLiga"),
+    ("ita.1", "🇮🇹", "Italy", "Serie A"),
+    ("ger.1", "🇩🇪", "Germany", "Bundesliga"),
+    ("fra.1", "🇫🇷", "France", "Ligue 1"),
 ]
 
-FLAGS = {
-    "eng": "🇬🇧", "sco": "🇬🇧", "wal": "🇬🇧", "nir": "🇬🇧", "esp": "🇪🇸", "ita": "🇮🇹",
-    "ger": "🇩🇪", "fra": "🇫🇷", "ned": "🇳🇱", "por": "🇵🇹", "tur": "🇹🇷", "rus": "🇷🇺",
-    "chn": "🇨🇳", "ksa": "🇸🇦", "bra": "🇧🇷", "arg": "🇦🇷", "usa": "🇺🇸", "mex": "🇲🇽",
-    "bel": "🇧🇪", "gre": "🇬🇷", "swe": "🇸🇪", "nor": "🇳🇴", "den": "🇩🇰", "sui": "🇨🇭",
-    "aut": "🇦🇹", "cze": "🇨🇿", "pol": "🇵🇱", "ukr": "🇺🇦", "jpn": "🇯🇵", "kor": "🇰🇷",
-    "aus": "🇦🇺", "col": "🇨🇴", "chi": "🇨🇱", "uru": "🇺🇾", "ecu": "🇪🇨", "par": "🇵🇾",
-    "per": "🇵🇪", "ven": "🇻🇪", "bol": "🇧🇴", "egy": "🇪🇬", "mar": "🇲🇦", "alg": "🇩🇿",
-    "tun": "🇹🇳", "rsa": "🇿🇦", "irn": "🇮🇷", "qat": "🇶🇦", "uae": "🇦🇪", "isr": "🇮🇱",
-    "cro": "🇭🇷", "srb": "🇷🇸", "rou": "🇷🇴", "hun": "🇭🇺", "bul": "🇧🇬", "svk": "🇸🇰",
-    "svn": "🇸🇮", "fin": "🇫🇮", "irl": "🇮🇪", "ind": "🇮🇳", "tha": "🇹🇭", "idn": "🇮🇩",
-    "vie": "🇻🇳", "cyp": "🇨🇾", "alb": "🇦🇱", "geo": "🇬🇪", "arm": "🇦🇲", "aze": "🇦🇿",
-    "kaz": "🇰🇿", "blr": "🇧🇾", "lva": "🇱🇻", "ltu": "🇱🇹", "est": "🇪🇪", "isl": "🇮🇸",
-    "mlt": "🇲🇹", "lux": "🇱🇺", "bih": "🇧🇦", "mne": "🇲🇪", "mkd": "🇲🇰", "mda": "🇲🇩",
-    "gua": "🇬🇹", "crc": "🇨🇷", "hon": "🇭🇳", "slv": "🇸🇻", "pan": "🇵🇦", "jam": "🇯🇲",
-    "can": "🇨🇦", "nzl": "🇳🇿", "gha": "🇬🇭", "nga": "🇳🇬", "ken": "🇰🇪", "sen": "🇸🇳",
+# Pays selon le debut du code de la competition (ex. "ger.2" -> Germany)
+COUNTRIES = {
+    "eng": ("🇬🇧", "England"), "sco": ("🇬🇧", "Scotland"), "wal": ("🇬🇧", "Wales"),
+    "nir": ("🇬🇧", "Northern Ireland"), "esp": ("🇪🇸", "Spain"), "ita": ("🇮🇹", "Italy"),
+    "ger": ("🇩🇪", "Germany"), "fra": ("🇫🇷", "France"), "ned": ("🇳🇱", "Netherlands"),
+    "por": ("🇵🇹", "Portugal"), "tur": ("🇹🇷", "Turkey"), "rus": ("🇷🇺", "Russia"),
+    "chn": ("🇨🇳", "China"), "ksa": ("🇸🇦", "Saudi Arabia"), "bra": ("🇧🇷", "Brazil"),
+    "arg": ("🇦🇷", "Argentina"), "usa": ("🇺🇸", "USA"), "mex": ("🇲🇽", "Mexico"),
+    "bel": ("🇧🇪", "Belgium"), "gre": ("🇬🇷", "Greece"), "swe": ("🇸🇪", "Sweden"),
+    "nor": ("🇳🇴", "Norway"), "den": ("🇩🇰", "Denmark"), "sui": ("🇨🇭", "Switzerland"),
+    "aut": ("🇦🇹", "Austria"), "cze": ("🇨🇿", "Czechia"), "pol": ("🇵🇱", "Poland"),
+    "ukr": ("🇺🇦", "Ukraine"), "jpn": ("🇯🇵", "Japan"), "kor": ("🇰🇷", "South Korea"),
+    "aus": ("🇦🇺", "Australia"), "col": ("🇨🇴", "Colombia"), "chi": ("🇨🇱", "Chile"),
+    "uru": ("🇺🇾", "Uruguay"), "ecu": ("🇪🇨", "Ecuador"), "par": ("🇵🇾", "Paraguay"),
+    "per": ("🇵🇪", "Peru"), "ven": ("🇻🇪", "Venezuela"), "bol": ("🇧🇴", "Bolivia"),
+    "egy": ("🇪🇬", "Egypt"), "mar": ("🇲🇦", "Morocco"), "alg": ("🇩🇿", "Algeria"),
+    "tun": ("🇹🇳", "Tunisia"), "rsa": ("🇿🇦", "South Africa"), "irn": ("🇮🇷", "Iran"),
+    "qat": ("🇶🇦", "Qatar"), "uae": ("🇦🇪", "UAE"), "isr": ("🇮🇱", "Israel"),
+    "cro": ("🇭🇷", "Croatia"), "srb": ("🇷🇸", "Serbia"), "rou": ("🇷🇴", "Romania"),
+    "hun": ("🇭🇺", "Hungary"), "bul": ("🇧🇬", "Bulgaria"), "svk": ("🇸🇰", "Slovakia"),
+    "svn": ("🇸🇮", "Slovenia"), "fin": ("🇫🇮", "Finland"), "irl": ("🇮🇪", "Ireland"),
+    "ind": ("🇮🇳", "India"), "tha": ("🇹🇭", "Thailand"), "idn": ("🇮🇩", "Indonesia"),
+    "vie": ("🇻🇳", "Vietnam"), "cyp": ("🇨🇾", "Cyprus"), "alb": ("🇦🇱", "Albania"),
+    "geo": ("🇬🇪", "Georgia"), "arm": ("🇦🇲", "Armenia"), "aze": ("🇦🇿", "Azerbaijan"),
+    "kaz": ("🇰🇿", "Kazakhstan"), "blr": ("🇧🇾", "Belarus"), "lva": ("🇱🇻", "Latvia"),
+    "ltu": ("🇱🇹", "Lithuania"), "est": ("🇪🇪", "Estonia"), "isl": ("🇮🇸", "Iceland"),
+    "mlt": ("🇲🇹", "Malta"), "lux": ("🇱🇺", "Luxembourg"), "bih": ("🇧🇦", "Bosnia"),
+    "mne": ("🇲🇪", "Montenegro"), "mkd": ("🇲🇰", "North Macedonia"), "mda": ("🇲🇩", "Moldova"),
+    "gua": ("🇬🇹", "Guatemala"), "crc": ("🇨🇷", "Costa Rica"), "hon": ("🇭🇳", "Honduras"),
+    "slv": ("🇸🇻", "El Salvador"), "pan": ("🇵🇦", "Panama"), "jam": ("🇯🇲", "Jamaica"),
+    "can": ("🇨🇦", "Canada"), "nzl": ("🇳🇿", "New Zealand"), "gha": ("🇬🇭", "Ghana"),
+    "nga": ("🇳🇬", "Nigeria"), "ken": ("🇰🇪", "Kenya"), "sen": ("🇸🇳", "Senegal"),
 }
 
+# (emoji, nom ESPN, afficher meme si 0-0 ?)
 STATS = [
     ("⛳", "wonCorners", True),
     ("🟨", "yellowCards", True),
     ("🟥", "redCards", False),
-    ("🚫", "foulsCommitted", True),
+    ("⛔", "offsides", True),
+    ("🧤", "saves", True),
     ("🏹", "totalShots", True),
     ("🎯", "shotsOnTarget", True),
+    ("⚠️", "foulsCommitted", True),
+    ("⚖️", "penaltyKickShots", False),
     ("🅿️", "possessionPct", True),
-    ("🧤", "saves", False),
 ]
 
-TEMPLATES = ["dates={d}&limit=1000", "dates={d}", ""]
-QUERY = {}
+LEGEND = (
+    "\n──────────\n"
+    "⛳ Corner kicks | Corners\n"
+    "⚠️ Fouls | Fautes\n"
+    "⛔ Offsides | Hors-jeu\n"
+    "🎯 Shots on target | Tirs cadrés\n"
+    "🏹 Total shots | Total tirs\n"
+    "🅿️ Ball possession | Possession\n"
+    "🧤 Saves | Arrêts\n"
+    "🟨 Yellow cards | Cartons jaunes\n"
+    "🟥 Red cards | Cartons rouges\n"
+    "⚖️ Penalties | Penalty\n"
+    "──────────"
+)
+
+TEMPLATES = ["dates={d}&limit=1000", "dates={d}", ""]  # essayes dans cet ordre
+QUERY = {}  # format retenu apres le premier succes
 errors = 0
 
 
+# ---------------------------------------------------------------- reseau
 def get(url):
-    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; ScoreZone/1.0)"})
-    with urllib.request.urlopen(req, timeout=25) as resp:
-        return json.load(resp)
+    last = None
+    for _ in range(2):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+            with urllib.request.urlopen(req, timeout=30) as resp:
+                return json.load(resp)
+        except urllib.error.HTTPError as e:
+            if e.code == 400:
+                raise
+            last = e
+        except Exception as e:
+            last = e
+    raise last
 
 
 def publish(message):
+    """Publie sur la page Facebook. Renvoie True si c'est reussi."""
     global errors
     if DRY_RUN:
-        print("[DRY_RUN]\n" + message + "\n" + "=" * 50)
+        print("[TEST]\n" + message + "\n")
         return True
-    data = urllib.parse.urlencode({"message": message, "access_token": PAGE_TOKEN}).encode()
+    data = urllib.parse.urlencode(
+        {"message": message, "access_token": PAGE_TOKEN}
+    ).encode()
     req = urllib.request.Request(f"{GRAPH_URL}/{PAGE_ID}/feed", data=data)
     try:
         with urllib.request.urlopen(req, timeout=30):
-            print(f"✅ Publié ({len(message)} car.)")
+            print(f"Publié ({len(message)} caractères)")
             return True
     except urllib.error.HTTPError as e:
-        print("❌ Erreur Facebook :", e.read().decode()[:300])
+        print("Erreur Facebook :", e.read().decode())
     except Exception as e:
-        print("❌ Erreur :", e)
+        print("Erreur :", e)
     errors += 1
     return False
 
 
 def fetch_scoreboard(slug):
+    """Matchs d'hier et d'aujourd'hui (UTC). Essaie plusieurs formats si ESPN refuse."""
     kind = "all" if slug == "all" else "league"
     templates = [QUERY[kind]] if kind in QUERY else TEMPLATES
     today = datetime.datetime.now(datetime.timezone.utc).date()
@@ -109,102 +157,142 @@ def fetch_scoreboard(slug):
                     if ev["id"] not in seen:
                         seen.add(ev["id"])
                         events.append(ev)
-            if kind not in QUERY:
-                QUERY[kind] = tpl
-            return {"events": events, "leagues": leagues}
         except urllib.error.HTTPError as e:
             last = e
             if e.code == 400:
                 continue
             raise
+        if kind not in QUERY:
+            QUERY[kind] = tpl
+            print(f"Format ESPN retenu ({kind}) : {tpl or 'aucun'}")
+        return {"events": events, "leagues": leagues}
     raise last
 
 
+# ---------------------------------------------------------------- etat
+def load_state():
+    try:
+        with open(STATE_FILE) as f:
+            return json.load(f)
+    except (FileNotFoundError, json.JSONDecodeError):
+        return {}
+
+
+def save_state(state):
+    with open(STATE_FILE, "w") as f:
+        json.dump(state, f)
+
+
+# ---------------------------------------------------------------- matchs
+def to_int(x):
+    try:
+        return int(float(x))
+    except (TypeError, ValueError):
+        return 0
+
+
+def state_of(ev):
+    return (ev.get("status") or {}).get("type", {}).get("state")
+
+
 def is_live(ev):
-    return (ev.get("status") or {}).get("type", {}).get("state") == "in"
+    return state_of(ev) == "in"
 
 
-def flag_for(slug):
-    return FLAGS.get((slug or "").split(".")[0], "🌍")
+def wanted(ev):
+    """Match en cours, ou termine recemment."""
+    s = state_of(ev)
+    if s == "in":
+        return True
+    if s != "post":
+        return False
+    try:
+        d = datetime.datetime.fromisoformat((ev.get("date") or "").replace("Z", "+00:00"))
+    except ValueError:
+        return False
+    if d.tzinfo is None:
+        d = d.replace(tzinfo=datetime.timezone.utc)
+    age = (datetime.datetime.now(datetime.timezone.utc) - d).total_seconds() / 60
+    return 0 <= age <= FINISHED_WINDOW_MIN
 
 
 def league_name(ev, names):
     lg = ev.get("league")
     if isinstance(lg, dict) and lg.get("name"):
         return lg["name"]
-    for part in (ev.get("uid") or "").split("\~"):
+    for part in (ev.get("uid") or "").split("~"):
         if part.startswith("l:") and names.get(part[2:]):
             return names[part[2:]]
     return UNNAMED
 
 
-def make_group(name, tier_if_named=1):
-    return (2 if name == UNNAMED else tier_if_named, 0, name)
-
-
 def collect():
     found = {}
-    for i, (slug, flag, name) in enumerate(PRIORITY):
+    for i, (slug, flag, country, league) in enumerate(PRIORITY):
         try:
             data = fetch_scoreboard(slug)
         except Exception as e:
-            print(f"{slug} : {e}")
+            print(f"{slug} : erreur {e}")
             continue
         for ev in data["events"]:
-            if is_live(ev) and ev["id"] not in found:
+            if wanted(ev) and ev["id"] not in found:
                 found[ev["id"]] = {
-                    "ev": ev, "group": (0, i, name), "flag": flag,
-                    "name": name, "slug": slug, "priority": True,
+                    "ev": ev, "priority": True, "order": i, "slug": slug,
+                    "flag": flag, "country": country, "league": league,
                 }
     n_priority = len(found)
     try:
         data = fetch_scoreboard("all")
         names = {str(lg.get("id")): lg.get("name") for lg in data["leagues"]}
         for ev in data["events"]:
-            if is_live(ev) and ev["id"] not in found:
-                name = league_name(ev, names)
+            if wanted(ev) and ev["id"] not in found:
                 found[ev["id"]] = {
-                    "ev": ev, "group": make_group(name), "flag": "🌍",
-                    "name": name, "slug": None, "priority": False,
+                    "ev": ev, "priority": False, "order": 99, "slug": None,
+                    "flag": "🌍", "country": None, "league": league_name(ev, names),
                 }
     except Exception as e:
-        print(f"all : {e}")
-    print(f"{n_priority} prioritaire(s) + {len(found) - n_priority} autre(s) en direct")
+        print(f"all : erreur {e}")
+    print(f"{n_priority} match(s) dans les compétitions prioritaires, "
+          f"{len(found) - n_priority} autre(s).")
     return list(found.values())
 
 
+def read_summary(it):
+    eid = it["ev"]["id"]
+    try:
+        data = get(f"{BASE}/{it['slug'] or 'all'}/summary?event={eid}")
+    except Exception:
+        return eid, None, None
+    teams = {}
+    for t in (data.get("boxscore") or {}).get("teams", []):
+        tid = (t.get("team") or {}).get("id")
+        teams[tid] = {s.get("name"): s.get("displayValue") for s in t.get("statistics", [])}
+    info = {}
+    header = data.get("header") or {}
+    lg = header.get("league") or {}
+    info["league"] = lg.get("name")
+    info["slug"] = lg.get("slug")
+    try:
+        comps = (header.get("competitions") or [{}])[0].get("competitors", [])
+        info["ls"] = {
+            c.get("homeAway"): [to_int(x.get("value")) for x in c.get("linescores", [])]
+            for c in comps
+        }
+    except (TypeError, AttributeError):
+        pass
+    return eid, teams, info
+
+
 def fetch_details(items):
+    """Lit en parallele les statistiques, mi-temps et nom de competition."""
     stats, extra = {}, {}
-    for i, it in enumerate(items):
-        if i >= MAX_SUMMARIES:
-            break
-        eid = it["ev"]["id"]
-        try:
-            data = get(f"{BASE}/{it['slug'] or 'all'}/summary?event={eid}")
-        except Exception:
-            continue
-        teams = {}
-        for t in (data.get("boxscore") or {}).get("teams", []):
-            tid = (t.get("team") or {}).get("id")
-            teams[tid] = {s.get("name"): s.get("displayValue") for s in t.get("statistics", [])}
-        if teams:
-            stats[eid] = teams
-        info = {}
-        header = data.get("header") or {}
-        lg = header.get("league") or {}
-        if lg.get("name"):
-            info["league"] = lg["name"]
-        info["slug"] = lg.get("slug")
-        try:
-            comps = (header.get("competitions") or [{}])[0].get("competitors", [])
-            ls = {}
-            for c in comps:
-                ls[c.get("homeAway")] = [int(float(x.get("value", 0))) for x in c.get("linescores", [])]
-            info["ls"] = ls
-        except (ValueError, TypeError):
-            pass
-        extra[eid] = info
-        time.sleep(0.12)
+    with concurrent.futures.ThreadPoolExecutor(max_workers=12) as ex:
+        for eid, teams, info in ex.map(read_summary, items[:MAX_SUMMARIES]):
+            if teams:
+                stats[eid] = teams
+            if info is not None:
+                extra[eid] = info
+    print(f"Détails lus pour {len(extra)} match(s), statistiques pour {len(stats)}.")
     return stats, extra
 
 
@@ -213,16 +301,64 @@ def enrich(items, extra):
         info = extra.get(it["ev"]["id"]) or {}
         it["ls"] = info.get("ls")
         if not it["priority"]:
-            if info.get("league"):
-                it["name"] = info["league"]
-                it["group"] = make_group(it["name"])
-            it["flag"] = flag_for(info.get("slug"))
-    items.sort(key=lambda it: it["group"])
+            if info.get("league") and it["league"] == UNNAMED:
+                it["league"] = info["league"]
+            code = (info.get("slug") or "").split(".")[0]
+            it["flag"], it["country"] = COUNTRIES.get(code, ("🌍", None))
+        if it["country"]:
+            it["title"] = f"{it['flag']} {it['country']} ➤ {it['league']}"
+        else:
+            it["title"] = f"{it['flag']} {it['league']}"
+        if it["priority"]:
+            it["sort"] = (0, it["order"], "")
+        elif it["league"] == UNNAMED:
+            it["sort"] = (2, 0, it["title"])
+        else:
+            it["sort"] = (1, 0, it["title"])
+    items.sort(key=lambda it: it["sort"])
 
 
+# ---------------------------------------------------------------- buts
+def goal_alerts(items, state):
+    """Detecte les nouveaux buts des matchs prioritaires en direct."""
+    old = state.get("goals", {})
+    new, lines = {}, []
+    for it in items:
+        ev = it["ev"]
+        if not (it["priority"] and is_live(ev)):
+            continue
+        comp = ev["competitions"][0]
+        home = next(c for c in comp["competitors"] if c.get("homeAway") == "home")
+        away = next(c for c in comp["competitors"] if c.get("homeAway") == "away")
+        total = to_int(home.get("score")) + to_int(away.get("score"))
+        eid = ev["id"]
+        if eid in old:
+            base = old[eid]
+        else:  # match vu pour la premiere fois : pas d'alerte pour les buts deja anciens
+            base = total if (ev["status"].get("clock") or 0) > 600 else 0
+        new[eid] = total
+        if total <= base:
+            continue
+        goals = [d for d in comp.get("details", []) if d.get("scoringPlay")]
+        lines.append(
+            f"⚽ BUT ! {clock_label(ev)} | {home['team']['displayName']} "
+            f"{home.get('score', 0)}-{away.get('score', 0)} {away['team']['displayName']}"
+            f" ({it['league']})"
+        )
+        for d in goals[-(total - base):]:
+            who = ((d.get("athletesInvolved") or [{}])[0]).get("displayName", "?")
+            extra = " (pen.)" if d.get("penaltyKick") else " (csc)" if d.get("ownGoal") else ""
+            minute = (d.get("clock") or {}).get("displayValue", "")
+            lines.append(f"   ⚽ {minute} {who}{extra}")
+    return lines, new
+
+
+# ---------------------------------------------------------------- texte
 def clock_label(ev):
     st = ev["status"]
     name = st["type"].get("name", "")
+    if state_of(ev) == "post":
+        return {"STATUS_FINAL_AET": "AET", "STATUS_FINAL_PEN": "PEN"}.get(name, "FT")
     if name == "STATUS_HALFTIME":
         return "MT"
     if name == "STATUS_SHOOTOUT":
@@ -242,15 +378,16 @@ def fmt(name, value):
 
 
 def card_counts(comp, team_id, flag):
-    return sum(1 for d in comp.get("details", []) if d.get(flag) and (d.get("team") or {}).get("id") == team_id)
+    return sum(
+        1
+        for d in comp.get("details", [])
+        if d.get(flag) and (d.get("team") or {}).get("id") == team_id
+    )
 
 
 def half_scores(home, away, item):
-    try:
-        hl = [int(float(x.get("value", 0))) for x in home.get("linescores", [])]
-        al = [int(float(x.get("value", 0))) for x in away.get("linescores", [])]
-    except (ValueError, TypeError):
-        hl, al = [], []
+    hl = [to_int(x.get("value")) for x in home.get("linescores", [])]
+    al = [to_int(x.get("value")) for x in away.get("linescores", [])]
     if not (hl and al) and item.get("ls"):
         hl = item["ls"].get("home") or []
         al = item["ls"].get("away") or []
@@ -264,16 +401,17 @@ def match_block(item, stats):
     away = next(c for c in comp["competitors"] if c.get("homeAway") == "away")
     hid, aid = home["team"]["id"], away["team"]["id"]
     name = ev["status"]["type"].get("name", "")
-
     lines = [
-        f"◉ {clock_label(ev)} | {home['team']['displayName']} {home.get('score', 0)}-{away.get('score', 0)} {away['team']['displayName']}"
+        f"◉ {clock_label(ev)} | {home['team']['displayName']} {home.get('score', 0)}-"
+        f"{away.get('score', 0)} {away['team']['displayName']}"
     ]
 
     hl, al = half_scores(home, away, item)
-    try:
-        consistent = bool(hl and al) and sum(hl) == int(float(home.get("score", 0))) and sum(al) == int(float(away.get("score", 0)))
-    except (ValueError, TypeError):
-        consistent = False
+    consistent = (
+        bool(hl and al)
+        and sum(hl) == to_int(home.get("score"))
+        and sum(al) == to_int(away.get("score"))
+    )
     if consistent and name != "STATUS_FIRST_HALF":
         half = f"➡ 1re MT : {hl[0]}-{al[0]}"
         if name != "STATUS_HALFTIME" and len(hl) > 1 and len(al) > 1:
@@ -292,7 +430,7 @@ def match_block(item, stats):
             if not always and h == "0" and a == "0":
                 continue
             parts.append(f"{emoji}{h}-{a}")
-    else:
+    else:  # pas de statistiques : on compte les cartons dans les evenements
         yh, ya = card_counts(comp, hid, "yellowCard"), card_counts(comp, aid, "yellowCard")
         rh, ra = card_counts(comp, hid, "redCard"), card_counts(comp, aid, "redCard")
         if yh or ya:
@@ -304,122 +442,49 @@ def match_block(item, stats):
     return "\n".join(lines)
 
 
-def build_posts(items, stats):
+def build_posts(items, stats, banners):
     now = datetime.datetime.now(datetime.timezone.utc)
     header = f"⚽🚩 LIVE SCORE ➤ {now:%H:%M} - GMT\n"
-    posts, cur, last = [], header, None
+    top = ("\n" + "\n".join(banners) + "\n") if banners else ""
+    posts, cur, last = [], header + top, None
     for it in items:
-        title = f"\n{it['flag']} {it['name']}\n"
+        title = f"\n{it['title']}\n"
         block = match_block(it, stats) + "\n"
-        add = (title if it["name"] != last else "") + block
-        if len(cur) + len(add) > MAX_CHARS and cur != header:
+        add = (title if it["title"] != last else "") + block
+        if len(cur) + len(add) + len(LEGEND) > MAX_CHARS:
             posts.append(cur.rstrip())
             cur = header + title + block
         else:
             cur += add
-        last = it["name"]
-    if cur != header:
-        # Légende (comme dans les vidéos)
-        legend = (
-            "\n────────────────────\n"
-            "⛳ Corners  🟨 Cartons jaunes  🟥 Cartons rouges\n"
-            "🚫 Fautes  🏹 Tirs  🎯 Tirs cadrés  🅿️ Possession  🧤 Arrêts"
-        )
-        posts.append(cur.rstrip() + legend)
+        last = it["title"]
+    posts.append(cur.rstrip() + "\n" + LEGEND)
     return posts
-
-
-def load_state():
-    if not os.path.exists(STATE_FILE):
-        return {"last_post": 0, "matches": {}}
-    try:
-        with open(STATE_FILE, "r", encoding="utf-8") as f:
-            return json.load(f)
-    except Exception:
-        return {"last_post": 0, "matches": {}}
-
-
-def save_state(state):
-    with open(STATE_FILE, "w", encoding="utf-8") as f:
-        json.dump(state, f)
-
-
-def detect_important_change(items, old_state):
-    """Retourne True s'il y a un but ou un carton rouge dans un match prioritaire."""
-    old = old_state.get("matches", {})
-    for it in items:
-        if not it["priority"]:
-            continue
-        ev = it["ev"]
-        eid = ev["id"]
-        comp = ev["competitions"][0]
-        home = next(c for c in comp["competitors"] if c.get("homeAway") == "home")
-        away = next(c for c in comp["competitors"] if c.get("homeAway") == "away")
-        score_h = int(float(home.get("score", 0)))
-        score_a = int(float(away.get("score", 0)))
-        red_h = card_counts(comp, home["team"]["id"], "redCard")
-        red_a = card_counts(comp, away["team"]["id"], "redCard")
-
-        prev = old.get(eid, {})
-        if (score_h > prev.get("sh", 0) or score_a > prev.get("sa", 0) or
-            red_h > prev.get("rh", 0) or red_a > prev.get("ra", 0)):
-            print(f"🔥 Changement important détecté : {home['team']['displayName']} {score_h}-{score_a} {away['team']['displayName']}")
-            return True
-    return False
-
-
-def update_state(items, old_state):
-    new_matches = {}
-    for it in items:
-        ev = it["ev"]
-        eid = ev["id"]
-        comp = ev["competitions"][0]
-        home = next(c for c in comp["competitors"] if c.get("homeAway") == "home")
-        away = next(c for c in comp["competitors"] if c.get("homeAway") == "away")
-        new_matches[eid] = {
-            "sh": int(float(home.get("score", 0))),
-            "sa": int(float(away.get("score", 0))),
-            "rh": card_counts(comp, home["team"]["id"], "redCard"),
-            "ra": card_counts(comp, away["team"]["id"], "redCard"),
-        }
-    return {
-        "last_post": int(time.time()),
-        "matches": new_matches,
-    }
 
 
 def main():
     if TEST_POST:
-        ok = publish("✅ Test ScoreZone : le bot fonctionne correctement.")
+        ok = publish("✅ Test : le bot de scores fonctionne.")
         sys.exit(0 if ok else 1)
 
+    state = load_state()
     items = collect()
     if not items:
-        print("Aucun match en direct.")
+        print("Aucun match en direct ni récent.")
+        if state.get("goals") and not DRY_RUN:
+            save_state({"goals": {}})
         return
 
-    items.sort(key=lambda it: it["group"])
     stats, extra = fetch_details(items)
     enrich(items, extra)
+    banners, new_goals = goal_alerts(items, state)
+    if banners:
+        print(f"{len([b for b in banners if b.startswith('⚽ BUT')])} nouveau(x) but(s) prioritaire(s).")
 
-    state = load_state()
-    now = int(time.time())
-    force = detect_important_change(items, state)
-    elapsed = now - state.get("last_post", 0)
-
-    if force or elapsed >= MIN_INTERVAL_SECONDS or state.get("last_post", 0) == 0:
-        posts = build_posts(items, stats)[:MAX_POSTS]
-        success = True
-        for post in posts:
-            if not publish(post):
-                success = False
-        if success:
-            new_state = update_state(items, state)
-            save_state(new_state)
-            print(f"État sauvegardé (force={force}, elapsed={elapsed}s)")
-    else:
-        print(f"⏳ Trop tôt ({elapsed}s < {MIN_INTERVAL_SECONDS}s) et aucun changement important → pas de publication")
-
+    ok = True
+    for post in build_posts(items, stats, banners):
+        ok = publish(post) and ok
+    if ok and not DRY_RUN:
+        save_state({"goals": new_goals})
     if errors:
         sys.exit(1)
 
