@@ -1,19 +1,18 @@
 name: Scores Facebook
 
 on:
+  # Le declenchement toutes les 5 minutes vient de cron-job.org (voir le plan).
   workflow_dispatch:
     inputs:
       dry_run:
-        description: "Test sans publier (true/false)"
-        default: "false"
-        required: false
+        description: "Test sans publier (true ou false)"
+        default: "true"
       test_post:
-        description: "Publier un message de test"
+        description: "Publier un message de test (true ou false)"
         default: "false"
-        required: false
-  # Backup très léger (le vrai rythme vient de cron-job.org)
-  schedule:
-    - cron: "12 11,15,19 * * *"
+
+permissions:
+  contents: write
 
 concurrency:
   group: scores
@@ -22,16 +21,9 @@ concurrency:
 jobs:
   run:
     runs-on: ubuntu-latest
+    timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
-
-      - name: Restore state
-        uses: actions/cache@v4
-        with:
-          path: state.json
-          key: scores-state-${{ github.run_id }}
-          restore-keys: |
-            scores-state-
 
       - uses: actions/setup-python@v5
         with:
@@ -45,9 +37,13 @@ jobs:
           TEST_POST: ${{ github.event.inputs.test_post || 'false' }}
         run: python bot.py
 
-      - name: Save state
+      - name: Sauvegarder l'état des buts
         if: always()
-        uses: actions/cache@v4
-        with:
-          path: state.json
-          key: scores-state-${{ github.run_id }}
+        run: |
+          if [ -f state_goals.json ]; then
+            git config user.name "github-actions"
+            git config user.email "github-actions@users.noreply.github.com"
+            git add state_goals.json
+            git diff --staged --quiet || (git commit -m "maj etat buts" && git push)
+          fi
+          
