@@ -16,7 +16,7 @@ BASE = "https://site.api.espn.com/apis/site/v2/sports/soccer"
 GRAPH_URL = "https://graph.facebook.com/v27.0"
 MAX_CHARS = 60000  # Facebook accepte environ 63 000 caracteres par post
 MAX_SUMMARIES = 400  # nombre max de matchs dont on lit les statistiques
-FINISHED_WINDOW_MIN = 150  # un match termine reste affiche ~40 min (depuis le coup d'envoi)
+FINISHED_WINDOW_MIN = 130  # un match termine reste affiche ~40 min (depuis le coup d'envoi)
 STATE_FILE = "state_goals.json"
 UNNAMED = "Autres compétitions"
 
@@ -461,11 +461,48 @@ def build_posts(items, stats, banners):
     return posts
 
 
+# Equipes vues sur un autre site de scores (pour verifier la couverture d'ESPN)
+KEYWORDS = ["Persiku", "PSMS", "Persipani", "Persinab", "Pasuruan", "Persibangga",
+            "Thitsar", "Odishi", "Aragvi", "Donggala", "Persikutim", "Persiba"]
+
+
+def coverage_report():
+    """Rapport de couverture d'ESPN (affiche seulement en mode test)."""
+    try:
+        data = fetch_scoreboard("all")
+    except Exception as e:
+        print(f"Rapport : erreur {e}")
+        return
+    events = data["events"]
+    counts = {}
+    for ev in events:
+        counts[state_of(ev) or "?"] = counts.get(state_of(ev) or "?", 0) + 1
+    print(f"RAPPORT ESPN : {len(events)} match(s) hier+aujourd'hui, par etat : {counts}")
+    names = [lg.get("name") for lg in data.get("leagues", []) if lg.get("name")]
+    print(f"Competitions listees : {len(names)}")
+    print("; ".join(names[:40]))
+    live = [ev for ev in events if is_live(ev)]
+    print(f"En direct chez ESPN : {len(live)}")
+    for ev in live[:10]:
+        c = ev["competitions"][0]["competitors"]
+        print("  -", " vs ".join(x["team"]["displayName"] for x in c))
+    found = []
+    for ev in events:
+        for c in ev["competitions"][0]["competitors"]:
+            n = c["team"]["displayName"]
+            if any(k.lower() in n.lower() for k in KEYWORDS):
+                found.append(f"{n} ({state_of(ev)})")
+    print("Equipes de l'autre site trouvees chez ESPN :", ", ".join(found) or "aucune")
+
+
+
 def main():
     if TEST_POST:
         ok = publish("✅ Test : le bot de scores fonctionne.")
         sys.exit(0 if ok else 1)
 
+    if DRY_RUN:
+        coverage_report()
     state = load_state()
     items = collect()
     if not items:
