@@ -2,7 +2,9 @@ import concurrent.futures
 import datetime
 import json
 import os
+import re
 import sys
+import unicodedata
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -354,6 +356,44 @@ def goal_alerts(items, state):
 
 
 # ---------------------------------------------------------------- texte
+BRAND_TAGS = "#INFOscore #INFOscoreLive #LiveScore"
+MAX_LEAGUE_TAGS = 6
+
+
+def bold(text):
+    """Chiffres et lettres en gras (comme sur ScoreZone)."""
+    out = []
+    for ch in str(text):
+        if "0" <= ch <= "9":
+            out.append(chr(0x1D7CE + ord(ch) - 48))
+        elif "A" <= ch <= "Z":
+            out.append(chr(0x1D400 + ord(ch) - 65))
+        elif "a" <= ch <= "z":
+            out.append(chr(0x1D41A + ord(ch) - 97))
+        else:
+            out.append(ch)
+    return "".join(out)
+
+
+def hashtag(name):
+    """'German 2. Bundesliga' -> '#German2Bundesliga'."""
+    plain = unicodedata.normalize("NFKD", name or "").encode("ascii", "ignore").decode()
+    words = re.sub(r"[^0-9A-Za-z ]", "", plain).split()
+    tag = "".join(w[:1].upper() + w[1:] for w in words)
+    return "#" + tag if tag else ""
+
+
+def hashtags_for(items):
+    """Marques + une etiquette par competition presente dans le post."""
+    tags = []
+    for it in items:
+        tag = hashtag(it["league"])
+        if tag and tag not in tags and it["league"] != UNNAMED:
+            tags.append(tag)
+    return BRAND_TAGS + (" " + " ".join(tags[:MAX_LEAGUE_TAGS]) if tags else "")
+
+
+
 def clock_label(ev):
     st = ev["status"]
     name = st["type"].get("name", "")
@@ -385,13 +425,69 @@ def card_counts(comp, team_id, flag):
     )
 
 
-def half_scores(home, away, item):
-    hl = [to_int(x.get("value")) for x in home.get("linescores", [])]
-    al = [to_int(x.get("value")) for x in away.get("linescores", [])]
-    if not (hl and al) and item.get("ls"):
-        hl = item["ls"].get("home") or []
-        al = item["ls"].get("away") or []
-    return hl, al
+def goals_first_half(comp, hid, aid, th, ta):
+    """Buts de la 1re mi-temps (domicile, exterieur), d'apres les buts du match.
+
+    On range chaque but selon sa minute (45' ou moins = 1re mi-temps) et on verifie
+    que le total correspond bien au score affiche. Sinon, on ne renvoie rien.
+    """
+    goals = [d for d in comp.get("details", []) if d.get("scoringPlay")]
+    if not goals:
+        return None
+    for flip in (False, True):  # 2e essai : csc comptes pour l'adversaire
+        first, total, ok = [0, 0], [0, 0], True
+        for d in goals:
+            tid = (d.get("team") or {}).get("id")
+            idx = 0 if tid == hid else 1 if tid == aid else None
+            m = re.match(r"\s*(\d+)", (d.get("clock") or {}).get("displayValue") or "")
+            if idx is None or not m:
+                ok = False
+                break
+            if flip and d.get("ownGoal"):
+                idx = 1 - idx
+            total[idx] += 1
+            if int(m.group(1)) <= 45:
+                first[idx] += 1
+        if ok and total == [th, ta]:
+            return first
+    return None
+
+
+def half_scores(home, away, comp, item, name):
+    """Renvoie (1re mi-temps, 2e mi-temps) ; chacun est (dom, ext) ou None."""
+    hid, aid = home["team"]["id"], away["team"]["id"]
+    th, ta = to_int(home.get("score")), to_int(away.get("score"))
+    if name == "STATUS_FIRST_HALF":
+        return None, None
+    if name == "STATUS_HALFTIME":  # a la pause, la 1re mi-temps = le score actuel
+        return (th, ta), None
+
+    first = (0, 0) if th == 0 and ta == 0 else None
+    saved = item.get("ht_score")
+    if first is None and saved:  # score releve a la mi-temps (le plus fiable)
+        first = (saved[0], saved[1])
+    if first is None:
+        r = goals_first_half(comp, hid, aid, th, ta)
+        if r:
+            first = (r[0], r[1])
+    if first is None:  # dernier recours : le decoupage par periode d'ESPN
+        hl = [to_int(x.get("value")) for x in home.get("linescores", [])]
+        al = [to_int(x.get("value")) for x in away.get("linescores", [])]
+        if not (hl and al) and item.get("ls"):
+            hl = item["ls"].get("home") or []
+            al = item["ls"].get("away") or []
+        if hl and al and sum(hl) == th and sum(al) == ta:
+            first = (hl[0], al[0])
+    if first is None:
+        return None, None
+
+    extra_time = any(k in name for k in ("EXTRA", "AET", "PEN", "SHOOTOUT"))
+    if extra_time:
+        return first, None
+    second = (th - first[0], ta - first[1])
+    if min(second) < 0:
+        return None, None
+    return first, second
 
 
 def match_block(item, stats):
@@ -401,21 +497,17 @@ def match_block(item, stats):
     away = next(c for c in comp["competitors"] if c.get("homeAway") == "away")
     hid, aid = home["team"]["id"], away["team"]["id"]
     name = ev["status"]["type"].get("name", "")
+    score = bold(f"{home.get('score', 0)}-{away.get('score', 0)}")
     lines = [
-        f"◉ {clock_label(ev)} | {home['team']['displayName']} {home.get('score', 0)}-"
-        f"{away.get('score', 0)} {away['team']['displayName']}"
+        f"◉ {bold(clock_label(ev))} | {home['team']['displayName']} {score} "
+        f"{away['team']['displayName']}"
     ]
 
-    hl, al = half_scores(home, away, item)
-    consistent = (
-        bool(hl and al)
-        and sum(hl) == to_int(home.get("score"))
-        and sum(al) == to_int(away.get("score"))
-    )
-    if consistent and name != "STATUS_FIRST_HALF":
-        half = f"➡ 1re MT : {hl[0]}-{al[0]}"
-        if name != "STATUS_HALFTIME" and len(hl) > 1 and len(al) > 1:
-            half += f" | 2e MT : {hl[1]}-{al[1]}"
+    first, second = half_scores(home, away, comp, item, name)
+    if first:
+        half = f"➡ 1re MT : {first[0]}-{first[1]}"
+        if second:
+            half += f" | 2e MT : {second[0]}-{second[1]}"
         lines.append("   " + half)
 
     st = stats.get(ev["id"])
@@ -432,7 +524,7 @@ def match_block(item, stats):
             parts.append(f"{emoji}{h}-{a}")
     else:  # pas de statistiques : on compte les cartons dans les evenements
         yh, ya = card_counts(comp, hid, "yellowCard"), card_counts(comp, aid, "yellowCard")
-        rh, ra = card_counts(comp, hid, "redCard"), card_counts(comp, aid, "redCard")
+        rh, ra = card_counts(comp, hid, "redCard"), card_counts(comp, aid, "redCar"), card_counts(comp, aid, "redCard")
         if yh or ya:
             parts.append(f"🟨{yh}-{ya}")
         if rh or ra:
@@ -446,18 +538,25 @@ def build_posts(items, stats, banners):
     now = datetime.datetime.now(datetime.timezone.utc)
     header = f"⚽🚩 LIVE SCORE ➤ {now:%H:%M} - GMT\n"
     top = ("\n" + "\n".join(banners) + "\n") if banners else ""
-    posts, cur, last = [], header + top, None
+    reserve = len(LEGEND) + 200  # place pour la legende et les hashtags
+    groups, cur, cur_items, last = [], header + top, [], None
     for it in items:
         title = f"\n{it['title']}\n"
         block = match_block(it, stats) + "\n"
         add = (title if it["title"] != last else "") + block
-        if len(cur) + len(add) + len(LEGEND) > MAX_CHARS:
-            posts.append(cur.rstrip())
-            cur = header + title + block
+        if len(cur) + len(add) + reserve > MAX_CHARS:
+            groups.append((cur, cur_items))
+            cur, cur_items = header + title + block, [it]
         else:
             cur += add
+            cur_items.append(it)
         last = it["title"]
-    posts.append(cur.rstrip() + "\n" + LEGEND)
+    groups.append((cur, cur_items))
+
+    posts = []
+    for i, (text, its) in enumerate(groups):
+        tail = "\n" + LEGEND if i == len(groups) - 1 else ""
+        posts.append(text.rstrip() + tail + "\n\n" + hashtags_for(its))
     return posts
 
 
@@ -496,6 +595,25 @@ def coverage_report():
 
 
 
+def remember_halftime(items, state):
+    """Retient le score de chaque match vu a la mi-temps (pour afficher '1re MT' ensuite)."""
+    saved = state.get("ht", {})
+    ht = {}
+    for it in items:
+        ev = it["ev"]
+        eid = ev["id"]
+        comp = ev["competitions"][0]
+        if (ev["status"]["type"].get("name") == "STATUS_HALFTIME"):
+            home = next(c for c in comp["competitors"] if c.get("homeAway") == "home")
+            away = next(c for c in comp["competitors"] if c.get("homeAway") == "away")
+            ht[eid] = [to_int(home.get("score")), to_int(away.get("score"))]
+        elif eid in saved:
+            ht[eid] = saved[eid]
+        if eid in ht:
+            it["ht_score"] = ht[eid]
+    return ht
+
+
 def main():
     if TEST_POST:
         ok = publish("✅ Test : le bot de scores fonctionne.")
@@ -507,12 +625,13 @@ def main():
     items = collect()
     if not items:
         print("Aucun match en direct ni récent.")
-        if state.get("goals") and not DRY_RUN:
-            save_state({"goals": {}})
+        if (state.get("goals") or state.get("ht")) and not DRY_RUN:
+            save_state({"goals": {}, "ht": {}})
         return
 
     stats, extra = fetch_details(items)
     enrich(items, extra)
+    ht = remember_halftime(items, state)
     banners, new_goals = goal_alerts(items, state)
     if banners:
         print(f"{len([b for b in banners if b.startswith('⚽ BUT')])} nouveau(x) but(s) prioritaire(s).")
@@ -521,10 +640,11 @@ def main():
     for post in build_posts(items, stats, banners):
         ok = publish(post) and ok
     if ok and not DRY_RUN:
-        save_state({"goals": new_goals})
+        save_state({"goals": new_goals, "ht": ht})
     if errors:
         sys.exit(1)
 
 
 if __name__ == "__main__":
     main()
+    
