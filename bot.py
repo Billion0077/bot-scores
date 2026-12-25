@@ -918,7 +918,7 @@ def publish_daily_schedule(state):
         message = "\n".join(lines)
 
         if publish(message):
-        return today_key
+            return today_key
     return state.get("daily_schedule_date")
 
 def main():
