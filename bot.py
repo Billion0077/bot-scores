@@ -917,9 +917,9 @@ def publish_daily_schedule(state):
         lines += ["", "#INFOscore #Football"]
         message = "\n".join(lines)
 
-    if publish(message):
+        if publish(message):
         return today_key
-      return state.get("daily_schedule_date")
+    return state.get("daily_schedule_date")
 
 def main():
     if TEST_POST:
