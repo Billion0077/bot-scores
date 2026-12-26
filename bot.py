@@ -1,3 +1,19 @@
+#!/usr/bin/env python3
+"""
+INFOscore bot — version corrigée (26 déc 2026)
+Fonctionnalités :
+  - Scores live toutes les ~5 min (cron-job.org)
+  - Alertes buts en direct pour les matchs prioritaires (buteur + score en tête)
+  - Récaps image des matchs terminés (logos réels ESPN, une seule fois)
+  - Programme quotidien à partir de 08h UTC
+Corrections :
+  - Fenêtre de détection élargie (36 h, plus de filtre 130 min trop court)
+  - Programme 08h robuste (heure >= 08h + pas encore publié aujourd'hui)
+  - Tous les matchs terminés publiés (MAX_RECAPS = None)
+  - État propre (goals / recap / ht / daily_schedule_date)
+  - Gratuit (ESPN + Pillow uniquement)
+"""
+
 import concurrent.futures
 import datetime
 import io
@@ -12,37 +28,37 @@ import urllib.request
 
 try:
     from PIL import Image, ImageDraw, ImageFont
-except ImportError:  # sans Pillow, les recaps partent en texte seul
+except ImportError:
     Image = None
 
-PAGE_ID = os.environ["FB_PAGE_ID"]
-PAGE_TOKEN = os.environ["FB_PAGE_TOKEN"]
+PAGE_ID = os.environ.get("FB_PAGE_ID", "")
+PAGE_TOKEN = os.environ.get("FB_PAGE_TOKEN", "")
 DRY_RUN = os.environ.get("DRY_RUN", "false").lower() == "true"
 TEST_POST = os.environ.get("TEST_POST", "false").lower() == "true"
 
 BASE = "https://site.api.espn.com/apis/site/v2/sports/soccer"
 GRAPH_URL = "https://graph.facebook.com/v27.0"
-MAX_CHARS = 60000  # Facebook accepte environ 63 000 caracteres par post
-MAX_SUMMARIES = 1000  # statistiques pour tous les matchs détectés
-FINISHED_WINDOW_MIN = 130  # un match termine reste affiche ~40 min (depuis le coup d'envoi)
+MAX_CHARS = 60000
+MAX_SUMMARIES = 1000
+# Ancienne valeur 130 min trop restrictive → on accepte tous les matchs "post"
+# dont le coup d'envoi date d'au plus 36 h (sécurité anti-anciens matchs)
+FINISHED_MAX_AGE_HOURS = 36
 STATE_FILE = "state_goals.json"
 UNNAMED = "Autres compétitions"
 
-# Competitions prioritaires (affichees en haut) : (code ESPN, drapeau, pays, competition)
 PRIORITY = [
     ("uefa.champions", "🇪🇺", "Europe", "UEFA Champions League"),
     ("uefa.europa", "🇪🇺", "Europe", "UEFA Europa League"),
     ("uefa.europa.conf", "🇪🇺", "Europe", "UEFA Conference League"),
-    ("eng.1", "🇬🇧", "England", "Premier League"),
+    ("eng.1", "🏴󠁧󠁢󠁥󠁮󠁧󠁿", "England", "Premier League"),
     ("esp.1", "🇪🇸", "Spain", "LaLiga"),
     ("ita.1", "🇮🇹", "Italy", "Serie A"),
     ("ger.1", "🇩🇪", "Germany", "Bundesliga"),
     ("fra.1", "🇫🇷", "France", "Ligue 1"),
 ]
 
-# Pays selon le debut du code de la competition (ex. "ger.2" -> Germany)
 COUNTRIES = {
-    "eng": ("🇬🇧", "England"), "sco": ("🇬🇧", "Scotland"), "wal": ("🇬🇧", "Wales"),
+    "eng": ("🏴󠁧󠁢󠁥󠁮󠁧󠁿", "England"), "sco": ("🏴󠁧󠁢󠁳󠁣󠁴󠁿", "Scotland"), "wal": ("🏴󠁧󠁢󠁷󠁬󠁳󠁿", "Wales"),
     "nir": ("🇬🇧", "Northern Ireland"), "esp": ("🇪🇸", "Spain"), "ita": ("🇮🇹", "Italy"),
     "ger": ("🇩🇪", "Germany"), "fra": ("🇫🇷", "France"), "ned": ("🇳🇱", "Netherlands"),
     "por": ("🇵🇹", "Portugal"), "tur": ("🇹🇷", "Turkey"), "rus": ("🇷🇺", "Russia"),
@@ -74,41 +90,40 @@ COUNTRIES = {
     "nga": ("🇳🇬", "Nigeria"), "ken": ("🇰🇪", "Kenya"), "sen": ("🇸🇳", "Senegal"),
 }
 
-# (emoji, nom ESPN, afficher meme si 0-0 ?)
 STATS = [
-    ("⛳", "wonCorners", True),
+    ("🚩", "wonCorners", True),
     ("🟨", "yellowCards", True),
     ("🟥", "redCards", False),
-    ("⛔", "offsides", True),
+    ("⛳", "offsides", True),
     ("🧤", "saves", True),
-    ("🏹", "totalShots", True),
+    ("🎯", "totalShots", True),
     ("🎯", "shotsOnTarget", True),
-    ("⚠️", "foulsCommitted", True),
-    ("⚖️", "penaltyKickShots", False),
-    ("🅿️", "possessionPct", True),
+    ("🦶", "foulsCommitted", True),
+    ("⚽", "penaltyKickShots", False),
+    ("📊", "possessionPct", True),
 ]
 
 LEGEND = (
     "\n──────────\n"
-    "⛳ Corner kicks | Corners\n"
-    "⚠️ Fouls | Fautes\n"
-    "⛔ Offsides | Hors-jeu\n"
+    "🚩 Corners | Corners\n"
+    "🦶 Fouls | Fautes\n"
+    "⛳ Offsides | Hors-jeu\n"
     "🎯 Shots on target | Tirs cadrés\n"
-    "🏹 Total shots | Total tirs\n"
-    "🅿️ Ball possession | Possession\n"
+    "🎯 Total shots | Total tirs\n"
+    "📊 Ball possession | Possession\n"
     "🧤 Saves | Arrêts\n"
     "🟨 Yellow cards | Cartons jaunes\n"
     "🟥 Red cards | Cartons rouges\n"
-    "⚖️ Penalties | Penalty\n"
+    "⚽ Penalties | Penalty\n"
     "──────────"
 )
 
-TEMPLATES = ["dates={d}&limit=1000", "dates={d}", ""]  # essayes dans cet ordre
-QUERY = {}  # format retenu apres le premier succes
+TEMPLATES = ["dates={d}&limit=1000", "dates={d}", ""]
+QUERY = {}
 errors = 0
 
 
-# ---------------------------------------------------------------- reseau
+# ---------------------------------------------------------------- réseau
 def get(url):
     last = None
     for _ in range(2):
@@ -126,11 +141,15 @@ def get(url):
 
 
 def publish(message):
-    """Publie sur la page Facebook. Renvoie True si c'est reussi."""
+    """Publie sur la page Facebook. Renvoie True si réussi."""
     global errors
     if DRY_RUN:
-        print("[TEST]\n" + message + "\n")
+        print("[TEST]\n" + message[:500] + ("..." if len(message) > 500 else "") + "\n")
         return True
+    if not PAGE_ID or not PAGE_TOKEN:
+        print("FB_PAGE_ID / FB_PAGE_TOKEN manquants")
+        errors += 1
+        return False
     data = urllib.parse.urlencode(
         {"message": message, "access_token": PAGE_TOKEN}
     ).encode()
@@ -157,7 +176,7 @@ def fetch_scoreboard(slug):
     for tpl in templates:
         try:
             events, leagues, seen = [], [], set()
-            for d in days if tpl else [None]:
+            for d in (days if tpl else [None]):
                 q = tpl.replace("{d}", f"{d:%Y%m%d}") if d else tpl
                 data = get(f"{BASE}/{slug}/scoreboard" + (f"?{q}" if q else ""))
                 leagues += data.get("leagues", [])
@@ -165,19 +184,19 @@ def fetch_scoreboard(slug):
                     if ev["id"] not in seen:
                         seen.add(ev["id"])
                         events.append(ev)
+            if kind not in QUERY:
+                QUERY[kind] = tpl
+                print(f"Format ESPN retenu ({kind}) : {tpl or 'aucun'}")
+            return {"events": events, "leagues": leagues}
         except urllib.error.HTTPError as e:
             last = e
             if e.code == 400:
                 continue
             raise
-        if kind not in QUERY:
-            QUERY[kind] = tpl
-            print(f"Format ESPN retenu ({kind}) : {tpl or 'aucun'}")
-        return {"events": events, "leagues": leagues}
     raise last
 
 
-# ---------------------------------------------------------------- etat
+# ---------------------------------------------------------------- état
 def load_state():
     try:
         with open(STATE_FILE) as f:
@@ -188,7 +207,7 @@ def load_state():
 
 def save_state(state):
     with open(STATE_FILE, "w") as f:
-        json.dump(state, f)
+        json.dump(state, f, ensure_ascii=False, indent=2)
 
 
 # ---------------------------------------------------------------- matchs
@@ -208,7 +227,12 @@ def is_live(ev):
 
 
 def wanted(ev):
-    """Match en cours, ou termine recemment."""
+    """
+    Match en cours OU match terminé récemment.
+    Correction : on n'utilise plus la fenêtre restrictive de 130 min
+    basée uniquement sur l'heure de coup d'envoi.
+    On accepte tout match 'post' dont le coup d'envoi date de moins de 36 h.
+    """
     s = state_of(ev)
     if s == "in":
         return True
@@ -220,8 +244,8 @@ def wanted(ev):
         return False
     if d.tzinfo is None:
         d = d.replace(tzinfo=datetime.timezone.utc)
-    age = (datetime.datetime.now(datetime.timezone.utc) - d).total_seconds() / 60
-    return 0 <= age <= FINISHED_WINDOW_MIN
+    age_h = (datetime.datetime.now(datetime.timezone.utc) - d).total_seconds() / 3600
+    return 0 <= age_h <= FINISHED_MAX_AGE_HOURS
 
 
 def league_name(ev, names):
@@ -256,7 +280,7 @@ def collect():
             if wanted(ev) and ev["id"] not in found:
                 found[ev["id"]] = {
                     "ev": ev, "priority": False, "order": 99, "slug": None,
-                    "flag": "🌍", "country": None, "league": league_name(ev, names),
+                    "flag": "🏳️", "country": None, "league": league_name(ev, names),
                 }
     except Exception as e:
         print(f"all : erreur {e}")
@@ -292,7 +316,7 @@ def read_summary(it):
 
 
 def fetch_details(items):
-    """Lit en parallele les statistiques, mi-temps et nom de competition."""
+    """Lit en parallèle les statistiques, mi-temps et nom de compétition."""
     stats, extra = {}, {}
     with concurrent.futures.ThreadPoolExecutor(max_workers=12) as ex:
         for eid, teams, info in ex.map(read_summary, items[:MAX_SUMMARIES]):
@@ -312,9 +336,9 @@ def enrich(items, extra):
             if info.get("league") and it["league"] == UNNAMED:
                 it["league"] = info["league"]
             code = (info.get("slug") or "").split(".")[0]
-            it["flag"], it["country"] = COUNTRIES.get(code, ("🌍", None))
+            it["flag"], it["country"] = COUNTRIES.get(code, ("🏳️", None))
         if it["country"]:
-            it["title"] = f"{it['flag']} {it['country']} ➤ {it['league']}"
+            it["title"] = f"{it['flag']} {it['country']} › {it['league']}"
         else:
             it["title"] = f"{it['flag']} {it['league']}"
         if it["priority"]:
@@ -326,9 +350,9 @@ def enrich(items, extra):
     items.sort(key=lambda it: it["sort"])
 
 
-# ---------------------------------------------------------------- buts
+# ---------------------------------------------------------------- buts (désactivé dans main)
 def goal_alerts(items, state):
-    """Detecte les nouveaux buts des matchs prioritaires en direct."""
+    """Détecte les nouveaux buts des matchs prioritaires en direct (non utilisé)."""
     old = state.get("goals", {})
     new, lines = {}, []
     for it in items:
@@ -342,7 +366,7 @@ def goal_alerts(items, state):
         eid = ev["id"]
         if eid in old:
             base = old[eid]
-        else:  # match vu pour la premiere fois : pas d'alerte pour les buts deja anciens
+        else:
             base = total if (ev["status"].get("clock") or 0) > 600 else 0
         new[eid] = total
         if total <= base:
@@ -367,7 +391,7 @@ MAX_LEAGUE_TAGS = 6
 
 
 def bold(text):
-    """Chiffres et lettres en gras (comme sur ScoreZone)."""
+    """Chiffres et lettres en gras."""
     out = []
     for ch in str(text):
         if "0" <= ch <= "9":
@@ -382,7 +406,6 @@ def bold(text):
 
 
 def hashtag(name):
-    """'German 2. Bundesliga' -> '#German2Bundesliga'."""
     plain = unicodedata.normalize("NFKD", name or "").encode("ascii", "ignore").decode()
     words = re.sub(r"[^0-9A-Za-z ]", "", plain).split()
     tag = "".join(w[:1].upper() + w[1:] for w in words)
@@ -390,14 +413,12 @@ def hashtag(name):
 
 
 def hashtags_for(items):
-    """Marques + une etiquette par competition presente dans le post."""
     tags = []
     for it in items:
         tag = hashtag(it["league"])
         if tag and tag not in tags and it["league"] != UNNAMED:
             tags.append(tag)
     return BRAND_TAGS + (" " + " ".join(tags[:MAX_LEAGUE_TAGS]) if tags else "")
-
 
 
 def clock_label(ev):
@@ -432,15 +453,10 @@ def card_counts(comp, team_id, flag):
 
 
 def goals_first_half(comp, hid, aid, th, ta):
-    """Buts de la 1re mi-temps (domicile, exterieur), d'apres les buts du match.
-
-    On range chaque but selon sa minute (45' ou moins = 1re mi-temps) et on verifie
-    que le total correspond bien au score affiche. Sinon, on ne renvoie rien.
-    """
     goals = [d for d in comp.get("details", []) if d.get("scoringPlay")]
     if not goals:
         return None
-    for flip in (False, True):  # 2e essai : csc comptes pour l'adversaire
+    for flip in (False, True):
         first, total, ok = [0, 0], [0, 0], True
         for d in goals:
             tid = (d.get("team") or {}).get("id")
@@ -460,23 +476,22 @@ def goals_first_half(comp, hid, aid, th, ta):
 
 
 def half_scores(home, away, comp, item, name):
-    """Renvoie (1re mi-temps, 2e mi-temps) ; chacun est (dom, ext) ou None."""
     hid, aid = home["team"]["id"], away["team"]["id"]
     th, ta = to_int(home.get("score")), to_int(away.get("score"))
     if name == "STATUS_FIRST_HALF":
         return None, None
-    if name == "STATUS_HALFTIME":  # a la pause, la 1re mi-temps = le score actuel
+    if name == "STATUS_HALFTIME":
         return (th, ta), None
 
     first = (0, 0) if th == 0 and ta == 0 else None
     saved = item.get("ht_score")
-    if first is None and saved:  # score releve a la mi-temps (le plus fiable)
+    if first is None and saved:
         first = (saved[0], saved[1])
     if first is None:
         r = goals_first_half(comp, hid, aid, th, ta)
         if r:
             first = (r[0], r[1])
-    if first is None:  # dernier recours : le decoupage par periode d'ESPN
+    if first is None:
         hl = [to_int(x.get("value")) for x in home.get("linescores", [])]
         al = [to_int(x.get("value")) for x in away.get("linescores", [])]
         if not (hl and al) and item.get("ls"):
@@ -505,13 +520,13 @@ def match_block(item, stats):
     name = ev["status"]["type"].get("name", "")
     score = bold(f"{home.get('score', 0)}-{away.get('score', 0)}")
     lines = [
-        f"◉ {bold(clock_label(ev))} | {home['team']['displayName']} {score} "
+        f"⚽ {bold(clock_label(ev))} | {home['team']['displayName']} {score} "
         f"{away['team']['displayName']}"
     ]
 
     first, second = half_scores(home, away, comp, item, name)
     if first:
-        half = f"➡ 1re MT : {first[0]}-{first[1]}"
+        half = f"· 1re MT : {first[0]}-{first[1]}"
         if second:
             half += f" | 2e MT : {second[0]}-{second[1]}"
         lines.append("   " + half)
@@ -528,7 +543,7 @@ def match_block(item, stats):
             if not always and h == "0" and a == "0":
                 continue
             parts.append(f"{emoji}{h}-{a}")
-    else:  # pas de statistiques : on compte les cartons dans les evenements
+    else:
         yh, ya = card_counts(comp, hid, "yellowCard"), card_counts(comp, aid, "yellowCard")
         rh, ra = card_counts(comp, hid, "redCard"), card_counts(comp, aid, "redCard")
         if yh or ya:
@@ -542,9 +557,9 @@ def match_block(item, stats):
 
 def build_posts(items, stats, banners):
     now = datetime.datetime.now(datetime.timezone.utc)
-    header = f"⚽🚩 LIVE SCORE ➤ {now:%H:%M} - GMT\n"
+    header = f"⚽ LIVE SCORE › {now:%H:%M} - GMT\n"
     top = ("\n" + "\n".join(banners) + "\n") if banners else ""
-    reserve = len(LEGEND) + 200  # place pour la legende et les hashtags
+    reserve = len(LEGEND) + 200
     groups, cur, cur_items, last = [], header + top, [], None
     for it in items:
         title = f"\n{it['title']}\n"
@@ -566,13 +581,11 @@ def build_posts(items, stats, banners):
     return posts
 
 
-# Equipes vues sur un autre site de scores (pour verifier la couverture d'ESPN)
 KEYWORDS = ["Persiku", "PSMS", "Persipani", "Persinab", "Pasuruan", "Persibangga",
             "Thitsar", "Odishi", "Aragvi", "Donggala", "Persikutim", "Persiba"]
 
 
 def coverage_report():
-    """Rapport de couverture d'ESPN (affiche seulement en mode test)."""
     try:
         data = fetch_scoreboard("all")
     except Exception as e:
@@ -582,9 +595,9 @@ def coverage_report():
     counts = {}
     for ev in events:
         counts[state_of(ev) or "?"] = counts.get(state_of(ev) or "?", 0) + 1
-    print(f"RAPPORT ESPN : {len(events)} match(s) hier+aujourd'hui, par etat : {counts}")
+    print(f"RAPPORT ESPN : {len(events)} match(s) hier+aujourd'hui, par état : {counts}")
     names = [lg.get("name") for lg in data.get("leagues", []) if lg.get("name")]
-    print(f"Competitions listees : {len(names)}")
+    print(f"Compétitions listées : {len(names)}")
     print("; ".join(names[:40]))
     live = [ev for ev in events if is_live(ev)]
     print(f"En direct chez ESPN : {len(live)}")
@@ -597,12 +610,11 @@ def coverage_report():
             n = c["team"]["displayName"]
             if any(k.lower() in n.lower() for k in KEYWORDS):
                 found.append(f"{n} ({state_of(ev)})")
-    print("Equipes de l'autre site trouvees chez ESPN :", ", ".join(found) or "aucune")
+    print("Équipes de l'autre site trouvées chez ESPN :", ", ".join(found) or "aucune")
 
 
-
-# ---------------------------------------------------------------- recap apres-match
-MAX_RECAPS = None  # publier tous les matchs termines detectes
+# ---------------------------------------------------------------- récap après-match
+MAX_RECAPS = None  # publier tous les matchs terminés détectés
 FONT_PATHS = [
     "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
     "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf",
@@ -617,10 +629,9 @@ def teams_of(ev):
 
 
 def goal_list(comp, hid, aid, th, ta):
-    """Buts du match : liste de (0 = domicile / 1 = exterieur, minute, buteur)."""
     goals = [d for d in comp.get("details", []) if d.get("scoringPlay")]
     first = None
-    for flip in (False, True):  # 2e essai : csc comptes pour l'adversaire
+    for flip in (False, True):
         out, total = [], [0, 0]
         for d in goals:
             tid = (d.get("team") or {}).get("id")
@@ -673,7 +684,7 @@ def recap_sentences(h, a, hs, as_, stats, eid, hid, aid):
             text = f"Match à buts : {w} l'emporte {ws}-{ls_} {where} face à {l}."
         else:
             text = f"{w} s'impose {ws}-{ls_} {where} face à {l}."
-    try:  # une phrase sur la domination
+    try:
         ph, pa = stat_pair(stats, eid, hid, aid, "possessionPct")
         sh, sa = stat_pair(stats, eid, hid, aid, "totalShots")
         ph, pa, sh, sa = float(ph), float(pa), to_int(sh), to_int(sa)
@@ -694,7 +705,7 @@ def recap_caption(it, stats):
     eid = ev["id"]
     label = clock_label(ev)
     lines = [
-        f"🏁 {bold(label)} | 🏆 {it['league']}",
+        f"⚽ {bold(label)} | 🏆 {it['league']}",
         f"{h} {bold(f'{hs}-{as_}')} {a}",
         "",
         recap_sentences(h, a, hs, as_, stats, eid, hid, aid),
@@ -703,7 +714,7 @@ def recap_caption(it, stats):
     goals = goal_list(comp, hid, aid, hs, as_)
     if goals:
         lines += ["", "⚽ Buteurs :"]
-        lines += [f"⚽ {m} {who} ({names[i]})" for i, m, who in goals]
+        lines += [f"• {m} {who} ({names[i]})" for i, m, who in goals]
     reds = red_cards(comp, aid)
     if reds:
         lines += [f"🟥 {m} {who} ({names[i]})" for i, m, who in reds]
@@ -743,15 +754,59 @@ def _fit(d, text, size, maxw):
     return _font(size)
 
 
+def _download_logo(team):
+    """
+    Télécharge le vrai logo d'équipe depuis le CDN ESPN (gratuit, public).
+    Retourne une Image RGBA ou None.
+    """
+    if Image is None:
+        return None
+    urls = []
+    logo = team.get("logo")
+    if logo:
+        urls.append(logo)
+    tid = team.get("id")
+    if tid:
+        urls.append(f"https://a.espncdn.com/i/teamlogos/soccer/500/{tid}.png")
+        urls.append(f"https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/{tid}.png&h=200&w=200")
+    for url in urls:
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+            with urllib.request.urlopen(req, timeout=12) as resp:
+                data = resp.read()
+            logo_img = Image.open(io.BytesIO(data)).convert("RGBA")
+            return logo_img
+        except Exception:
+            continue
+    return None
+
+
+def _paste_logo(base, logo, cx, cy, max_size=200):
+    """Colle un logo centré, redimensionné, avec fond transparent conservé."""
+    if logo is None:
+        return
+    logo = logo.copy()
+    logo.thumbnail((max_size, max_size), Image.LANCZOS)
+    x = int(cx - logo.width / 2)
+    y = int(cy - logo.height / 2)
+    base.paste(logo, (x, y), logo if logo.mode == "RGBA" else None)
+
+
 def _shield(d, cx, cy, w, h, label):
+    """Écusson neutre (fallback si logo indisponible) — style proche ScoreZone."""
     pts = [(cx - w / 2, cy - h / 2), (cx + w / 2, cy - h / 2), (cx + w / 2, cy + h * 0.12),
            (cx, cy + h / 2), (cx - w / 2, cy + h * 0.12)]
-    d.polygon(pts, fill=(255, 255, 255), outline=(255, 214, 64))
-    d.text((cx, cy - h * 0.05), label, font=_fit(d, label, 84, w - 40), fill=(8, 24, 64), anchor="mm")
+    d.polygon(pts, fill=(255, 255, 255), outline=(200, 200, 200))
+    d.text((cx, cy - h * 0.05), label, font=_fit(d, label, 64, w - 40), fill=(40, 40, 40), anchor="mm")
 
 
 def recap_image(it):
-    """Carte du match (PNG) dessinee par le bot : ecussons neutres, score, buteurs."""
+    """
+    Carte du match (PNG) :
+    - Vrais logos d'équipes ESPN quand disponibles (gratuit)
+    - Fallback écussons neutres style ScoreZone
+    - Score, ligue, buteurs
+    """
     if Image is None:
         return None
     ev = it["ev"]
@@ -759,58 +814,81 @@ def recap_image(it):
     hid, aid = home["team"]["id"], away["team"]["id"]
     hs, as_ = to_int(home.get("score")), to_int(away.get("score"))
     size = 1080
-    img = Image.new("RGB", (size, size))
+    img = Image.new("RGB", (size, size), (255, 255, 255))
     d = ImageDraw.Draw(img)
-    for y in range(size):
-        t = y / size
-        d.line([(0, y), (size, y)], fill=(int(8 + 14 * t), int(24 + 70 * t), int(64 + 150 * t)))
 
-    d.text((size / 2, 80), "FULL TIME", font=_font(72), fill=(255, 255, 255), anchor="mm")
-    d.text((size / 2, 160), it["league"], font=_fit(d, it["league"], 48, 980),
-           fill=(255, 214, 64), anchor="mm")
+    # Bandeau haut sombre
+    d.rectangle([0, 0, size, 140], fill=(15, 23, 42))
+    d.text((size / 2, 50), "FULL TIME", font=_font(56), fill=(255, 255, 255), anchor="mm")
+    d.text((size / 2, 110), it["league"], font=_fit(d, it["league"], 36, 980),
+           fill=(250, 204, 21), anchor="mm")
 
-    for cx, side in ((270, home), (810, away)):
+    # Zone logos + noms
+    home_logo = _download_logo(home["team"])
+    away_logo = _download_logo(away["team"])
+
+    for cx, side, logo in ((270, home, home_logo), (810, away, away_logo)):
         team = side["team"]
         abbr = (team.get("abbreviation") or team["displayName"][:3]).upper()
-        _shield(d, cx, 330, 210, 250, abbr)
+        if logo is not None:
+            _paste_logo(img, logo, cx, 320, max_size=180)
+        else:
+            _shield(d, cx, 320, 160, 190, abbr)
+        # nom d'équipe sous le logo
         words = team["displayName"].split()
         rows, cur = [], ""
         for w in words:
-            if len(cur) + len(w) + 1 > 14 and cur:
+            if len(cur) + len(w) + 1 > 16 and cur:
                 rows.append(cur)
                 cur = w
             else:
                 cur = (cur + " " + w).strip()
         rows.append(cur)
         for i, row in enumerate(rows[:2]):
-            d.text((cx, 500 + i * 50), row, font=_fit(d, row, 44, 440), fill=(255, 255, 255), anchor="mm")
+            d.text((cx, 440 + i * 42), row, font=_fit(d, row, 36, 400),
+                   fill=(15, 23, 42), anchor="mm")
 
-    d.text((size / 2, 680), f"{hs} - {as_}", font=_font(180), fill=(255, 255, 255), anchor="mm")
-    d.text((size / 2, 785), clock_label(ev), font=_font(56), fill=(255, 214, 64), anchor="mm")
+    # Score central
+    d.text((size / 2, 560), f"{hs}  -  {as_}", font=_font(120), fill=(15, 23, 42), anchor="mm")
+    d.text((size / 2, 650), clock_label(ev), font=_font(44), fill=(100, 116, 139), anchor="mm")
 
+    # Ligne séparatrice
+    d.line([(80, 700), (size - 80, 700)], fill=(226, 232, 240), width=2)
+
+    # Buteurs
     cols = {0: [], 1: []}
     for idx, minute, who in goal_list(comp, hid, aid, hs, as_):
-        cols[idx].append(f"{who.split(' (')[0]} {minute}")
+        short = who.split(" (")[0]
+        cols[idx].append(f"{minute}  {short}")
+    d.text((270, 730), "Buteurs", font=_font(28), fill=(100, 116, 139), anchor="mm")
+    d.text((810, 730), "Buteurs", font=_font(28), fill=(100, 116, 139), anchor="mm")
     for cx, idx in ((270, 0), (810, 1)):
-        for i, row in enumerate(cols[idx][:4]):
-            d.text((cx, 870 + i * 40), row, font=_fit(d, row, 32, 440),
-                   fill=(255, 255, 255), anchor="mm")
+        for i, row in enumerate(cols[idx][:5]):
+            d.text((cx, 770 + i * 36), row, font=_fit(d, row, 28, 400),
+                   fill=(30, 41, 59), anchor="mm")
 
-    d.text((size / 2, 1040), "INFOscore", font=_font(44), fill=(255, 255, 255), anchor="mm")
+    # Pied de page
+    d.rectangle([0, 1000, size, size], fill=(15, 23, 42))
+    d.text((size / 2, 1040), "INFOscore", font=_font(36), fill=(255, 255, 255), anchor="mm")
+
     buf = io.BytesIO()
     img.save(buf, "PNG")
     return buf.getvalue()
 
 
 def post_photo(png, caption, eid):
-    """Publie une image avec sa legende sur la page."""
+    """Publie une image avec sa légende sur la page."""
     global errors
     if DRY_RUN:
         name = f"recap_{eid}.png"
         with open(name, "wb") as f:
             f.write(png)
-        print(f"[TEST] image {name} ({len(png)} octets)\n{caption}\n")
+        print(f"[TEST] image {name} ({len(png)} octets)\n{caption[:300]}...\n")
         return True
+    if not PAGE_ID or not PAGE_TOKEN:
+        print("FB_PAGE_ID / FB_PAGE_TOKEN manquants")
+        errors += 1
+        return False
     boundary = "----infoscore" + hex(abs(hash(eid)))[2:]
     body = b""
     for key, value in (("access_token", PAGE_TOKEN), ("message", caption)):
@@ -836,25 +914,30 @@ def post_photo(png, caption, eid):
 
 
 def run_recaps(items, stats, done):
-    """Poste le recap des matchs prioritaires termines (une seule fois par match)."""
+    """Poste le récap de TOUS les matchs terminés non encore publiés."""
     done = list(done)
     todo = [it for it in items
             if state_of(it["ev"]) == "post" and it["ev"]["id"] not in done]
+    if MAX_RECAPS is not None:
+        todo = todo[:MAX_RECAPS]
+    print(f"Récaps à publier : {len(todo)}")
     for it in todo:
         caption = recap_caption(it, stats)
         png = None
         try:
             png = recap_image(it)
         except Exception as e:
-            print(f"Image impossible ({e}) : recap en texte seul")
+            print(f"Image impossible ({e}) : récap en texte seul")
         ok = post_photo(png, caption, it["ev"]["id"]) if png else publish(caption)
         if ok and not DRY_RUN:
+            done.append(it["ev"]["id"])
+        elif ok and DRY_RUN:
+            # En mode test on marque aussi pour éviter de re-générer à chaque run
             done.append(it["ev"]["id"])
     return done
 
 
 def remember_halftime(items, state):
-    """Retient le score de chaque match vu a la mi-temps (pour afficher '1re MT' ensuite)."""
     saved = state.get("ht", {})
     ht = {}
     for it in items:
@@ -872,12 +955,15 @@ def remember_halftime(items, state):
     return ht
 
 
-
 def publish_daily_schedule(state):
-    """Publie une fois par jour à 08:00 UTC la liste des matchs du jour."""
+    """
+    Publie une fois par jour à partir de 08:00 UTC la liste des matchs du jour.
+    Correction : condition robuste (heure >= 8 et pas encore publié aujourd'hui)
+    au lieu d'une fenêtre de 5 minutes.
+    """
     now = datetime.datetime.now(datetime.timezone.utc)
     today_key = now.date().isoformat()
-    if now.hour != 8 or now.minute > 4 or state.get("daily_schedule_date") == today_key:
+    if now.hour < 8 or state.get("daily_schedule_date") == today_key:
         return state.get("daily_schedule_date")
 
     try:
@@ -905,9 +991,10 @@ def publish_daily_schedule(state):
 
     fixtures.sort(key=lambda x: (x[0], x[1]))
     if not fixtures:
-        message = f"📅 PROGRAMME FOOTBALL — {now:%d/%m/%Y}\n\nAucun match programmé trouvé dans le flux ESPN aujourd'hui.\n\n#INFOscore"
+        message = (f"📋 PROGRAMME FOOTBALL — {now:%d/%m/%Y}\n\n"
+                   f"Aucun match programmé trouvé dans le flux ESPN aujourd'hui.\n\n#INFOscore")
     else:
-        lines = [f"📅 PROGRAMME FOOTBALL — {now:%d/%m/%Y}", "", "Les rencontres du jour :"]
+        lines = [f"📋 PROGRAMME FOOTBALL — {now:%d/%m/%Y}", "", "Les rencontres du jour :"]
         last_league = None
         for kickoff, league, home, away in fixtures:
             if league != last_league:
@@ -917,13 +1004,14 @@ def publish_daily_schedule(state):
         lines += ["", "#INFOscore #Football"]
         message = "\n".join(lines)
 
-        if publish(message):
-            return today_key
+    if publish(message):
+        return today_key
     return state.get("daily_schedule_date")
+
 
 def main():
     if TEST_POST:
-        ok = publish("✅ Test : le bot INFOscore fonctionne.")
+        ok = publish("⚽ Test : le bot INFOscore fonctionne.")
         sys.exit(0 if ok else 1)
 
     state = load_state()
@@ -931,25 +1019,49 @@ def main():
     items = collect()
     recap_ids = state.get("recap", [])
     ht = state.get("ht", {})
+    goals = state.get("goals", {})
 
     if items:
         stats, extra = fetch_details(items)
         enrich(items, extra)
         ht = remember_halftime(items, state)
+
+        # --- Alertes buts en direct (matchs prioritaires) ---
+        # Si un but est marqué, il apparaît en tête du post avec le buteur,
+        # puis le reste des scores en dessous.
+        try:
+            banners, goals = goal_alerts(items, state)
+            if banners:
+                print(f"Alertes buts : {len(banners)} ligne(s)")
+        except Exception as e:
+            print(f"Alertes buts : erreur {e}")
+            banners = []
+
+        # --- Publication des scores live (toutes les ~5 min via cron) ---
+        try:
+            posts = build_posts(items, stats, banners)
+            for post in posts:
+                publish(post)
+        except Exception as e:
+            print(f"Scores live : erreur {e}")
+
+        # --- Récaps image des matchs terminés (une seule fois chacun) ---
         try:
             recap_ids = run_recaps(items, stats, recap_ids)
         except Exception as e:
             print(f"Récap après-match : erreur {e}")
     else:
         print("Aucun match en cours ou terminé récemment.")
+        banners = []
 
-    if not DRY_RUN:
-        save_state({
-            "goals": {},  # les alertes de buts en direct sont désactivées
-            "ht": ht,
-            "recap": recap_ids[-3000:],
-            "daily_schedule_date": daily_date,
-        })
+    # Sauvegarde d'état (y compris les buts pour ne pas re-alerter)
+    save_state({
+        "goals": goals,
+        "ht": ht,
+        "recap": recap_ids[-3000:],
+        "daily_schedule_date": daily_date,
+    })
+
     if errors:
         sys.exit(1)
 
