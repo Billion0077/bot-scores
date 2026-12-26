@@ -881,6 +881,16 @@
       "post_id": "1468199799703948_122122875879541129",
       "deleted": false,
       "created_at": "2026-12-26T18:10:30.711444+00:00"
+    },
+    "tsdb2667631": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true
+    },
+    "tsdb2657239": {
+      "post_id": "1468199799703948_122122889631541129",
+      "deleted": false,
+      "created_at": "2026-12-26T19:05:31.525081+00:00"
     }
   },
   "live_posts": [
@@ -888,11 +898,6 @@
       "post_id": "1468199799703948_122122882539541129",
       "created_at": "2026-12-26T18:45:19.670369+00:00",
       "expire_at": "2026-12-26T19:11:19.670369+00:00"
-    },
-    {
-      "post_id": "1468199799703948_122122883823541129",
-      "created_at": "2026-12-26T18:50:23.794653+00:00",
-      "expire_at": "2026-12-26T19:05:23.794653+00:00"
     },
     {
       "post_id": "1468199799703948_122122888101541129",
@@ -903,6 +908,11 @@
       "post_id": "1468199799703948_122122889145541129",
       "created_at": "2026-12-26T19:00:25.265190+00:00",
       "expire_at": "2026-12-26T19:26:25.265190+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122122889589541129",
+      "created_at": "2026-12-26T19:05:24.178612+00:00",
+      "expire_at": "2026-12-26T19:25:24.178612+00:00"
     }
   ],
   "live_seen": [
@@ -912,11 +922,12 @@
     "tsdb2558911",
     "tsdb2496825",
     "tsdb2656336",
-    "tsdb2657239",
-    "tsdb2653803",
-    "tsdb2667631"
+    "tsdb2653803"
   ],
-  "ft_hold": {},
+  "ft_hold": {
+    "tsdb2657239": "2026-12-26T19:21:24.178550+00:00",
+    "tsdb2667631": "2026-12-26T19:23:24.178550+00:00"
+  },
   "tsdb_live": {
     "2496825": {
       "idEvent": "2496825",
@@ -940,17 +951,6 @@
       "strLeague": "Algerian Ligue 1",
       "strTimestamp": "2026-12-26T17:00:00"
     },
-    "2667631": {
-      "idEvent": "2667631",
-      "idHomeTeam": "139295",
-      "idAwayTeam": "144163",
-      "strHomeTeam": "Gorée",
-      "strAwayTeam": "Guédiawaye",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ftl6rv1720156868.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/vul8d71720157041.png",
-      "strLeague": "Senegal Ligue 1",
-      "strTimestamp": "2026-12-26T17:00:00"
-    },
     "2656336": {
       "idEvent": "2656336",
       "idHomeTeam": "145452",
@@ -960,17 +960,6 @@
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/6ok5cm1687175247.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8ogwc61791564062.png",
       "strLeague": "Mauritania Premier League",
-      "strTimestamp": "2026-12-26T17:00:00"
-    },
-    "2657239": {
-      "idEvent": "2657239",
-      "idHomeTeam": "149360",
-      "idAwayTeam": "137427",
-      "strHomeTeam": "Yacoub El Mansour",
-      "strAwayTeam": "Olympic Safi",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/yhort91727195942.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/89y3eb1788071874.png",
-      "strLeague": "Moroccan Botola 2",
       "strTimestamp": "2026-12-26T17:00:00"
     },
     "2653803": {
