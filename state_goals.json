@@ -273,10 +273,6 @@
       0,
       0
     ],
-    "tsdb2603743": [
-      0,
-      4
-    ],
     "tsdb2667628": [
       0,
       0
@@ -682,7 +678,7 @@
     },
     "401880073": {
       "post_id": "1468199799703948_122122854015541129",
-      "deleted": false,
+      "deleted": true,
       "expire_at": "2026-12-26T17:26:43.717550+00:00"
     },
     "401880071": {
@@ -707,7 +703,7 @@
     },
     "401878903": {
       "post_id": "1468199799703948_122122854561541129",
-      "deleted": false,
+      "deleted": true,
       "expire_at": "2026-12-26T17:26:43.717550+00:00"
     },
     "401880047": {
@@ -727,7 +723,7 @@
     },
     "401880699": {
       "post_id": "1468199799703948_122122855119541129",
-      "deleted": false,
+      "deleted": true,
       "expire_at": "2026-12-26T17:29:43.717550+00:00"
     },
     "401889131": {
@@ -747,7 +743,7 @@
     },
     "401889411": {
       "post_id": "1468199799703948_122122855641541129",
-      "deleted": false,
+      "deleted": true,
       "expire_at": "2026-12-26T17:29:43.717550+00:00"
     },
     "401889125": {
@@ -787,17 +783,17 @@
     },
     "tsdb2503306": {
       "post_id": "1468199799703948_122122857207541129",
-      "deleted": false,
+      "deleted": true,
       "expire_at": "2026-12-26T17:29:43.717550+00:00"
     },
     "tsdb2631110": {
       "post_id": "1468199799703948_122122859109541129",
-      "deleted": false,
+      "deleted": true,
       "expire_at": "2026-12-26T17:26:31.020284+00:00"
     },
     "tsdb2530321": {
       "post_id": "1468199799703948_122122859175541129",
-      "deleted": false,
+      "deleted": true,
       "expire_at": "2026-12-26T17:28:31.020284+00:00"
     },
     "tsdb2530319": {
@@ -807,7 +803,7 @@
     },
     "tsdb2530318": {
       "post_id": "1468199799703948_122122859349541129",
-      "deleted": false,
+      "deleted": true,
       "expire_at": "2026-12-26T17:26:31.020284+00:00"
     },
     "tsdb2529767": {
@@ -817,12 +813,12 @@
     },
     "tsdb2529765": {
       "post_id": "1468199799703948_122122859589541129",
-      "deleted": false,
+      "deleted": true,
       "expire_at": "2026-12-26T17:26:31.020284+00:00"
     },
     "tsdb2542364": {
       "post_id": "1468199799703948_122122859805541129",
-      "deleted": false,
+      "deleted": true,
       "expire_at": "2026-12-26T17:29:31.020284+00:00"
     },
     "tsdb2495323": {
@@ -854,14 +850,14 @@
       "post_id": "1468199799703948_122122865433541129",
       "deleted": false,
       "expire_at": "2026-12-26T17:43:30.729187+00:00"
+    },
+    "tsdb2663366": {
+      "post_id": "1468199799703948_122122866579541129",
+      "deleted": false,
+      "expire_at": "2026-12-26T17:45:31.444504+00:00"
     }
   },
   "live_posts": [
-    {
-      "post_id": "1468199799703948_122122861575541129",
-      "created_at": "2026-12-26T17:10:22.837636+00:00",
-      "expire_at": "2026-12-26T17:29:22.837636+00:00"
-    },
     {
       "post_id": "1468199799703948_122122862817541129",
       "created_at": "2026-12-26T17:15:19.982048+00:00",
@@ -876,9 +872,25 @@
       "post_id": "1468199799703948_122122865031541129",
       "created_at": "2026-12-26T17:25:19.449956+00:00",
       "expire_at": "2026-12-26T17:52:19.449956+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122122866405541129",
+      "created_at": "2026-12-26T17:30:24.334908+00:00",
+      "expire_at": "2026-12-26T17:51:24.334908+00:00"
     }
   ],
   "tsdb_live": {
+    "2496825": {
+      "idEvent": "2496825",
+      "idHomeTeam": "133775",
+      "idAwayTeam": "133790",
+      "strHomeTeam": "Oud-Heverlee Leuven",
+      "strAwayTeam": "Westerlo",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/3ra01v1783527582.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xrxtrq1447620014.png",
+      "strLeague": "Belgian Pro League",
+      "strTimestamp": "2026-12-26T17:15:00"
+    },
     "2558911": {
       "idEvent": "2558911",
       "idHomeTeam": "139278",
@@ -923,17 +935,6 @@
       "strLeague": "Senegal Ligue 1",
       "strTimestamp": "2026-12-26T17:00:00"
     },
-    "2496825": {
-      "idEvent": "2496825",
-      "idHomeTeam": "133775",
-      "idAwayTeam": "133790",
-      "strHomeTeam": "Oud-Heverlee Leuven",
-      "strAwayTeam": "Westerlo",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/3ra01v1783527582.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xrxtrq1447620014.png",
-      "strLeague": "Belgian Pro League",
-      "strTimestamp": "2026-12-26T17:15:00"
-    },
     "2653802": {
       "idEvent": "2653802",
       "idHomeTeam": "140801",
@@ -944,28 +945,6 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/kuboz21791791093.png",
       "strLeague": "Moroccan Championship",
       "strTimestamp": "2026-12-26T16:00:00"
-    },
-    "2578174": {
-      "idEvent": "2578174",
-      "idHomeTeam": "140665",
-      "idAwayTeam": "152587",
-      "strHomeTeam": "Burreli",
-      "strAwayTeam": "Iliria Fushë-Krujë",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/l01zep1753832062.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/j7tjzg1753831709.png",
-      "strLeague": "Albanian Kategoria e Parë",
-      "strTimestamp": "2026-12-26T12:30:00"
-    },
-    "2603743": {
-      "idEvent": "2603743",
-      "idHomeTeam": "141174",
-      "idAwayTeam": "137994",
-      "strHomeTeam": "Al-Shamal",
-      "strAwayTeam": "Al-Wakrah",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/qghkxn1720532526.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/gymffo1784570237.png",
-      "strLeague": "Qatar QSL Cup",
-      "strTimestamp": "2026-12-26T15:30:00"
     },
     "2578800": {
       "idEvent": "2578800",
@@ -987,17 +966,6 @@
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/kk4hu91721326203.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/fqwwsd1682316103.png",
       "strLeague": "English Southern Football League Division Central",
-      "strTimestamp": "2026-12-26T15:30:00"
-    },
-    "2663366": {
-      "idEvent": "2663366",
-      "idHomeTeam": "145384",
-      "idAwayTeam": "145386",
-      "strHomeTeam": "SOL",
-      "strAwayTeam": "Stella Club d'Adjamé",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/kvfyw71784654257.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/r1nxzq1790005509.png",
-      "strLeague": "Ivory Coast Ligue 1",
       "strTimestamp": "2026-12-26T15:30:00"
     },
     "2578798": {
