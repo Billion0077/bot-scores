@@ -130,6 +130,14 @@ PRIORITY = [
     ("ita.1", "🇮🇹", "Italy", "Serie A"),
     ("ger.1", "🇩🇪", "Germany", "Bundesliga"),
     ("fra.1", "🇫🇷", "France", "Ligue 1"),
+    ("eng.fa", "🏴󠁧󠁢󠁥󠁮󠁧󠁿", "England", "FA Cup"),
+    ("eng.league_cup", "🏴󠁧󠁢󠁥󠁮󠁧󠁿", "England", "Carabao Cup"),
+    ("esp.copa_del_rey", "🇪🇸", "Spain", "Copa del Rey"),
+    ("ita.coppa_italia", "🇮🇹", "Italy", "Coppa Italia"),
+    ("ger.dfb_pokal", "🇩🇪", "Germany", "DFB Pokal"),
+    ("fra.coupe_de_france", "🇫🇷", "France", "Coupe de France"),
+    ("uefa.super_cup", "🇪🇺", "Europe", "UEFA Super Cup"),
+    ("fifa.cwc", "🌍", "World", "FIFA Club World Cup"),
 ]
 
 # Ordre de préférence des autres championnats (en bas du post).
@@ -183,7 +191,7 @@ STATS = [
     ("🎯", "totalShots", True),
     ("🎯", "shotsOnTarget", True),
     ("🦶", "foulsCommitted", True),
-    ("⚽", "penaltyKickShots", False),
+    ("🥅", "penaltyKickShots", False),
     ("📊", "possessionPct", True),
 ]
 
@@ -198,7 +206,7 @@ LEGEND = (
     "🧤 Saves | Arrêts\n"
     "🟨 Yellow cards | Cartons jaunes\n"
     "🟥 Red cards | Cartons rouges\n"
-    "⚽ Penalties | Penalty\n"
+    "🥅 Penalties | Penalty\n"
     "──────────"
 )
 
@@ -628,17 +636,35 @@ def goal_alerts(items, state):
         new[eid] = total
         if total <= base:
             continue
-        goals = [d for d in comp.get("details", []) if d.get("scoringPlay")]
-        lines.append(
-            f"⚽ BUT ! {clock_label(ev)} | {home['team']['displayName']} "
-            f"{home.get('score', 0)}-{away.get('score', 0)} {away['team']['displayName']}"
-            f" ({it['league']})"
+        goals = sorted(
+            (d for d in comp.get("details", []) if d.get("scoringPlay")),
+            key=lambda d: (d.get("clock") or {}).get("value") or 0,
         )
-        for d in goals[-(total - base):]:
+        hname, aname = home["team"]["displayName"], away["team"]["displayName"]
+        hid, aid = home["team"]["id"], away["team"]["id"]
+        # Reconstituer le score à chaque but (pour afficher le nouveau score exact)
+        timeline, running = [], [0, 0]
+        for d in goals:
+            tid = (d.get("team") or {}).get("id")
+            idx = 0 if tid == hid else 1 if tid == aid else None
+            if idx is None:
+                continue
+            running[idx] += 1
+            timeline.append((d, running[0], running[1]))
+        for d, sh, sa in timeline[-(total - base):]:
             who = ((d.get("athletesInvolved") or [{}])[0]).get("displayName", "?")
             extra = " (pen.)" if d.get("penaltyKick") else " (csc)" if d.get("ownGoal") else ""
-            minute = (d.get("clock") or {}).get("displayValue", "")
-            lines.append(f"   ⚽ {minute} {who}{extra}")
+            minute = (d.get("clock") or {}).get("displayValue", "") or clock_label(ev)
+            tid = (d.get("team") or {}).get("id")
+            team = hname if tid == hid else aname if tid == aid else ""
+            if not timeline:
+                sh, sa = to_int(home.get("score")), to_int(away.get("score"))
+            head = f"🚨 BUT ! {minute}" + (f" — {team}" if team else "")
+            lines.append(
+                head + "\n"
+                f"Buteur : {who}{extra}" + "\n"
+                f"Nouveau score : {hname} {sh}-{sa} {aname}  ({it['league']})"
+            )
     return lines, new
 
 
@@ -779,7 +805,7 @@ def match_block(item, stats):
     name = ev["status"]["type"].get("name", "")
     score = bold(f"{home.get('score', 0)}-{away.get('score', 0)}")
     lines = [
-        f"⚽ {bold(clock_label(ev))} | {home['team']['displayName']} {score} "
+        f"{bold(clock_label(ev))} | {home['team']['displayName']} {score} "
         f"{away['team']['displayName']}"
     ]
 
@@ -816,10 +842,10 @@ def match_block(item, stats):
 
 def build_posts(items, stats, banners):
     now = datetime.datetime.now(datetime.timezone.utc)
-    header = f"⚽ LIVE SCORE › {now:%H:%M} - GMT\n"
-    top = ("\n" + "\n".join(banners) + "\n") if banners else ""
+    header = f"LIVE SCORE › {now:%H:%M} - GMT\n"
+    top = ("\n\n".join(banners) + "\n\n") if banners else ""
     reserve = len(LEGEND) + 200
-    groups, cur, cur_items, last = [], header + top, [], None
+    groups, cur, cur_items, last = [], top + header, [], None
     for it in items:
         title = f"\n{it['title']}\n"
         block = match_block(it, stats) + "\n"
@@ -964,7 +990,7 @@ def recap_caption(it, stats):
     eid = ev["id"]
     label = clock_label(ev)
     lines = [
-        f"⚽ {bold(label)} | 🏆 {it['league']}",
+        f"{bold(label)} | 🏆 {it['league']}",
         f"{h} {bold(f'{hs}-{as_}')} {a}",
         "",
         recap_sentences(h, a, hs, as_, stats, eid, hid, aid),
@@ -972,7 +998,7 @@ def recap_caption(it, stats):
     names = (h, a)
     goals = goal_list(comp, hid, aid, hs, as_)
     if goals:
-        lines += ["", "⚽ Buteurs :"]
+        lines += ["", "Buteurs :"]
         lines += [f"• {m} {who} ({names[i]})" for i, m, who in goals]
     reds = red_cards(comp, aid)
     if reds:
@@ -1126,9 +1152,14 @@ def recap_image(it):
             d.text((cx, 770 + i * 36), row, font=_fit(d, row, 28, 400),
                    fill=(30, 41, 59), anchor="mm")
 
-    # Pied de page
+    # Pied de page + code promo (coin bas droit)
     d.rectangle([0, 1000, size, size], fill=(15, 23, 42))
-    d.text((size / 2, 1040), "INFOscore", font=_font(36), fill=(255, 255, 255), anchor="mm")
+    d.text((60, 1040), "INFOscore", font=_font(36), fill=(255, 255, 255), anchor="lm")
+    d.rounded_rectangle([520, 1002, size - 16, size - 8], radius=14, fill=(250, 204, 21))
+    d.text(((520 + size - 16) // 2, 1026), "CODE PROMO : DROP 007",
+           font=_fit(d, "CODE PROMO : DROP 007", 32, 500), fill=(15, 23, 42), anchor="mm")
+    d.text(((520 + size - 16) // 2, 1058), "1xBet • Melbet • BetWinner",
+           font=_font(19), fill=(15, 23, 42), anchor="mm")
 
     buf = io.BytesIO()
     img.save(buf, "PNG")
@@ -1386,7 +1417,7 @@ def publish_live(items, stats, banners, state):
 
 def main():
     if TEST_POST:
-        ok = publish("⚽ Test : le bot INFOscore fonctionne.")
+        ok = publish("✅ Test : le bot INFOscore fonctionne.")
         sys.exit(0 if ok else 1)
 
     state = load_state()
