@@ -121,6 +121,8 @@ RECAP_MIN_MINUTES = 15      # temps minimum d'affichage d'un récap après la fi
 RECAP_MAX_MINUTES = 30      # temps maximum (tirage aléatoire entre les deux)
 LIVE_MIN_MINUTES = 15       # durée de vie d'un post LIVE SCORE (nouveau toutes les 5 min)
 LIVE_MAX_MINUTES = 30
+FT_HOLD_MIN_MINUTES = 15    # un match terminé reste dans la liste des scores (marqué FT)
+FT_HOLD_MAX_MINUTES = 20    # 15 à 20 minutes, puis il en disparaît
 UNNAMED = "Autres compétitions"
 
 PRIORITY = [
@@ -1460,7 +1462,9 @@ def publish_live(items, stats, banners, state):
             continue
         kept.append(p)
 
-    live_items = [it for it in items if is_live(it["ev"])]
+    ft_hold = state.get("ft_hold") or {}
+    live_items = [it for it in items
+                  if is_live(it["ev"]) or it["ev"]["id"] in ft_hold]
     if not live_items:
         if kept:
             for p in kept:
@@ -1507,6 +1511,7 @@ def main():
     goals = state.get("goals", {})
     live_posts = state.get("live_posts", [])
     prev_live_seen = set(state.get("live_seen") or [])
+    ft_hold = state.get("ft_hold") or {}
 
     if items:
         stats, extra = fetch_details(items)
@@ -1519,6 +1524,23 @@ def main():
         for it in tsdb_done:
             if it["ev"]["id"] not in {x["ev"]["id"] for x in ended_now}:
                 ended_now.append(it)
+
+        # Un match terminé reste 15 à 20 minutes dans la liste des scores
+        # (marqué FT avec ses stats) avant d'en disparaître.
+        now_utc = datetime.datetime.now(datetime.timezone.utc)
+        ft_hold = state.get("ft_hold") or {}
+        for it in ended_now:
+            eid = it["ev"]["id"]
+            if eid not in ft_hold:
+                ft_hold[eid] = (now_utc + datetime.timedelta(
+                    minutes=random.randint(FT_HOLD_MIN_MINUTES, FT_HOLD_MAX_MINUTES))).isoformat()
+        for eid in list(ft_hold):
+            try:
+                if now_utc >= datetime.datetime.fromisoformat(ft_hold[eid]):
+                    ft_hold.pop(eid, None)
+            except ValueError:
+                ft_hold.pop(eid, None)
+        state["ft_hold"] = ft_hold
 
         # --- Alertes buts en direct (matchs prioritaires) ---
         # Si un but est marqué, il apparaît en tête du post LIVE SCORE avec
@@ -1534,6 +1556,7 @@ def main():
         # --- Post LIVE SCORE unique, mis à jour toutes les ~5 min ---
         try:
             live_posts = publish_live(items, stats, banners, state)
+            ft_hold = state.get("ft_hold") or {}
         except Exception as e:
             print(f"Scores live : erreur {e}")
             banners = []
@@ -1562,6 +1585,7 @@ def main():
         "recap": recap,
         "live_posts": live_posts,
         "live_seen": live_seen,
+        "ft_hold": ft_hold,
         "tsdb_live": tsdb_now,
         "daily_schedule_date": daily_date,
     }
