@@ -1,5 +1,7 @@
 {
-  "goals": {},
+  "goals": {
+    "401878733": 0
+  },
   "ht": {
     "401878737": [
       2,
@@ -257,16 +259,12 @@
       0,
       0
     ],
-    "tsdb2578800": [
-      1,
-      0
-    ],
     "tsdb2578798": [
       1,
       1
     ],
-    "tsdb2663366": [
-      0,
+    "tsdb2578800": [
+      1,
       0
     ],
     "tsdb2653802": [
@@ -768,7 +766,7 @@
     },
     "tsdb2503308": {
       "post_id": "1468199799703948_122122856607541129",
-      "deleted": false,
+      "deleted": true,
       "expire_at": "2026-12-26T17:30:43.717550+00:00"
     },
     "tsdb2503310": {
@@ -808,7 +806,7 @@
     },
     "tsdb2529767": {
       "post_id": "1468199799703948_122122859493541129",
-      "deleted": false,
+      "deleted": true,
       "expire_at": "2026-12-26T17:33:31.020284+00:00"
     },
     "tsdb2529765": {
@@ -833,12 +831,12 @@
     },
     "tsdb2543926": {
       "post_id": "1468199799703948_122122861743541129",
-      "deleted": false,
+      "deleted": true,
       "expire_at": "2026-12-26T17:31:29.071156+00:00"
     },
     "tsdb2542365": {
       "post_id": "1468199799703948_122122861827541129",
-      "deleted": false,
+      "deleted": true,
       "expire_at": "2026-12-26T17:31:29.071156+00:00"
     },
     "tsdb2529762": {
@@ -855,6 +853,16 @@
       "post_id": "1468199799703948_122122866579541129",
       "deleted": false,
       "expire_at": "2026-12-26T17:45:31.444504+00:00"
+    },
+    "tsdb2543931": {
+      "post_id": "1468199799703948_122122867491541129",
+      "deleted": false,
+      "expire_at": "2026-12-26T17:59:32.234104+00:00"
+    },
+    "tsdb2578800": {
+      "post_id": "1468199799703948_122122867575541129",
+      "deleted": false,
+      "expire_at": "2026-12-26T17:54:32.234104+00:00"
     }
   },
   "live_posts": [
@@ -877,6 +885,11 @@
       "post_id": "1468199799703948_122122866405541129",
       "created_at": "2026-12-26T17:30:24.334908+00:00",
       "expire_at": "2026-12-26T17:51:24.334908+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122122867383541129",
+      "created_at": "2026-12-26T17:35:27.824393+00:00",
+      "expire_at": "2026-12-26T18:04:27.824393+00:00"
     }
   ],
   "tsdb_live": {
@@ -945,28 +958,6 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/kuboz21791791093.png",
       "strLeague": "Moroccan Championship",
       "strTimestamp": "2026-12-26T16:00:00"
-    },
-    "2578800": {
-      "idEvent": "2578800",
-      "idHomeTeam": "143884",
-      "idAwayTeam": "141844",
-      "strHomeTeam": "Newroz",
-      "strAwayTeam": "Al-Karkh",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/9liw3m1786942161.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8rvvp81635870328.png",
-      "strLeague": "Iraqi Premier League",
-      "strTimestamp": "2026-12-26T15:30:00"
-    },
-    "2543931": {
-      "idEvent": "2543931",
-      "idHomeTeam": "148929",
-      "idAwayTeam": "136673",
-      "strHomeTeam": "Real Bedford",
-      "strAwayTeam": "Hitchin Town",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/kk4hu91721326203.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/fqwwsd1682316103.png",
-      "strLeague": "English Southern Football League Division Central",
-      "strTimestamp": "2026-12-26T15:30:00"
     },
     "2578798": {
       "idEvent": "2578798",
