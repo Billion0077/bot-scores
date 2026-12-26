@@ -253,10 +253,6 @@
       2,
       1
     ],
-    "tsdb2529762": [
-      1,
-      1
-    ],
     "tsdb2543931": [
       0,
       0
@@ -264,6 +260,10 @@
     "tsdb2578800": [
       1,
       0
+    ],
+    "tsdb2578798": [
+      1,
+      1
     ],
     "tsdb2663366": [
       0,
@@ -276,6 +276,18 @@
     "tsdb2603743": [
       0,
       4
+    ],
+    "tsdb2667628": [
+      0,
+      0
+    ],
+    "tsdb2667629": [
+      0,
+      1
+    ],
+    "tsdb2667630": [
+      1,
+      1
     ]
   },
   "recap": {
@@ -480,7 +492,7 @@
     },
     "401879197": {
       "post_id": "1468199799703948_122122847049541129",
-      "deleted": false,
+      "deleted": true,
       "expire_at": "2026-12-26T17:22:49.286736+00:00"
     },
     "401878734": {
@@ -505,12 +517,12 @@
     },
     "401880070": {
       "post_id": "1468199799703948_122122847547541129",
-      "deleted": false,
+      "deleted": true,
       "expire_at": "2026-12-26T17:24:49.286736+00:00"
     },
     "401880069": {
       "post_id": "1468199799703948_122122847763541129",
-      "deleted": false,
+      "deleted": true,
       "expire_at": "2026-12-26T17:21:49.286736+00:00"
     },
     "401879680": {
@@ -520,7 +532,7 @@
     },
     "401878302": {
       "post_id": "1468199799703948_122122848069541129",
-      "deleted": false,
+      "deleted": true,
       "expire_at": "2026-12-26T17:22:49.286736+00:00"
     },
     "401878301": {
@@ -530,7 +542,7 @@
     },
     "401878297": {
       "post_id": "1468199799703948_122122848297541129",
-      "deleted": false,
+      "deleted": true,
       "expire_at": "2026-12-26T17:22:49.286736+00:00"
     },
     "401880049": {
@@ -560,12 +572,12 @@
     },
     "401880041": {
       "post_id": "1468199799703948_122122849113541129",
-      "deleted": false,
+      "deleted": true,
       "expire_at": "2026-12-26T17:22:49.286736+00:00"
     },
     "401880040": {
       "post_id": "1468199799703948_122122849215541129",
-      "deleted": false,
+      "deleted": true,
       "expire_at": "2026-12-26T17:23:49.286736+00:00"
     },
     "401880039": {
@@ -575,12 +587,12 @@
     },
     "401880038": {
       "post_id": "1468199799703948_122122849485541129",
-      "deleted": false,
+      "deleted": true,
       "expire_at": "2026-12-26T17:23:49.286736+00:00"
     },
     "401880700": {
       "post_id": "1468199799703948_122122849665541129",
-      "deleted": false,
+      "deleted": true,
       "expire_at": "2026-12-26T17:24:49.286736+00:00"
     },
     "401880698": {
@@ -590,12 +602,12 @@
     },
     "401880697": {
       "post_id": "1468199799703948_122122849899541129",
-      "deleted": false,
+      "deleted": true,
       "expire_at": "2026-12-26T17:20:49.286736+00:00"
     },
     "401880696": {
       "post_id": "1468199799703948_122122850007541129",
-      "deleted": false,
+      "deleted": true,
       "expire_at": "2026-12-26T17:23:49.286736+00:00"
     },
     "401880695": {
@@ -610,7 +622,7 @@
     },
     "401880691": {
       "post_id": "1468199799703948_122122850421541129",
-      "deleted": false,
+      "deleted": true,
       "expire_at": "2026-12-26T17:21:49.286736+00:00"
     },
     "401880690": {
@@ -630,12 +642,12 @@
     },
     "401889130": {
       "post_id": "1468199799703948_122122851075541129",
-      "deleted": false,
+      "deleted": true,
       "expire_at": "2026-12-26T17:22:49.286736+00:00"
     },
     "401889128": {
       "post_id": "1468199799703948_122122851195541129",
-      "deleted": false,
+      "deleted": true,
       "expire_at": "2026-12-26T17:22:49.286736+00:00"
     },
     "401889126": {
@@ -655,7 +667,7 @@
     },
     "tsdb2495320": {
       "post_id": "1468199799703948_122122851921541129",
-      "deleted": false,
+      "deleted": true,
       "expire_at": "2026-12-26T17:21:49.286736+00:00"
     },
     "401879196": {
@@ -665,7 +677,7 @@
     },
     "401880076": {
       "post_id": "1468199799703948_122122853931541129",
-      "deleted": false,
+      "deleted": true,
       "expire_at": "2026-12-26T17:21:43.717550+00:00"
     },
     "401880073": {
@@ -675,7 +687,7 @@
     },
     "401880071": {
       "post_id": "1468199799703948_122122854099541129",
-      "deleted": false,
+      "deleted": true,
       "expire_at": "2026-12-26T17:21:43.717550+00:00"
     },
     "401879679": {
@@ -690,7 +702,7 @@
     },
     "401878300": {
       "post_id": "1468199799703948_122122854471541129",
-      "deleted": false,
+      "deleted": true,
       "expire_at": "2026-12-26T17:23:43.717550+00:00"
     },
     "401878903": {
@@ -710,7 +722,7 @@
     },
     "401880042": {
       "post_id": "1468199799703948_122122855011541129",
-      "deleted": false,
+      "deleted": true,
       "expire_at": "2026-12-26T17:24:43.717550+00:00"
     },
     "401880699": {
@@ -740,7 +752,7 @@
     },
     "401889125": {
       "post_id": "1468199799703948_122122855893541129",
-      "deleted": false,
+      "deleted": true,
       "expire_at": "2026-12-26T17:24:43.717550+00:00"
     },
     "401878499": {
@@ -750,7 +762,7 @@
     },
     "tsdb2543282": {
       "post_id": "1468199799703948_122122856277541129",
-      "deleted": false,
+      "deleted": true,
       "expire_at": "2026-12-26T17:21:43.717550+00:00"
     },
     "tsdb2547283": {
@@ -790,7 +802,7 @@
     },
     "tsdb2530319": {
       "post_id": "1468199799703948_122122859265541129",
-      "deleted": false,
+      "deleted": true,
       "expire_at": "2026-12-26T17:24:31.020284+00:00"
     },
     "tsdb2530318": {
@@ -815,7 +827,7 @@
     },
     "tsdb2495323": {
       "post_id": "1468199799703948_122122859955541129",
-      "deleted": false,
+      "deleted": true,
       "expire_at": "2026-12-26T17:23:31.020284+00:00"
     },
     "tsdb2529759": {
@@ -837,19 +849,14 @@
       "post_id": "1468199799703948_122122864053541129",
       "deleted": false,
       "expire_at": "2026-12-26T17:48:29.604142+00:00"
+    },
+    "401880694": {
+      "post_id": "1468199799703948_122122865433541129",
+      "deleted": false,
+      "expire_at": "2026-12-26T17:43:30.729187+00:00"
     }
   },
   "live_posts": [
-    {
-      "post_id": "1468199799703948_122122846953541129",
-      "created_at": "2026-12-26T16:55:40.235791+00:00",
-      "expire_at": "2026-12-26T17:21:40.235791+00:00"
-    },
-    {
-      "post_id": "1468199799703948_122122859043541129",
-      "created_at": "2026-12-26T17:05:24.526745+00:00",
-      "expire_at": "2026-12-26T17:21:24.526745+00:00"
-    },
     {
       "post_id": "1468199799703948_122122861575541129",
       "created_at": "2026-12-26T17:10:22.837636+00:00",
@@ -864,6 +871,11 @@
       "post_id": "1468199799703948_122122863921541129",
       "created_at": "2026-12-26T17:20:22.414087+00:00",
       "expire_at": "2026-12-26T17:46:22.414087+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122122865031541129",
+      "created_at": "2026-12-26T17:25:19.449956+00:00",
+      "expire_at": "2026-12-26T17:52:19.449956+00:00"
     }
   ],
   "tsdb_live": {
@@ -911,49 +923,16 @@
       "strLeague": "Senegal Ligue 1",
       "strTimestamp": "2026-12-26T17:00:00"
     },
-    "2667628": {
-      "idEvent": "2667628",
-      "idHomeTeam": "149368",
-      "idAwayTeam": "139285",
-      "strHomeTeam": "Wally Daan",
-      "strAwayTeam": "Teungueth",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/dmkjrb1727193816.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/i6s10n1720157496.png",
-      "strLeague": "Senegal Ligue 1",
-      "strTimestamp": "2026-12-26T16:30:00"
-    },
-    "2578798": {
-      "idEvent": "2578798",
-      "idHomeTeam": "141857",
-      "idAwayTeam": "147067",
-      "strHomeTeam": "Zakho",
-      "strAwayTeam": "Duhok",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/yjxv851786942134.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/4j4o8h1727195057.png",
-      "strLeague": "Iraqi Premier League",
-      "strTimestamp": "2026-12-26T16:30:00"
-    },
-    "2667629": {
-      "idEvent": "2667629",
-      "idHomeTeam": "157027",
-      "idAwayTeam": "149366",
-      "strHomeTeam": "Essamaye",
-      "strAwayTeam": "HLM Dakar",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/29obtf1788217740.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/b512y21727193358.png",
-      "strLeague": "Senegal Ligue 1",
-      "strTimestamp": "2026-12-26T16:30:00"
-    },
-    "2667630": {
-      "idEvent": "2667630",
-      "idHomeTeam": "139291",
-      "idAwayTeam": "140124",
-      "strHomeTeam": "Diambars",
-      "strAwayTeam": "Dakar Sacré-Cœur",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/6jrusg1788217677.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/0m1jwg1762015240.png",
-      "strLeague": "Senegal Ligue 1",
-      "strTimestamp": "2026-12-26T16:30:00"
+    "2496825": {
+      "idEvent": "2496825",
+      "idHomeTeam": "133775",
+      "idAwayTeam": "133790",
+      "strHomeTeam": "Oud-Heverlee Leuven",
+      "strAwayTeam": "Westerlo",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/3ra01v1783527582.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xrxtrq1447620014.png",
+      "strLeague": "Belgian Pro League",
+      "strTimestamp": "2026-12-26T17:15:00"
     },
     "2653802": {
       "idEvent": "2653802",
@@ -1020,6 +999,50 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/r1nxzq1790005509.png",
       "strLeague": "Ivory Coast Ligue 1",
       "strTimestamp": "2026-12-26T15:30:00"
+    },
+    "2578798": {
+      "idEvent": "2578798",
+      "idHomeTeam": "141857",
+      "idAwayTeam": "147067",
+      "strHomeTeam": "Zakho",
+      "strAwayTeam": "Duhok",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/yjxv851786942134.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/4j4o8h1727195057.png",
+      "strLeague": "Iraqi Premier League",
+      "strTimestamp": "2026-12-26T16:30:00"
+    },
+    "2667628": {
+      "idEvent": "2667628",
+      "idHomeTeam": "149368",
+      "idAwayTeam": "139285",
+      "strHomeTeam": "Wally Daan",
+      "strAwayTeam": "Teungueth",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/dmkjrb1727193816.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/i6s10n1720157496.png",
+      "strLeague": "Senegal Ligue 1",
+      "strTimestamp": "2026-12-26T16:30:00"
+    },
+    "2667629": {
+      "idEvent": "2667629",
+      "idHomeTeam": "157027",
+      "idAwayTeam": "149366",
+      "strHomeTeam": "Essamaye",
+      "strAwayTeam": "HLM Dakar",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/29obtf1788217740.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/b512y21727193358.png",
+      "strLeague": "Senegal Ligue 1",
+      "strTimestamp": "2026-12-26T16:30:00"
+    },
+    "2667630": {
+      "idEvent": "2667630",
+      "idHomeTeam": "139291",
+      "idAwayTeam": "140124",
+      "strHomeTeam": "Diambars",
+      "strAwayTeam": "Dakar Sacré-Cœur",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/6jrusg1788217677.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/0m1jwg1762015240.png",
+      "strLeague": "Senegal Ligue 1",
+      "strTimestamp": "2026-12-26T16:30:00"
     }
   },
   "daily_schedule_date": "2026-12-26"
