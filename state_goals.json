@@ -1,6 +1,8 @@
 {
   "goals": {
-    "401878733": 0
+    "401878733": 0,
+    "401878902": 0,
+    "401878298": 1
   },
   "ht": {
     "401878737": [
@@ -22,6 +24,30 @@
     "401878731": [
       1,
       0
+    ],
+    "401878906": [
+      1,
+      0
+    ],
+    "401878903": [
+      0,
+      0
+    ],
+    "401878302": [
+      0,
+      0
+    ],
+    "401878301": [
+      1,
+      1
+    ],
+    "401878300": [
+      0,
+      1
+    ],
+    "401878297": [
+      2,
+      1
     ],
     "401880075": [
       0,
@@ -73,30 +99,6 @@
     ],
     "401899478": [
       3,
-      0
-    ],
-    "401878302": [
-      0,
-      0
-    ],
-    "401878301": [
-      1,
-      1
-    ],
-    "401878300": [
-      0,
-      1
-    ],
-    "401878297": [
-      2,
-      1
-    ],
-    "401878906": [
-      1,
-      0
-    ],
-    "401878903": [
-      0,
       0
     ],
     "401892116": [
@@ -255,9 +257,17 @@
       2,
       1
     ],
+    "tsdb2558911": [
+      0,
+      0
+    ],
     "tsdb2578798": [
       1,
       1
+    ],
+    "tsdb2656336": [
+      2,
+      0
     ],
     "tsdb2657239": [
       0,
@@ -278,6 +288,10 @@
     "tsdb2667630": [
       1,
       1
+    ],
+    "tsdb2667631": [
+      0,
+      0
     ]
   },
   "recap": {
@@ -857,21 +871,11 @@
     },
     "tsdb2578800": {
       "post_id": "1468199799703948_122122867575541129",
-      "deleted": false,
+      "deleted": true,
       "expire_at": "2026-12-26T17:54:32.234104+00:00"
     }
   },
   "live_posts": [
-    {
-      "post_id": "1468199799703948_122122865031541129",
-      "created_at": "2026-12-26T17:25:19.449956+00:00",
-      "expire_at": "2026-12-26T17:52:19.449956+00:00"
-    },
-    {
-      "post_id": "1468199799703948_122122866405541129",
-      "created_at": "2026-12-26T17:30:24.334908+00:00",
-      "expire_at": "2026-12-26T17:51:24.334908+00:00"
-    },
     {
       "post_id": "1468199799703948_122122867383541129",
       "created_at": "2026-12-26T17:35:27.824393+00:00",
@@ -891,7 +895,28 @@
       "post_id": "1468199799703948_122122872267541129",
       "created_at": "2026-12-26T17:50:22.246068+00:00",
       "expire_at": "2026-12-26T18:17:22.246068+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122122873287541129",
+      "created_at": "2026-12-26T17:55:39.334573+00:00",
+      "expire_at": "2026-12-26T18:20:39.334573+00:00"
     }
+  ],
+  "live_seen": [
+    "401878733",
+    "401878902",
+    "401878298",
+    "401899478",
+    "tsdb2558911",
+    "tsdb2496825",
+    "tsdb2578798",
+    "tsdb2656336",
+    "tsdb2657239",
+    "tsdb2653802",
+    "tsdb2667628",
+    "tsdb2667629",
+    "tsdb2667630",
+    "tsdb2667631"
   ],
   "tsdb_live": {
     "2496825": {
@@ -904,39 +929,6 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xrxtrq1447620014.png",
       "strLeague": "Belgian Pro League",
       "strTimestamp": "2026-12-26T17:15:00"
-    },
-    "2558911": {
-      "idEvent": "2558911",
-      "idHomeTeam": "139278",
-      "idAwayTeam": "149025",
-      "strHomeTeam": "CR Belouizdad",
-      "strAwayTeam": "Olympique Akbou",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/88vcd41695448814.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/hl8efx1729785429.png",
-      "strLeague": "Algerian Ligue 1",
-      "strTimestamp": "2026-12-26T17:00:00"
-    },
-    "2656336": {
-      "idEvent": "2656336",
-      "idHomeTeam": "145452",
-      "idAwayTeam": "153439",
-      "strHomeTeam": "Chemal",
-      "strAwayTeam": "Pompier",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/6ok5cm1687175247.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8ogwc61791564062.png",
-      "strLeague": "Mauritania Premier League",
-      "strTimestamp": "2026-12-26T17:00:00"
-    },
-    "2667631": {
-      "idEvent": "2667631",
-      "idHomeTeam": "139295",
-      "idAwayTeam": "144163",
-      "strHomeTeam": "Gorée",
-      "strAwayTeam": "Guédiawaye",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ftl6rv1720156868.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/vul8d71720157041.png",
-      "strLeague": "Senegal Ligue 1",
-      "strTimestamp": "2026-12-26T17:00:00"
     },
     "2667628": {
       "idEvent": "2667628",
@@ -992,6 +984,39 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/kuboz21791791093.png",
       "strLeague": "Moroccan Championship",
       "strTimestamp": "2026-12-26T16:00:00"
+    },
+    "2667631": {
+      "idEvent": "2667631",
+      "idHomeTeam": "139295",
+      "idAwayTeam": "144163",
+      "strHomeTeam": "Gorée",
+      "strAwayTeam": "Guédiawaye",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ftl6rv1720156868.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/vul8d71720157041.png",
+      "strLeague": "Senegal Ligue 1",
+      "strTimestamp": "2026-12-26T17:00:00"
+    },
+    "2558911": {
+      "idEvent": "2558911",
+      "idHomeTeam": "139278",
+      "idAwayTeam": "149025",
+      "strHomeTeam": "CR Belouizdad",
+      "strAwayTeam": "Olympique Akbou",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/88vcd41695448814.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/hl8efx1729785429.png",
+      "strLeague": "Algerian Ligue 1",
+      "strTimestamp": "2026-12-26T17:00:00"
+    },
+    "2656336": {
+      "idEvent": "2656336",
+      "idHomeTeam": "145452",
+      "idAwayTeam": "153439",
+      "strHomeTeam": "Chemal",
+      "strAwayTeam": "Pompier",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/6ok5cm1687175247.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8ogwc61791564062.png",
+      "strLeague": "Mauritania Premier League",
+      "strTimestamp": "2026-12-26T17:00:00"
     },
     "2657239": {
       "idEvent": "2657239",
