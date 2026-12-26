@@ -259,6 +259,10 @@
       1,
       1
     ],
+    "tsdb2657239": [
+      0,
+      0
+    ],
     "tsdb2653802": [
       0,
       0
@@ -833,7 +837,7 @@
     },
     "tsdb2529762": {
       "post_id": "1468199799703948_122122864053541129",
-      "deleted": false,
+      "deleted": true,
       "expire_at": "2026-12-26T17:48:29.604142+00:00"
     },
     "401880694": {
@@ -859,11 +863,6 @@
   },
   "live_posts": [
     {
-      "post_id": "1468199799703948_122122863921541129",
-      "created_at": "2026-12-26T17:20:22.414087+00:00",
-      "expire_at": "2026-12-26T17:46:22.414087+00:00"
-    },
-    {
       "post_id": "1468199799703948_122122865031541129",
       "created_at": "2026-12-26T17:25:19.449956+00:00",
       "expire_at": "2026-12-26T17:52:19.449956+00:00"
@@ -887,6 +886,11 @@
       "post_id": "1468199799703948_122122869519541129",
       "created_at": "2026-12-26T17:45:38.528486+00:00",
       "expire_at": "2026-12-26T18:14:38.528486+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122122872267541129",
+      "created_at": "2026-12-26T17:50:22.246068+00:00",
+      "expire_at": "2026-12-26T18:17:22.246068+00:00"
     }
   ],
   "tsdb_live": {
@@ -921,17 +925,6 @@
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/6ok5cm1687175247.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8ogwc61791564062.png",
       "strLeague": "Mauritania Premier League",
-      "strTimestamp": "2026-12-26T17:00:00"
-    },
-    "2657239": {
-      "idEvent": "2657239",
-      "idHomeTeam": "149360",
-      "idAwayTeam": "137427",
-      "strHomeTeam": "Yacoub El Mansour",
-      "strAwayTeam": "Olympic Safi",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/yhort91727195942.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/89y3eb1788071874.png",
-      "strLeague": "Moroccan Botola 2",
       "strTimestamp": "2026-12-26T17:00:00"
     },
     "2667631": {
@@ -999,6 +992,17 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/kuboz21791791093.png",
       "strLeague": "Moroccan Championship",
       "strTimestamp": "2026-12-26T16:00:00"
+    },
+    "2657239": {
+      "idEvent": "2657239",
+      "idHomeTeam": "149360",
+      "idAwayTeam": "137427",
+      "strHomeTeam": "Yacoub El Mansour",
+      "strAwayTeam": "Olympic Safi",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/yhort91727195942.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/89y3eb1788071874.png",
+      "strLeague": "Moroccan Botola 2",
+      "strTimestamp": "2026-12-26T17:00:00"
     }
   },
   "daily_schedule_date": "2026-12-26"
