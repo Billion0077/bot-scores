@@ -1251,13 +1251,27 @@ def run_recaps(items, stats, state):
                 entry["deleted"] = True
                 print(f"Récap {eid} retiré (délai de 15-30 min écoulé)")
 
-    # 2) Publier les récaps des nouveaux matchs terminés
+    # 2) Publier les récaps des nouveaux matchs terminés :
+    #    - championnats prioritaires (LDC, Ligue Europa, Ligue Conférence, grands
+    #      championnats et grandes coupes) : publication systématique ;
+    #    - autres championnats : UNE SEULE publication par passage (toutes les
+    #      5 minutes), en choisissant un seul match parmi ceux terminés ; les
+    #      autres sont ignorés pour ne pas saturer la page.
     todo = [it for it in items
             if state_of(it["ev"]) == "post" and it["ev"]["id"] not in published]
+    priority_todo = [it for it in todo if it["priority"]]
+    other_todo = [it for it in todo if not it["priority"]]
+    selected = list(priority_todo)
+    if other_todo:
+        other_todo.sort(key=lambda it: (it.get("sort") or (9, 0, ""), it["ev"].get("date") or ""))
+        selected.append(other_todo[0])
+        for it in other_todo[1:]:
+            published[it["ev"]["id"]] = {"post_id": None, "deleted": True, "skipped": True}
     if MAX_RECAPS is not None:
-        todo = todo[:MAX_RECAPS]
-    print(f"Récaps à publier : {len(todo)}")
-    for it in todo:
+        selected = selected[:MAX_RECAPS]
+    print(f"Récaps à publier : {len(selected)} "
+          f"(prioritaires : {len(priority_todo)}, autres : {1 if other_todo else 0} max)")
+    for it in selected:
         eid = it["ev"]["id"]
         caption = recap_caption(it, stats)
         png = None
