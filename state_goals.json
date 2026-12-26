@@ -4,6 +4,14 @@
     "401892116": [
       2,
       1
+    ],
+    "tsdb2544307": [
+      2,
+      1
+    ],
+    "tsdb2547002": [
+      1,
+      0
     ]
   },
   "recap": {
@@ -14,8 +22,7 @@
   },
   "live_posts": [
     {
-      "post_id": "1468199799703948_122122775409541129",
-      "hash": "b0ce3836a0832fa2"
+      "post_id": "1468199799703948_122122775409541129"
     }
   ],
   "tsdb_live": {
@@ -28,11 +35,7 @@
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/jeww2q1689314594.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/u2e7vz1781845554.png",
       "strLeague": "Welsh Cymru Premier",
-      "strTimestamp": "2026-12-26T12:00:00",
-      "strStatus": "1H",
-      "strProgress": "17",
-      "intHomeScore": "0",
-      "intAwayScore": "0"
+      "strTimestamp": "2026-12-26T12:00:00"
     },
     "2544306": {
       "idEvent": "2544306",
@@ -43,11 +46,7 @@
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/fmn4hj1582396491.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/2sak4y1639569612.png",
       "strLeague": "Thai League 1",
-      "strTimestamp": "2026-12-26T12:00:00",
-      "strStatus": "1H",
-      "strProgress": "18",
-      "intHomeScore": "0",
-      "intAwayScore": "0"
+      "strTimestamp": "2026-12-26T12:00:00"
     },
     "2547003": {
       "idEvent": "2547003",
@@ -58,11 +57,7 @@
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/whxpf61720546395.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/wjizxr1689946177.png",
       "strLeague": "Thai League 2",
-      "strTimestamp": "2026-12-26T12:00:00",
-      "strStatus": "1H",
-      "strProgress": "18",
-      "intHomeScore": "0",
-      "intAwayScore": "0"
+      "strTimestamp": "2026-12-26T12:00:00"
     },
     "2577338": {
       "idEvent": "2577338",
@@ -73,11 +68,7 @@
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/wgowa51786859540.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/69a63p1786860542.png",
       "strLeague": "Indonesian Super League",
-      "strTimestamp": "2026-12-26T12:00:00",
-      "strStatus": "1H",
-      "strProgress": "18",
-      "intHomeScore": "0",
-      "intAwayScore": "0"
+      "strTimestamp": "2026-12-26T12:00:00"
     },
     "2577337": {
       "idEvent": "2577337",
@@ -88,11 +79,7 @@
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/58d0lr1752706527.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/q312y81583010685.png",
       "strLeague": "Indonesian Super League",
-      "strTimestamp": "2026-12-26T12:00:00",
-      "strStatus": "1H",
-      "strProgress": "18",
-      "intHomeScore": "0",
-      "intAwayScore": "0"
+      "strTimestamp": "2026-12-26T12:00:00"
     },
     "2577336": {
       "idEvent": "2577336",
@@ -103,11 +90,7 @@
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/bb3mxq1583010789.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/28cbvp1752706637.png",
       "strLeague": "Indonesian Super League",
-      "strTimestamp": "2026-12-26T12:00:00",
-      "strStatus": "1H",
-      "strProgress": "18",
-      "intHomeScore": "0",
-      "intAwayScore": "0"
+      "strTimestamp": "2026-12-26T12:00:00"
     },
     "2608822": {
       "idEvent": "2608822",
@@ -118,11 +101,7 @@
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/q76xme1790265947.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/x1aihm1727368029.png",
       "strLeague": "Ethiopian Premier League",
-      "strTimestamp": "2026-12-26T12:00:00",
-      "strStatus": "1H",
-      "strProgress": "18",
-      "intHomeScore": "0",
-      "intAwayScore": "0"
+      "strTimestamp": "2026-12-26T12:00:00"
     },
     "2595192": {
       "idEvent": "2595192",
@@ -133,41 +112,7 @@
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/wm5cnk1755751880.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/z75dj31728321177.png",
       "strLeague": "Vietnamese V.League 1",
-      "strTimestamp": "2026-12-26T12:15:00",
-      "strStatus": "1H",
-      "strProgress": "3",
-      "intHomeScore": "0",
-      "intAwayScore": "0"
-    },
-    "2544307": {
-      "idEvent": "2544307",
-      "idHomeTeam": "139210",
-      "idAwayTeam": "139239",
-      "strHomeTeam": "Prachuap",
-      "strAwayTeam": "Ayutthaya United",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/w54llu1720546281.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/mznhmk1721839289.png",
-      "strLeague": "Thai League 1",
-      "strTimestamp": "2026-12-26T11:30:00",
-      "strStatus": "1H",
-      "strProgress": "45+3",
-      "intHomeScore": "2",
-      "intAwayScore": "1"
-    },
-    "2547002": {
-      "idEvent": "2547002",
-      "idHomeTeam": "147550",
-      "idAwayTeam": "139240",
-      "strHomeTeam": "Kanchanaburi Power",
-      "strAwayTeam": "Nongbua Pitchaya",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/zjtsuv1748658609.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/u19mkr1754282014.png",
-      "strLeague": "Thai League 2",
-      "strTimestamp": "2026-12-26T11:30:00",
-      "strStatus": "1H",
-      "strProgress": "45+3",
-      "intHomeScore": "1",
-      "intAwayScore": "0"
+      "strTimestamp": "2026-12-26T12:15:00"
     },
     "2618225": {
       "idEvent": "2618225",
@@ -178,11 +123,7 @@
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/x6pruj1791694218.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/545tu51766072782.png",
       "strLeague": "Syrian Premier League",
-      "strTimestamp": "2026-12-26T11:00:00",
-      "strStatus": "2H",
-      "strProgress": "55",
-      "intHomeScore": "0",
-      "intAwayScore": "1"
+      "strTimestamp": "2026-12-26T11:00:00"
     },
     "2618231": {
       "idEvent": "2618231",
@@ -193,11 +134,7 @@
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/wojun71791694250.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/s0kxgu1766012209.png",
       "strLeague": "Syrian Premier League",
-      "strTimestamp": "2026-12-26T11:00:00",
-      "strStatus": "2H",
-      "strProgress": "55",
-      "intHomeScore": "1",
-      "intAwayScore": "2"
+      "strTimestamp": "2026-12-26T11:00:00"
     },
     "2558209": {
       "idEvent": "2558209",
@@ -208,11 +145,7 @@
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/qg6cbf1583341501.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/lko9bw1583341546.png",
       "strLeague": "Cambodian Premier League",
-      "strTimestamp": "2026-12-26T11:00:00",
-      "strStatus": "2H",
-      "strProgress": "57",
-      "intHomeScore": "0",
-      "intAwayScore": "0"
+      "strTimestamp": "2026-12-26T11:00:00"
     },
     "2617236": {
       "idEvent": "2617236",
@@ -223,11 +156,7 @@
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/nucqrw1719252573.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/lmc3rz1758509929.png",
       "strLeague": "Welsh Cymru North-South",
-      "strTimestamp": "2026-12-26T11:00:00",
-      "strStatus": "2H",
-      "strProgress": "57",
-      "intHomeScore": "2",
-      "intAwayScore": "1"
+      "strTimestamp": "2026-12-26T11:00:00"
     },
     "2544308": {
       "idEvent": "2544308",
@@ -238,11 +167,7 @@
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/0z45791784587806.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/1jsiim1582396416.png",
       "strLeague": "Thai League 1",
-      "strTimestamp": "2026-12-26T11:00:00",
-      "strStatus": "2H",
-      "strProgress": "59",
-      "intHomeScore": "3",
-      "intAwayScore": "0"
+      "strTimestamp": "2026-12-26T11:00:00"
     },
     "2547001": {
       "idEvent": "2547001",
@@ -253,11 +178,29 @@
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/qyo6h11706225493.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/7xnfxe1584218535.png",
       "strLeague": "Thai League 2",
-      "strTimestamp": "2026-12-26T11:00:00",
-      "strStatus": "2H",
-      "strProgress": "61",
-      "intHomeScore": "1",
-      "intAwayScore": "1"
+      "strTimestamp": "2026-12-26T11:00:00"
+    },
+    "2544307": {
+      "idEvent": "2544307",
+      "idHomeTeam": "139210",
+      "idAwayTeam": "139239",
+      "strHomeTeam": "Prachuap",
+      "strAwayTeam": "Ayutthaya United",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/w54llu1720546281.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/mznhmk1721839289.png",
+      "strLeague": "Thai League 1",
+      "strTimestamp": "2026-12-26T11:30:00"
+    },
+    "2547002": {
+      "idEvent": "2547002",
+      "idHomeTeam": "147550",
+      "idAwayTeam": "139240",
+      "strHomeTeam": "Kanchanaburi Power",
+      "strAwayTeam": "Nongbua Pitchaya",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/zjtsuv1748658609.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/u19mkr1754282014.png",
+      "strLeague": "Thai League 2",
+      "strTimestamp": "2026-12-26T11:30:00"
     }
   },
   "daily_schedule_date": "2026-12-26"
