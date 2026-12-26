@@ -257,21 +257,9 @@
       1,
       1
     ],
-    "tsdb2529759": [
-      0,
-      0
-    ],
     "tsdb2543931": [
       0,
       0
-    ],
-    "tsdb2543926": [
-      1,
-      0
-    ],
-    "tsdb2542365": [
-      1,
-      1
     ],
     "tsdb2578800": [
       1,
@@ -497,7 +485,7 @@
     },
     "401878734": {
       "post_id": "1468199799703948_122122847115541129",
-      "deleted": false,
+      "deleted": true,
       "expire_at": "2026-12-26T17:13:49.286736+00:00"
     },
     "401878731": {
@@ -537,7 +525,7 @@
     },
     "401878301": {
       "post_id": "1468199799703948_122122848213541129",
-      "deleted": false,
+      "deleted": true,
       "expire_at": "2026-12-26T17:13:49.286736+00:00"
     },
     "401878297": {
@@ -547,22 +535,22 @@
     },
     "401880049": {
       "post_id": "1468199799703948_122122848429541129",
-      "deleted": false,
+      "deleted": true,
       "expire_at": "2026-12-26T17:14:49.286736+00:00"
     },
     "401880048": {
       "post_id": "1468199799703948_122122848543541129",
-      "deleted": false,
+      "deleted": true,
       "expire_at": "2026-12-26T17:14:49.286736+00:00"
     },
     "401880046": {
       "post_id": "1468199799703948_122122848723541129",
-      "deleted": false,
+      "deleted": true,
       "expire_at": "2026-12-26T17:10:49.286736+00:00"
     },
     "401880045": {
       "post_id": "1468199799703948_122122848837541129",
-      "deleted": false,
+      "deleted": true,
       "expire_at": "2026-12-26T17:13:49.286736+00:00"
     },
     "401880044": {
@@ -582,7 +570,7 @@
     },
     "401880039": {
       "post_id": "1468199799703948_122122849341541129",
-      "deleted": false,
+      "deleted": true,
       "expire_at": "2026-12-26T17:13:49.286736+00:00"
     },
     "401880038": {
@@ -597,7 +585,7 @@
     },
     "401880698": {
       "post_id": "1468199799703948_122122849815541129",
-      "deleted": false,
+      "deleted": true,
       "expire_at": "2026-12-26T17:13:49.286736+00:00"
     },
     "401880697": {
@@ -617,7 +605,7 @@
     },
     "401880693": {
       "post_id": "1468199799703948_122122850307541129",
-      "deleted": false,
+      "deleted": true,
       "expire_at": "2026-12-26T17:12:49.286736+00:00"
     },
     "401880691": {
@@ -627,7 +615,7 @@
     },
     "401880690": {
       "post_id": "1468199799703948_122122850559541129",
-      "deleted": false,
+      "deleted": true,
       "expire_at": "2026-12-26T17:11:49.286736+00:00"
     },
     "401880689": {
@@ -637,7 +625,7 @@
     },
     "401889133": {
       "post_id": "1468199799703948_122122850823541129",
-      "deleted": false,
+      "deleted": true,
       "expire_at": "2026-12-26T17:14:49.286736+00:00"
     },
     "401889130": {
@@ -652,7 +640,7 @@
     },
     "401889126": {
       "post_id": "1468199799703948_122122851417541129",
-      "deleted": false,
+      "deleted": true,
       "expire_at": "2026-12-26T17:13:49.286736+00:00"
     },
     "401878498": {
@@ -662,7 +650,7 @@
     },
     "tsdb2542366": {
       "post_id": "1468199799703948_122122851807541129",
-      "deleted": false,
+      "deleted": true,
       "expire_at": "2026-12-26T17:13:49.286736+00:00"
     },
     "tsdb2495320": {
@@ -866,53 +854,14 @@
       "post_id": "1468199799703948_122122861575541129",
       "created_at": "2026-12-26T17:10:22.837636+00:00",
       "expire_at": "2026-12-26T17:29:22.837636+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122122862817541129",
+      "created_at": "2026-12-26T17:15:19.982048+00:00",
+      "expire_at": "2026-12-26T17:42:19.982048+00:00"
     }
   ],
   "tsdb_live": {
-    "2667628": {
-      "idEvent": "2667628",
-      "idHomeTeam": "149368",
-      "idAwayTeam": "139285",
-      "strHomeTeam": "Wally Daan",
-      "strAwayTeam": "Teungueth",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/dmkjrb1727193816.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/i6s10n1720157496.png",
-      "strLeague": "Senegal Ligue 1",
-      "strTimestamp": "2026-12-26T16:30:00"
-    },
-    "2578798": {
-      "idEvent": "2578798",
-      "idHomeTeam": "141857",
-      "idAwayTeam": "147067",
-      "strHomeTeam": "Zakho",
-      "strAwayTeam": "Duhok",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/yjxv851786942134.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/4j4o8h1727195057.png",
-      "strLeague": "Iraqi Premier League",
-      "strTimestamp": "2026-12-26T16:30:00"
-    },
-    "2667629": {
-      "idEvent": "2667629",
-      "idHomeTeam": "157027",
-      "idAwayTeam": "149366",
-      "strHomeTeam": "Essamaye",
-      "strAwayTeam": "HLM Dakar",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/29obtf1788217740.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/b512y21727193358.png",
-      "strLeague": "Senegal Ligue 1",
-      "strTimestamp": "2026-12-26T16:30:00"
-    },
-    "2667630": {
-      "idEvent": "2667630",
-      "idHomeTeam": "139291",
-      "idAwayTeam": "140124",
-      "strHomeTeam": "Diambars",
-      "strAwayTeam": "Dakar Sacré-Cœur",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/6jrusg1788217677.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/0m1jwg1762015240.png",
-      "strLeague": "Senegal Ligue 1",
-      "strTimestamp": "2026-12-26T16:30:00"
-    },
     "2558911": {
       "idEvent": "2558911",
       "idHomeTeam": "139278",
@@ -957,6 +906,50 @@
       "strLeague": "Senegal Ligue 1",
       "strTimestamp": "2026-12-26T17:00:00"
     },
+    "2667628": {
+      "idEvent": "2667628",
+      "idHomeTeam": "149368",
+      "idAwayTeam": "139285",
+      "strHomeTeam": "Wally Daan",
+      "strAwayTeam": "Teungueth",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/dmkjrb1727193816.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/i6s10n1720157496.png",
+      "strLeague": "Senegal Ligue 1",
+      "strTimestamp": "2026-12-26T16:30:00"
+    },
+    "2578798": {
+      "idEvent": "2578798",
+      "idHomeTeam": "141857",
+      "idAwayTeam": "147067",
+      "strHomeTeam": "Zakho",
+      "strAwayTeam": "Duhok",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/yjxv851786942134.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/4j4o8h1727195057.png",
+      "strLeague": "Iraqi Premier League",
+      "strTimestamp": "2026-12-26T16:30:00"
+    },
+    "2667629": {
+      "idEvent": "2667629",
+      "idHomeTeam": "157027",
+      "idAwayTeam": "149366",
+      "strHomeTeam": "Essamaye",
+      "strAwayTeam": "HLM Dakar",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/29obtf1788217740.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/b512y21727193358.png",
+      "strLeague": "Senegal Ligue 1",
+      "strTimestamp": "2026-12-26T16:30:00"
+    },
+    "2667630": {
+      "idEvent": "2667630",
+      "idHomeTeam": "139291",
+      "idAwayTeam": "140124",
+      "strHomeTeam": "Diambars",
+      "strAwayTeam": "Dakar Sacré-Cœur",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/6jrusg1788217677.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/0m1jwg1762015240.png",
+      "strLeague": "Senegal Ligue 1",
+      "strTimestamp": "2026-12-26T16:30:00"
+    },
     "2653802": {
       "idEvent": "2653802",
       "idHomeTeam": "140801",
@@ -967,6 +960,17 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/kuboz21791791093.png",
       "strLeague": "Moroccan Championship",
       "strTimestamp": "2026-12-26T16:00:00"
+    },
+    "2578174": {
+      "idEvent": "2578174",
+      "idHomeTeam": "140665",
+      "idAwayTeam": "152587",
+      "strHomeTeam": "Burreli",
+      "strAwayTeam": "Iliria Fushë-Krujë",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/l01zep1753832062.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/j7tjzg1753831709.png",
+      "strLeague": "Albanian Kategoria e Parë",
+      "strTimestamp": "2026-12-26T12:30:00"
     },
     "2603743": {
       "idEvent": "2603743",
@@ -1000,17 +1004,6 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/fqwwsd1682316103.png",
       "strLeague": "English Southern Football League Division Central",
       "strTimestamp": "2026-12-26T15:30:00"
-    },
-    "2578174": {
-      "idEvent": "2578174",
-      "idHomeTeam": "140665",
-      "idAwayTeam": "152587",
-      "strHomeTeam": "Burreli",
-      "strAwayTeam": "Iliria Fushë-Krujë",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/l01zep1753832062.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/j7tjzg1753831709.png",
-      "strLeague": "Albanian Kategoria e Parë",
-      "strTimestamp": "2026-12-26T12:30:00"
     },
     "2663366": {
       "idEvent": "2663366",
