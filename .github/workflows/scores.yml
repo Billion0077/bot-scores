@@ -5,9 +5,9 @@ on:
   workflow_dispatch:
     inputs:
       dry_run:
-        description: "Test sans publier (true ou false)"
+        description: "Test sans publier (true) ou publication réelle (false)"
         required: false
-        default: "true"
+        default: "false"
       test_post:
         description: "Publier un message de test (true ou false)"
         required: false
