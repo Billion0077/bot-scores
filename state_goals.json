@@ -283,6 +283,10 @@
       0,
       0
     ],
+    "tsdb2653803": [
+      0,
+      1
+    ],
     "tsdb2667631": [
       0,
       0
@@ -881,21 +885,6 @@
   },
   "live_posts": [
     {
-      "post_id": "1468199799703948_122122879725541129",
-      "created_at": "2026-12-26T18:25:17.178514+00:00",
-      "expire_at": "2026-12-26T18:51:17.178514+00:00"
-    },
-    {
-      "post_id": "1468199799703948_122122880259541129",
-      "created_at": "2026-12-26T18:30:25.050467+00:00",
-      "expire_at": "2026-12-26T18:51:25.050467+00:00"
-    },
-    {
-      "post_id": "1468199799703948_122122880979541129",
-      "created_at": "2026-12-26T18:35:37.399439+00:00",
-      "expire_at": "2026-12-26T18:54:37.399439+00:00"
-    },
-    {
       "post_id": "1468199799703948_122122881783541129",
       "created_at": "2026-12-26T18:40:20.705021+00:00",
       "expire_at": "2026-12-26T19:00:20.705021+00:00"
@@ -909,6 +898,11 @@
       "post_id": "1468199799703948_122122883823541129",
       "created_at": "2026-12-26T18:50:23.794653+00:00",
       "expire_at": "2026-12-26T19:05:23.794653+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122122888101541129",
+      "created_at": "2026-12-26T18:55:18.363174+00:00",
+      "expire_at": "2026-12-26T19:12:18.363174+00:00"
     }
   ],
   "live_seen": [
@@ -924,17 +918,6 @@
   ],
   "ft_hold": {},
   "tsdb_live": {
-    "2653803": {
-      "idEvent": "2653803",
-      "idHomeTeam": "136408",
-      "idAwayTeam": "136403",
-      "strHomeTeam": "Moghreb Tétouan",
-      "strAwayTeam": "FAR Rabat",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/rv29gp1653311570.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/jkjp961777421509.png",
-      "strLeague": "Moroccan Championship",
-      "strTimestamp": "2026-12-26T18:00:00"
-    },
     "2496825": {
       "idEvent": "2496825",
       "idHomeTeam": "133775",
@@ -989,6 +972,17 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/89y3eb1788071874.png",
       "strLeague": "Moroccan Botola 2",
       "strTimestamp": "2026-12-26T17:00:00"
+    },
+    "2653803": {
+      "idEvent": "2653803",
+      "idHomeTeam": "136408",
+      "idAwayTeam": "136403",
+      "strHomeTeam": "Moghreb Tétouan",
+      "strAwayTeam": "FAR Rabat",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/rv29gp1653311570.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/jkjp961777421509.png",
+      "strLeague": "Moroccan Championship",
+      "strTimestamp": "2026-12-26T18:00:00"
     }
   },
   "daily_schedule_date": "2026-12-26"
