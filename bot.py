@@ -480,7 +480,6 @@ def fetch_tsdb_live(existing_keys):
             k: raw.get(k) for k in (
                 "idEvent", "idHomeTeam", "idAwayTeam", "strHomeTeam", "strAwayTeam",
                 "strHomeTeamBadge", "strAwayTeamBadge", "strLeague", "strTimestamp",
-                "strStatus", "strProgress", "intHomeScore", "intAwayScore",
             )
         }
     print(f"TheSportsDB : {len(items)} match(s) en direct hors ESPN.")
@@ -1359,31 +1358,27 @@ def publish_live(items, stats, banners, state):
     if not live_items:
         if prev:
             for p in prev:
-                delete_post(p.get("post_id"))
+                delete_post(p.get("post_id") if isinstance(p, dict) else p)
             print("Plus aucun match en direct : post LIVE SCORE supprimé.")
         return []
 
     posts = build_posts(live_items, stats, banners)
     kept = []
     for i, text in enumerate(posts):
-        digest = hashlib.sha1(text.encode("utf-8")).hexdigest()[:16]
         old = prev[i] if i < len(prev) else None
-        post_id = old.get("post_id") if isinstance(old, dict) else None
-        if post_id and old.get("hash") == digest:
-            kept.append(old)
-            continue
+        post_id = old.get("post_id") if isinstance(old, dict) else old
         if post_id and update_post(post_id, text):
-            kept.append({"post_id": post_id, "hash": digest})
+            kept.append({"post_id": post_id})
             continue
         if post_id:
             delete_post(post_id)
         new_id = publish(text)
         if new_id:
-            kept.append({"post_id": new_id, "hash": digest})
+            kept.append({"post_id": new_id})
 
     # posts en trop (le regroupement a réduit le nombre de posts)
     for p in prev[len(posts):]:
-        delete_post(p.get("post_id") if isinstance(p, dict) else None)
+        delete_post(p.get("post_id") if isinstance(p, dict) else p)
 
     print(f"LIVE SCORE : {len(posts)} post(s), {len(live_items)} match(s) en direct.")
     return kept
