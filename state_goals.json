@@ -267,29 +267,13 @@
       2,
       1
     ],
-    "tsdb2558911": [
-      0,
-      0
-    ],
     "tsdb2496825": [
-      0,
-      0
-    ],
-    "tsdb2656336": [
-      2,
-      0
-    ],
-    "tsdb2657239": [
       0,
       0
     ],
     "tsdb2653803": [
       0,
       1
-    ],
-    "tsdb2667631": [
-      0,
-      0
     ]
   },
   "recap": {
@@ -891,6 +875,11 @@
       "post_id": "1468199799703948_122122889631541129",
       "deleted": false,
       "created_at": "2026-12-26T19:05:31.525081+00:00"
+    },
+    "401878902": {
+      "post_id": "1468199799703948_122122890513541129",
+      "deleted": false,
+      "created_at": "2026-12-26T19:10:24.281345+00:00"
     }
   },
   "live_posts": [
@@ -913,20 +902,23 @@
       "post_id": "1468199799703948_122122889589541129",
       "created_at": "2026-12-26T19:05:24.178612+00:00",
       "expire_at": "2026-12-26T19:25:24.178612+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122122890477541129",
+      "created_at": "2026-12-26T19:10:19.722394+00:00",
+      "expire_at": "2026-12-26T19:31:19.722394+00:00"
     }
   ],
   "live_seen": [
     "401878733",
     "401878298",
-    "401878902",
-    "tsdb2558911",
     "tsdb2496825",
-    "tsdb2656336",
     "tsdb2653803"
   ],
   "ft_hold": {
     "tsdb2657239": "2026-12-26T19:21:24.178550+00:00",
-    "tsdb2667631": "2026-12-26T19:23:24.178550+00:00"
+    "tsdb2667631": "2026-12-26T19:23:24.178550+00:00",
+    "401878902": "2026-12-26T19:28:19.722343+00:00"
   },
   "tsdb_live": {
     "2496825": {
@@ -939,28 +931,6 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xrxtrq1447620014.png",
       "strLeague": "Belgian Pro League",
       "strTimestamp": "2026-12-26T17:15:00"
-    },
-    "2558911": {
-      "idEvent": "2558911",
-      "idHomeTeam": "139278",
-      "idAwayTeam": "149025",
-      "strHomeTeam": "CR Belouizdad",
-      "strAwayTeam": "Olympique Akbou",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/88vcd41695448814.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/hl8efx1729785429.png",
-      "strLeague": "Algerian Ligue 1",
-      "strTimestamp": "2026-12-26T17:00:00"
-    },
-    "2656336": {
-      "idEvent": "2656336",
-      "idHomeTeam": "145452",
-      "idAwayTeam": "153439",
-      "strHomeTeam": "Chemal",
-      "strAwayTeam": "Pompier",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/6ok5cm1687175247.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8ogwc61791564062.png",
-      "strLeague": "Mauritania Premier League",
-      "strTimestamp": "2026-12-26T17:00:00"
     },
     "2653803": {
       "idEvent": "2653803",
