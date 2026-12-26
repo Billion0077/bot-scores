@@ -1257,8 +1257,8 @@ def recap_expire_at(now):
 
 
 def run_recaps(items, stats, state):
-    """Publie le récap image de chaque match terminé (une seule fois), puis le
-    supprime 15 à 30 minutes plus tard (délai pour corriger les stats)."""
+    """Publie l'affiche de chaque match terminé (une seule fois). Les affiches
+    restent en ligne (plus de suppression)."""
     now = datetime.datetime.now(datetime.timezone.utc)
     published = state.get("recap") or {}
     if isinstance(published, list):
@@ -1266,22 +1266,8 @@ def run_recaps(items, stats, state):
         # les posts déjà en ligne (leur id n'était pas enregistré)
         published = {eid: {"post_id": None, "deleted": True} for eid in published}
 
-    # 1) Supprimer les récaps arrivés à échéance (15-30 min après la fin)
-    for eid, entry in list(published.items()):
-        if not isinstance(entry, dict):
-            published[eid] = {"post_id": None, "deleted": True}
-            continue
-        exp = entry.get("expire_at")
-        if exp and not entry.get("deleted"):
-            try:
-                when = datetime.datetime.fromisoformat(exp)
-            except ValueError:
-                when = None
-            if when and now >= when:
-                if entry.get("post_id"):
-                    delete_post(entry["post_id"])
-                entry["deleted"] = True
-                print(f"Récap {eid} retiré (délai de 15-30 min écoulé)")
+    # 1) Les affiches ne sont PLUS supprimées : elles restent en ligne.
+    #    (L'ancien comportement retirait l'affiche 15-30 min après la fin du match.)
 
     # 2) Publier les récaps des nouveaux matchs terminés :
     #    - championnats prioritaires (LDC, Ligue Europa, Ligue Conférence, grands
@@ -1328,17 +1314,18 @@ def run_recaps(items, stats, state):
             published[eid] = {
                 "post_id": None if DRY_RUN else res,
                 "deleted": False,
-                "expire_at": recap_expire_at(now).isoformat(),
+                "created_at": now.isoformat(),
             }
 
-    # 3) Ménage : entrées expirées depuis plus de 7 jours
+    # 3) Ménage de l'état (pas de suppression des posts) : on oublie les
+    #    vieilles entrées de plus de 3 jours (un match ne revient pas après 36 h)
     for eid, entry in list(published.items()):
         if not isinstance(entry, dict):
             continue
-        exp = entry.get("expire_at")
-        if exp:
+        stamp = entry.get("created_at") or entry.get("expire_at")
+        if stamp:
             try:
-                if now - datetime.datetime.fromisoformat(exp) > datetime.timedelta(days=7):
+                if now - datetime.datetime.fromisoformat(stamp) > datetime.timedelta(days=3):
                     published.pop(eid, None)
             except ValueError:
                 pass
