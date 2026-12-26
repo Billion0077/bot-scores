@@ -888,11 +888,6 @@
   },
   "live_posts": [
     {
-      "post_id": "1468199799703948_122122892523541129",
-      "created_at": "2026-12-26T19:25:20.384878+00:00",
-      "expire_at": "2026-12-26T19:46:20.384878+00:00"
-    },
-    {
       "post_id": "1468199799703948_122122893477541129",
       "created_at": "2026-12-26T19:30:23.066596+00:00",
       "expire_at": "2026-12-26T19:54:23.066596+00:00"
@@ -911,15 +906,34 @@
       "post_id": "1468199799703948_122122895865541129",
       "created_at": "2026-12-26T19:45:23.915670+00:00",
       "expire_at": "2026-12-26T20:10:23.915670+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122122896861541129",
+      "created_at": "2026-12-26T19:50:21.586743+00:00",
+      "expire_at": "2026-12-26T20:08:21.586743+00:00"
     }
   ],
   "live_seen": [
+    "401878899",
+    "401878898",
+    "tsdb2496830",
     "tsdb2653803"
   ],
   "ft_hold": {
     "401878298": "2026-12-26T19:59:20.178734+00:00"
   },
   "tsdb_live": {
+    "2496830": {
+      "idEvent": "2496830",
+      "idHomeTeam": "133778",
+      "idAwayTeam": "138141",
+      "strHomeTeam": "Standard Liège",
+      "strAwayTeam": "Union Saint-Gilloise",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/0ynlvb1771130035.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ljszp41654601742.png",
+      "strLeague": "Belgian Pro League",
+      "strTimestamp": "2026-12-26T19:45:00"
+    },
     "2653803": {
       "idEvent": "2653803",
       "idHomeTeam": "136408",
