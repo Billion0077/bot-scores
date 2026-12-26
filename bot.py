@@ -119,6 +119,8 @@ TSDB_COUNTRIES = [
 TSDB_TRACKED_FILE = "state_tsdb.json"
 RECAP_MIN_MINUTES = 15      # temps minimum d'affichage d'un récap après la fin du match
 RECAP_MAX_MINUTES = 30      # temps maximum (tirage aléatoire entre les deux)
+LIVE_MIN_MINUTES = 15       # durée de vie d'un post LIVE SCORE (nouveau toutes les 5 min)
+LIVE_MAX_MINUTES = 30
 UNNAMED = "Autres compétitions"
 
 PRIORITY = [
@@ -1390,39 +1392,47 @@ def publish_daily_schedule(state):
 
 
 def publish_live(items, stats, banners, state):
-    """Tient à jour UN SEUL post LIVE SCORE :
-      - créé au premier match en direct ;
-      - MODIFIÉ sur place (même post) à chaque passage toutes les 5 minutes ;
-      - supprimé dès qu'il n'y a plus de match en direct.
-    Les résultats des matchs terminés ont leurs propres posts récap (run_recaps)."""
-    live_items = [it for it in items if is_live(it["ev"])]
+    """Publie un NOUVEAU post LIVE SCORE à chaque passage (toutes les 5 min),
+    avec tous les matchs en direct (prioritaires en haut, autres en dessous).
+    Chaque post est supprimé après 15 à 30 minutes pour que la page ne soit
+    pas surchargée ; quand il n'y a plus de match en direct, les derniers
+    posts LIVE sont retirés."""
+    now = datetime.datetime.now(datetime.timezone.utc)
     prev = state.get("live_posts") or []
+
+    # 1) Supprimer les posts LIVE arrivés à échéance (ou ancien format sans échéance)
+    kept = []
+    for p in prev:
+        if not isinstance(p, dict):
+            continue
+        exp = p.get("expire_at")
+        try:
+            when = datetime.datetime.fromisoformat(exp) if exp else None
+        except ValueError:
+            when = None
+        if when is None or now >= when:
+            delete_post(p.get("post_id"))
+            continue
+        kept.append(p)
+
+    live_items = [it for it in items if is_live(it["ev"])]
     if not live_items:
-        if prev:
-            for p in prev:
-                delete_post(p.get("post_id") if isinstance(p, dict) else p)
-            print("Plus aucun match en direct : post LIVE SCORE supprimé.")
+        if kept:
+            for p in kept:
+                delete_post(p.get("post_id"))
+            print("Plus aucun match en direct : derniers posts LIVE supprimés.")
         return []
 
+    # 2) Nouveau post LIVE SCORE à chaque passage
     posts = build_posts(live_items, stats, banners)
-    kept = []
-    for i, text in enumerate(posts):
-        old = prev[i] if i < len(prev) else None
-        post_id = old.get("post_id") if isinstance(old, dict) else old
-        if post_id and update_post(post_id, text):
-            kept.append({"post_id": post_id})
-            continue
-        if post_id:
-            delete_post(post_id)
+    expire_at = (now + datetime.timedelta(
+        minutes=random.randint(LIVE_MIN_MINUTES, LIVE_MAX_MINUTES))).isoformat()
+    for text in posts:
         new_id = publish(text)
         if new_id:
-            kept.append({"post_id": new_id})
-
-    # posts en trop (le regroupement a réduit le nombre de posts)
-    for p in prev[len(posts):]:
-        delete_post(p.get("post_id") if isinstance(p, dict) else p)
-
-    print(f"LIVE SCORE : {len(posts)} post(s), {len(live_items)} match(s) en direct.")
+            kept.append({"post_id": new_id, "created_at": now.isoformat(),
+                         "expire_at": expire_at})
+    print(f"LIVE SCORE : {len(posts)} nouveau(x) post(s), {len(live_items)} match(s) en direct.")
     return kept
 
 
