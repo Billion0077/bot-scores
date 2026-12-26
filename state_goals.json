@@ -6,8 +6,12 @@
       1
     ]
   },
-  "recap": [
-    "401892116"
-  ],
+  "recap": {
+    "401892116": {
+      "post_id": null,
+      "deleted": true
+    }
+  },
+  "live_posts": [],
   "daily_schedule_date": "2026-12-26"
 }
