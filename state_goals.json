@@ -121,10 +121,6 @@
       0,
       0
     ],
-    "tsdb2625374": [
-      0,
-      2
-    ],
     "tsdb2625375": [
       0,
       0
@@ -132,6 +128,10 @@
     "tsdb2617229": [
       2,
       1
+    ],
+    "tsdb2617232": [
+      3,
+      0
     ],
     "tsdb2580411": [
       0,
@@ -198,7 +198,7 @@
     },
     "401889135": {
       "post_id": "1468199799703948_122122806759541129",
-      "deleted": false,
+      "deleted": true,
       "expire_at": "2026-12-26T14:49:20.602258+00:00"
     },
     "401889132": {
@@ -208,7 +208,7 @@
     },
     "401878906": {
       "post_id": "1468199799703948_122122808457541129",
-      "deleted": false,
+      "deleted": true,
       "expire_at": "2026-12-26T14:48:38.781986+00:00"
     },
     "tsdb2608818": {
@@ -224,19 +224,9 @@
   },
   "live_posts": [
     {
-      "post_id": "1468199799703948_122122804665541129",
-      "created_at": "2026-12-26T14:20:20.813341+00:00",
-      "expire_at": "2026-12-26T14:49:20.813341+00:00"
-    },
-    {
       "post_id": "1468199799703948_122122806519541129",
       "created_at": "2026-12-26T14:25:18.447985+00:00",
       "expire_at": "2026-12-26T14:54:18.447985+00:00"
-    },
-    {
-      "post_id": "1468199799703948_122122808397541129",
-      "created_at": "2026-12-26T14:30:27.862068+00:00",
-      "expire_at": "2026-12-26T14:50:27.862068+00:00"
     },
     {
       "post_id": "1468199799703948_122122809471541129",
@@ -252,6 +242,11 @@
       "post_id": "1468199799703948_122122812939541129",
       "created_at": "2026-12-26T14:45:24.131181+00:00",
       "expire_at": "2026-12-26T15:09:24.131181+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122122815753541129",
+      "created_at": "2026-12-26T14:50:33.809371+00:00",
+      "expire_at": "2026-12-26T15:07:33.809371+00:00"
     }
   ],
   "tsdb_live": {
@@ -321,17 +316,6 @@
       "strLeague": "Moroccan Botola 2",
       "strTimestamp": "2026-12-26T14:30:00"
     },
-    "2513837": {
-      "idEvent": "2513837",
-      "idHomeTeam": "142384",
-      "idAwayTeam": "136784",
-      "strHomeTeam": "Cambrian United",
-      "strAwayTeam": "Cardiff Metropolitan University",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/pmfy0u1747281149.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/w9owit1781847392.png",
-      "strLeague": "Welsh Cymru Premier",
-      "strTimestamp": "2026-12-26T14:30:00"
-    },
     "2513835": {
       "idEvent": "2513835",
       "idHomeTeam": "136787",
@@ -343,16 +327,16 @@
       "strLeague": "Welsh Cymru Premier",
       "strTimestamp": "2026-12-26T14:30:00"
     },
-    "2617232": {
-      "idEvent": "2617232",
-      "idHomeTeam": "136785",
-      "idAwayTeam": "146442",
-      "strHomeTeam": "Carmarthen Town",
-      "strAwayTeam": "Pontardawe Town",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/hba3g11719253360.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/go56aj1791736946.png",
-      "strLeague": "Welsh Cymru North-South",
-      "strTimestamp": "2026-12-26T14:00:00"
+    "2513837": {
+      "idEvent": "2513837",
+      "idHomeTeam": "142384",
+      "idAwayTeam": "136784",
+      "strHomeTeam": "Cambrian United",
+      "strAwayTeam": "Cardiff Metropolitan University",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/pmfy0u1747281149.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/w9owit1781847392.png",
+      "strLeague": "Welsh Cymru Premier",
+      "strTimestamp": "2026-12-26T14:30:00"
     },
     "2617231": {
       "idEvent": "2617231",
@@ -431,6 +415,17 @@
       "strLeague": "Tunisian Ligue 1",
       "strTimestamp": "2026-12-26T13:00:00"
     },
+    "2578174": {
+      "idEvent": "2578174",
+      "idHomeTeam": "140665",
+      "idAwayTeam": "152587",
+      "strHomeTeam": "Burreli",
+      "strAwayTeam": "Iliria Fushë-Krujë",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/l01zep1753832062.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/j7tjzg1753831709.png",
+      "strLeague": "Albanian Kategoria e Parë",
+      "strTimestamp": "2026-12-26T12:30:00"
+    },
     "2580496": {
       "idEvent": "2580496",
       "idHomeTeam": "146532",
@@ -452,17 +447,6 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/gwq9221794329307.png",
       "strLeague": "Algerian League 2",
       "strTimestamp": "2026-12-26T13:00:00"
-    },
-    "2578174": {
-      "idEvent": "2578174",
-      "idHomeTeam": "140665",
-      "idAwayTeam": "152587",
-      "strHomeTeam": "Burreli",
-      "strAwayTeam": "Iliria Fushë-Krujë",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/l01zep1753832062.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/j7tjzg1753831709.png",
-      "strLeague": "Albanian Kategoria e Parë",
-      "strTimestamp": "2026-12-26T12:30:00"
     },
     "2529763": {
       "idEvent": "2529763",
@@ -684,17 +668,6 @@
       "strLeague": "Rwandan National Soccer League",
       "strTimestamp": "2026-12-26T13:00:00"
     },
-    "2625374": {
-      "idEvent": "2625374",
-      "idHomeTeam": "157555",
-      "idAwayTeam": "146537",
-      "strHomeTeam": "Al Dhaid",
-      "strAwayTeam": "Al Bataeh",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/k1ii641796008897.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/7zftaj1718211067.png",
-      "strLeague": "UAE First Division League",
-      "strTimestamp": "2026-12-26T12:45:00"
-    },
     "2625375": {
       "idEvent": "2625375",
       "idHomeTeam": "157558",
@@ -705,6 +678,17 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/qw6m5a1796009163.png",
       "strLeague": "UAE First Division League",
       "strTimestamp": "2026-12-26T12:45:00"
+    },
+    "2617232": {
+      "idEvent": "2617232",
+      "idHomeTeam": "136785",
+      "idAwayTeam": "146442",
+      "strHomeTeam": "Carmarthen Town",
+      "strAwayTeam": "Pontardawe Town",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/hba3g11719253360.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/go56aj1791736946.png",
+      "strLeague": "Welsh Cymru North-South",
+      "strTimestamp": "2026-12-26T14:00:00"
     }
   },
   "daily_schedule_date": "2026-12-26"
