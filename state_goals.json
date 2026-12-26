@@ -65,11 +65,11 @@
       0,
       2
     ],
-    "tsdb2543924": [
+    "tsdb2543923": [
       1,
       0
     ],
-    "tsdb2543923": [
+    "tsdb2543924": [
       1,
       0
     ],
@@ -97,16 +97,16 @@
       1,
       3
     ],
+    "tsdb2585644": [
+      0,
+      1
+    ],
     "tsdb2585645": [
       0,
       2
     ],
     "tsdb2585643": [
       2,
-      1
-    ],
-    "tsdb2585644": [
-      0,
       1
     ],
     "tsdb2585646": [
@@ -131,10 +131,6 @@
     ],
     "tsdb2617229": [
       2,
-      1
-    ],
-    "tsdb2513839": [
-      1,
       1
     ],
     "tsdb2580411": [
@@ -197,7 +193,7 @@
     },
     "401880075": {
       "post_id": "1468199799703948_122122806657541129",
-      "deleted": false,
+      "deleted": true,
       "expire_at": "2026-12-26T14:41:20.602258+00:00"
     },
     "401889135": {
@@ -207,7 +203,7 @@
     },
     "401889132": {
       "post_id": "1468199799703948_122122806849541129",
-      "deleted": false,
+      "deleted": true,
       "expire_at": "2026-12-26T14:44:20.602258+00:00"
     },
     "401878906": {
@@ -251,52 +247,24 @@
       "post_id": "1468199799703948_122122811589541129",
       "created_at": "2026-12-26T14:40:18.716219+00:00",
       "expire_at": "2026-12-26T15:10:18.716219+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122122812939541129",
+      "created_at": "2026-12-26T14:45:24.131181+00:00",
+      "expire_at": "2026-12-26T15:09:24.131181+00:00"
     }
   ],
   "tsdb_live": {
-    "2617232": {
-      "idEvent": "2617232",
-      "idHomeTeam": "136785",
-      "idAwayTeam": "146442",
-      "strHomeTeam": "Carmarthen Town",
-      "strAwayTeam": "Pontardawe Town",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/hba3g11719253360.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/go56aj1791736946.png",
-      "strLeague": "Welsh Cymru North-South",
-      "strTimestamp": "2026-12-26T14:00:00"
-    },
-    "2529766": {
-      "idEvent": "2529766",
-      "idHomeTeam": "136261",
-      "idAwayTeam": "135961",
-      "strHomeTeam": "Hemel Hempstead Town",
-      "strAwayTeam": "Chesham United",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/627t721690308224.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/wyc80m1682317440.png",
-      "strLeague": "English National League South",
-      "strTimestamp": "2026-12-26T14:00:00"
-    },
-    "2578797": {
-      "idEvent": "2578797",
-      "idHomeTeam": "141856",
-      "idAwayTeam": "153177",
-      "strHomeTeam": "Naft Maysan",
-      "strAwayTeam": "Al-Gharraf",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8doxgo1624721459.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/yxrk491757871844.png",
-      "strLeague": "Iraqi Premier League",
-      "strTimestamp": "2026-12-26T14:00:00"
-    },
-    "2617231": {
-      "idEvent": "2617231",
-      "idHomeTeam": "134073",
-      "idAwayTeam": "142400",
-      "strHomeTeam": "Llanelli Town",
-      "strAwayTeam": "Pure Swansea",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/tw0za21791738127.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/pzqkjo1791737018.png",
-      "strLeague": "Welsh Cymru North-South",
-      "strTimestamp": "2026-12-26T14:00:00"
+    "2657236": {
+      "idEvent": "2657236",
+      "idHomeTeam": "136406",
+      "idAwayTeam": "138849",
+      "strHomeTeam": "KAC Kenitra",
+      "strAwayTeam": "JS Soualem",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/jfchjz1727197137.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/0xufyy1614979931.png",
+      "strLeague": "Moroccan Botola 2",
+      "strTimestamp": "2026-12-26T14:30:00"
     },
     "2513836": {
       "idEvent": "2513836",
@@ -318,17 +286,6 @@
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xvziqc1747283834.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/oplm981719251265.png",
       "strLeague": "Welsh Cymru Premier",
-      "strTimestamp": "2026-12-26T14:30:00"
-    },
-    "2657236": {
-      "idEvent": "2657236",
-      "idHomeTeam": "136406",
-      "idAwayTeam": "138849",
-      "strHomeTeam": "KAC Kenitra",
-      "strAwayTeam": "JS Soualem",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/jfchjz1727197137.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/0xufyy1614979931.png",
-      "strLeague": "Moroccan Botola 2",
       "strTimestamp": "2026-12-26T14:30:00"
     },
     "2657237": {
@@ -385,6 +342,50 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/z4f2ci1625862592.png",
       "strLeague": "Welsh Cymru Premier",
       "strTimestamp": "2026-12-26T14:30:00"
+    },
+    "2617232": {
+      "idEvent": "2617232",
+      "idHomeTeam": "136785",
+      "idAwayTeam": "146442",
+      "strHomeTeam": "Carmarthen Town",
+      "strAwayTeam": "Pontardawe Town",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/hba3g11719253360.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/go56aj1791736946.png",
+      "strLeague": "Welsh Cymru North-South",
+      "strTimestamp": "2026-12-26T14:00:00"
+    },
+    "2617231": {
+      "idEvent": "2617231",
+      "idHomeTeam": "134073",
+      "idAwayTeam": "142400",
+      "strHomeTeam": "Llanelli Town",
+      "strAwayTeam": "Pure Swansea",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/tw0za21791738127.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/pzqkjo1791737018.png",
+      "strLeague": "Welsh Cymru North-South",
+      "strTimestamp": "2026-12-26T14:00:00"
+    },
+    "2529766": {
+      "idEvent": "2529766",
+      "idHomeTeam": "136261",
+      "idAwayTeam": "135961",
+      "strHomeTeam": "Hemel Hempstead Town",
+      "strAwayTeam": "Chesham United",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/627t721690308224.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/wyc80m1682317440.png",
+      "strLeague": "English National League South",
+      "strTimestamp": "2026-12-26T14:00:00"
+    },
+    "2578797": {
+      "idEvent": "2578797",
+      "idHomeTeam": "141856",
+      "idAwayTeam": "153177",
+      "strHomeTeam": "Naft Maysan",
+      "strAwayTeam": "Al-Gharraf",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8doxgo1624721459.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/yxrk491757871844.png",
+      "strLeague": "Iraqi Premier League",
+      "strTimestamp": "2026-12-26T14:00:00"
     },
     "2530328": {
       "idEvent": "2530328",
@@ -452,6 +453,17 @@
       "strLeague": "Algerian League 2",
       "strTimestamp": "2026-12-26T13:00:00"
     },
+    "2578174": {
+      "idEvent": "2578174",
+      "idHomeTeam": "140665",
+      "idAwayTeam": "152587",
+      "strHomeTeam": "Burreli",
+      "strAwayTeam": "Iliria Fushë-Krujë",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/l01zep1753832062.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/j7tjzg1753831709.png",
+      "strLeague": "Albanian Kategoria e Parë",
+      "strTimestamp": "2026-12-26T12:30:00"
+    },
     "2529763": {
       "idEvent": "2529763",
       "idHomeTeam": "137949",
@@ -507,6 +519,28 @@
       "strLeague": "Welsh Cymru North-South",
       "strTimestamp": "2026-12-26T13:00:00"
     },
+    "2580499": {
+      "idEvent": "2580499",
+      "idHomeTeam": "144730",
+      "idAwayTeam": "146531",
+      "strHomeTeam": "Power Dynamos",
+      "strAwayTeam": "Maestro United Zambia",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/1pp88q1721323532.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/hyamlx1721322861.png",
+      "strLeague": "Zambia Super League",
+      "strTimestamp": "2026-12-26T13:00:00"
+    },
+    "2580090": {
+      "idEvent": "2580090",
+      "idHomeTeam": "153839",
+      "idAwayTeam": "149815",
+      "strHomeTeam": "Xankəndi",
+      "strAwayTeam": "Şi̇mal",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8b2ztx1791824845.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/u7liuv1731823246.png",
+      "strLeague": "Azerbaijan First Division",
+      "strTimestamp": "2026-12-26T13:00:00"
+    },
     "2553714": {
       "idEvent": "2553714",
       "idHomeTeam": "144135",
@@ -540,26 +574,26 @@
       "strLeague": "English National League South",
       "strTimestamp": "2026-12-26T13:00:00"
     },
-    "2580499": {
-      "idEvent": "2580499",
-      "idHomeTeam": "144730",
-      "idAwayTeam": "146531",
-      "strHomeTeam": "Power Dynamos",
-      "strAwayTeam": "Maestro United Zambia",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/1pp88q1721323532.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/hyamlx1721322861.png",
-      "strLeague": "Zambia Super League",
+    "2585644": {
+      "idEvent": "2585644",
+      "idHomeTeam": "145582",
+      "idAwayTeam": "140635",
+      "strHomeTeam": "Mukura Victory Sports",
+      "strAwayTeam": "APR",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/avlnsk1759642737.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/e746pu1764193505.png",
+      "strLeague": "Rwandan National Soccer League",
       "strTimestamp": "2026-12-26T13:00:00"
     },
-    "2580090": {
-      "idEvent": "2580090",
-      "idHomeTeam": "153839",
-      "idAwayTeam": "149815",
-      "strHomeTeam": "Xankəndi",
-      "strAwayTeam": "Şi̇mal",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8b2ztx1791824845.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/u7liuv1731823246.png",
-      "strLeague": "Azerbaijan First Division",
+    "2543923": {
+      "idEvent": "2543923",
+      "idHomeTeam": "137929",
+      "idAwayTeam": "147589",
+      "strHomeTeam": "Bishop's Stortford",
+      "strAwayTeam": "Leighton Town",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8x31jz1689079468.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/lvofx81714940849.png",
+      "strLeague": "English Southern Football League Division Central",
       "strTimestamp": "2026-12-26T13:00:00"
     },
     "2585645": {
@@ -595,17 +629,6 @@
       "strLeague": "Rwandan National Soccer League",
       "strTimestamp": "2026-12-26T13:00:00"
     },
-    "2585644": {
-      "idEvent": "2585644",
-      "idHomeTeam": "145582",
-      "idAwayTeam": "140635",
-      "strHomeTeam": "Mukura Victory Sports",
-      "strAwayTeam": "APR",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/avlnsk1759642737.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/e746pu1764193505.png",
-      "strLeague": "Rwandan National Soccer League",
-      "strTimestamp": "2026-12-26T13:00:00"
-    },
     "2608824": {
       "idEvent": "2608824",
       "idHomeTeam": "157334",
@@ -626,17 +649,6 @@
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/o08qx01703655921.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/4d7jk71685163771.png",
       "strLeague": "English Northern Premier League Premier Division",
-      "strTimestamp": "2026-12-26T13:00:00"
-    },
-    "2543923": {
-      "idEvent": "2543923",
-      "idHomeTeam": "137929",
-      "idAwayTeam": "147589",
-      "strHomeTeam": "Bishop's Stortford",
-      "strAwayTeam": "Leighton Town",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8x31jz1689079468.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/lvofx81714940849.png",
-      "strLeague": "English Southern Football League Division Central",
       "strTimestamp": "2026-12-26T13:00:00"
     },
     "2530322": {
@@ -660,17 +672,6 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/g3dwve1682317352.png",
       "strLeague": "English Southern Football League Division South",
       "strTimestamp": "2026-12-26T13:00:00"
-    },
-    "2578174": {
-      "idEvent": "2578174",
-      "idHomeTeam": "140665",
-      "idAwayTeam": "152587",
-      "strHomeTeam": "Burreli",
-      "strAwayTeam": "Iliria Fushë-Krujë",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/l01zep1753832062.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/j7tjzg1753831709.png",
-      "strLeague": "Albanian Kategoria e Parë",
-      "strTimestamp": "2026-12-26T12:30:00"
     },
     "2585646": {
       "idEvent": "2585646",
@@ -703,17 +704,6 @@
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/83y2lu1796008991.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/qw6m5a1796009163.png",
       "strLeague": "UAE First Division League",
-      "strTimestamp": "2026-12-26T12:45:00"
-    },
-    "2513839": {
-      "idEvent": "2513839",
-      "idHomeTeam": "142403",
-      "idAwayTeam": "142383",
-      "strHomeTeam": "Trefelin BGC",
-      "strAwayTeam": "Briton Ferry Llansawel",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/6rdy911625862673.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/c3qsv81625862584.png",
-      "strLeague": "Welsh Cymru Premier",
       "strTimestamp": "2026-12-26T12:45:00"
     }
   },
