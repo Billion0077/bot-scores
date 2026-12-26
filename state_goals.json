@@ -291,12 +291,12 @@
       0,
       0
     ],
-    "tsdb2667629": [
-      0,
-      1
-    ],
     "tsdb2667630": [
       1,
+      1
+    ],
+    "tsdb2667629": [
+      0,
       1
     ]
   },
@@ -916,6 +916,11 @@
       "post_id": "1468199799703948_122122879725541129",
       "created_at": "2026-12-26T18:25:17.178514+00:00",
       "expire_at": "2026-12-26T18:51:17.178514+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122122880259541129",
+      "created_at": "2026-12-26T18:30:25.050467+00:00",
+      "expire_at": "2026-12-26T18:51:25.050467+00:00"
     }
   ],
   "live_seen": [
@@ -930,8 +935,8 @@
     "tsdb2653803",
     "tsdb2667631",
     "tsdb2667628",
-    "tsdb2667629",
-    "tsdb2667630"
+    "tsdb2667630",
+    "tsdb2667629"
   ],
   "ft_hold": {},
   "tsdb_live": {
@@ -1012,6 +1017,17 @@
       "strLeague": "Senegal Ligue 1",
       "strTimestamp": "2026-12-26T16:30:00"
     },
+    "2667630": {
+      "idEvent": "2667630",
+      "idHomeTeam": "139291",
+      "idAwayTeam": "140124",
+      "strHomeTeam": "Diambars",
+      "strAwayTeam": "Dakar Sacré-Cœur",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/6jrusg1788217677.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/0m1jwg1762015240.png",
+      "strLeague": "Senegal Ligue 1",
+      "strTimestamp": "2026-12-26T16:30:00"
+    },
     "2667629": {
       "idEvent": "2667629",
       "idHomeTeam": "157027",
@@ -1032,17 +1048,6 @@
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/yjxv851786942134.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/4j4o8h1727195057.png",
       "strLeague": "Iraqi Premier League",
-      "strTimestamp": "2026-12-26T16:30:00"
-    },
-    "2667630": {
-      "idEvent": "2667630",
-      "idHomeTeam": "139291",
-      "idAwayTeam": "140124",
-      "strHomeTeam": "Diambars",
-      "strAwayTeam": "Dakar Sacré-Cœur",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/6jrusg1788217677.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/0m1jwg1762015240.png",
-      "strLeague": "Senegal Ligue 1",
       "strTimestamp": "2026-12-26T16:30:00"
     }
   },
