@@ -77,7 +77,7 @@ TSDB_COUNTRIES = [
     ("qatari", ("🇶🇦", "Qatar")), ("iraqi", ("🇮🇶", "Iraq")),
     ("jordan", ("🇯🇴", "Jordan")), ("kuwait", ("🇰🇼", "Kuwait")),
     ("oman", ("🇴🇲", "Oman")), ("bahrain", ("🇧🇭", "Bahrain")),
-    ("emirates", ("🇦🇪", "UAE")), ("bangladesh", ("🇧🇩", "Bangladesh")),
+    ("emirates", ("🇦🇪", "UAE")), ("uae", ("🇦🇪", "UAE")), ("qatar", ("🇶🇦", "Qatar")), ("rwandan", ("🇷🇼", "Rwanda")), ("rwanda", ("🇷🇼", "Rwanda")), ("sudan", ("🇸🇩", "Sudan")), ("ghana", ("🇬🇭", "Ghana")), ("zambia", ("🇿🇲", "Zambia")), ("tanzanian", ("🇹🇿", "Tanzania")), ("ugandan", ("🇺🇬", "Uganda")), ("malawi", ("🇲🇼", "Malawi")), ("mozambiq", ("🇲🇿", "Mozambique")), ("angola", ("🇦🇴", "Angola")), ("congo", ("🇨🇬", "Congo")), ("ivory", ("🇨🇮", "Ivory Coast")), ("cameroon", ("🇨🇲", "Cameroon")), ("mali", ("🇲🇱", "Mali")), ("guinea", ("🇬🇳", "Guinea")), ("libya", ("🇱🇾", "Libya")), ("bangladesh", ("🇧🇩", "Bangladesh")),
     ("pakistan", ("🇵🇰", "Pakistan")), ("singapore", ("🇸🇬", "Singapore")),
     ("malaysia", ("🇲🇾", "Malaysia")), ("myanmar", ("🇲🇲", "Myanmar")),
     ("philippine", ("🇵🇭", "Philippines")), ("hong kong", ("🇭🇰", "Hong Kong")),
@@ -456,7 +456,15 @@ def _tsdb_event(raw, state="in", status_name="STATUS_SECOND_HALF", clock=None):
     }
 
 
-def fetch_tsdb_live(existing_keys):
+def _same_team(a, b):
+    """Vrai si deux noms désignent la même équipe (ex. « Royal Charleroi SC » / « Charleroi »)."""
+    a, b = _norm_name(a), _norm_name(b)
+    if not a or not b:
+        return False
+    return a == b or a in b or b in a
+
+
+def fetch_tsdb_live(existing_pairs):
     """Matchs en direct des championnats que ESPN ne couvre pas (TheSportsDB)."""
     try:
         data = get(f"{TSDB_BASE}/livescore.php?s=Soccer")
@@ -470,8 +478,11 @@ def fetch_tsdb_live(existing_keys):
         home, away = (raw.get("strHomeTeam") or "").strip(), (raw.get("strAwayTeam") or "").strip()
         if not home or not away:
             continue
-        pair = _norm_name(home) + "|" + _norm_name(away)
-        if pair in existing_keys or (pair.split("|")[1] + "|" + pair.split("|")[0]) in existing_keys:
+        if any(
+            (_same_team(home, eh) and _same_team(away, ea))
+            or (_same_team(home, ea) and _same_team(away, eh))
+            for eh, ea in existing_pairs
+        ):
             continue  # déjà couvert par ESPN
         status = (raw.get("strStatus") or "").strip().upper()
         if status not in ("1H", "2H", "HT", "ET", "PEN", "LIVE", "1ST HALF", "2ND HALF"):
@@ -1425,15 +1436,14 @@ def main():
     items = collect()
 
     # Complément TheSportsDB : championnats que ESPN ne couvre pas
-    espn_keys = set()
+    espn_pairs = []
     for it in items:
         try:
             _comp, _home, _away = teams_of(it["ev"])
-            espn_keys.add(_norm_name(_home["team"]["displayName"]) + "|"
-                          + _norm_name(_away["team"]["displayName"]))
+            espn_pairs.append((_home["team"]["displayName"], _away["team"]["displayName"]))
         except Exception:
             pass
-    tsdb_items, tsdb_now = fetch_tsdb_live(espn_keys)
+    tsdb_items, tsdb_now = fetch_tsdb_live(espn_pairs)
     tsdb_done = fetch_tsdb_finished(state.get("tsdb_live") or {}, tsdb_now)
     items = items + tsdb_items + tsdb_done
 
