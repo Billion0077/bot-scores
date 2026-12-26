@@ -54,6 +54,69 @@ MAX_SUMMARIES = 1000
 # dont le coup d'envoi date d'au plus 36 h (sécurité anti-anciens matchs)
 FINISHED_MAX_AGE_HOURS = 36
 STATE_FILE = "state_goals.json"
+
+# Deuxième source, gratuite elle aussi : TheSportsDB (clé de test publique "123").
+# ESPN ne couvre pas tous les championnats du monde (Thaïlande, Indonésie,
+# Éthiopie, Pays de Galles, Syrie, Cambodge…) ; pour les matchs en direct de
+# ces championnats, le bot complète avec TheSportsDB (score + minute + logos).
+TSDB_BASE = "https://www.thesportsdb.com/api/v1/json/123"
+TSDB_COUNTRIES = [
+    ("welsh", ("🏴󠁧󠁢󠁷󠁬󠁳󠁿", "Wales")), ("cymru", ("🏴󠁧󠁢󠁷󠁬󠁳󠁿", "Wales")),
+    ("thai", ("🇹🇭", "Thailand")), ("indonesian", ("🇮🇩", "Indonesia")),
+    ("ethiopian", ("🇪🇹", "Ethiopia")), ("syrian", ("🇸🇾", "Syria")),
+    ("cambodian", ("🇰🇭", "Cambodia")), ("ghanaian", ("🇬🇭", "Ghana")),
+    ("tunisian", ("🇹🇳", "Tunisia")), ("egyptian", ("🇪🇬", "Egypt")),
+    ("algerian", ("🇩🇿", "Algeria")), ("moroccan", ("🇲🇦", "Morocco")),
+    ("nigerian", ("🇳🇬", "Nigeria")), ("kenyan", ("🇰🇪", "Kenya")),
+    ("tanzania", ("🇹🇿", "Tanzania")), ("uganda", ("🇺🇬", "Uganda")),
+    ("zimbabwe", ("🇿🇼", "Zimbabwe")), ("zambia", ("🇿🇲", "Zambia")),
+    ("burkina", ("🇧🇫", "Burkina Faso")), ("senegal", ("🇸🇳", "Senegal")),
+    ("japanese", ("🇯🇵", "Japan")), ("korean", ("🇰🇷", "South Korea")),
+    ("chinese", ("🇨🇳", "China")), ("vietnam", ("🇻🇳", "Vietnam")),
+    ("indian", ("🇮🇳", "India")), ("saudi", ("🇸🇦", "Saudi Arabia")),
+    ("qatari", ("🇶🇦", "Qatar")), ("iraqi", ("🇮🇶", "Iraq")),
+    ("jordan", ("🇯🇴", "Jordan")), ("kuwait", ("🇰🇼", "Kuwait")),
+    ("oman", ("🇴🇲", "Oman")), ("bahrain", ("🇧🇭", "Bahrain")),
+    ("emirates", ("🇦🇪", "UAE")), ("bangladesh", ("🇧🇩", "Bangladesh")),
+    ("pakistan", ("🇵🇰", "Pakistan")), ("singapore", ("🇸🇬", "Singapore")),
+    ("malaysia", ("🇲🇾", "Malaysia")), ("myanmar", ("🇲🇲", "Myanmar")),
+    ("philippine", ("🇵🇭", "Philippines")), ("hong kong", ("🇭🇰", "Hong Kong")),
+    ("taiwan", ("🇹🇼", "Taiwan")), ("australian", ("🇦🇺", "Australia")),
+    ("scottish", ("🏴󠁧󠁢󠁳󠁣󠁴󠁿", "Scotland")), ("english", ("🏴󠁧󠁢󠁥󠁮󠁧󠁿", "England")),
+    ("irish", ("🇮🇪", "Ireland")), ("icelandic", ("🇮🇸", "Iceland")),
+    ("faroese", ("🇫🇴", "Faroe Islands")), ("latvian", ("🇱🇻", "Latvia")),
+    ("lithuanian", ("🇱🇹", "Lithuania")), ("estonian", ("🇪🇪", "Estonia")),
+    ("belarus", ("🇧🇾", "Belarus")), ("kazakh", ("🇰🇿", "Kazakhstan")),
+    ("uzbek", ("🇺🇿", "Uzbekistan")), ("georgian", ("🇬🇪", "Georgia")),
+    ("armenian", ("🇦🇲", "Armenia")), ("azerbaijan", ("🇦🇿", "Azerbaijan")),
+    ("moldov", ("🇲🇩", "Moldova")), ("albanian", ("🇦🇱", "Albania")),
+    ("kosov", ("🇽🇰", "Kosovo")), ("macedon", ("🇲🇰", "North Macedonia")),
+    ("montenegr", ("🇲🇪", "Montenegro")), ("bosnian", ("🇧🇦", "Bosnia")),
+    ("serbian", ("🇷🇸", "Serbia")), ("croatian", ("🇭🇷", "Croatia")),
+    ("slovenian", ("🇸🇮", "Slovenia")), ("slovak", ("🇸🇰", "Slovakia")),
+    ("czech", ("🇨🇿", "Czechia")), ("polish", ("🇵🇱", "Poland")),
+    ("hungarian", ("🇭🇺", "Hungary")), ("romanian", ("🇷🇴", "Romania")),
+    ("bulgarian", ("🇧🇬", "Bulgaria")), ("greek", ("🇬🇷", "Greece")),
+    ("turkish", ("🇹🇷", "Turkey")), ("israeli", ("🇮🇱", "Israel")),
+    ("cypriot", ("🇨🇾", "Cyprus")), ("malta", ("🇲🇹", "Malta")),
+    ("luxembourg", ("🇱🇺", "Luxembourg")), ("austrian", ("🇦🇹", "Austria")),
+    ("swiss", ("🇨🇭", "Switzerland")), ("dutch", ("🇳🇱", "Netherlands")),
+    ("portuguese", ("🇵🇹", "Portugal")), ("belgian", ("🇧🇪", "Belgium")),
+    ("french", ("🇫🇷", "France")), ("german", ("🇩🇪", "Germany")),
+    ("italian", ("🇮🇹", "Italy")), ("spanish", ("🇪🇸", "Spain")),
+    ("brazilian", ("🇧🇷", "Brazil")), ("argentin", ("🇦🇷", "Argentina")),
+    ("mexican", ("🇲🇽", "Mexico")), ("colombian", ("🇨🇴", "Colombia")),
+    ("chile", ("🇨🇱", "Chile")), ("uruguay", ("🇺🇾", "Uruguay")),
+    ("ecuador", ("🇪🇨", "Ecuador")), ("peruvian", ("🇵🇪", "Peru")),
+    ("venezuel", ("🇻🇪", "Venezuela")), ("bolivian", ("🇧🇴", "Bolivia")),
+    ("paraguay", ("🇵🇾", "Paraguay")), ("usa", ("🇺🇸", "USA")),
+    ("american", ("🇺🇸", "USA")), ("canada", ("🇨🇦", "Canada")),
+    ("costa rican", ("🇨🇷", "Costa Rica")), ("hondur", ("🇭🇳", "Honduras")),
+    ("guatemal", ("🇬🇹", "Guatemala")), ("salvador", ("🇸🇻", "El Salvador")),
+    ("panama", ("🇵🇦", "Panama")), ("jamaica", ("🇯🇲", "Jamaica")),
+    ("new zealand", ("🇳🇿", "New Zealand")), ("south africa", ("🇿🇦", "South Africa")),
+]
+TSDB_TRACKED_FILE = "state_tsdb.json"
 RECAP_MIN_MINUTES = 15      # temps minimum d'affichage d'un récap après la fin du match
 RECAP_MAX_MINUTES = 30      # temps maximum (tirage aléatoire entre les deux)
 UNNAMED = "Autres compétitions"
@@ -331,6 +394,123 @@ def league_name(ev, names):
     return UNNAMED
 
 
+def _norm_name(text):
+    plain = unicodedata.normalize("NFKD", (text or "").lower()).encode("ascii", "ignore").decode()
+    return re.sub(r"[^a-z0-9]", "", plain)
+
+
+def _tsdb_country(league):
+    low = (league or "").lower()
+    for key, value in TSDB_COUNTRIES:
+        if key in low:
+            return value
+    return ("🏳️", None)
+
+
+def _tsdb_event(raw, state="in", status_name="STATUS_SECOND_HALF", clock=None):
+    """Convertit un match TheSportsDB au format ESPN utilisé par le reste du code."""
+    home = (raw.get("strHomeTeam") or "").strip()
+    away = (raw.get("strAwayTeam") or "").strip()
+    league = (raw.get("strLeague") or UNNAMED).strip()
+    flag, country = _tsdb_country(league)
+    title = f"{flag} {country} › {league}" if country else f"{flag} {league}"
+    ts = raw.get("strTimestamp") or raw.get("dateEvent") or ""
+    if ts and not ts.endswith("Z"):
+        ts += "Z"
+    return {
+        "ev": {
+            "id": f"tsdb{raw.get('idEvent')}",
+            "uid": f"tsdb:{raw.get('idEvent')}",
+            "date": ts or None,
+            "name": f"{home} vs {away}",
+            "status": {
+                "type": {"state": state, "name": status_name, "detail": status_name,
+                         "shortDetail": clock or status_name},
+                "displayClock": clock or "",
+                "clock": None,
+            },
+            "competitions": [{
+                "competitors": [
+                    {"homeAway": "home", "score": raw.get("intHomeScore") or "0",
+                     "team": {"id": f"tsdb{raw.get('idHomeTeam')}", "displayName": home,
+                              "logo": raw.get("strHomeTeamBadge")}},
+                    {"homeAway": "away", "score": raw.get("intAwayScore") or "0",
+                     "team": {"id": f"tsdb{raw.get('idAwayTeam')}", "displayName": away,
+                              "logo": raw.get("strAwayTeamBadge")}},
+                ],
+                "details": [],
+            }],
+        },
+        "priority": False, "order": 99, "slug": "tsdb",
+        "flag": flag, "country": country, "league": league,
+        "title": title, "sort": (1, 700, league.lower()), "ls": None,
+        "no_halves": True,
+    }
+
+
+def fetch_tsdb_live(existing_keys):
+    """Matchs en direct des championnats que ESPN ne couvre pas (TheSportsDB)."""
+    try:
+        data = get(f"{TSDB_BASE}/livescore.php?s=Soccer")
+    except Exception as e:
+        print(f"TheSportsDB : erreur {e}")
+        return [], {}
+    items, tracking = [], {}
+    for raw in data.get("livescore") or []:
+        if (raw.get("strSport") or "").lower() != "soccer":
+            continue
+        home, away = (raw.get("strHomeTeam") or "").strip(), (raw.get("strAwayTeam") or "").strip()
+        if not home or not away:
+            continue
+        pair = _norm_name(home) + "|" + _norm_name(away)
+        if pair in existing_keys or (pair.split("|")[1] + "|" + pair.split("|")[0]) in existing_keys:
+            continue  # déjà couvert par ESPN
+        status = (raw.get("strStatus") or "").strip().upper()
+        if status not in ("1H", "2H", "HT", "ET", "PEN", "LIVE", "1ST HALF", "2ND HALF"):
+            continue
+        progress = str(raw.get("strProgress") or "").strip()
+        if status == "HT":
+            name, clock = "STATUS_HALFTIME", "MT"
+        elif status in ("ET", "PEN"):
+            name, clock = "STATUS_OVERTIME", status
+        else:
+            name, clock = "STATUS_SECOND_HALF", (progress + "'" if progress.isdigit() else status)
+        items.append(_tsdb_event(raw, "in", name, clock))
+        tracking[str(raw.get("idEvent"))] = {
+            k: raw.get(k) for k in (
+                "idEvent", "idHomeTeam", "idAwayTeam", "strHomeTeam", "strAwayTeam",
+                "strHomeTeamBadge", "strAwayTeamBadge", "strLeague", "strTimestamp",
+                "strStatus", "strProgress", "intHomeScore", "intAwayScore",
+            )
+        }
+    print(f"TheSportsDB : {len(items)} match(s) en direct hors ESPN.")
+    return items, tracking
+
+
+def fetch_tsdb_finished(previous_tracking, current_tracking):
+    """Un match suivi en direct qui a disparu du livescore → score final."""
+    done = []
+    for eid, raw in (previous_tracking or {}).items():
+        if eid in current_tracking:
+            continue
+        try:
+            data = get(f"{TSDB_BASE}/lookupevent.php?id={eid}")
+            events = data.get("events") or data.get("event") or []
+        except Exception as e:
+            print(f"TheSportsDB (fin {eid}) : erreur {e}")
+            continue
+        if not events:
+            continue
+        ev = events[0]
+        status = (ev.get("strStatus") or "").strip().upper()
+        if status in ("1H", "2H", "HT", "ET", "PEN", "LIVE", "NS", "NOT STARTED", ""):
+            continue
+        if ev.get("intHomeScore") is None or ev.get("intAwayScore") is None:
+            continue
+        done.append(_tsdb_event(ev, "post", "STATUS_FULL_TIME", "FT"))
+    return done
+
+
 def collect():
     found = {}
     for i, (slug, flag, country, league) in enumerate(PRIORITY):
@@ -391,6 +571,7 @@ def read_summary(it):
 def fetch_details(items):
     """Lit en parallèle les statistiques, mi-temps et nom de compétition."""
     stats, extra = {}, {}
+    items = [it for it in items if it.get("slug") != "tsdb"]
     with concurrent.futures.ThreadPoolExecutor(max_workers=12) as ex:
         for eid, teams, info in ex.map(read_summary, items[:MAX_SUMMARIES]):
             if teams:
@@ -403,6 +584,8 @@ def fetch_details(items):
 
 def enrich(items, extra):
     for it in items:
+        if it.get("slug") == "tsdb":
+            continue
         info = extra.get(it["ev"]["id"]) or {}
         it["ls"] = info.get("ls")
         if not it["priority"]:
@@ -421,7 +604,7 @@ def enrich(items, extra):
         else:
             slug = info.get("slug") or ""
             rank = OTHER_ORDER.index(slug) if slug in OTHER_ORDER else 500
-            it["sort"] = (1, rank, it["title"])
+            it["sort"] = (1, rank, it["title"].lstrip("🏳️ ").strip().lower())
     items.sort(key=lambda it: it["sort"])
 
 
@@ -551,6 +734,8 @@ def goals_first_half(comp, hid, aid, th, ta):
 
 
 def half_scores(home, away, comp, item, name):
+    if item.get("no_halves"):
+        return None, None
     hid, aid = home["team"]["id"], away["team"]["id"]
     th, ta = to_int(home.get("score")), to_int(away.get("score"))
     if name == "STATUS_FIRST_HALF":
@@ -1212,6 +1397,20 @@ def main():
     state = load_state()
     daily_date = publish_daily_schedule(state)
     items = collect()
+
+    # Complément TheSportsDB : championnats que ESPN ne couvre pas
+    espn_keys = set()
+    for it in items:
+        try:
+            _comp, _home, _away = teams_of(it["ev"])
+            espn_keys.add(_norm_name(_home["team"]["displayName"]) + "|"
+                          + _norm_name(_away["team"]["displayName"]))
+        except Exception:
+            pass
+    tsdb_items, tsdb_now = fetch_tsdb_live(espn_keys)
+    tsdb_done = fetch_tsdb_finished(state.get("tsdb_live") or {}, tsdb_now)
+    items = items + tsdb_items + tsdb_done
+
     recap = state.get("recap", {})
     ht = state.get("ht", {})
     goals = state.get("goals", {})
@@ -1257,6 +1456,7 @@ def main():
         "ht": ht,
         "recap": recap,
         "live_posts": live_posts,
+        "tsdb_live": tsdb_now,
         "daily_schedule_date": daily_date,
     }
     if DRY_RUN:

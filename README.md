@@ -5,7 +5,11 @@ statistiques, alertes buts, récaps image et programme du matin.
 
 Déclenché toutes les 5 minutes par cron-job.org (`workflow_dispatch`), le bot :
 
-1. lit les matchs et statistiques sur l'API publique d'ESPN (sans clé) ;
+1. lit les matchs et statistiques sur l'API publique d'ESPN (sans clé) et,
+   pour les championnats que ESPN ne couvre pas (Thaïlande, Indonésie, Éthiopie,
+   Pays de Galles, Syrie, Cambodge…), complète avec TheSportsDB (API gratuite,
+   clé de test publique « 123 ») : score, minute et logos, publiés en bas du
+   post LIVE SCORE, sous les championnats couverts par ESPN ;
 2. **post LIVE SCORE unique** : un seul post, modifié sur place à chaque passage
    (matchs prioritaires en tête, autres championnats classés en dessous, scores,
    mi-temps, statistiques, légende, hashtags). Supprimé quand il n'y a plus de
