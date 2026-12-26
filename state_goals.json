@@ -286,14 +286,6 @@
     "tsdb2667631": [
       0,
       0
-    ],
-    "tsdb2667628": [
-      0,
-      0
-    ],
-    "tsdb2667629": [
-      0,
-      1
     ]
   },
   "recap": {
@@ -889,11 +881,6 @@
   },
   "live_posts": [
     {
-      "post_id": "1468199799703948_122122875825541129",
-      "created_at": "2026-12-26T18:10:23.816938+00:00",
-      "expire_at": "2026-12-26T18:37:23.816938+00:00"
-    },
-    {
       "post_id": "1468199799703948_122122879725541129",
       "created_at": "2026-12-26T18:25:17.178514+00:00",
       "expire_at": "2026-12-26T18:51:17.178514+00:00"
@@ -907,6 +894,11 @@
       "post_id": "1468199799703948_122122880979541129",
       "created_at": "2026-12-26T18:35:37.399439+00:00",
       "expire_at": "2026-12-26T18:54:37.399439+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122122881783541129",
+      "created_at": "2026-12-26T18:40:20.705021+00:00",
+      "expire_at": "2026-12-26T19:00:20.705021+00:00"
     }
   ],
   "live_seen": [
@@ -918,9 +910,7 @@
     "tsdb2656336",
     "tsdb2657239",
     "tsdb2653803",
-    "tsdb2667631",
-    "tsdb2667628",
-    "tsdb2667629"
+    "tsdb2667631"
   ],
   "ft_hold": {},
   "tsdb_live": {
@@ -989,28 +979,6 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/89y3eb1788071874.png",
       "strLeague": "Moroccan Botola 2",
       "strTimestamp": "2026-12-26T17:00:00"
-    },
-    "2667628": {
-      "idEvent": "2667628",
-      "idHomeTeam": "149368",
-      "idAwayTeam": "139285",
-      "strHomeTeam": "Wally Daan",
-      "strAwayTeam": "Teungueth",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/dmkjrb1727193816.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/i6s10n1720157496.png",
-      "strLeague": "Senegal Ligue 1",
-      "strTimestamp": "2026-12-26T16:30:00"
-    },
-    "2667629": {
-      "idEvent": "2667629",
-      "idHomeTeam": "157027",
-      "idAwayTeam": "149366",
-      "strHomeTeam": "Essamaye",
-      "strAwayTeam": "HLM Dakar",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/29obtf1788217740.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/b512y21727193358.png",
-      "strLeague": "Senegal Ligue 1",
-      "strTimestamp": "2026-12-26T16:30:00"
     }
   },
   "daily_schedule_date": "2026-12-26"
