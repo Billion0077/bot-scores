@@ -151,6 +151,39 @@ OTHER_ORDER = [
     "crc.1", "aus.1", "ind.1", "idn.1", "tha.1", "vie.1", "egy.1", "mar.1",
 ]
 
+# Championnats importants (publication systématique de l'affiche dès la fin
+# du match) mais qui ne sont pas dans la liste PRIORITY ci-dessus : ils sont
+# récupérés via le flux "all" d'ESPN et promus en prioritaires dans enrich().
+# Ordre = ordre d'affichage (après les PRIORITY).
+MAJOR_EXTRA = [
+    ("por.1", "🇵🇹", "Portugal", "Liga Portugal"),
+    ("ned.1", "🇳🇱", "Pays-Bas", "Eredivisie"),
+    ("bel.1", "🇧🇪", "Belgique", "Pro League"),
+    ("tur.1", "🇹🇷", "Turquie", "Süper Lig"),
+    ("sco.1", "🏴󠁧󠁢󠁳󠁣󠁴󠁿", "Écosse", "Premiership"),
+    ("gre.1", "🇬🇷", "Grèce", "Super League"),
+    ("aut.1", "🇦🇹", "Autriche", "Bundesliga"),
+    ("den.1", "🇩🇰", "Danemark", "Superliga"),
+    ("nor.1", "🇳🇴", "Norvège", "Eliteserien"),
+    ("swe.1", "🇸🇪", "Suède", "Allsvenskan"),
+    ("eng.2", "🏴󠁧󠁢󠁥󠁮󠁧󠁿", "Angleterre", "Championship"),
+    ("bra.1", "🇧🇷", "Brésil", "Brasileirão"),
+    ("arg.1", "🇦🇷", "Argentine", "Liga Profesional"),
+    ("mex.1", "🇲🇽", "Mexique", "Liga MX"),
+    ("usa.1", "🇺🇸", "États-Unis", "MLS"),
+    ("ksa.1", "🇸🇦", "Arabie saoudite", "Saudi Pro League"),
+    ("jpn.1", "🇯🇵", "Japon", "J.League"),
+    ("chn.1", "🇨🇳", "Chine", "Chinese Super League"),
+    ("conmebol.libertadores", "🌎", "Amérique du Sud", "Copa Libertadores"),
+    ("conmebol.sudamericana", "🌎", "Amérique du Sud", "Copa Sudamericana"),
+    ("afc.champions", "🌏", "Asie", "AFC Champions League"),
+    ("caf.champions", "🌍", "Afrique", "CAF Champions League"),
+    ("concacaf.champions", "🌎", "Amérique du Nord", "CONCACAF Champions Cup"),
+    ("uefa.euro", "🇪🇺", "Europe", "Euro"),
+    ("fifa.world", "🌍", "Monde", "Coupe du Monde"),
+]
+MAJOR_ORDER = [slug for slug, _f, _c, _l in PRIORITY] + [slug for slug, _f, _c, _l in MAJOR_EXTRA]
+
 COUNTRIES = {
     "eng": ("🏴󠁧󠁢󠁥󠁮󠁧󠁿", "England"), "sco": ("🏴󠁧󠁢󠁳󠁣󠁴󠁿", "Scotland"), "wal": ("🏴󠁧󠁢󠁷󠁬󠁳󠁿", "Wales"),
     "nir": ("🇬🇧", "Northern Ireland"), "esp": ("🇪🇸", "Spain"), "ita": ("🇮🇹", "Italy"),
@@ -623,8 +656,15 @@ def enrich(items, extra):
             it["sort"] = (2, 999, it["title"])
         else:
             slug = info.get("slug") or ""
-            rank = OTHER_ORDER.index(slug) if slug in OTHER_ORDER else 500
-            it["sort"] = (1, rank, it["title"].lstrip("🏳️ ").strip().lower())
+            if slug in MAJOR_ORDER:
+                # championnat important trouvé via le flux "all" : publication
+                # systématique (afffiche) et affichage avec les prioritaires
+                it["priority"] = True
+                it["order"] = MAJOR_ORDER.index(slug)
+                it["sort"] = (0, it["order"], "")
+            else:
+                rank = OTHER_ORDER.index(slug) if slug in OTHER_ORDER else 500
+                it["sort"] = (1, rank, it["title"].lstrip("🏳️ ").strip().lower())
     items.sort(key=lambda it: it["sort"])
 
 
@@ -1218,6 +1258,17 @@ def post_photo(png, caption, eid):
     return None
 
 
+def result_line(it):
+    """Une ligne « Équipe A 2-1 Équipe B (Championnat) » pour un match terminé."""
+    try:
+        comp, home, away = teams_of(it["ev"])
+        hs, as_ = to_int(home.get("score")), to_int(away.get("score"))
+        return (f"• {home['team']['displayName']} {hs}-{as_} {away['team']['displayName']}"
+                f" ({it['league']})")
+    except Exception:
+        return ""
+
+
 def recap_expire_at(now):
     """Heure de suppression du récap : 15 à 30 minutes après la fin du match."""
     minutes = random.randint(RECAP_MIN_MINUTES, RECAP_MAX_MINUTES)
@@ -1262,10 +1313,13 @@ def run_recaps(items, stats, state):
     priority_todo = [it for it in todo if it["priority"]]
     other_todo = [it for it in todo if not it["priority"]]
     selected = list(priority_todo)
+    chosen_other, skipped_others = None, []
     if other_todo:
         other_todo.sort(key=lambda it: (it.get("sort") or (9, 0, ""), it["ev"].get("date") or ""))
-        selected.append(other_todo[0])
-        for it in other_todo[1:]:
+        chosen_other = other_todo[0]
+        skipped_others = other_todo[1:]
+        selected.append(chosen_other)
+        for it in skipped_others:
             published[it["ev"]["id"]] = {"post_id": None, "deleted": True, "skipped": True}
     if MAX_RECAPS is not None:
         selected = selected[:MAX_RECAPS]
@@ -1274,6 +1328,10 @@ def run_recaps(items, stats, state):
     for it in selected:
         eid = it["ev"]["id"]
         caption = recap_caption(it, stats)
+        if it is chosen_other and skipped_others:
+            extra = "\n".join(result_line(x) for x in skipped_others[:10])
+            more = f"\n… et {len(skipped_others) - 10} autre(s)" if len(skipped_others) > 10 else ""
+            caption += f"\n\n📋 Autres résultats :\n{extra}{more}"
         png = None
         try:
             png = recap_image(it)
@@ -1475,11 +1533,19 @@ def main():
     ht = state.get("ht", {})
     goals = state.get("goals", {})
     live_posts = state.get("live_posts", [])
+    prev_live_seen = set(state.get("live_seen") or [])
 
     if items:
         stats, extra = fetch_details(items)
         enrich(items, extra)
         ht = remember_halftime(items, state)
+
+        # Matchs qui viennent de finir (vus en direct au passage précédent)
+        ended_now = [it for it in items
+                     if state_of(it["ev"]) == "post" and it["ev"]["id"] in prev_live_seen]
+        for it in tsdb_done:
+            if it["ev"]["id"] not in {x["ev"]["id"] for x in ended_now}:
+                ended_now.append(it)
 
         # --- Alertes buts en direct (matchs prioritaires) ---
         # Si un but est marqué, il apparaît en tête du post LIVE SCORE avec
@@ -1499,9 +1565,10 @@ def main():
             print(f"Scores live : erreur {e}")
             banners = []
 
-        # --- Récaps image des matchs terminés (15-30 min puis supprimés) ---
+        # --- Affiches des matchs terminés (15-30 min puis supprimées) ---
+        #     prioritaires : systématique ; autres : une seule par passage
         try:
-            recap = run_recaps(items, stats, {"recap": recap})
+            recap = run_recaps(ended_now, stats, {"recap": recap})
         except Exception as e:
             print(f"Récap après-match : erreur {e}")
     else:
@@ -1510,12 +1577,18 @@ def main():
             live_posts = publish_live([], {}, [], {"live_posts": live_posts})
         except Exception as e:
             print(f"Suppression post live : erreur {e}")
+        try:
+            recap = run_recaps([], {}, {"recap": recap})
+        except Exception as e:
+            print(f"Récap après-match : erreur {e}")
 
+    live_seen = [it["ev"]["id"] for it in items if is_live(it["ev"])]
     new_state = {
         "goals": goals,
         "ht": ht,
         "recap": recap,
         "live_posts": live_posts,
+        "live_seen": live_seen,
         "tsdb_live": tsdb_now,
         "daily_schedule_date": daily_date,
     }
