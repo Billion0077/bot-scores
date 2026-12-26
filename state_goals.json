@@ -263,16 +263,16 @@
       0,
       0
     ],
-    "tsdb2667630": [
-      1,
-      1
-    ],
     "tsdb2667628": [
       0,
       0
     ],
     "tsdb2667629": [
       0,
+      1
+    ],
+    "tsdb2667630": [
+      1,
       1
     ]
   },
@@ -838,12 +838,12 @@
     },
     "401880694": {
       "post_id": "1468199799703948_122122865433541129",
-      "deleted": false,
+      "deleted": true,
       "expire_at": "2026-12-26T17:43:30.729187+00:00"
     },
     "tsdb2663366": {
       "post_id": "1468199799703948_122122866579541129",
-      "deleted": false,
+      "deleted": true,
       "expire_at": "2026-12-26T17:45:31.444504+00:00"
     },
     "tsdb2543931": {
@@ -858,11 +858,6 @@
     }
   },
   "live_posts": [
-    {
-      "post_id": "1468199799703948_122122862817541129",
-      "created_at": "2026-12-26T17:15:19.982048+00:00",
-      "expire_at": "2026-12-26T17:42:19.982048+00:00"
-    },
     {
       "post_id": "1468199799703948_122122863921541129",
       "created_at": "2026-12-26T17:20:22.414087+00:00",
@@ -887,6 +882,11 @@
       "post_id": "1468199799703948_122122868427541129",
       "created_at": "2026-12-26T17:40:26.656265+00:00",
       "expire_at": "2026-12-26T18:08:26.656265+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122122869519541129",
+      "created_at": "2026-12-26T17:45:38.528486+00:00",
+      "expire_at": "2026-12-26T18:14:38.528486+00:00"
     }
   ],
   "tsdb_live": {
@@ -945,39 +945,6 @@
       "strLeague": "Senegal Ligue 1",
       "strTimestamp": "2026-12-26T17:00:00"
     },
-    "2667630": {
-      "idEvent": "2667630",
-      "idHomeTeam": "139291",
-      "idAwayTeam": "140124",
-      "strHomeTeam": "Diambars",
-      "strAwayTeam": "Dakar Sacré-Cœur",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/6jrusg1788217677.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/0m1jwg1762015240.png",
-      "strLeague": "Senegal Ligue 1",
-      "strTimestamp": "2026-12-26T16:30:00"
-    },
-    "2578798": {
-      "idEvent": "2578798",
-      "idHomeTeam": "141857",
-      "idAwayTeam": "147067",
-      "strHomeTeam": "Zakho",
-      "strAwayTeam": "Duhok",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/yjxv851786942134.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/4j4o8h1727195057.png",
-      "strLeague": "Iraqi Premier League",
-      "strTimestamp": "2026-12-26T16:30:00"
-    },
-    "2653802": {
-      "idEvent": "2653802",
-      "idHomeTeam": "140801",
-      "idAwayTeam": "137428",
-      "strHomeTeam": "Union Touarga Sport",
-      "strAwayTeam": "RCA Zemamra",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/y9wy0z1743053322.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/kuboz21791791093.png",
-      "strLeague": "Moroccan Championship",
-      "strTimestamp": "2026-12-26T16:00:00"
-    },
     "2667628": {
       "idEvent": "2667628",
       "idHomeTeam": "149368",
@@ -999,6 +966,39 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/b512y21727193358.png",
       "strLeague": "Senegal Ligue 1",
       "strTimestamp": "2026-12-26T16:30:00"
+    },
+    "2578798": {
+      "idEvent": "2578798",
+      "idHomeTeam": "141857",
+      "idAwayTeam": "147067",
+      "strHomeTeam": "Zakho",
+      "strAwayTeam": "Duhok",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/yjxv851786942134.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/4j4o8h1727195057.png",
+      "strLeague": "Iraqi Premier League",
+      "strTimestamp": "2026-12-26T16:30:00"
+    },
+    "2667630": {
+      "idEvent": "2667630",
+      "idHomeTeam": "139291",
+      "idAwayTeam": "140124",
+      "strHomeTeam": "Diambars",
+      "strAwayTeam": "Dakar Sacré-Cœur",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/6jrusg1788217677.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/0m1jwg1762015240.png",
+      "strLeague": "Senegal Ligue 1",
+      "strTimestamp": "2026-12-26T16:30:00"
+    },
+    "2653802": {
+      "idEvent": "2653802",
+      "idHomeTeam": "140801",
+      "idAwayTeam": "137428",
+      "strHomeTeam": "Union Touarga Sport",
+      "strAwayTeam": "RCA Zemamra",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/y9wy0z1743053322.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/kuboz21791791093.png",
+      "strLeague": "Moroccan Championship",
+      "strTimestamp": "2026-12-26T16:00:00"
     }
   },
   "daily_schedule_date": "2026-12-26"
