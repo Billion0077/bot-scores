@@ -127,6 +127,7 @@ PRIORITY = [
     ("uefa.champions", "🇪🇺", "Europe", "UEFA Champions League"),
     ("uefa.europa", "🇪🇺", "Europe", "UEFA Europa League"),
     ("uefa.europa.conf", "🇪🇺", "Europe", "UEFA Conference League"),
+    ("caf.nations", "🌍", "Afrique", "Coupe d'Afrique des Nations (CAN)"),
     ("eng.1", "🏴󠁧󠁢󠁥󠁮󠁧󠁿", "England", "Premier League"),
     ("esp.1", "🇪🇸", "Spain", "LaLiga"),
     ("ita.1", "🇮🇹", "Italy", "Serie A"),
@@ -142,6 +143,20 @@ PRIORITY = [
     ("fifa.cwc", "🌍", "World", "FIFA Club World Cup"),
 ]
 
+# Championnats « importants » (grands championnats, Ligue des Champions, Ligue
+# Europa, Ligue Conférence, CAN) : affiche publiée systématiquement dès la fin
+# du match, à toute heure.
+IMPORTANT_SLUGS = {
+    "uefa.champions", "uefa.europa", "uefa.europa.conf", "caf.nations",
+    "eng.1", "esp.1", "ita.1", "ger.1", "fra.1",
+}
+# Coupes : affichage prioritaire, mais UNE SEULE affiche par intervalle de
+# 5 minutes (les coupes ont beaucoup de matchs, pas de publication pour tous).
+CUP_SLUGS = {
+    "eng.fa", "eng.league_cup", "esp.copa_del_rey", "ita.coppa_italia",
+    "ger.dfb_pokal", "fra.coupe_de_france", "uefa.super_cup", "fifa.cwc",
+}
+
 # Ordre de préférence des autres championnats (en bas du post).
 # Les championnats non listés viennent après, par ordre alphabétique.
 OTHER_ORDER = [
@@ -150,39 +165,6 @@ OTHER_ORDER = [
     "bra.1", "arg.1", "mex.1", "usa.1", "ksa.1", "jpn.1", "chn.1", "kor.1",
     "crc.1", "aus.1", "ind.1", "idn.1", "tha.1", "vie.1", "egy.1", "mar.1",
 ]
-
-# Championnats importants (publication systématique de l'affiche dès la fin
-# du match) mais qui ne sont pas dans la liste PRIORITY ci-dessus : ils sont
-# récupérés via le flux "all" d'ESPN et promus en prioritaires dans enrich().
-# Ordre = ordre d'affichage (après les PRIORITY).
-MAJOR_EXTRA = [
-    ("por.1", "🇵🇹", "Portugal", "Liga Portugal"),
-    ("ned.1", "🇳🇱", "Pays-Bas", "Eredivisie"),
-    ("bel.1", "🇧🇪", "Belgique", "Pro League"),
-    ("tur.1", "🇹🇷", "Turquie", "Süper Lig"),
-    ("sco.1", "🏴󠁧󠁢󠁳󠁣󠁴󠁿", "Écosse", "Premiership"),
-    ("gre.1", "🇬🇷", "Grèce", "Super League"),
-    ("aut.1", "🇦🇹", "Autriche", "Bundesliga"),
-    ("den.1", "🇩🇰", "Danemark", "Superliga"),
-    ("nor.1", "🇳🇴", "Norvège", "Eliteserien"),
-    ("swe.1", "🇸🇪", "Suède", "Allsvenskan"),
-    ("eng.2", "🏴󠁧󠁢󠁥󠁮󠁧󠁿", "Angleterre", "Championship"),
-    ("bra.1", "🇧🇷", "Brésil", "Brasileirão"),
-    ("arg.1", "🇦🇷", "Argentine", "Liga Profesional"),
-    ("mex.1", "🇲🇽", "Mexique", "Liga MX"),
-    ("usa.1", "🇺🇸", "États-Unis", "MLS"),
-    ("ksa.1", "🇸🇦", "Arabie saoudite", "Saudi Pro League"),
-    ("jpn.1", "🇯🇵", "Japon", "J.League"),
-    ("chn.1", "🇨🇳", "Chine", "Chinese Super League"),
-    ("conmebol.libertadores", "🌎", "Amérique du Sud", "Copa Libertadores"),
-    ("conmebol.sudamericana", "🌎", "Amérique du Sud", "Copa Sudamericana"),
-    ("afc.champions", "🌏", "Asie", "AFC Champions League"),
-    ("caf.champions", "🌍", "Afrique", "CAF Champions League"),
-    ("concacaf.champions", "🌎", "Amérique du Nord", "CONCACAF Champions Cup"),
-    ("uefa.euro", "🇪🇺", "Europe", "Euro"),
-    ("fifa.world", "🌍", "Monde", "Coupe du Monde"),
-]
-MAJOR_ORDER = [slug for slug, _f, _c, _l in PRIORITY] + [slug for slug, _f, _c, _l in MAJOR_EXTRA]
 
 COUNTRIES = {
     "eng": ("🏴󠁧󠁢󠁥󠁮󠁧󠁿", "England"), "sco": ("🏴󠁧󠁢󠁳󠁣󠁴󠁿", "Scotland"), "wal": ("🏴󠁧󠁢󠁷󠁬󠁳󠁿", "Wales"),
@@ -487,7 +469,7 @@ def _tsdb_event(raw, state="in", status_name="STATUS_SECOND_HALF", clock=None):
         "priority": False, "order": 99, "slug": "tsdb",
         "flag": flag, "country": country, "league": league,
         "title": title, "sort": (1, 700, league.lower()), "ls": None,
-        "no_halves": True,
+        "no_halves": True, "important": False, "cup": False,
     }
 
 
@@ -577,6 +559,7 @@ def collect():
                 found[ev["id"]] = {
                     "ev": ev, "priority": True, "order": i, "slug": slug,
                     "flag": flag, "country": country, "league": league,
+                    "important": slug in IMPORTANT_SLUGS, "cup": slug in CUP_SLUGS,
                 }
     n_priority = len(found)
     try:
@@ -587,6 +570,7 @@ def collect():
                 found[ev["id"]] = {
                     "ev": ev, "priority": False, "order": 99, "slug": None,
                     "flag": "🏳️", "country": None, "league": league_name(ev, names),
+                    "important": False, "cup": False,
                 }
     except Exception as e:
         print(f"all : erreur {e}")
@@ -656,15 +640,12 @@ def enrich(items, extra):
             it["sort"] = (2, 999, it["title"])
         else:
             slug = info.get("slug") or ""
-            if slug in MAJOR_ORDER:
-                # championnat important trouvé via le flux "all" : publication
-                # systématique (afffiche) et affichage avec les prioritaires
-                it["priority"] = True
-                it["order"] = MAJOR_ORDER.index(slug)
-                it["sort"] = (0, it["order"], "")
-            else:
-                rank = OTHER_ORDER.index(slug) if slug in OTHER_ORDER else 500
-                it["sort"] = (1, rank, it["title"].lstrip("🏳️ ").strip().lower())
+            if slug in IMPORTANT_SLUGS:
+                it["important"] = True
+            if slug in CUP_SLUGS:
+                it["cup"] = True
+            rank = OTHER_ORDER.index(slug) if slug in OTHER_ORDER else 500
+            it["sort"] = (1, rank, it["title"].lstrip("🏳️ ").strip().lower())
     items.sort(key=lambda it: it["sort"])
 
 
@@ -712,7 +693,7 @@ def goal_alerts(items, state):
             team = hname if tid == hid else aname if tid == aid else ""
             if not timeline:
                 sh, sa = to_int(home.get("score")), to_int(away.get("score"))
-            head = f"🚨 BUT ! {minute}" + (f" — {team}" if team else "")
+            head = f"⚽ BUT ! {minute}" + (f" — {team}" if team else "")
             lines.append(
                 head + "\n"
                 f"Buteur : {who}{extra}" + "\n"
@@ -1310,27 +1291,32 @@ def run_recaps(items, stats, state):
     #      autres sont ignorés pour ne pas saturer la page.
     todo = [it for it in items
             if state_of(it["ev"]) == "post" and it["ev"]["id"] not in published]
-    priority_todo = [it for it in todo if it["priority"]]
-    other_todo = [it for it in todo if not it["priority"]]
-    selected = list(priority_todo)
-    chosen_other, skipped_others = None, []
-    if other_todo:
-        other_todo.sort(key=lambda it: (it.get("sort") or (9, 0, ""), it["ev"].get("date") or ""))
-        chosen_other = other_todo[0]
-        skipped_others = other_todo[1:]
-        selected.append(chosen_other)
-        for it in skipped_others:
+    important_todo = [it for it in todo if it.get("important")]
+    cup_todo = [it for it in todo if not it.get("important") and it.get("cup")]
+    other_todo = [it for it in todo if not it.get("important") and not it.get("cup")]
+    selected = list(important_todo)
+    extras = {}
+    for bucket, label in ((cup_todo, "cup"), (other_todo, "other")):
+        if not bucket:
+            continue
+        bucket.sort(key=lambda it: (it.get("sort") or (9, 0, ""), it["ev"].get("date") or ""))
+        chosen, skipped = bucket[0], bucket[1:]
+        selected.append(chosen)
+        if skipped:
+            extras[chosen["ev"]["id"]] = skipped
+        for it in skipped:
             published[it["ev"]["id"]] = {"post_id": None, "deleted": True, "skipped": True}
     if MAX_RECAPS is not None:
         selected = selected[:MAX_RECAPS]
-    print(f"Récaps à publier : {len(selected)} "
-          f"(prioritaires : {len(priority_todo)}, autres : {1 if other_todo else 0} max)")
+    print(f"Récaps à publier : {len(selected)} (importants : {len(important_todo)}, "
+          f"coupes : {1 if cup_todo else 0} max, autres : {1 if other_todo else 0} max)")
     for it in selected:
         eid = it["ev"]["id"]
         caption = recap_caption(it, stats)
-        if it is chosen_other and skipped_others:
-            extra = "\n".join(result_line(x) for x in skipped_others[:10])
-            more = f"\n… et {len(skipped_others) - 10} autre(s)" if len(skipped_others) > 10 else ""
+        skipped = extras.get(eid)
+        if skipped:
+            extra = "\n".join(result_line(x) for x in skipped[:10])
+            more = f"\n… et {len(skipped) - 10} autre(s)" if len(skipped) > 10 else ""
             caption += f"\n\n📋 Autres résultats :\n{extra}{more}"
         png = None
         try:
