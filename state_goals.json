@@ -31,20 +31,20 @@
       0,
       0
     ],
-    "tsdb2578175": [
+    "tsdb2578173": [
       1,
-      0
-    ],
-    "tsdb2578174": [
-      0,
       1
     ],
     "tsdb2578176": [
       0,
       0
     ],
-    "tsdb2578173": [
+    "tsdb2578175": [
       1,
+      0
+    ],
+    "tsdb2578174": [
+      0,
       1
     ],
     "tsdb2496828": [
@@ -55,13 +55,13 @@
       0,
       1
     ],
-    "tsdb2608822": [
-      0,
-      0
-    ],
     "tsdb2608818": [
       0,
       1
+    ],
+    "tsdb2608822": [
+      0,
+      0
     ],
     "tsdb2577338": [
       0,
@@ -75,11 +75,11 @@
       1,
       1
     ],
-    "tsdb2544306": [
+    "tsdb2544309": [
       0,
       0
     ],
-    "tsdb2544309": [
+    "tsdb2544306": [
       0,
       0
     ],
@@ -91,17 +91,13 @@
       1,
       0
     ],
-    "tsdb2547002": [
-      1,
-      0
-    ],
-    "tsdb2544307": [
-      2,
-      1
-    ],
     "tsdb2625375": [
       0,
       0
+    ],
+    "tsdb2625374": [
+      0,
+      2
     ],
     "tsdb2595192": [
       0,
@@ -110,6 +106,10 @@
     "tsdb2513832": [
       0,
       0
+    ],
+    "tsdb2513839": [
+      1,
+      1
     ]
   },
   "recap": {
@@ -424,27 +424,60 @@
       "strLeague": "Tunisian Ligue 1",
       "strTimestamp": "2026-12-26T13:00:00"
     },
-    "2513839": {
-      "idEvent": "2513839",
-      "idHomeTeam": "142403",
-      "idAwayTeam": "142383",
-      "strHomeTeam": "Trefelin BGC",
-      "strAwayTeam": "Briton Ferry Llansawel",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/6rdy911625862673.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/c3qsv81625862584.png",
-      "strLeague": "Welsh Cymru Premier",
-      "strTimestamp": "2026-12-26T12:45:00"
+    "2578173": {
+      "idEvent": "2578173",
+      "idHomeTeam": "140663",
+      "idAwayTeam": "134325",
+      "strHomeTeam": "Besa Kavajë",
+      "strAwayTeam": "Kukësi",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ybcmsj1614284051.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/6wccdq1753831845.png",
+      "strLeague": "Albanian Kategoria e Parë",
+      "strTimestamp": "2026-12-26T12:30:00"
     },
-    "2625374": {
-      "idEvent": "2625374",
-      "idHomeTeam": "157555",
-      "idAwayTeam": "146537",
-      "strHomeTeam": "Al Dhaid",
-      "strAwayTeam": "Al Bataeh",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/k1ii641796008897.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/7zftaj1718211067.png",
-      "strLeague": "UAE First Division League",
-      "strTimestamp": "2026-12-26T12:45:00"
+    "2496828": {
+      "idEvent": "2496828",
+      "idHomeTeam": "133789",
+      "idAwayTeam": "133826",
+      "strHomeTeam": "Club Brugge",
+      "strAwayTeam": "Charleroi",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/mz8y0q1771129880.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/cwf1zk1771129608.png",
+      "strLeague": "Belgian Pro League",
+      "strTimestamp": "2026-12-26T12:30:00"
+    },
+    "2578176": {
+      "idEvent": "2578176",
+      "idHomeTeam": "153565",
+      "idAwayTeam": "140674",
+      "strHomeTeam": "Sopoti",
+      "strAwayTeam": "Pogradeci",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/f9ag271760567876.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ml8oes1753832298.png",
+      "strLeague": "Albanian Kategoria e Parë",
+      "strTimestamp": "2026-12-26T12:30:00"
+    },
+    "2544309": {
+      "idEvent": "2544309",
+      "idHomeTeam": "139019",
+      "idAwayTeam": "139232",
+      "strHomeTeam": "Chiangrai United",
+      "strAwayTeam": "Rayong",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/rtw1vo1580936277.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/5838er1748657207.png",
+      "strLeague": "Thai League 1",
+      "strTimestamp": "2026-12-26T12:30:00"
+    },
+    "2608818": {
+      "idEvent": "2608818",
+      "idHomeTeam": "143767",
+      "idAwayTeam": "141033",
+      "strHomeTeam": "Mechal",
+      "strAwayTeam": "Hadiya Hossana",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/o1ig4m1760893133.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/9f0ozj1790265391.png",
+      "strLeague": "Ethiopian Premier League",
+      "strTimestamp": "2026-12-26T12:30:00"
     },
     "2530328": {
       "idEvent": "2530328",
@@ -578,49 +611,16 @@
       "strLeague": "Indonesian Super League",
       "strTimestamp": "2026-12-26T12:00:00"
     },
-    "2544309": {
-      "idEvent": "2544309",
-      "idHomeTeam": "139019",
-      "idAwayTeam": "139232",
-      "strHomeTeam": "Chiangrai United",
-      "strAwayTeam": "Rayong",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/rtw1vo1580936277.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/5838er1748657207.png",
-      "strLeague": "Thai League 1",
-      "strTimestamp": "2026-12-26T12:30:00"
-    },
-    "2608818": {
-      "idEvent": "2608818",
-      "idHomeTeam": "143767",
-      "idAwayTeam": "141033",
-      "strHomeTeam": "Mechal",
-      "strAwayTeam": "Hadiya Hossana",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/o1ig4m1760893133.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/9f0ozj1790265391.png",
-      "strLeague": "Ethiopian Premier League",
-      "strTimestamp": "2026-12-26T12:30:00"
-    },
-    "2496828": {
-      "idEvent": "2496828",
-      "idHomeTeam": "133789",
-      "idAwayTeam": "133826",
-      "strHomeTeam": "Club Brugge",
-      "strAwayTeam": "Charleroi",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/mz8y0q1771129880.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/cwf1zk1771129608.png",
-      "strLeague": "Belgian Pro League",
-      "strTimestamp": "2026-12-26T12:30:00"
-    },
-    "2578176": {
-      "idEvent": "2578176",
-      "idHomeTeam": "153565",
-      "idAwayTeam": "140674",
-      "strHomeTeam": "Sopoti",
-      "strAwayTeam": "Pogradeci",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/f9ag271760567876.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ml8oes1753832298.png",
-      "strLeague": "Albanian Kategoria e Parë",
-      "strTimestamp": "2026-12-26T12:30:00"
+    "2513839": {
+      "idEvent": "2513839",
+      "idHomeTeam": "142403",
+      "idAwayTeam": "142383",
+      "strHomeTeam": "Trefelin BGC",
+      "strAwayTeam": "Briton Ferry Llansawel",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/6rdy911625862673.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/c3qsv81625862584.png",
+      "strLeague": "Welsh Cymru Premier",
+      "strTimestamp": "2026-12-26T12:45:00"
     },
     "2625375": {
       "idEvent": "2625375",
@@ -633,16 +633,16 @@
       "strLeague": "UAE First Division League",
       "strTimestamp": "2026-12-26T12:45:00"
     },
-    "2578173": {
-      "idEvent": "2578173",
-      "idHomeTeam": "140663",
-      "idAwayTeam": "134325",
-      "strHomeTeam": "Besa Kavajë",
-      "strAwayTeam": "Kukësi",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ybcmsj1614284051.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/6wccdq1753831845.png",
-      "strLeague": "Albanian Kategoria e Parë",
-      "strTimestamp": "2026-12-26T12:30:00"
+    "2625374": {
+      "idEvent": "2625374",
+      "idHomeTeam": "157555",
+      "idAwayTeam": "146537",
+      "strHomeTeam": "Al Dhaid",
+      "strAwayTeam": "Al Bataeh",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/k1ii641796008897.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/7zftaj1718211067.png",
+      "strLeague": "UAE First Division League",
+      "strTimestamp": "2026-12-26T12:45:00"
     }
   },
   "daily_schedule_date": "2026-12-26"
