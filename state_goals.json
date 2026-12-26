@@ -1,6 +1,6 @@
 {
   "goals": {
-    "401878737": 0
+    "401878737": 1
   },
   "ht": {
     "401892116": [
@@ -116,6 +116,39 @@
       "strLeague": "Ethiopian Premier League",
       "strTimestamp": "2026-12-26T12:30:00"
     },
+    "2513839": {
+      "idEvent": "2513839",
+      "idHomeTeam": "142403",
+      "idAwayTeam": "142383",
+      "strHomeTeam": "Trefelin BGC",
+      "strAwayTeam": "Briton Ferry Llansawel",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/6rdy911625862673.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/c3qsv81625862584.png",
+      "strLeague": "Welsh Cymru Premier",
+      "strTimestamp": "2026-12-26T12:45:00"
+    },
+    "2625375": {
+      "idEvent": "2625375",
+      "idHomeTeam": "157558",
+      "idAwayTeam": "157556",
+      "strHomeTeam": "Al Jazirah Al Hamra",
+      "strAwayTeam": "Palm City",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/83y2lu1796008991.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/qw6m5a1796009163.png",
+      "strLeague": "UAE First Division League",
+      "strTimestamp": "2026-12-26T12:45:00"
+    },
+    "2625374": {
+      "idEvent": "2625374",
+      "idHomeTeam": "157555",
+      "idAwayTeam": "146537",
+      "strHomeTeam": "Al Dhaid",
+      "strAwayTeam": "Al Bataeh",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/k1ii641796008897.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/7zftaj1718211067.png",
+      "strLeague": "UAE First Division League",
+      "strTimestamp": "2026-12-26T12:45:00"
+    },
     "2595192": {
       "idEvent": "2595192",
       "idHomeTeam": "139502",
@@ -126,17 +159,6 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/z75dj31728321177.png",
       "strLeague": "Vietnamese V.League 1",
       "strTimestamp": "2026-12-26T12:15:00"
-    },
-    "2578175": {
-      "idEvent": "2578175",
-      "idHomeTeam": "137802",
-      "idAwayTeam": "140670",
-      "strHomeTeam": "Bylis",
-      "strAwayTeam": "Korabi Peshkopi",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/fselg31578830678.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/osj0sl1753832160.png",
-      "strLeague": "Albanian Kategoria e Parë",
-      "strTimestamp": "2026-12-26T12:30:00"
     },
     "2513832": {
       "idEvent": "2513832",
@@ -214,6 +236,17 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/x1aihm1727368029.png",
       "strLeague": "Ethiopian Premier League",
       "strTimestamp": "2026-12-26T12:00:00"
+    },
+    "2578175": {
+      "idEvent": "2578175",
+      "idHomeTeam": "137802",
+      "idAwayTeam": "140670",
+      "strHomeTeam": "Bylis",
+      "strAwayTeam": "Korabi Peshkopi",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/fselg31578830678.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/osj0sl1753832160.png",
+      "strLeague": "Albanian Kategoria e Parë",
+      "strTimestamp": "2026-12-26T12:30:00"
     },
     "2544307": {
       "idEvent": "2544307",
