@@ -1,5 +1,7 @@
 {
-  "goals": {},
+  "goals": {
+    "401878732": 0
+  },
   "ht": {
     "401878737": [
       2,
@@ -263,10 +265,6 @@
     ],
     "401878497": [
       2,
-      1
-    ],
-    "tsdb2653803": [
-      0,
       1
     ]
   },
@@ -911,28 +909,23 @@
       "post_id": "1468199799703948_122122899135541129",
       "created_at": "2026-12-26T20:00:26.282903+00:00",
       "expire_at": "2026-12-26T20:28:26.282903+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122122900101541129",
+      "created_at": "2026-12-26T20:05:19.986263+00:00",
+      "expire_at": "2026-12-26T20:29:19.986263+00:00"
     }
   ],
   "live_seen": [
+    "401878732",
     "401878899",
     "401878898",
     "tsdb2496830",
     "tsdb2656337",
-    "tsdb2653803"
+    "tsdb2653804"
   ],
   "ft_hold": {},
   "tsdb_live": {
-    "2496830": {
-      "idEvent": "2496830",
-      "idHomeTeam": "133778",
-      "idAwayTeam": "138141",
-      "strHomeTeam": "Standard Liège",
-      "strAwayTeam": "Union Saint-Gilloise",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/0ynlvb1771130035.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ljszp41654601742.png",
-      "strLeague": "Belgian Pro League",
-      "strTimestamp": "2026-12-26T19:45:00"
-    },
     "2656337": {
       "idEvent": "2656337",
       "idHomeTeam": "139763",
@@ -944,16 +937,27 @@
       "strLeague": "Mauritania Premier League",
       "strTimestamp": "2026-12-26T19:50:00"
     },
-    "2653803": {
-      "idEvent": "2653803",
-      "idHomeTeam": "136408",
-      "idAwayTeam": "136403",
-      "strHomeTeam": "Moghreb Tétouan",
-      "strAwayTeam": "FAR Rabat",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/rv29gp1653311570.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/jkjp961777421509.png",
+    "2496830": {
+      "idEvent": "2496830",
+      "idHomeTeam": "133778",
+      "idAwayTeam": "138141",
+      "strHomeTeam": "Standard Liège",
+      "strAwayTeam": "Union Saint-Gilloise",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/0ynlvb1771130035.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ljszp41654601742.png",
+      "strLeague": "Belgian Pro League",
+      "strTimestamp": "2026-12-26T19:45:00"
+    },
+    "2653804": {
+      "idEvent": "2653804",
+      "idHomeTeam": "136417",
+      "idAwayTeam": "136405",
+      "strHomeTeam": "CODM de Meknès",
+      "strAwayTeam": "Maghreb Fez",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/up66n11791791189.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ljxa1m1793156585.png",
       "strLeague": "Moroccan Championship",
-      "strTimestamp": "2026-12-26T18:00:00"
+      "strTimestamp": "2026-12-26T20:00:00"
     }
   },
   "daily_schedule_date": "2026-12-26"
