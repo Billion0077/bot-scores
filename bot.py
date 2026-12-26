@@ -69,6 +69,15 @@ PRIORITY = [
     ("fra.1", "🇫🇷", "France", "Ligue 1"),
 ]
 
+# Ordre de préférence des autres championnats (en bas du post).
+# Les championnats non listés viennent après, par ordre alphabétique.
+OTHER_ORDER = [
+    "eng.2", "ita.2", "esp.2", "ger.2", "fra.2",
+    "sco.1", "bel.1", "por.1", "ned.1", "tur.1", "gre.1", "sui.1", "aut.1",
+    "bra.1", "arg.1", "mex.1", "usa.1", "ksa.1", "jpn.1", "chn.1", "kor.1",
+    "crc.1", "aus.1", "ind.1", "idn.1", "tha.1", "vie.1", "egy.1", "mar.1",
+]
+
 COUNTRIES = {
     "eng": ("🏴󠁧󠁢󠁥󠁮󠁧󠁿", "England"), "sco": ("🏴󠁧󠁢󠁳󠁣󠁴󠁿", "Scotland"), "wal": ("🏴󠁧󠁢󠁷󠁬󠁳󠁿", "Wales"),
     "nir": ("🇬🇧", "Northern Ireland"), "esp": ("🇪🇸", "Spain"), "ita": ("🇮🇹", "Italy"),
@@ -408,9 +417,11 @@ def enrich(items, extra):
         if it["priority"]:
             it["sort"] = (0, it["order"], "")
         elif it["league"] == UNNAMED:
-            it["sort"] = (2, 0, it["title"])
+            it["sort"] = (2, 999, it["title"])
         else:
-            it["sort"] = (1, 0, it["title"])
+            slug = info.get("slug") or ""
+            rank = OTHER_ORDER.index(slug) if slug in OTHER_ORDER else 500
+            it["sort"] = (1, rank, it["title"])
     items.sort(key=lambda it: it["sort"])
 
 
@@ -1069,15 +1080,25 @@ def remember_halftime(items, state):
 def publish_daily_schedule(state):
     """
     Publie une fois par jour à partir de 08:00 UTC (08:00 au Burkina Faso)
-    les matchs du jour des GRANDS championnats uniquement (PRIORITY),
-    dans l'ordre de priorité.
+    les matchs du jour : grands championnats en tête (ordre de priorité), puis
+    tous les autres championnats du monde (ordre de préférence).
     """
     now = datetime.datetime.now(datetime.timezone.utc)
     today_key = now.date().isoformat()
     if now.hour < 8 or state.get("daily_schedule_date") == today_key:
         return state.get("daily_schedule_date")
 
-    fixtures = []
+    def is_today_pre(ev):
+        if state_of(ev) != "pre":
+            return False
+        try:
+            kickoff = datetime.datetime.fromisoformat((ev.get("date") or "").replace("Z", "+00:00"))
+            return kickoff.date() == now.date()
+        except ValueError:
+            return False
+
+    # 1) Grands championnats (PRIORITY), dans l'ordre
+    fixtures, seen = [], set()
     for order, (slug, flag, country, league) in enumerate(PRIORITY):
         try:
             data = fetch_scoreboard(slug)
@@ -1085,30 +1106,51 @@ def publish_daily_schedule(state):
             print(f"Programme du jour : {slug} erreur {e}")
             continue
         for ev in data.get("events", []):
-            if state_of(ev) != "pre":
+            if ev.get("id") in seen or not is_today_pre(ev):
                 continue
-            try:
-                kickoff = datetime.datetime.fromisoformat((ev.get("date") or "").replace("Z", "+00:00"))
-                if kickoff.date() != now.date():
-                    continue
-                comp = ev["competitions"][0]
-                home = next(c for c in comp["competitors"] if c.get("homeAway") == "home")
-                away = next(c for c in comp["competitors"] if c.get("homeAway") == "away")
-                fixtures.append((order, kickoff, f"{flag} {country} › {league}",
-                                 home["team"]["displayName"], away["team"]["displayName"]))
-            except (KeyError, IndexError, StopIteration, TypeError, ValueError):
-                continue
+            seen.add(ev.get("id"))
+            fixtures.append((0, order, ev.get("date", ""),
+                             f"{flag} {country} › {league}", ev))
 
-    fixtures.sort(key=lambda x: (x[0], x[1]))
-    if not fixtures:
+    # 2) Tous les autres championnats du monde (flux "all")
+    others = []
+    try:
+        for ev in fetch_scoreboard("all").get("events", []):
+            if ev.get("id") in seen or not is_today_pre(ev):
+                continue
+            seen.add(ev.get("id"))
+            others.append({"ev": ev, "priority": False, "order": 99, "slug": None,
+                           "flag": "🏳️", "country": None, "league": UNNAMED})
+        if others:
+            _stats, extra = fetch_details(others)
+            enrich(others, extra)
+        for it in others:
+            fixtures.append((it["sort"][0], it["sort"][1], it["ev"].get("date", ""),
+                             it["title"], it["ev"]))
+    except Exception as e:
+        print(f"Programme du jour (autres championnats) : {e}")
+
+    fixtures.sort(key=lambda x: (x[0], x[1], x[3], x[2]))
+    rows = []
+    for _grp, _rank, _date, title, ev in fixtures:
+        try:
+            comp = ev["competitions"][0]
+            home = next(c for c in comp["competitors"] if c.get("homeAway") == "home")
+            away = next(c for c in comp["competitors"] if c.get("homeAway") == "away")
+            kickoff = datetime.datetime.fromisoformat((ev.get("date") or "").replace("Z", "+00:00"))
+            rows.append((title, kickoff, home["team"]["displayName"], away["team"]["displayName"]))
+        except (KeyError, IndexError, StopIteration, TypeError, ValueError):
+            continue
+
+    if not rows:
         message = (f"📋 PROGRAMME FOOTBALL — {now:%d/%m/%Y}\n\n"
-                   f"Aucun match programmé aujourd'hui dans les grands championnats.\n\n"
+                   f"Aucun match programmé aujourd'hui dans le flux ESPN.\n\n"
                    f"#INFOscore")
     else:
         lines = [f"📋 PROGRAMME FOOTBALL — {now:%d/%m/%Y}", "",
-                 "Les matchs du jour des grands championnats :"]
+                 f"Les matchs du jour ({len(rows)} rencontres) :"]
         last_league = None
-        for _order, kickoff, title, home, away in fixtures:
+        for title, kickoff, home, away in rows:
             if title != last_league:
                 lines.append(f"\n🏆 {title}")
                 last_league = title
