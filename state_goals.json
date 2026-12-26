@@ -263,6 +263,10 @@
       0,
       0
     ],
+    "tsdb2496825": [
+      0,
+      0
+    ],
     "tsdb2578798": [
       1,
       1
@@ -275,7 +279,7 @@
       0,
       0
     ],
-    "tsdb2653802": [
+    "tsdb2667631": [
       0,
       0
     ],
@@ -290,10 +294,6 @@
     "tsdb2667630": [
       1,
       1
-    ],
-    "tsdb2667631": [
-      0,
-      0
     ]
   },
   "recap": {
@@ -880,14 +880,14 @@
       "post_id": "1468199799703948_122122875141541129",
       "deleted": false,
       "expire_at": "2026-12-26T18:24:29.562997+00:00"
+    },
+    "401899478": {
+      "post_id": "1468199799703948_122122875879541129",
+      "deleted": false,
+      "created_at": "2026-12-26T18:10:30.711444+00:00"
     }
   },
   "live_posts": [
-    {
-      "post_id": "1468199799703948_122122868427541129",
-      "created_at": "2026-12-26T17:40:26.656265+00:00",
-      "expire_at": "2026-12-26T18:08:26.656265+00:00"
-    },
     {
       "post_id": "1468199799703948_122122869519541129",
       "created_at": "2026-12-26T17:45:38.528486+00:00",
@@ -912,11 +912,15 @@
       "post_id": "1468199799703948_122122875093541129",
       "created_at": "2026-12-26T18:05:23.373109+00:00",
       "expire_at": "2026-12-26T18:33:23.373109+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122122875825541129",
+      "created_at": "2026-12-26T18:10:23.816938+00:00",
+      "expire_at": "2026-12-26T18:37:23.816938+00:00"
     }
   ],
   "live_seen": [
     "401878733",
-    "401899478",
     "401878298",
     "401878902",
     "tsdb2558911",
@@ -925,10 +929,10 @@
     "tsdb2656336",
     "tsdb2657239",
     "tsdb2653803",
+    "tsdb2667631",
     "tsdb2667628",
     "tsdb2667629",
-    "tsdb2667630",
-    "tsdb2667631"
+    "tsdb2667630"
   ],
   "tsdb_live": {
     "2653803": {
@@ -942,16 +946,27 @@
       "strLeague": "Moroccan Championship",
       "strTimestamp": "2026-12-26T18:00:00"
     },
-    "2496825": {
-      "idEvent": "2496825",
-      "idHomeTeam": "133775",
-      "idAwayTeam": "133790",
-      "strHomeTeam": "Oud-Heverlee Leuven",
-      "strAwayTeam": "Westerlo",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/3ra01v1783527582.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xrxtrq1447620014.png",
-      "strLeague": "Belgian Pro League",
-      "strTimestamp": "2026-12-26T17:15:00"
+    "2656336": {
+      "idEvent": "2656336",
+      "idHomeTeam": "145452",
+      "idAwayTeam": "153439",
+      "strHomeTeam": "Chemal",
+      "strAwayTeam": "Pompier",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/6ok5cm1687175247.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8ogwc61791564062.png",
+      "strLeague": "Mauritania Premier League",
+      "strTimestamp": "2026-12-26T17:00:00"
+    },
+    "2667631": {
+      "idEvent": "2667631",
+      "idHomeTeam": "139295",
+      "idAwayTeam": "144163",
+      "strHomeTeam": "Gorée",
+      "strAwayTeam": "Guédiawaye",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ftl6rv1720156868.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/vul8d71720157041.png",
+      "strLeague": "Senegal Ligue 1",
+      "strTimestamp": "2026-12-26T17:00:00"
     },
     "2657239": {
       "idEvent": "2657239",
@@ -1008,17 +1023,6 @@
       "strLeague": "Senegal Ligue 1",
       "strTimestamp": "2026-12-26T16:30:00"
     },
-    "2667631": {
-      "idEvent": "2667631",
-      "idHomeTeam": "139295",
-      "idAwayTeam": "144163",
-      "strHomeTeam": "Gorée",
-      "strAwayTeam": "Guédiawaye",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ftl6rv1720156868.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/vul8d71720157041.png",
-      "strLeague": "Senegal Ligue 1",
-      "strTimestamp": "2026-12-26T17:00:00"
-    },
     "2558911": {
       "idEvent": "2558911",
       "idHomeTeam": "139278",
@@ -1030,16 +1034,16 @@
       "strLeague": "Algerian Ligue 1",
       "strTimestamp": "2026-12-26T17:00:00"
     },
-    "2656336": {
-      "idEvent": "2656336",
-      "idHomeTeam": "145452",
-      "idAwayTeam": "153439",
-      "strHomeTeam": "Chemal",
-      "strAwayTeam": "Pompier",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/6ok5cm1687175247.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8ogwc61791564062.png",
-      "strLeague": "Mauritania Premier League",
-      "strTimestamp": "2026-12-26T17:00:00"
+    "2496825": {
+      "idEvent": "2496825",
+      "idHomeTeam": "133775",
+      "idAwayTeam": "133790",
+      "strHomeTeam": "Oud-Heverlee Leuven",
+      "strAwayTeam": "Westerlo",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/3ra01v1783527582.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xrxtrq1447620014.png",
+      "strLeague": "Belgian Pro League",
+      "strTimestamp": "2026-12-26T17:15:00"
     }
   },
   "daily_schedule_date": "2026-12-26"
