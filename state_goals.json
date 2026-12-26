@@ -95,6 +95,10 @@
       2,
       1
     ],
+    "401878298": [
+      0,
+      2
+    ],
     "401878906": [
       1,
       0
@@ -271,10 +275,6 @@
       0,
       0
     ],
-    "tsdb2578798": [
-      1,
-      1
-    ],
     "tsdb2656336": [
       2,
       0
@@ -290,10 +290,6 @@
     "tsdb2667628": [
       0,
       0
-    ],
-    "tsdb2667630": [
-      1,
-      1
     ],
     "tsdb2667629": [
       0,
@@ -893,24 +889,9 @@
   },
   "live_posts": [
     {
-      "post_id": "1468199799703948_122122875093541129",
-      "created_at": "2026-12-26T18:05:23.373109+00:00",
-      "expire_at": "2026-12-26T18:33:23.373109+00:00"
-    },
-    {
       "post_id": "1468199799703948_122122875825541129",
       "created_at": "2026-12-26T18:10:23.816938+00:00",
       "expire_at": "2026-12-26T18:37:23.816938+00:00"
-    },
-    {
-      "post_id": "1468199799703948_122122878027541129",
-      "created_at": "2026-12-26T18:15:20.014202+00:00",
-      "expire_at": "2026-12-26T18:35:20.014202+00:00"
-    },
-    {
-      "post_id": "1468199799703948_122122878561541129",
-      "created_at": "2026-12-26T18:20:20.455434+00:00",
-      "expire_at": "2026-12-26T18:35:20.455434+00:00"
     },
     {
       "post_id": "1468199799703948_122122879725541129",
@@ -921,6 +902,11 @@
       "post_id": "1468199799703948_122122880259541129",
       "created_at": "2026-12-26T18:30:25.050467+00:00",
       "expire_at": "2026-12-26T18:51:25.050467+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122122880979541129",
+      "created_at": "2026-12-26T18:35:37.399439+00:00",
+      "expire_at": "2026-12-26T18:54:37.399439+00:00"
     }
   ],
   "live_seen": [
@@ -929,13 +915,11 @@
     "401878902",
     "tsdb2558911",
     "tsdb2496825",
-    "tsdb2578798",
     "tsdb2656336",
     "tsdb2657239",
     "tsdb2653803",
     "tsdb2667631",
     "tsdb2667628",
-    "tsdb2667630",
     "tsdb2667629"
   ],
   "ft_hold": {},
@@ -1017,17 +1001,6 @@
       "strLeague": "Senegal Ligue 1",
       "strTimestamp": "2026-12-26T16:30:00"
     },
-    "2667630": {
-      "idEvent": "2667630",
-      "idHomeTeam": "139291",
-      "idAwayTeam": "140124",
-      "strHomeTeam": "Diambars",
-      "strAwayTeam": "Dakar Sacré-Cœur",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/6jrusg1788217677.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/0m1jwg1762015240.png",
-      "strLeague": "Senegal Ligue 1",
-      "strTimestamp": "2026-12-26T16:30:00"
-    },
     "2667629": {
       "idEvent": "2667629",
       "idHomeTeam": "157027",
@@ -1037,17 +1010,6 @@
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/29obtf1788217740.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/b512y21727193358.png",
       "strLeague": "Senegal Ligue 1",
-      "strTimestamp": "2026-12-26T16:30:00"
-    },
-    "2578798": {
-      "idEvent": "2578798",
-      "idHomeTeam": "141857",
-      "idAwayTeam": "147067",
-      "strHomeTeam": "Zakho",
-      "strAwayTeam": "Duhok",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/yjxv851786942134.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/4j4o8h1727195057.png",
-      "strLeague": "Iraqi Premier League",
       "strTimestamp": "2026-12-26T16:30:00"
     }
   },
