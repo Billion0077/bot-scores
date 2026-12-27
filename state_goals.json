@@ -1,6 +1,6 @@
 {
   "goals": {
-    "401878736": 2
+    "401878736": 3
   },
   "ht": {
     "401878737": [
@@ -339,12 +339,12 @@
       2,
       1
     ],
+    "tsdb2628709": [
+      0,
+      2
+    ],
     "tsdb2513067": [
       1,
-      1
-    ],
-    "tsdb2553708": [
-      0,
       1
     ],
     "tsdb2617244": [
@@ -1100,11 +1100,6 @@
   },
   "live_posts": [
     {
-      "post_id": "1468199799703948_122123118441541129",
-      "created_at": "2026-12-27T15:00:29.528397+00:00",
-      "expire_at": "2026-12-27T15:18:29.528397+00:00"
-    },
-    {
       "post_id": "1468199799703948_122123119167541129",
       "created_at": "2026-12-27T15:05:24.697841+00:00",
       "expire_at": "2026-12-27T15:28:24.697841+00:00"
@@ -1118,6 +1113,11 @@
       "post_id": "1468199799703948_122123120973541129",
       "created_at": "2026-12-27T15:15:20.885097+00:00",
       "expire_at": "2026-12-27T15:43:20.885097+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123122011541129",
+      "created_at": "2026-12-27T15:20:23.110779+00:00",
+      "expire_at": "2026-12-27T15:39:23.110779+00:00"
     }
   ],
   "live_seen": [
@@ -1129,9 +1129,9 @@
     "401899471",
     "401899470",
     "401878905",
-    "tsdb2628708",
     "tsdb2628717",
     "tsdb2628705",
+    "tsdb2628708",
     "tsdb2628709",
     "tsdb2561191",
     "tsdb2608819",
@@ -1216,17 +1216,6 @@
       "strLeague": "Ghanaian Premier League",
       "strTimestamp": "2026-12-27T15:00:00"
     },
-    "2628708": {
-      "idEvent": "2628708",
-      "idHomeTeam": "153208",
-      "idAwayTeam": "156581",
-      "strHomeTeam": "Colombe Sportive",
-      "strAwayTeam": "Panthère du Ndé",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/l8ph1z1776727063.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8o27ie1793033101.png",
-      "strLeague": "Cameroonian Elite One",
-      "strTimestamp": "2026-12-27T15:00:00"
-    },
     "2657240": {
       "idEvent": "2657240",
       "idHomeTeam": "138851",
@@ -1249,17 +1238,6 @@
       "strLeague": "Cameroonian Elite One",
       "strTimestamp": "2026-12-27T14:30:00"
     },
-    "2628705": {
-      "idEvent": "2628705",
-      "idHomeTeam": "153214",
-      "idAwayTeam": "157545",
-      "strHomeTeam": "Aigle Royal",
-      "strAwayTeam": "Unisport du Haut-Nkam",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/m6avdf1759161434.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/g00t5a1793033949.png",
-      "strLeague": "Cameroonian Elite One",
-      "strTimestamp": "2026-12-27T14:30:00"
-    },
     "2657243": {
       "idEvent": "2657243",
       "idHomeTeam": "138840",
@@ -1271,16 +1249,27 @@
       "strLeague": "Moroccan Botola 2",
       "strTimestamp": "2026-12-27T14:30:00"
     },
-    "2628709": {
-      "idEvent": "2628709",
-      "idHomeTeam": "154898",
-      "idAwayTeam": "157542",
-      "strHomeTeam": "Dynamo Douala",
-      "strAwayTeam": "Canon Yaoundé",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/2fhngs1793032676.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/kuayxa1793032301.png",
+    "2628705": {
+      "idEvent": "2628705",
+      "idHomeTeam": "153214",
+      "idAwayTeam": "157545",
+      "strHomeTeam": "Aigle Royal",
+      "strAwayTeam": "Unisport du Haut-Nkam",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/m6avdf1759161434.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/g00t5a1793033949.png",
       "strLeague": "Cameroonian Elite One",
       "strTimestamp": "2026-12-27T14:30:00"
+    },
+    "2628708": {
+      "idEvent": "2628708",
+      "idHomeTeam": "153208",
+      "idAwayTeam": "156581",
+      "strHomeTeam": "Colombe Sportive",
+      "strAwayTeam": "Panthère du Ndé",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/l8ph1z1776727063.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8o27ie1793033101.png",
+      "strLeague": "Cameroonian Elite One",
+      "strTimestamp": "2026-12-27T15:00:00"
     },
     "2513067": {
       "idEvent": "2513067",
@@ -1303,6 +1292,17 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/qt1fw11719236316.png",
       "strLeague": "Welsh Cymru North-South",
       "strTimestamp": "2026-12-27T14:00:00"
+    },
+    "2628709": {
+      "idEvent": "2628709",
+      "idHomeTeam": "154898",
+      "idAwayTeam": "157542",
+      "strHomeTeam": "Dynamo Douala",
+      "strAwayTeam": "Canon Yaoundé",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/2fhngs1793032676.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/kuayxa1793032301.png",
+      "strLeague": "Cameroonian Elite One",
+      "strTimestamp": "2026-12-27T14:30:00"
     }
   },
   "daily_schedule_date": "2026-12-27"
