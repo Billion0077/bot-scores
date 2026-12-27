@@ -365,17 +365,13 @@
       0,
       0
     ],
-    "tsdb2938900": [
-      0,
-      1
-    ],
     "tsdb2938879": [
       0,
       1
     ],
-    "tsdb2938860": [
-      1,
-      0
+    "tsdb2938900": [
+      0,
+      1
     ]
   },
   "recap": {
@@ -1246,16 +1242,6 @@
   },
   "live_posts": [
     {
-      "post_id": "1468199799703948_122123153619541129",
-      "created_at": "2026-12-27T18:05:20.316474+00:00",
-      "expire_at": "2026-12-27T18:32:20.316474+00:00"
-    },
-    {
-      "post_id": "1468199799703948_122123154471541129",
-      "created_at": "2026-12-27T18:10:24.927075+00:00",
-      "expire_at": "2026-12-27T18:33:24.927075+00:00"
-    },
-    {
       "post_id": "1468199799703948_122123155749541129",
       "created_at": "2026-12-27T18:15:21.562297+00:00",
       "expire_at": "2026-12-27T18:45:21.562297+00:00"
@@ -1274,9 +1260,15 @@
       "post_id": "1468199799703948_122123157909541129",
       "created_at": "2026-12-27T18:30:27.819916+00:00",
       "expire_at": "2026-12-27T18:56:27.819916+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123158821541129",
+      "created_at": "2026-12-27T18:35:23.240366+00:00",
+      "expire_at": "2026-12-27T19:03:23.240366+00:00"
     }
   ],
   "live_seen": [
+    "401899472",
     "401878904",
     "401878900",
     "tsdb2561195",
@@ -1284,8 +1276,8 @@
     "tsdb2653807",
     "tsdb2513065",
     "tsdb2939125",
-    "tsdb2938900",
-    "tsdb2938879"
+    "tsdb2938879",
+    "tsdb2938900"
   ],
   "ft_hold": {
     "401879195": "2026-12-27T18:44:23.586297+00:00",
@@ -1348,17 +1340,6 @@
       "strLeague": "Senegal Ligue 1",
       "strTimestamp": "2026-12-27T17:00:00"
     },
-    "2938900": {
-      "idEvent": "2938900",
-      "idHomeTeam": "149365",
-      "idAwayTeam": "139292",
-      "strHomeTeam": "AJEL Rufisque",
-      "strAwayTeam": "Pikine",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/4dg71c1727194420.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xgrkyp1720157272.png",
-      "strLeague": "Senegal Ligue 1",
-      "strTimestamp": "2026-12-27T16:30:00"
-    },
     "2938879": {
       "idEvent": "2938879",
       "idHomeTeam": "139288",
@@ -1367,6 +1348,17 @@
       "strAwayTeam": "Casa Sport",
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8q16pj1788217780.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/0cqkoc1673938919.png",
+      "strLeague": "Senegal Ligue 1",
+      "strTimestamp": "2026-12-27T16:30:00"
+    },
+    "2938900": {
+      "idEvent": "2938900",
+      "idHomeTeam": "149365",
+      "idAwayTeam": "139292",
+      "strHomeTeam": "AJEL Rufisque",
+      "strAwayTeam": "Pikine",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/4dg71c1727194420.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xgrkyp1720157272.png",
       "strLeague": "Senegal Ligue 1",
       "strTimestamp": "2026-12-27T16:30:00"
     }
