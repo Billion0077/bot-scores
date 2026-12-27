@@ -343,6 +343,22 @@
       0,
       2
     ],
+    "tsdb2628705": [
+      0,
+      0
+    ],
+    "tsdb2628717": [
+      1,
+      1
+    ],
+    "tsdb2657240": [
+      0,
+      0
+    ],
+    "tsdb2657243": [
+      0,
+      0
+    ],
     "tsdb2513067": [
       1,
       1
@@ -1118,6 +1134,11 @@
       "post_id": "1468199799703948_122123122011541129",
       "created_at": "2026-12-27T15:20:23.110779+00:00",
       "expire_at": "2026-12-27T15:39:23.110779+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123122965541129",
+      "created_at": "2026-12-27T15:25:22.715422+00:00",
+      "expire_at": "2026-12-27T15:45:22.715422+00:00"
     }
   ],
   "live_seen": [
@@ -1129,10 +1150,10 @@
     "401899471",
     "401899470",
     "401878905",
-    "tsdb2628717",
-    "tsdb2628705",
     "tsdb2628708",
     "tsdb2628709",
+    "tsdb2628705",
+    "tsdb2628717",
     "tsdb2561191",
     "tsdb2608819",
     "tsdb2547280",
@@ -1145,11 +1166,21 @@
     "tsdb2617244"
   ],
   "ft_hold": {
-    "tsdb2580497": "2026-12-27T15:24:24.697787+00:00",
     "tsdb2553713": "2026-12-27T15:25:27.363383+00:00",
     "tsdb2553708": "2026-12-27T15:32:20.885022+00:00"
   },
   "tsdb_live": {
+    "2628708": {
+      "idEvent": "2628708",
+      "idHomeTeam": "153208",
+      "idAwayTeam": "156581",
+      "strHomeTeam": "Colombe Sportive",
+      "strAwayTeam": "Panthère du Ndé",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/l8ph1z1776727063.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8o27ie1793033101.png",
+      "strLeague": "Cameroonian Elite One",
+      "strTimestamp": "2026-12-27T15:00:00"
+    },
     "2561191": {
       "idEvent": "2561191",
       "idHomeTeam": "139841",
@@ -1216,61 +1247,6 @@
       "strLeague": "Ghanaian Premier League",
       "strTimestamp": "2026-12-27T15:00:00"
     },
-    "2657240": {
-      "idEvent": "2657240",
-      "idHomeTeam": "138851",
-      "idAwayTeam": "136411",
-      "strHomeTeam": "Chabab Ben Guerir",
-      "strAwayTeam": "Olympique Khouribga",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/nekdnw1674614179.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/sr09hr1609260910.png",
-      "strLeague": "Moroccan Botola 2",
-      "strTimestamp": "2026-12-27T14:30:00"
-    },
-    "2628717": {
-      "idEvent": "2628717",
-      "idHomeTeam": "157549",
-      "idAwayTeam": "142438",
-      "strHomeTeam": "Abong-Mbang",
-      "strAwayTeam": "Coton Sport de Garoua",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/sks4ad1793158653.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/qcn7721714346726.png",
-      "strLeague": "Cameroonian Elite One",
-      "strTimestamp": "2026-12-27T14:30:00"
-    },
-    "2657243": {
-      "idEvent": "2657243",
-      "idHomeTeam": "138840",
-      "idAwayTeam": "138845",
-      "strHomeTeam": "Wydad de Fès",
-      "strAwayTeam": "Ittihad Khemisset",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/t2xqqm1674614389.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/imop7n1609282614.png",
-      "strLeague": "Moroccan Botola 2",
-      "strTimestamp": "2026-12-27T14:30:00"
-    },
-    "2628705": {
-      "idEvent": "2628705",
-      "idHomeTeam": "153214",
-      "idAwayTeam": "157545",
-      "strHomeTeam": "Aigle Royal",
-      "strAwayTeam": "Unisport du Haut-Nkam",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/m6avdf1759161434.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/g00t5a1793033949.png",
-      "strLeague": "Cameroonian Elite One",
-      "strTimestamp": "2026-12-27T14:30:00"
-    },
-    "2628708": {
-      "idEvent": "2628708",
-      "idHomeTeam": "153208",
-      "idAwayTeam": "156581",
-      "strHomeTeam": "Colombe Sportive",
-      "strAwayTeam": "Panthère du Ndé",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/l8ph1z1776727063.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8o27ie1793033101.png",
-      "strLeague": "Cameroonian Elite One",
-      "strTimestamp": "2026-12-27T15:00:00"
-    },
     "2513067": {
       "idEvent": "2513067",
       "idHomeTeam": "147479",
@@ -1293,6 +1269,17 @@
       "strLeague": "Welsh Cymru North-South",
       "strTimestamp": "2026-12-27T14:00:00"
     },
+    "2657240": {
+      "idEvent": "2657240",
+      "idHomeTeam": "138851",
+      "idAwayTeam": "136411",
+      "strHomeTeam": "Chabab Ben Guerir",
+      "strAwayTeam": "Olympique Khouribga",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/nekdnw1674614179.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/sr09hr1609260910.png",
+      "strLeague": "Moroccan Botola 2",
+      "strTimestamp": "2026-12-27T14:30:00"
+    },
     "2628709": {
       "idEvent": "2628709",
       "idHomeTeam": "154898",
@@ -1301,6 +1288,39 @@
       "strAwayTeam": "Canon Yaoundé",
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/2fhngs1793032676.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/kuayxa1793032301.png",
+      "strLeague": "Cameroonian Elite One",
+      "strTimestamp": "2026-12-27T14:30:00"
+    },
+    "2628705": {
+      "idEvent": "2628705",
+      "idHomeTeam": "153214",
+      "idAwayTeam": "157545",
+      "strHomeTeam": "Aigle Royal",
+      "strAwayTeam": "Unisport du Haut-Nkam",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/m6avdf1759161434.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/g00t5a1793033949.png",
+      "strLeague": "Cameroonian Elite One",
+      "strTimestamp": "2026-12-27T14:30:00"
+    },
+    "2657243": {
+      "idEvent": "2657243",
+      "idHomeTeam": "138840",
+      "idAwayTeam": "138845",
+      "strHomeTeam": "Wydad de Fès",
+      "strAwayTeam": "Ittihad Khemisset",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/t2xqqm1674614389.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/imop7n1609282614.png",
+      "strLeague": "Moroccan Botola 2",
+      "strTimestamp": "2026-12-27T14:30:00"
+    },
+    "2628717": {
+      "idEvent": "2628717",
+      "idHomeTeam": "157549",
+      "idAwayTeam": "142438",
+      "strHomeTeam": "Abong-Mbang",
+      "strAwayTeam": "Coton Sport de Garoua",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/sks4ad1793158653.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/qcn7721714346726.png",
       "strLeague": "Cameroonian Elite One",
       "strTimestamp": "2026-12-27T14:30:00"
     }
