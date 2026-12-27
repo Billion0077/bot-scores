@@ -1266,16 +1266,6 @@
   },
   "live_posts": [
     {
-      "post_id": "1468199799703948_122123160561541129",
-      "created_at": "2026-12-27T18:45:23.243057+00:00",
-      "expire_at": "2026-12-27T19:08:23.243057+00:00"
-    },
-    {
-      "post_id": "1468199799703948_122123162031541129",
-      "created_at": "2026-12-27T18:50:28.673677+00:00",
-      "expire_at": "2026-12-27T19:10:28.673677+00:00"
-    },
-    {
       "post_id": "1468199799703948_122123162829541129",
       "created_at": "2026-12-27T18:55:39.247287+00:00",
       "expire_at": "2026-12-27T19:22:39.247287+00:00"
@@ -1289,6 +1279,11 @@
       "post_id": "1468199799703948_122123163711541129",
       "created_at": "2026-12-27T19:05:20.986936+00:00",
       "expire_at": "2026-12-27T19:25:20.986936+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123164389541129",
+      "created_at": "2026-12-27T19:10:29.577947+00:00",
+      "expire_at": "2026-12-27T19:26:29.577947+00:00"
     }
   ],
   "live_seen": [
@@ -1304,17 +1299,6 @@
   ],
   "ft_hold": {},
   "tsdb_live": {
-    "2939125": {
-      "idEvent": "2939125",
-      "idHomeTeam": "139287",
-      "idAwayTeam": "139286",
-      "strHomeTeam": "Jaraaf",
-      "strAwayTeam": "Génération Foot",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/p25tdp1720157205.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/3wt4y51788217757.png",
-      "strLeague": "Senegal Ligue 1",
-      "strTimestamp": "2026-12-27T17:00:00"
-    },
     "2513065": {
       "idEvent": "2513065",
       "idHomeTeam": "143710",
@@ -1326,17 +1310,6 @@
       "strLeague": "Portuguese LigaPro",
       "strTimestamp": "2026-12-27T18:00:00"
     },
-    "2561195": {
-      "idEvent": "2561195",
-      "idHomeTeam": "139838",
-      "idAwayTeam": "138997",
-      "strHomeTeam": "Pyramids",
-      "strAwayTeam": "Zamalek",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8liy611607352549.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/tgekj81580930027.png",
-      "strLeague": "Egyptian Premier League",
-      "strTimestamp": "2026-12-27T18:00:00"
-    },
     "2653807": {
       "idEvent": "2653807",
       "idHomeTeam": "138846",
@@ -1346,6 +1319,28 @@
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/5vkykt1609282577.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/mv4lnb1551975475.png",
       "strLeague": "Moroccan Championship",
+      "strTimestamp": "2026-12-27T18:00:00"
+    },
+    "2939125": {
+      "idEvent": "2939125",
+      "idHomeTeam": "139287",
+      "idAwayTeam": "139286",
+      "strHomeTeam": "Jaraaf",
+      "strAwayTeam": "Génération Foot",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/p25tdp1720157205.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/3wt4y51788217757.png",
+      "strLeague": "Senegal Ligue 1",
+      "strTimestamp": "2026-12-27T17:00:00"
+    },
+    "2561195": {
+      "idEvent": "2561195",
+      "idHomeTeam": "139838",
+      "idAwayTeam": "138997",
+      "strHomeTeam": "Pyramids",
+      "strAwayTeam": "Zamalek",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8liy611607352549.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/tgekj81580930027.png",
+      "strLeague": "Egyptian Premier League",
       "strTimestamp": "2026-12-27T18:00:00"
     },
     "2653806": {
