@@ -1042,11 +1042,6 @@
   },
   "live_posts": [
     {
-      "post_id": "1468199799703948_122123090289541129",
-      "created_at": "2026-12-27T12:50:24.063094+00:00",
-      "expire_at": "2026-12-27T13:15:24.063094+00:00"
-    },
-    {
       "post_id": "1468199799703948_122123091351541129",
       "created_at": "2026-12-27T12:55:20.609365+00:00",
       "expire_at": "2026-12-27T13:18:20.609365+00:00"
@@ -1065,6 +1060,11 @@
       "post_id": "1468199799703948_122123093943541129",
       "created_at": "2026-12-27T13:10:20.077036+00:00",
       "expire_at": "2026-12-27T13:33:20.077036+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123095065541129",
+      "created_at": "2026-12-27T13:15:31.171822+00:00",
+      "expire_at": "2026-12-27T13:37:31.171822+00:00"
     }
   ],
   "live_seen": [
@@ -1077,30 +1077,140 @@
     "tsdb2546208",
     "tsdb2631192",
     "tsdb2603740",
-    "tsdb2585649",
     "tsdb2585648",
     "tsdb2585647",
+    "tsdb2585649",
     "tsdb2544313",
     "tsdb2544312",
     "tsdb2547007",
     "tsdb2547006",
     "tsdb2553708",
-    "tsdb2553711",
     "tsdb2553710",
+    "tsdb2553711",
     "tsdb2553713",
     "tsdb2625378",
     "tsdb2625377",
     "tsdb2625376",
-    "tsdb2580497"
+    "tsdb2580497",
+    "tsdb2580500"
   ],
   "ft_hold": {
-    "tsdb2547005": "2026-12-27T13:15:29.100458+00:00",
     "tsdb2558211": "2026-12-27T13:24:22.353427+00:00",
     "tsdb2513060": "2026-12-27T13:21:22.353427+00:00",
     "tsdb2547004": "2026-12-27T13:25:22.353427+00:00",
     "tsdb2544311": "2026-12-27T13:22:22.353427+00:00"
   },
   "tsdb_live": {
+    "2553708": {
+      "idEvent": "2553708",
+      "idHomeTeam": "139866",
+      "idAwayTeam": "139867",
+      "strHomeTeam": "CS Sfaxien",
+      "strAwayTeam": "ES Métlaoui",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/d89tpa1589898020.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/tpfo8k1753933830.png",
+      "strLeague": "Tunisian Ligue 1",
+      "strTimestamp": "2026-12-27T13:00:00"
+    },
+    "2580497": {
+      "idEvent": "2580497",
+      "idHomeTeam": "144733",
+      "idAwayTeam": "143537",
+      "strHomeTeam": "Kansanshi Dynamos",
+      "strAwayTeam": "Zanaco",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/34e2f31753985380.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/5vn9kl1721323840.png",
+      "strLeague": "Zambia Super League",
+      "strTimestamp": "2026-12-27T13:00:00"
+    },
+    "2553710": {
+      "idEvent": "2553710",
+      "idHomeTeam": "139862",
+      "idAwayTeam": "139865",
+      "strHomeTeam": "Club Africain",
+      "strAwayTeam": "CS Hammam-Lif",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/2gijg71753933998.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/gj23q71589898013.png",
+      "strLeague": "Tunisian Ligue 1",
+      "strTimestamp": "2026-12-27T13:00:00"
+    },
+    "2546208": {
+      "idEvent": "2546208",
+      "idHomeTeam": "156307",
+      "idAwayTeam": "150506",
+      "strHomeTeam": "Kelantan Red Warrior",
+      "strAwayTeam": "Melaka",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xf7fjq1784826024.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ozqigw1735665211.png",
+      "strLeague": "Malaysian Super League",
+      "strTimestamp": "2026-12-27T13:00:00"
+    },
+    "2553711": {
+      "idEvent": "2553711",
+      "idHomeTeam": "144134",
+      "idAwayTeam": "138999",
+      "strHomeTeam": "ES Zarzis",
+      "strAwayTeam": "Étoile du Sahel",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xorutz1753933741.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/zyy5p81753933927.png",
+      "strLeague": "Tunisian Ligue 1",
+      "strTimestamp": "2026-12-27T13:00:00"
+    },
+    "2553713": {
+      "idEvent": "2553713",
+      "idHomeTeam": "139871",
+      "idAwayTeam": "140430",
+      "strHomeTeam": "US Monastir",
+      "strAwayTeam": "Olympique Béja",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/l0og3b1793659071.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/zhofzo1607356608.png",
+      "strLeague": "Tunisian Ligue 1",
+      "strTimestamp": "2026-12-27T13:00:00"
+    },
+    "2585648": {
+      "idEvent": "2585648",
+      "idHomeTeam": "149205",
+      "idAwayTeam": "139779",
+      "strHomeTeam": "Amagaju",
+      "strAwayTeam": "Rayon Sports",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/6by1kg1764193434.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/a8ptnh1764214223.png",
+      "strLeague": "Rwandan National Soccer League",
+      "strTimestamp": "2026-12-27T13:00:00"
+    },
+    "2585647": {
+      "idEvent": "2585647",
+      "idHomeTeam": "142437",
+      "idAwayTeam": "145584",
+      "strHomeTeam": "Kigali",
+      "strAwayTeam": "Rwanda Police",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/18rnb81758073248.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/y4l8jd1764193894.png",
+      "strLeague": "Rwandan National Soccer League",
+      "strTimestamp": "2026-12-27T13:00:00"
+    },
+    "2603740": {
+      "idEvent": "2603740",
+      "idHomeTeam": "138029",
+      "idAwayTeam": "138049",
+      "strHomeTeam": "Al-Gharafa",
+      "strAwayTeam": "Al-Ahli Doha",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/a2gm031796080607.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/k9f8x71787934388.png",
+      "strLeague": "Qatar QSL Cup",
+      "strTimestamp": "2026-12-27T13:00:00"
+    },
+    "2585649": {
+      "idEvent": "2585649",
+      "idHomeTeam": "145576",
+      "idAwayTeam": "145577",
+      "strHomeTeam": "Etoile de l'Est",
+      "strAwayTeam": "Gasogi United",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/yesln01787610546.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/oh8rfm1764194405.png",
+      "strLeague": "Rwandan National Soccer League",
+      "strTimestamp": "2026-12-27T13:00:00"
+    },
     "2625378": {
       "idEvent": "2625378",
       "idHomeTeam": "157560",
@@ -1145,114 +1255,15 @@
       "strLeague": "Ethiopian Premier League",
       "strTimestamp": "2026-12-27T12:30:00"
     },
-    "2553708": {
-      "idEvent": "2553708",
-      "idHomeTeam": "139866",
-      "idAwayTeam": "139867",
-      "strHomeTeam": "CS Sfaxien",
-      "strAwayTeam": "ES Métlaoui",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/d89tpa1589898020.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/tpfo8k1753933830.png",
-      "strLeague": "Tunisian Ligue 1",
-      "strTimestamp": "2026-12-27T13:00:00"
-    },
-    "2546208": {
-      "idEvent": "2546208",
-      "idHomeTeam": "156307",
-      "idAwayTeam": "150506",
-      "strHomeTeam": "Kelantan Red Warrior",
-      "strAwayTeam": "Melaka",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xf7fjq1784826024.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ozqigw1735665211.png",
-      "strLeague": "Malaysian Super League",
-      "strTimestamp": "2026-12-27T13:00:00"
-    },
-    "2553711": {
-      "idEvent": "2553711",
-      "idHomeTeam": "144134",
-      "idAwayTeam": "138999",
-      "strHomeTeam": "ES Zarzis",
-      "strAwayTeam": "Étoile du Sahel",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xorutz1753933741.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/zyy5p81753933927.png",
-      "strLeague": "Tunisian Ligue 1",
-      "strTimestamp": "2026-12-27T13:00:00"
-    },
-    "2580497": {
-      "idEvent": "2580497",
-      "idHomeTeam": "144733",
-      "idAwayTeam": "143537",
-      "strHomeTeam": "Kansanshi Dynamos",
-      "strAwayTeam": "Zanaco",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/34e2f31753985380.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/5vn9kl1721323840.png",
+    "2580500": {
+      "idEvent": "2580500",
+      "idHomeTeam": "147555",
+      "idAwayTeam": "139098",
+      "strHomeTeam": "Mutondo Stars",
+      "strAwayTeam": "ZESCO United",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ndmlx51721323058.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/poicn31721323924.png",
       "strLeague": "Zambia Super League",
-      "strTimestamp": "2026-12-27T13:00:00"
-    },
-    "2553710": {
-      "idEvent": "2553710",
-      "idHomeTeam": "139862",
-      "idAwayTeam": "139865",
-      "strHomeTeam": "Club Africain",
-      "strAwayTeam": "CS Hammam-Lif",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/2gijg71753933998.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/gj23q71589898013.png",
-      "strLeague": "Tunisian Ligue 1",
-      "strTimestamp": "2026-12-27T13:00:00"
-    },
-    "2603740": {
-      "idEvent": "2603740",
-      "idHomeTeam": "138029",
-      "idAwayTeam": "138049",
-      "strHomeTeam": "Al-Gharafa",
-      "strAwayTeam": "Al-Ahli Doha",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/a2gm031796080607.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/k9f8x71787934388.png",
-      "strLeague": "Qatar QSL Cup",
-      "strTimestamp": "2026-12-27T13:00:00"
-    },
-    "2585649": {
-      "idEvent": "2585649",
-      "idHomeTeam": "145576",
-      "idAwayTeam": "145577",
-      "strHomeTeam": "Etoile de l'Est",
-      "strAwayTeam": "Gasogi United",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/yesln01787610546.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/oh8rfm1764194405.png",
-      "strLeague": "Rwandan National Soccer League",
-      "strTimestamp": "2026-12-27T13:00:00"
-    },
-    "2553713": {
-      "idEvent": "2553713",
-      "idHomeTeam": "139871",
-      "idAwayTeam": "140430",
-      "strHomeTeam": "US Monastir",
-      "strAwayTeam": "Olympique Béja",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/l0og3b1793659071.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/zhofzo1607356608.png",
-      "strLeague": "Tunisian Ligue 1",
-      "strTimestamp": "2026-12-27T13:00:00"
-    },
-    "2585648": {
-      "idEvent": "2585648",
-      "idHomeTeam": "149205",
-      "idAwayTeam": "139779",
-      "strHomeTeam": "Amagaju",
-      "strAwayTeam": "Rayon Sports",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/6by1kg1764193434.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/a8ptnh1764214223.png",
-      "strLeague": "Rwandan National Soccer League",
-      "strTimestamp": "2026-12-27T13:00:00"
-    },
-    "2585647": {
-      "idEvent": "2585647",
-      "idHomeTeam": "142437",
-      "idAwayTeam": "145584",
-      "strHomeTeam": "Kigali",
-      "strAwayTeam": "Rwanda Police",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/18rnb81758073248.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/y4l8jd1764193894.png",
-      "strLeague": "Rwandan National Soccer League",
       "strTimestamp": "2026-12-27T13:00:00"
     },
     "2608823": {
