@@ -363,13 +363,9 @@
       1,
       1
     ],
-    "tsdb2631113": [
-      1,
-      1
-    ],
-    "tsdb2653290": [
-      1,
-      2
+    "tsdb2939125": [
+      0,
+      0
     ],
     "tsdb2938900": [
       0,
@@ -381,10 +377,6 @@
     ],
     "tsdb2938860": [
       1,
-      0
-    ],
-    "tsdb2939125": [
-      0,
       0
     ]
   },
@@ -1246,11 +1238,6 @@
       "expire_at": "2026-12-27T18:20:33.504868+00:00"
     },
     {
-      "post_id": "1468199799703948_122123152383541129",
-      "created_at": "2026-12-27T17:55:22.053790+00:00",
-      "expire_at": "2026-12-27T18:12:22.053790+00:00"
-    },
-    {
       "post_id": "1468199799703948_122123152971541129",
       "created_at": "2026-12-27T18:00:27.258557+00:00",
       "expire_at": "2026-12-27T18:24:27.258557+00:00"
@@ -1264,6 +1251,11 @@
       "post_id": "1468199799703948_122123154471541129",
       "created_at": "2026-12-27T18:10:24.927075+00:00",
       "expire_at": "2026-12-27T18:33:24.927075+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123155749541129",
+      "created_at": "2026-12-27T18:15:21.562297+00:00",
+      "expire_at": "2026-12-27T18:45:21.562297+00:00"
     }
   ],
   "live_seen": [
@@ -1274,10 +1266,10 @@
     "tsdb2653806",
     "tsdb2653807",
     "tsdb2513065",
+    "tsdb2939125",
     "tsdb2938900",
     "tsdb2938879",
-    "tsdb2938860",
-    "tsdb2939125"
+    "tsdb2938860"
   ],
   "ft_hold": {
     "401912622": "2026-12-27T18:15:27.258503+00:00",
@@ -1331,6 +1323,17 @@
       "strLeague": "Portuguese LigaPro",
       "strTimestamp": "2026-12-27T18:00:00"
     },
+    "2939125": {
+      "idEvent": "2939125",
+      "idHomeTeam": "139287",
+      "idAwayTeam": "139286",
+      "strHomeTeam": "Jaraaf",
+      "strAwayTeam": "Génération Foot",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/p25tdp1720157205.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/3wt4y51788217757.png",
+      "strLeague": "Senegal Ligue 1",
+      "strTimestamp": "2026-12-27T17:00:00"
+    },
     "2938900": {
       "idEvent": "2938900",
       "idHomeTeam": "149365",
@@ -1374,17 +1377,6 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/m6bwxr1589801997.png",
       "strLeague": "Bahrain Premier League",
       "strTimestamp": "2026-12-27T16:00:00"
-    },
-    "2939125": {
-      "idEvent": "2939125",
-      "idHomeTeam": "139287",
-      "idAwayTeam": "139286",
-      "strHomeTeam": "Jaraaf",
-      "strAwayTeam": "Génération Foot",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/p25tdp1720157205.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/3wt4y51788217757.png",
-      "strLeague": "Senegal Ligue 1",
-      "strTimestamp": "2026-12-27T17:00:00"
     }
   },
   "daily_schedule_date": "2026-12-27"
