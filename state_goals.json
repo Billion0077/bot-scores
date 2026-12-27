@@ -305,10 +305,6 @@
       2,
       1
     ],
-    "tsdb2558211": [
-      0,
-      1
-    ],
     "tsdb2608823": [
       0,
       0
@@ -317,7 +313,11 @@
       0,
       0
     ],
-    "tsdb2513060": [
+    "tsdb2631192": [
+      2,
+      2
+    ],
+    "tsdb2544313": [
       0,
       1
     ],
@@ -325,28 +325,12 @@
       0,
       0
     ],
-    "tsdb2544310": [
-      0,
-      0
-    ],
-    "tsdb2544313": [
-      0,
-      1
-    ],
     "tsdb2547007": [
       0,
       0
     ],
     "tsdb2547006": [
       2,
-      0
-    ],
-    "tsdb2547004": [
-      0,
-      1
-    ],
-    "tsdb2544311": [
-      1,
       0
     ]
   },
@@ -1076,6 +1060,11 @@
       "post_id": "1468199799703948_122123092983541129",
       "created_at": "2026-12-27T13:05:22.353479+00:00",
       "expire_at": "2026-12-27T13:21:22.353479+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123093943541129",
+      "created_at": "2026-12-27T13:10:20.077036+00:00",
+      "expire_at": "2026-12-27T13:33:20.077036+00:00"
     }
   ],
   "live_seen": [
@@ -1088,14 +1077,14 @@
     "tsdb2546208",
     "tsdb2631192",
     "tsdb2603740",
+    "tsdb2585649",
     "tsdb2585648",
     "tsdb2585647",
-    "tsdb2585649",
-    "tsdb2544312",
-    "tsdb2544310",
     "tsdb2544313",
+    "tsdb2544312",
     "tsdb2547007",
     "tsdb2547006",
+    "tsdb2553708",
     "tsdb2553711",
     "tsdb2553710",
     "tsdb2553713",
@@ -1145,6 +1134,39 @@
       "strLeague": "UAE First Division League",
       "strTimestamp": "2026-12-27T12:45:00"
     },
+    "2608820": {
+      "idEvent": "2608820",
+      "idHomeTeam": "149377",
+      "idAwayTeam": "141032",
+      "strHomeTeam": "CBE SA",
+      "strAwayTeam": "Wolaitta Dicha",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/fn7am21727368578.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/zveh4e1615830076.png",
+      "strLeague": "Ethiopian Premier League",
+      "strTimestamp": "2026-12-27T12:30:00"
+    },
+    "2553708": {
+      "idEvent": "2553708",
+      "idHomeTeam": "139866",
+      "idAwayTeam": "139867",
+      "strHomeTeam": "CS Sfaxien",
+      "strAwayTeam": "ES Métlaoui",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/d89tpa1589898020.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/tpfo8k1753933830.png",
+      "strLeague": "Tunisian Ligue 1",
+      "strTimestamp": "2026-12-27T13:00:00"
+    },
+    "2546208": {
+      "idEvent": "2546208",
+      "idHomeTeam": "156307",
+      "idAwayTeam": "150506",
+      "strHomeTeam": "Kelantan Red Warrior",
+      "strAwayTeam": "Melaka",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xf7fjq1784826024.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ozqigw1735665211.png",
+      "strLeague": "Malaysian Super League",
+      "strTimestamp": "2026-12-27T13:00:00"
+    },
     "2553711": {
       "idEvent": "2553711",
       "idHomeTeam": "144134",
@@ -1178,27 +1200,27 @@
       "strLeague": "Tunisian Ligue 1",
       "strTimestamp": "2026-12-27T13:00:00"
     },
-    "2546208": {
-      "idEvent": "2546208",
-      "idHomeTeam": "156307",
-      "idAwayTeam": "150506",
-      "strHomeTeam": "Kelantan Red Warrior",
-      "strAwayTeam": "Melaka",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xf7fjq1784826024.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ozqigw1735665211.png",
-      "strLeague": "Malaysian Super League",
+    "2603740": {
+      "idEvent": "2603740",
+      "idHomeTeam": "138029",
+      "idAwayTeam": "138049",
+      "strHomeTeam": "Al-Gharafa",
+      "strAwayTeam": "Al-Ahli Doha",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/a2gm031796080607.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/k9f8x71787934388.png",
+      "strLeague": "Qatar QSL Cup",
       "strTimestamp": "2026-12-27T13:00:00"
     },
-    "2608820": {
-      "idEvent": "2608820",
-      "idHomeTeam": "149377",
-      "idAwayTeam": "141032",
-      "strHomeTeam": "CBE SA",
-      "strAwayTeam": "Wolaitta Dicha",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/fn7am21727368578.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/zveh4e1615830076.png",
-      "strLeague": "Ethiopian Premier League",
-      "strTimestamp": "2026-12-27T12:30:00"
+    "2585649": {
+      "idEvent": "2585649",
+      "idHomeTeam": "145576",
+      "idAwayTeam": "145577",
+      "strHomeTeam": "Etoile de l'Est",
+      "strAwayTeam": "Gasogi United",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/yesln01787610546.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/oh8rfm1764194405.png",
+      "strLeague": "Rwandan National Soccer League",
+      "strTimestamp": "2026-12-27T13:00:00"
     },
     "2553713": {
       "idEvent": "2553713",
@@ -1233,38 +1255,38 @@
       "strLeague": "Rwandan National Soccer League",
       "strTimestamp": "2026-12-27T13:00:00"
     },
-    "2603740": {
-      "idEvent": "2603740",
-      "idHomeTeam": "138029",
-      "idAwayTeam": "138049",
-      "strHomeTeam": "Al-Gharafa",
-      "strAwayTeam": "Al-Ahli Doha",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/a2gm031796080607.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/k9f8x71787934388.png",
-      "strLeague": "Qatar QSL Cup",
-      "strTimestamp": "2026-12-27T13:00:00"
+    "2608823": {
+      "idEvent": "2608823",
+      "idHomeTeam": "153585",
+      "idAwayTeam": "141029",
+      "strHomeTeam": "Negelle Arsi",
+      "strAwayTeam": "Fasil Kenema",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/3vj7z31760913824.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xivgrb1790265423.png",
+      "strLeague": "Ethiopian Premier League",
+      "strTimestamp": "2026-12-27T12:00:00"
     },
-    "2631192": {
-      "idEvent": "2631192",
-      "idHomeTeam": "139346",
-      "idAwayTeam": "152476",
-      "strHomeTeam": "Kuching City",
-      "strAwayTeam": "Star City",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/49xztr1614887710.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/dk1jzt1795448940.png",
-      "strLeague": "Malaysian Super League",
-      "strTimestamp": "2026-12-27T12:15:00"
+    "2577342": {
+      "idEvent": "2577342",
+      "idHomeTeam": "139356",
+      "idAwayTeam": "152568",
+      "strHomeTeam": "Persib Bandung",
+      "strAwayTeam": "PSIM Yogyakarta",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/yicyke1733590181.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ve72hm1752706312.png",
+      "strLeague": "Indonesian Super League",
+      "strTimestamp": "2026-12-27T12:00:00"
     },
-    "2585649": {
-      "idEvent": "2585649",
-      "idHomeTeam": "145576",
-      "idAwayTeam": "145577",
-      "strHomeTeam": "Etoile de l'Est",
-      "strAwayTeam": "Gasogi United",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/yesln01787610546.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/oh8rfm1764194405.png",
-      "strLeague": "Rwandan National Soccer League",
-      "strTimestamp": "2026-12-27T13:00:00"
+    "2544313": {
+      "idEvent": "2544313",
+      "idHomeTeam": "139227",
+      "idAwayTeam": "143534",
+      "strHomeTeam": "BG Pathum United",
+      "strAwayTeam": "Lamphun Warrior",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/pyrvk31582396407.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/7sj4f81629159125.png",
+      "strLeague": "Thai League 1",
+      "strTimestamp": "2026-12-27T12:00:00"
     },
     "2547007": {
       "idEvent": "2547007",
@@ -1299,49 +1321,16 @@
       "strLeague": "Thai League 2",
       "strTimestamp": "2026-12-27T11:30:00"
     },
-    "2544310": {
-      "idEvent": "2544310",
-      "idHomeTeam": "139209",
-      "idAwayTeam": "139211",
-      "strHomeTeam": "Chonburi",
-      "strAwayTeam": "Sukhothai",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ik5ifa1748658144.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/bshsc21582396522.png",
-      "strLeague": "Thai League 1",
-      "strTimestamp": "2026-12-27T11:00:00"
-    },
-    "2544313": {
-      "idEvent": "2544313",
-      "idHomeTeam": "139227",
-      "idAwayTeam": "143534",
-      "strHomeTeam": "BG Pathum United",
-      "strAwayTeam": "Lamphun Warrior",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/pyrvk31582396407.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/7sj4f81629159125.png",
-      "strLeague": "Thai League 1",
-      "strTimestamp": "2026-12-27T12:00:00"
-    },
-    "2608823": {
-      "idEvent": "2608823",
-      "idHomeTeam": "153585",
-      "idAwayTeam": "141029",
-      "strHomeTeam": "Negelle Arsi",
-      "strAwayTeam": "Fasil Kenema",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/3vj7z31760913824.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xivgrb1790265423.png",
-      "strLeague": "Ethiopian Premier League",
-      "strTimestamp": "2026-12-27T12:00:00"
-    },
-    "2577342": {
-      "idEvent": "2577342",
-      "idHomeTeam": "139356",
-      "idAwayTeam": "152568",
-      "strHomeTeam": "Persib Bandung",
-      "strAwayTeam": "PSIM Yogyakarta",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/yicyke1733590181.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ve72hm1752706312.png",
-      "strLeague": "Indonesian Super League",
-      "strTimestamp": "2026-12-27T12:00:00"
+    "2631192": {
+      "idEvent": "2631192",
+      "idHomeTeam": "139346",
+      "idAwayTeam": "152476",
+      "strHomeTeam": "Kuching City",
+      "strAwayTeam": "Star City",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/49xztr1614887710.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/dk1jzt1795448940.png",
+      "strLeague": "Malaysian Super League",
+      "strTimestamp": "2026-12-27T12:15:00"
     }
   },
   "daily_schedule_date": "2026-12-27"
