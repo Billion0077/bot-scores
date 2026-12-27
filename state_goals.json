@@ -375,10 +375,6 @@
       1,
       1
     ],
-    "tsdb2603738": [
-      1,
-      2
-    ],
     "tsdb2603742": [
       0,
       1
@@ -1219,6 +1215,11 @@
       "post_id": "1468199799703948_122123146707541129",
       "deleted": false,
       "created_at": "2026-12-27T17:25:25.628849+00:00"
+    },
+    "tsdb2603742": {
+      "post_id": "1468199799703948_122123148441541129",
+      "deleted": false,
+      "created_at": "2026-12-27T17:35:23.203102+00:00"
     }
   },
   "live_posts": [
@@ -1226,11 +1227,6 @@
       "post_id": "1468199799703948_122123143989541129",
       "created_at": "2026-12-27T17:10:32.139925+00:00",
       "expire_at": "2026-12-27T17:35:32.139925+00:00"
-    },
-    {
-      "post_id": "1468199799703948_122123144901541129",
-      "created_at": "2026-12-27T17:15:22.585311+00:00",
-      "expire_at": "2026-12-27T17:33:22.585311+00:00"
     },
     {
       "post_id": "1468199799703948_122123146029541129",
@@ -1246,18 +1242,22 @@
       "post_id": "1468199799703948_122123147607541129",
       "created_at": "2026-12-27T17:30:23.677503+00:00",
       "expire_at": "2026-12-27T17:52:23.677503+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123148399541129",
+      "created_at": "2026-12-27T17:35:20.744530+00:00",
+      "expire_at": "2026-12-27T17:58:20.744530+00:00"
     }
   ],
   "live_seen": [
     "401879195",
     "401899476",
+    "401878904",
     "401912622",
     "tsdb2631112",
     "tsdb2631113",
     "tsdb2653290",
     "tsdb2653805",
-    "tsdb2603738",
-    "tsdb2603742",
     "tsdb2585650",
     "tsdb2939125",
     "tsdb2938860",
@@ -1265,8 +1265,8 @@
     "tsdb2938900"
   ],
   "ft_hold": {
-    "tsdb2561191": "2026-12-27T17:32:22.585256+00:00",
-    "401885351": "2026-12-27T17:45:22.551129+00:00"
+    "401885351": "2026-12-27T17:45:22.551129+00:00",
+    "tsdb2603742": "2026-12-27T17:50:20.744482+00:00"
   },
   "tsdb_live": {
     "2939125": {
@@ -1279,6 +1279,17 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/3wt4y51788217757.png",
       "strLeague": "Senegal Ligue 1",
       "strTimestamp": "2026-12-27T17:00:00"
+    },
+    "2938860": {
+      "idEvent": "2938860",
+      "idHomeTeam": "149363",
+      "idAwayTeam": "144162",
+      "strHomeTeam": "Ouakam",
+      "strAwayTeam": "La Linguère",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/qbyvf91727194024.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/mn0xh51793141365.png",
+      "strLeague": "Senegal Ligue 1",
+      "strTimestamp": "2026-12-27T16:30:00"
     },
     "2631112": {
       "idEvent": "2631112",
@@ -1302,17 +1313,6 @@
       "strLeague": "Bahrain Premier League",
       "strTimestamp": "2026-12-27T16:00:00"
     },
-    "2653805": {
-      "idEvent": "2653805",
-      "idHomeTeam": "153100",
-      "idAwayTeam": "136404",
-      "strHomeTeam": "Amal Tiznit",
-      "strAwayTeam": "Raja Casablanca",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/yrui4p1788072068.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/1cg64m1551428003.png",
-      "strLeague": "Moroccan Championship",
-      "strTimestamp": "2026-12-27T16:00:00"
-    },
     "2653290": {
       "idEvent": "2653290",
       "idHomeTeam": "145515",
@@ -1322,6 +1322,17 @@
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/4rx99o1768776817.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/3mf05r1733072782.png",
       "strLeague": "Gambia GFA League",
+      "strTimestamp": "2026-12-27T16:00:00"
+    },
+    "2653805": {
+      "idEvent": "2653805",
+      "idHomeTeam": "153100",
+      "idAwayTeam": "136404",
+      "strHomeTeam": "Amal Tiznit",
+      "strAwayTeam": "Raja Casablanca",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/yrui4p1788072068.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/1cg64m1551428003.png",
+      "strLeague": "Moroccan Championship",
       "strTimestamp": "2026-12-27T16:00:00"
     },
     "2585650": {
@@ -1334,39 +1345,6 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/vnu9wg1759702976.png",
       "strLeague": "Rwandan National Soccer League",
       "strTimestamp": "2026-12-27T16:00:00"
-    },
-    "2603738": {
-      "idEvent": "2603738",
-      "idHomeTeam": "138035",
-      "idAwayTeam": "141176",
-      "strHomeTeam": "Al-Sailiya",
-      "strAwayTeam": "Muaither SC",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/0h7hsd1784570223.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/uqfwdb1774579728.png",
-      "strLeague": "Qatar QSL Cup",
-      "strTimestamp": "2026-12-27T15:30:00"
-    },
-    "2603742": {
-      "idEvent": "2603742",
-      "idHomeTeam": "137995",
-      "idAwayTeam": "138052",
-      "strHomeTeam": "Qatar SC",
-      "strAwayTeam": "Umm-Salal",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/3c07ob1774579037.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/0sw0601635871111.png",
-      "strLeague": "Qatar QSL Cup",
-      "strTimestamp": "2026-12-27T15:30:00"
-    },
-    "2938860": {
-      "idEvent": "2938860",
-      "idHomeTeam": "149363",
-      "idAwayTeam": "144162",
-      "strHomeTeam": "Ouakam",
-      "strAwayTeam": "La Linguère",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/qbyvf91727194024.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/mn0xh51793141365.png",
-      "strLeague": "Senegal Ligue 1",
-      "strTimestamp": "2026-12-27T16:30:00"
     },
     "2938879": {
       "idEvent": "2938879",
