@@ -325,6 +325,10 @@
       2,
       2
     ],
+    "tsdb2585649": [
+      0,
+      0
+    ],
     "tsdb2544313": [
       0,
       1
@@ -1077,6 +1081,11 @@
       "post_id": "1468199799703948_122123101137541129",
       "created_at": "2026-12-27T13:45:30.188895+00:00",
       "expire_at": "2026-12-27T14:10:30.188895+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123102109541129",
+      "created_at": "2026-12-27T13:50:30.600463+00:00",
+      "expire_at": "2026-12-27T14:15:30.600463+00:00"
     }
   ],
   "live_seen": [
@@ -1088,14 +1097,14 @@
     "tsdb2546208",
     "tsdb2631192",
     "tsdb2603740",
-    "tsdb2585649",
     "tsdb2585648",
     "tsdb2585647",
+    "tsdb2585649",
     "tsdb2544313",
     "tsdb2547007",
     "tsdb2553708",
-    "tsdb2553711",
     "tsdb2553710",
+    "tsdb2553711",
     "tsdb2553713",
     "tsdb2625376",
     "tsdb2625378",
@@ -1103,9 +1112,7 @@
     "tsdb2580500",
     "tsdb2580497"
   ],
-  "ft_hold": {
-    "401899473": "2026-12-27T13:45:35.150311+00:00"
-  },
+  "ft_hold": {},
   "tsdb_live": {
     "2580500": {
       "idEvent": "2580500",
@@ -1126,6 +1133,17 @@
       "strAwayTeam": "ES Métlaoui",
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/d89tpa1589898020.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/tpfo8k1753933830.png",
+      "strLeague": "Tunisian Ligue 1",
+      "strTimestamp": "2026-12-27T13:00:00"
+    },
+    "2553710": {
+      "idEvent": "2553710",
+      "idHomeTeam": "139862",
+      "idAwayTeam": "139865",
+      "strHomeTeam": "Club Africain",
+      "strAwayTeam": "CS Hammam-Lif",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/2gijg71753933998.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/gj23q71589898013.png",
       "strLeague": "Tunisian Ligue 1",
       "strTimestamp": "2026-12-27T13:00:00"
     },
@@ -1162,17 +1180,6 @@
       "strLeague": "Zambia Super League",
       "strTimestamp": "2026-12-27T13:00:00"
     },
-    "2553710": {
-      "idEvent": "2553710",
-      "idHomeTeam": "139862",
-      "idAwayTeam": "139865",
-      "strHomeTeam": "Club Africain",
-      "strAwayTeam": "CS Hammam-Lif",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/2gijg71753933998.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/gj23q71589898013.png",
-      "strLeague": "Tunisian Ligue 1",
-      "strTimestamp": "2026-12-27T13:00:00"
-    },
     "2603740": {
       "idEvent": "2603740",
       "idHomeTeam": "138029",
@@ -1182,17 +1189,6 @@
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/a2gm031796080607.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/k9f8x71787934388.png",
       "strLeague": "Qatar QSL Cup",
-      "strTimestamp": "2026-12-27T13:00:00"
-    },
-    "2585649": {
-      "idEvent": "2585649",
-      "idHomeTeam": "145576",
-      "idAwayTeam": "145577",
-      "strHomeTeam": "Etoile de l'Est",
-      "strAwayTeam": "Gasogi United",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/yesln01787610546.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/oh8rfm1764194405.png",
-      "strLeague": "Rwandan National Soccer League",
       "strTimestamp": "2026-12-27T13:00:00"
     },
     "2553713": {
@@ -1315,6 +1311,17 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/29ca1g1796008935.png",
       "strLeague": "UAE First Division League",
       "strTimestamp": "2026-12-27T12:50:00"
+    },
+    "2585649": {
+      "idEvent": "2585649",
+      "idHomeTeam": "145576",
+      "idAwayTeam": "145577",
+      "strHomeTeam": "Etoile de l'Est",
+      "strAwayTeam": "Gasogi United",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/yesln01787610546.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/oh8rfm1764194405.png",
+      "strLeague": "Rwandan National Soccer League",
+      "strTimestamp": "2026-12-27T13:00:00"
     },
     "2625377": {
       "idEvent": "2625377",
