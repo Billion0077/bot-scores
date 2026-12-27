@@ -939,6 +939,16 @@
       "post_id": "1468199799703948_122122983939541129",
       "deleted": false,
       "created_at": "2026-12-27T04:10:37.885532+00:00"
+    },
+    "tsdb2661564": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true
+    },
+    "401913215": {
+      "post_id": "1468199799703948_122123003223541129",
+      "deleted": false,
+      "created_at": "2026-12-27T06:10:24.574624+00:00"
     }
   },
   "live_posts": [
@@ -966,25 +976,32 @@
       "post_id": "1468199799703948_122123002281541129",
       "created_at": "2026-12-27T06:05:35.465904+00:00",
       "expire_at": "2026-12-27T06:33:35.465904+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123003181541129",
+      "created_at": "2026-12-27T06:10:22.252608+00:00",
+      "expire_at": "2026-12-27T06:30:22.252608+00:00"
     }
   ],
   "live_seen": [
-    "401913215",
     "401913214",
-    "tsdb2661564"
+    "tsdb2661565"
   ],
-  "ft_hold": {},
+  "ft_hold": {
+    "401913215": "2026-12-27T06:28:22.252561+00:00",
+    "tsdb2661564": "2026-12-27T06:27:22.252561+00:00"
+  },
   "tsdb_live": {
-    "2661564": {
-      "idEvent": "2661564",
-      "idHomeTeam": "137708",
-      "idAwayTeam": "137705",
-      "strHomeTeam": "Kashiwa Reysol",
-      "strAwayTeam": "Gamba Osaka",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/mwnejb1578238986.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/tq9edk1638813311.png",
+    "2661565": {
+      "idEvent": "2661565",
+      "idHomeTeam": "137707",
+      "idAwayTeam": "137720",
+      "strHomeTeam": "Kashima Antlers",
+      "strAwayTeam": "Yokohama FC",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/2s8ady1578238881.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/k5f7kz1578240065.png",
       "strLeague": "Japan Emperors Cup",
-      "strTimestamp": "2026-12-27T04:10:00"
+      "strTimestamp": "2026-12-27T06:05:00"
     }
   },
   "daily_schedule_date": "2026-12-26"
