@@ -375,17 +375,9 @@
       2,
       1
     ],
-    "tsdb2561195": [
-      1,
-      0
-    ],
     "tsdb2653806": [
       0,
       2
-    ],
-    "tsdb2653807": [
-      0,
-      0
     ]
   },
   "recap": {
@@ -1277,14 +1269,14 @@
       "post_id": "1468199799703948_122123178615541129",
       "deleted": false,
       "created_at": "2026-12-27T20:05:25.506271+00:00"
+    },
+    "401878900": {
+      "post_id": "1468199799703948_122123181267541129",
+      "deleted": false,
+      "created_at": "2026-12-27T20:10:24.447306+00:00"
     }
   },
   "live_posts": [
-    {
-      "post_id": "1468199799703948_122123172171541129",
-      "created_at": "2026-12-27T19:45:24.679968+00:00",
-      "expire_at": "2026-12-27T20:06:24.679968+00:00"
-    },
     {
       "post_id": "1468199799703948_122123173425541129",
       "created_at": "2026-12-27T19:50:21.775142+00:00",
@@ -1304,18 +1296,23 @@
       "post_id": "1468199799703948_122123178573541129",
       "created_at": "2026-12-27T20:05:23.060572+00:00",
       "expire_at": "2026-12-27T20:32:23.060572+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123181219541129",
+      "created_at": "2026-12-27T20:10:22.038362+00:00",
+      "expire_at": "2026-12-27T20:38:22.038362+00:00"
     }
   ],
   "live_seen": [
     "401878735",
     "401899472",
-    "401878900",
-    "tsdb2561195",
+    "tsdb2939189",
     "tsdb2653808",
     "tsdb2653806"
   ],
   "ft_hold": {
-    "tsdb2653807": "2026-12-27T20:20:23.060529+00:00"
+    "tsdb2653807": "2026-12-27T20:20:23.060529+00:00",
+    "401878900": "2026-12-27T20:29:22.038297+00:00"
   },
   "tsdb_live": {
     "2653808": {
@@ -1329,6 +1326,17 @@
       "strLeague": "Moroccan Championship",
       "strTimestamp": "2026-12-27T20:00:00"
     },
+    "2939189": {
+      "idEvent": "2939189",
+      "idHomeTeam": "141866",
+      "idAwayTeam": "139009",
+      "strHomeTeam": "Humble Lions",
+      "strAwayTeam": "Portmore United",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/0buhly1789230532.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8rgg2z1580932547.png",
+      "strLeague": "Jamaican Premier League",
+      "strTimestamp": "2026-12-27T20:00:00"
+    },
     "2653806": {
       "idEvent": "2653806",
       "idHomeTeam": "136402",
@@ -1338,17 +1346,6 @@
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/vio4271750784379.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/0ps0811573417879.png",
       "strLeague": "Moroccan Championship",
-      "strTimestamp": "2026-12-27T18:00:00"
-    },
-    "2561195": {
-      "idEvent": "2561195",
-      "idHomeTeam": "139838",
-      "idAwayTeam": "138997",
-      "strHomeTeam": "Pyramids",
-      "strAwayTeam": "Zamalek",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8liy611607352549.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/tgekj81580930027.png",
-      "strLeague": "Egyptian Premier League",
       "strTimestamp": "2026-12-27T18:00:00"
     }
   },
