@@ -1288,9 +1288,7 @@
   },
   "live_posts": [],
   "live_seen": [],
-  "ft_hold": {
-    "tsdb2513062": "2026-12-27T22:55:30.629163+00:00"
-  },
+  "ft_hold": {},
   "tsdb_live": {},
   "daily_schedule_date": "2026-12-27"
 }
