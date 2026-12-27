@@ -1238,6 +1238,11 @@
       "post_id": "1468199799703948_122123157951541129",
       "deleted": false,
       "created_at": "2026-12-27T18:30:31.948993+00:00"
+    },
+    "tsdb2938900": {
+      "post_id": "1468199799703948_122123159583541129",
+      "deleted": false,
+      "created_at": "2026-12-27T18:40:42.534441+00:00"
     }
   },
   "live_posts": [
@@ -1265,6 +1270,11 @@
       "post_id": "1468199799703948_122123158821541129",
       "created_at": "2026-12-27T18:35:23.240366+00:00",
       "expire_at": "2026-12-27T19:03:23.240366+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123159541541129",
+      "created_at": "2026-12-27T18:40:39.976698+00:00",
+      "expire_at": "2026-12-27T18:57:39.976698+00:00"
     }
   ],
   "live_seen": [
@@ -1276,13 +1286,13 @@
     "tsdb2653807",
     "tsdb2513065",
     "tsdb2939125",
-    "tsdb2938879",
-    "tsdb2938900"
+    "tsdb2938879"
   ],
   "ft_hold": {
     "401879195": "2026-12-27T18:44:23.586297+00:00",
     "tsdb2631112": "2026-12-27T18:42:23.586297+00:00",
-    "tsdb2938860": "2026-12-27T18:49:27.819867+00:00"
+    "tsdb2938860": "2026-12-27T18:49:27.819867+00:00",
+    "tsdb2938900": "2026-12-27T18:56:39.976646+00:00"
   },
   "tsdb_live": {
     "2653806": {
@@ -1348,17 +1358,6 @@
       "strAwayTeam": "Casa Sport",
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8q16pj1788217780.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/0cqkoc1673938919.png",
-      "strLeague": "Senegal Ligue 1",
-      "strTimestamp": "2026-12-27T16:30:00"
-    },
-    "2938900": {
-      "idEvent": "2938900",
-      "idHomeTeam": "149365",
-      "idAwayTeam": "139292",
-      "strHomeTeam": "AJEL Rufisque",
-      "strAwayTeam": "Pikine",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/4dg71c1727194420.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xgrkyp1720157272.png",
       "strLeague": "Senegal Ligue 1",
       "strTimestamp": "2026-12-27T16:30:00"
     }
