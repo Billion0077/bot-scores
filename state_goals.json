@@ -351,6 +351,10 @@
       2,
       1
     ],
+    "tsdb2631113": [
+      1,
+      1
+    ],
     "tsdb2628708": [
       0,
       0
@@ -367,13 +371,13 @@
       1,
       2
     ],
-    "tsdb2547285": [
-      0,
-      1
-    ],
     "tsdb2547282": [
       1,
       0
+    ],
+    "tsdb2547285": [
+      0,
+      1
     ],
     "tsdb2547280": [
       0,
@@ -1199,6 +1203,11 @@
       "post_id": "1468199799703948_122123137275541129",
       "deleted": false,
       "created_at": "2026-12-27T16:40:27.996664+00:00"
+    },
+    "401878905": {
+      "post_id": "1468199799703948_122123142123541129",
+      "deleted": false,
+      "created_at": "2026-12-27T17:00:31.813876+00:00"
     }
   },
   "live_posts": [
@@ -1226,12 +1235,16 @@
       "post_id": "1468199799703948_122123141079541129",
       "created_at": "2026-12-27T16:55:16.895583+00:00",
       "expire_at": "2026-12-27T17:22:16.895583+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123142075541129",
+      "created_at": "2026-12-27T17:00:29.088363+00:00",
+      "expire_at": "2026-12-27T17:16:29.088363+00:00"
     }
   ],
   "live_seen": [
     "401879195",
     "401899476",
-    "401878905",
     "401885351",
     "401912622",
     "tsdb2631112",
@@ -1240,8 +1253,8 @@
     "tsdb2561191",
     "tsdb2608819",
     "tsdb2653290",
-    "tsdb2547285",
     "tsdb2547282",
+    "tsdb2547285",
     "tsdb2547280",
     "tsdb2547279",
     "tsdb2653805",
@@ -1253,7 +1266,7 @@
     "tsdb2938860"
   ],
   "ft_hold": {
-    "tsdb2628717": "2026-12-27T16:57:25.657525+00:00"
+    "401878905": "2026-12-27T17:16:29.088275+00:00"
   },
   "tsdb_live": {
     "2938900": {
@@ -1297,17 +1310,6 @@
       "strAwayTeam": "Al-Hidd",
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/tqoqzy1589802047.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/m6bwxr1589801997.png",
-      "strLeague": "Bahrain Premier League",
-      "strTimestamp": "2026-12-27T16:00:00"
-    },
-    "2631113": {
-      "idEvent": "2631113",
-      "idHomeTeam": "143645",
-      "idAwayTeam": "146981",
-      "strHomeTeam": "Khalidiya",
-      "strAwayTeam": "Sitra",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/h9pyg11720076059.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/llw5l71663005265.png",
       "strLeague": "Bahrain Premier League",
       "strTimestamp": "2026-12-27T16:00:00"
     },
@@ -1355,15 +1357,15 @@
       "strLeague": "Cameroonian Elite One",
       "strTimestamp": "2026-12-27T15:00:00"
     },
-    "2547285": {
-      "idEvent": "2547285",
-      "idHomeTeam": "149204",
-      "idAwayTeam": "141190",
-      "strHomeTeam": "Basake Holy Stars",
-      "strAwayTeam": "Aduana Stars",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/leig6d1723611120.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/5qeyq71617287049.png",
-      "strLeague": "Ghanaian Premier League",
+    "2608819": {
+      "idEvent": "2608819",
+      "idHomeTeam": "141031",
+      "idAwayTeam": "141030",
+      "strHomeTeam": "Sidama Bunna",
+      "strAwayTeam": "Kidus Giorgis",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/45f96b1790265577.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/r5orqa1615830067.png",
+      "strLeague": "Ethiopian Premier League",
       "strTimestamp": "2026-12-27T15:00:00"
     },
     "2547282": {
@@ -1374,6 +1376,17 @@
       "strAwayTeam": "Heart of Lions",
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/wx2ydh1617287231.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/lzgll01691565376.png",
+      "strLeague": "Ghanaian Premier League",
+      "strTimestamp": "2026-12-27T15:00:00"
+    },
+    "2547285": {
+      "idEvent": "2547285",
+      "idHomeTeam": "149204",
+      "idAwayTeam": "141190",
+      "strHomeTeam": "Basake Holy Stars",
+      "strAwayTeam": "Aduana Stars",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/leig6d1723611120.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/5qeyq71617287049.png",
       "strLeague": "Ghanaian Premier League",
       "strTimestamp": "2026-12-27T15:00:00"
     },
@@ -1399,17 +1412,6 @@
       "strLeague": "Ghanaian Premier League",
       "strTimestamp": "2026-12-27T15:00:00"
     },
-    "2608819": {
-      "idEvent": "2608819",
-      "idHomeTeam": "141031",
-      "idAwayTeam": "141030",
-      "strHomeTeam": "Sidama Bunna",
-      "strAwayTeam": "Kidus Giorgis",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/45f96b1790265577.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/r5orqa1615830067.png",
-      "strLeague": "Ethiopian Premier League",
-      "strTimestamp": "2026-12-27T15:00:00"
-    },
     "2653805": {
       "idEvent": "2653805",
       "idHomeTeam": "153100",
@@ -1430,6 +1432,17 @@
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/4rx99o1768776817.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/3mf05r1733072782.png",
       "strLeague": "Gambia GFA League",
+      "strTimestamp": "2026-12-27T16:00:00"
+    },
+    "2631113": {
+      "idEvent": "2631113",
+      "idHomeTeam": "143645",
+      "idAwayTeam": "146981",
+      "strHomeTeam": "Khalidiya",
+      "strAwayTeam": "Sitra",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/h9pyg11720076059.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/llw5l71663005265.png",
+      "strLeague": "Bahrain Premier League",
       "strTimestamp": "2026-12-27T16:00:00"
     },
     "2585650": {
