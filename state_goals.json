@@ -1238,6 +1238,11 @@
       "post_id": "1468199799703948_122123150739541129",
       "created_at": "2026-12-27T17:45:26.348034+00:00",
       "expire_at": "2026-12-27T18:00:26.348034+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123151765541129",
+      "created_at": "2026-12-27T17:50:33.504868+00:00",
+      "expire_at": "2026-12-27T18:20:33.504868+00:00"
     }
   ],
   "live_seen": [
@@ -1255,9 +1260,7 @@
     "tsdb2938879",
     "tsdb2938860"
   ],
-  "ft_hold": {
-    "tsdb2603742": "2026-12-27T17:50:20.744482+00:00"
-  },
+  "ft_hold": {},
   "tsdb_live": {
     "2939125": {
       "idEvent": "2939125",
@@ -1325,17 +1328,6 @@
       "strLeague": "Bahrain Premier League",
       "strTimestamp": "2026-12-27T16:00:00"
     },
-    "2653805": {
-      "idEvent": "2653805",
-      "idHomeTeam": "153100",
-      "idAwayTeam": "136404",
-      "strHomeTeam": "Amal Tiznit",
-      "strAwayTeam": "Raja Casablanca",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/yrui4p1788072068.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/1cg64m1551428003.png",
-      "strLeague": "Moroccan Championship",
-      "strTimestamp": "2026-12-27T16:00:00"
-    },
     "2653290": {
       "idEvent": "2653290",
       "idHomeTeam": "145515",
@@ -1345,6 +1337,17 @@
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/4rx99o1768776817.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/3mf05r1733072782.png",
       "strLeague": "Gambia GFA League",
+      "strTimestamp": "2026-12-27T16:00:00"
+    },
+    "2653805": {
+      "idEvent": "2653805",
+      "idHomeTeam": "153100",
+      "idAwayTeam": "136404",
+      "strHomeTeam": "Amal Tiznit",
+      "strAwayTeam": "Raja Casablanca",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/yrui4p1788072068.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/1cg64m1551428003.png",
+      "strLeague": "Moroccan Championship",
       "strTimestamp": "2026-12-27T16:00:00"
     },
     "2585650": {
