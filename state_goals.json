@@ -165,6 +165,10 @@
       0,
       0
     ],
+    "401885351": [
+      1,
+      0
+    ],
     "401915248": [
       1,
       0
@@ -388,10 +392,6 @@
     "tsdb2657243": [
       0,
       0
-    ],
-    "tsdb2513067": [
-      1,
-      1
     ]
   },
   "recap": {
@@ -1210,9 +1210,15 @@
       "post_id": "1468199799703948_122123132499541129",
       "created_at": "2026-12-27T16:15:20.292647+00:00",
       "expire_at": "2026-12-27T16:34:20.292647+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123133843541129",
+      "created_at": "2026-12-27T16:20:20.806342+00:00",
+      "expire_at": "2026-12-27T16:35:20.806342+00:00"
     }
   ],
   "live_seen": [
+    "401899476",
     "401878905",
     "401885351",
     "401912622",
@@ -1236,10 +1242,6 @@
     "tsdb2585650"
   ],
   "ft_hold": {
-    "401899477": "2026-12-27T16:18:28.063864+00:00",
-    "401899475": "2026-12-27T16:15:28.063864+00:00",
-    "401899474": "2026-12-27T16:17:28.063864+00:00",
-    "401899470": "2026-12-27T16:18:28.063864+00:00",
     "tsdb2617244": "2026-12-27T16:23:20.457075+00:00",
     "tsdb2513067": "2026-12-27T16:31:20.292603+00:00"
   },
@@ -1277,17 +1279,6 @@
       "strLeague": "Bahrain Premier League",
       "strTimestamp": "2026-12-27T16:00:00"
     },
-    "2631112": {
-      "idEvent": "2631112",
-      "idHomeTeam": "139832",
-      "idAwayTeam": "139831",
-      "strHomeTeam": "Al-Muharraq",
-      "strAwayTeam": "Al-Hidd",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/tqoqzy1589802047.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/m6bwxr1589801997.png",
-      "strLeague": "Bahrain Premier League",
-      "strTimestamp": "2026-12-27T16:00:00"
-    },
     "2603742": {
       "idEvent": "2603742",
       "idHomeTeam": "137995",
@@ -1309,6 +1300,17 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/uqfwdb1774579728.png",
       "strLeague": "Qatar QSL Cup",
       "strTimestamp": "2026-12-27T15:30:00"
+    },
+    "2631112": {
+      "idEvent": "2631112",
+      "idHomeTeam": "139832",
+      "idAwayTeam": "139831",
+      "strHomeTeam": "Al-Muharraq",
+      "strAwayTeam": "Al-Hidd",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/tqoqzy1589802047.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/m6bwxr1589801997.png",
+      "strLeague": "Bahrain Premier League",
+      "strTimestamp": "2026-12-27T16:00:00"
     },
     "2561191": {
       "idEvent": "2561191",
