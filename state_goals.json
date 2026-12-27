@@ -388,6 +388,10 @@
     "tsdb2653808": [
       0,
       0
+    ],
+    "tsdb2513062": [
+      0,
+      1
     ]
   },
   "recap": {
@@ -1298,11 +1302,6 @@
   },
   "live_posts": [
     {
-      "post_id": "1468199799703948_122123187729541129",
-      "created_at": "2026-12-27T20:55:29.016412+00:00",
-      "expire_at": "2026-12-27T21:19:29.016412+00:00"
-    },
-    {
       "post_id": "1468199799703948_122123189985541129",
       "created_at": "2026-12-27T21:05:23.998017+00:00",
       "expire_at": "2026-12-27T21:23:23.998017+00:00"
@@ -1316,6 +1315,11 @@
       "post_id": "1468199799703948_122123191827541129",
       "created_at": "2026-12-27T21:15:38.585829+00:00",
       "expire_at": "2026-12-27T21:33:38.585829+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123192301541129",
+      "created_at": "2026-12-27T21:20:21.852807+00:00",
+      "expire_at": "2026-12-27T21:38:21.852807+00:00"
     }
   ],
   "live_seen": [
@@ -1328,17 +1332,6 @@
   ],
   "ft_hold": {},
   "tsdb_live": {
-    "2513062": {
-      "idEvent": "2513062",
-      "idHomeTeam": "138853",
-      "idAwayTeam": "136031",
-      "strHomeTeam": "Farense",
-      "strAwayTeam": "Portimonense",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/0a09qc1690493592.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/9ccun71593020108.png",
-      "strLeague": "Portuguese LigaPro",
-      "strTimestamp": "2026-12-27T20:30:00"
-    },
     "2939190": {
       "idEvent": "2939190",
       "idHomeTeam": "147205",
@@ -1393,6 +1386,17 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/a3feu21582145219.png",
       "strLeague": "Jamaican Premier League",
       "strTimestamp": "2026-12-27T20:00:00"
+    },
+    "2513062": {
+      "idEvent": "2513062",
+      "idHomeTeam": "138853",
+      "idAwayTeam": "136031",
+      "strHomeTeam": "Farense",
+      "strAwayTeam": "Portimonense",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/0a09qc1690493592.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/9ccun71593020108.png",
+      "strLeague": "Portuguese LigaPro",
+      "strTimestamp": "2026-12-27T20:30:00"
     }
   },
   "daily_schedule_date": "2026-12-27"
