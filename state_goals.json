@@ -359,11 +359,11 @@
       2,
       1
     ],
-    "tsdb2631113": [
+    "tsdb2631112": [
       1,
       1
     ],
-    "tsdb2631112": [
+    "tsdb2631113": [
       1,
       1
     ],
@@ -390,6 +390,14 @@
     "tsdb2938860": [
       1,
       0
+    ],
+    "tsdb2938879": [
+      0,
+      1
+    ],
+    "tsdb2938900": [
+      0,
+      1
     ]
   },
   "recap": {
@@ -1206,19 +1214,14 @@
       "post_id": "1468199799703948_122123144955541129",
       "deleted": false,
       "created_at": "2026-12-27T17:15:25.316277+00:00"
+    },
+    "401885351": {
+      "post_id": "1468199799703948_122123146707541129",
+      "deleted": false,
+      "created_at": "2026-12-27T17:25:25.628849+00:00"
     }
   },
   "live_posts": [
-    {
-      "post_id": "1468199799703948_122123141079541129",
-      "created_at": "2026-12-27T16:55:16.895583+00:00",
-      "expire_at": "2026-12-27T17:22:16.895583+00:00"
-    },
-    {
-      "post_id": "1468199799703948_122123142813541129",
-      "created_at": "2026-12-27T17:05:23.068451+00:00",
-      "expire_at": "2026-12-27T17:23:23.068451+00:00"
-    },
     {
       "post_id": "1468199799703948_122123143989541129",
       "created_at": "2026-12-27T17:10:32.139925+00:00",
@@ -1233,28 +1236,33 @@
       "post_id": "1468199799703948_122123146029541129",
       "created_at": "2026-12-27T17:20:26.409657+00:00",
       "expire_at": "2026-12-27T17:36:26.409657+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123146659541129",
+      "created_at": "2026-12-27T17:25:22.551178+00:00",
+      "expire_at": "2026-12-27T17:41:22.551178+00:00"
     }
   ],
   "live_seen": [
     "401879195",
     "401899476",
-    "401885351",
     "401912622",
-    "tsdb2631113",
     "tsdb2631112",
+    "tsdb2631113",
     "tsdb2653290",
     "tsdb2653805",
     "tsdb2603742",
     "tsdb2603738",
     "tsdb2585650",
     "tsdb2939125",
-    "tsdb2938900",
+    "tsdb2938860",
     "tsdb2938879",
-    "tsdb2938860"
+    "tsdb2938900"
   ],
   "ft_hold": {
     "tsdb2547280": "2026-12-27T17:25:23.068394+00:00",
-    "tsdb2561191": "2026-12-27T17:32:22.585256+00:00"
+    "tsdb2561191": "2026-12-27T17:32:22.585256+00:00",
+    "401885351": "2026-12-27T17:45:22.551129+00:00"
   },
   "tsdb_live": {
     "2939125": {
@@ -1268,27 +1276,16 @@
       "strLeague": "Senegal Ligue 1",
       "strTimestamp": "2026-12-27T17:00:00"
     },
-    "2938900": {
-      "idEvent": "2938900",
-      "idHomeTeam": "149365",
-      "idAwayTeam": "139292",
-      "strHomeTeam": "AJEL Rufisque",
-      "strAwayTeam": "Pikine",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/4dg71c1727194420.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xgrkyp1720157272.png",
-      "strLeague": "Senegal Ligue 1",
-      "strTimestamp": "2026-12-27T16:30:00"
-    },
-    "2938879": {
-      "idEvent": "2938879",
-      "idHomeTeam": "139288",
-      "idAwayTeam": "139294",
-      "strHomeTeam": "Stade de Mbour",
-      "strAwayTeam": "Casa Sport",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8q16pj1788217780.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/0cqkoc1673938919.png",
-      "strLeague": "Senegal Ligue 1",
-      "strTimestamp": "2026-12-27T16:30:00"
+    "2631112": {
+      "idEvent": "2631112",
+      "idHomeTeam": "139832",
+      "idAwayTeam": "139831",
+      "strHomeTeam": "Al-Muharraq",
+      "strAwayTeam": "Al-Hidd",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/tqoqzy1589802047.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/m6bwxr1589801997.png",
+      "strLeague": "Bahrain Premier League",
+      "strTimestamp": "2026-12-27T16:00:00"
     },
     "2631113": {
       "idEvent": "2631113",
@@ -1301,17 +1298,6 @@
       "strLeague": "Bahrain Premier League",
       "strTimestamp": "2026-12-27T16:00:00"
     },
-    "2653805": {
-      "idEvent": "2653805",
-      "idHomeTeam": "153100",
-      "idAwayTeam": "136404",
-      "strHomeTeam": "Amal Tiznit",
-      "strAwayTeam": "Raja Casablanca",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/yrui4p1788072068.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/1cg64m1551428003.png",
-      "strLeague": "Moroccan Championship",
-      "strTimestamp": "2026-12-27T16:00:00"
-    },
     "2653290": {
       "idEvent": "2653290",
       "idHomeTeam": "145515",
@@ -1321,6 +1307,17 @@
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/4rx99o1768776817.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/3mf05r1733072782.png",
       "strLeague": "Gambia GFA League",
+      "strTimestamp": "2026-12-27T16:00:00"
+    },
+    "2653805": {
+      "idEvent": "2653805",
+      "idHomeTeam": "153100",
+      "idAwayTeam": "136404",
+      "strHomeTeam": "Amal Tiznit",
+      "strAwayTeam": "Raja Casablanca",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/yrui4p1788072068.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/1cg64m1551428003.png",
+      "strLeague": "Moroccan Championship",
       "strTimestamp": "2026-12-27T16:00:00"
     },
     "2585650": {
@@ -1367,16 +1364,27 @@
       "strLeague": "Senegal Ligue 1",
       "strTimestamp": "2026-12-27T16:30:00"
     },
-    "2631112": {
-      "idEvent": "2631112",
-      "idHomeTeam": "139832",
-      "idAwayTeam": "139831",
-      "strHomeTeam": "Al-Muharraq",
-      "strAwayTeam": "Al-Hidd",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/tqoqzy1589802047.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/m6bwxr1589801997.png",
-      "strLeague": "Bahrain Premier League",
-      "strTimestamp": "2026-12-27T16:00:00"
+    "2938879": {
+      "idEvent": "2938879",
+      "idHomeTeam": "139288",
+      "idAwayTeam": "139294",
+      "strHomeTeam": "Stade de Mbour",
+      "strAwayTeam": "Casa Sport",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8q16pj1788217780.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/0cqkoc1673938919.png",
+      "strLeague": "Senegal Ligue 1",
+      "strTimestamp": "2026-12-27T16:30:00"
+    },
+    "2938900": {
+      "idEvent": "2938900",
+      "idHomeTeam": "149365",
+      "idAwayTeam": "139292",
+      "strHomeTeam": "AJEL Rufisque",
+      "strAwayTeam": "Pikine",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/4dg71c1727194420.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xgrkyp1720157272.png",
+      "strLeague": "Senegal Ligue 1",
+      "strTimestamp": "2026-12-27T16:30:00"
     }
   },
   "daily_schedule_date": "2026-12-27"
