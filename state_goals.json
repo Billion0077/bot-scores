@@ -386,10 +386,6 @@
     "tsdb2653807": [
       0,
       0
-    ],
-    "tsdb2513065": [
-      1,
-      1
     ]
   },
   "recap": {
@@ -1276,14 +1272,14 @@
       "post_id": "1468199799703948_122123169243541129",
       "deleted": false,
       "created_at": "2026-12-27T19:30:30.346819+00:00"
+    },
+    "tsdb2653807": {
+      "post_id": "1468199799703948_122123178615541129",
+      "deleted": false,
+      "created_at": "2026-12-27T20:05:25.506271+00:00"
     }
   },
   "live_posts": [
-    {
-      "post_id": "1468199799703948_122123171001541129",
-      "created_at": "2026-12-27T19:40:39.104857+00:00",
-      "expire_at": "2026-12-27T20:02:39.104857+00:00"
-    },
     {
       "post_id": "1468199799703948_122123172171541129",
       "created_at": "2026-12-27T19:45:24.679968+00:00",
@@ -1303,6 +1299,11 @@
       "post_id": "1468199799703948_122123177343541129",
       "created_at": "2026-12-27T20:00:27.163885+00:00",
       "expire_at": "2026-12-27T20:29:27.163885+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123178573541129",
+      "created_at": "2026-12-27T20:05:23.060572+00:00",
+      "expire_at": "2026-12-27T20:32:23.060572+00:00"
     }
   ],
   "live_seen": [
@@ -1310,12 +1311,24 @@
     "401899472",
     "401878900",
     "tsdb2561195",
-    "tsdb2653806",
-    "tsdb2653807",
-    "tsdb2513065"
+    "tsdb2653808",
+    "tsdb2653806"
   ],
-  "ft_hold": {},
+  "ft_hold": {
+    "tsdb2653807": "2026-12-27T20:20:23.060529+00:00"
+  },
   "tsdb_live": {
+    "2653808": {
+      "idEvent": "2653808",
+      "idHomeTeam": "137426",
+      "idAwayTeam": "137425",
+      "strHomeTeam": "Difaâ Hassani El Jadidi",
+      "strAwayTeam": "RS Berkane",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/v8y3qa1638560041.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/f296p91743053568.png",
+      "strLeague": "Moroccan Championship",
+      "strTimestamp": "2026-12-27T20:00:00"
+    },
     "2653806": {
       "idEvent": "2653806",
       "idHomeTeam": "136402",
@@ -1324,28 +1337,6 @@
       "strAwayTeam": "Hassania Agadir",
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/vio4271750784379.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/0ps0811573417879.png",
-      "strLeague": "Moroccan Championship",
-      "strTimestamp": "2026-12-27T18:00:00"
-    },
-    "2513065": {
-      "idEvent": "2513065",
-      "idHomeTeam": "143710",
-      "idAwayTeam": "134118",
-      "strHomeTeam": "Felgueiras",
-      "strAwayTeam": "Académica de Coimbra",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/yt6cw41720545499.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/mwdq0z1593020085.png",
-      "strLeague": "Portuguese LigaPro",
-      "strTimestamp": "2026-12-27T18:00:00"
-    },
-    "2653807": {
-      "idEvent": "2653807",
-      "idHomeTeam": "138846",
-      "idAwayTeam": "136414",
-      "strHomeTeam": "Widad Temara",
-      "strAwayTeam": "IR Tanger",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/5vkykt1609282577.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/mv4lnb1551975475.png",
       "strLeague": "Moroccan Championship",
       "strTimestamp": "2026-12-27T18:00:00"
     },
