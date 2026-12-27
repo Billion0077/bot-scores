@@ -1,6 +1,6 @@
 {
   "goals": {
-    "401878736": 3
+    "401878736": 4
   },
   "ht": {
     "401878737": [
@@ -339,13 +339,13 @@
       2,
       1
     ],
-    "tsdb2628709": [
-      0,
-      2
-    ],
     "tsdb2628705": [
       0,
       0
+    ],
+    "tsdb2628709": [
+      0,
+      2
     ],
     "tsdb2628717": [
       1,
@@ -1121,11 +1121,6 @@
       "expire_at": "2026-12-27T15:43:20.885097+00:00"
     },
     {
-      "post_id": "1468199799703948_122123122011541129",
-      "created_at": "2026-12-27T15:20:23.110779+00:00",
-      "expire_at": "2026-12-27T15:39:23.110779+00:00"
-    },
-    {
       "post_id": "1468199799703948_122123122965541129",
       "created_at": "2026-12-27T15:25:22.715422+00:00",
       "expire_at": "2026-12-27T15:45:22.715422+00:00"
@@ -1139,6 +1134,11 @@
       "post_id": "1468199799703948_122123124627541129",
       "created_at": "2026-12-27T15:35:18.599838+00:00",
       "expire_at": "2026-12-27T16:01:18.599838+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123125347541129",
+      "created_at": "2026-12-27T15:40:19.715257+00:00",
+      "expire_at": "2026-12-27T16:06:19.715257+00:00"
     }
   ],
   "live_seen": [
@@ -1152,8 +1152,8 @@
     "401878905",
     "401885351",
     "tsdb2628708",
-    "tsdb2628709",
     "tsdb2628705",
+    "tsdb2628709",
     "tsdb2628717",
     "tsdb2561191",
     "tsdb2608819",
@@ -1164,6 +1164,7 @@
     "tsdb2657240",
     "tsdb2657243",
     "tsdb2513067",
+    "tsdb2603742",
     "tsdb2603738",
     "tsdb2617244"
   ],
@@ -1179,17 +1180,6 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8o27ie1793033101.png",
       "strLeague": "Cameroonian Elite One",
       "strTimestamp": "2026-12-27T15:00:00"
-    },
-    "2603738": {
-      "idEvent": "2603738",
-      "idHomeTeam": "138035",
-      "idAwayTeam": "141176",
-      "strHomeTeam": "Al-Sailiya",
-      "strAwayTeam": "Muaither SC",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/0h7hsd1784570223.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/uqfwdb1774579728.png",
-      "strLeague": "Qatar QSL Cup",
-      "strTimestamp": "2026-12-27T15:30:00"
     },
     "2561191": {
       "idEvent": "2561191",
@@ -1257,6 +1247,61 @@
       "strLeague": "Ghanaian Premier League",
       "strTimestamp": "2026-12-27T15:00:00"
     },
+    "2603742": {
+      "idEvent": "2603742",
+      "idHomeTeam": "137995",
+      "idAwayTeam": "138052",
+      "strHomeTeam": "Qatar SC",
+      "strAwayTeam": "Umm-Salal",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/3c07ob1774579037.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/0sw0601635871111.png",
+      "strLeague": "Qatar QSL Cup",
+      "strTimestamp": "2026-12-27T15:30:00"
+    },
+    "2603738": {
+      "idEvent": "2603738",
+      "idHomeTeam": "138035",
+      "idAwayTeam": "141176",
+      "strHomeTeam": "Al-Sailiya",
+      "strAwayTeam": "Muaither SC",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/0h7hsd1784570223.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/uqfwdb1774579728.png",
+      "strLeague": "Qatar QSL Cup",
+      "strTimestamp": "2026-12-27T15:30:00"
+    },
+    "2657240": {
+      "idEvent": "2657240",
+      "idHomeTeam": "138851",
+      "idAwayTeam": "136411",
+      "strHomeTeam": "Chabab Ben Guerir",
+      "strAwayTeam": "Olympique Khouribga",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/nekdnw1674614179.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/sr09hr1609260910.png",
+      "strLeague": "Moroccan Botola 2",
+      "strTimestamp": "2026-12-27T14:30:00"
+    },
+    "2657243": {
+      "idEvent": "2657243",
+      "idHomeTeam": "138840",
+      "idAwayTeam": "138845",
+      "strHomeTeam": "Wydad de Fès",
+      "strAwayTeam": "Ittihad Khemisset",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/t2xqqm1674614389.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/imop7n1609282614.png",
+      "strLeague": "Moroccan Botola 2",
+      "strTimestamp": "2026-12-27T14:30:00"
+    },
+    "2628705": {
+      "idEvent": "2628705",
+      "idHomeTeam": "153214",
+      "idAwayTeam": "157545",
+      "strHomeTeam": "Aigle Royal",
+      "strAwayTeam": "Unisport du Haut-Nkam",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/m6avdf1759161434.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/g00t5a1793033949.png",
+      "strLeague": "Cameroonian Elite One",
+      "strTimestamp": "2026-12-27T14:30:00"
+    },
     "2628709": {
       "idEvent": "2628709",
       "idHomeTeam": "154898",
@@ -1289,39 +1334,6 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/qt1fw11719236316.png",
       "strLeague": "Welsh Cymru North-South",
       "strTimestamp": "2026-12-27T14:00:00"
-    },
-    "2657240": {
-      "idEvent": "2657240",
-      "idHomeTeam": "138851",
-      "idAwayTeam": "136411",
-      "strHomeTeam": "Chabab Ben Guerir",
-      "strAwayTeam": "Olympique Khouribga",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/nekdnw1674614179.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/sr09hr1609260910.png",
-      "strLeague": "Moroccan Botola 2",
-      "strTimestamp": "2026-12-27T14:30:00"
-    },
-    "2628705": {
-      "idEvent": "2628705",
-      "idHomeTeam": "153214",
-      "idAwayTeam": "157545",
-      "strHomeTeam": "Aigle Royal",
-      "strAwayTeam": "Unisport du Haut-Nkam",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/m6avdf1759161434.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/g00t5a1793033949.png",
-      "strLeague": "Cameroonian Elite One",
-      "strTimestamp": "2026-12-27T14:30:00"
-    },
-    "2657243": {
-      "idEvent": "2657243",
-      "idHomeTeam": "138840",
-      "idAwayTeam": "138845",
-      "strHomeTeam": "Wydad de Fès",
-      "strAwayTeam": "Ittihad Khemisset",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/t2xqqm1674614389.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/imop7n1609282614.png",
-      "strLeague": "Moroccan Botola 2",
-      "strTimestamp": "2026-12-27T14:30:00"
     },
     "2628717": {
       "idEvent": "2628717",
