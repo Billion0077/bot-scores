@@ -129,6 +129,10 @@
       0,
       0
     ],
+    "401878901": [
+      2,
+      1
+    ],
     "401915248": [
       1,
       0
@@ -306,6 +310,10 @@
       1
     ],
     "tsdb2608823": [
+      0,
+      0
+    ],
+    "tsdb2608820": [
       0,
       0
     ],
@@ -1042,11 +1050,6 @@
   },
   "live_posts": [
     {
-      "post_id": "1468199799703948_122123091351541129",
-      "created_at": "2026-12-27T12:55:20.609365+00:00",
-      "expire_at": "2026-12-27T13:18:20.609365+00:00"
-    },
-    {
       "post_id": "1468199799703948_122123092041541129",
       "created_at": "2026-12-27T13:00:29.100500+00:00",
       "expire_at": "2026-12-27T13:22:29.100500+00:00"
@@ -1065,21 +1068,26 @@
       "post_id": "1468199799703948_122123095065541129",
       "created_at": "2026-12-27T13:15:31.171822+00:00",
       "expire_at": "2026-12-27T13:37:31.171822+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123095965541129",
+      "created_at": "2026-12-27T13:20:31.533026+00:00",
+      "expire_at": "2026-12-27T13:42:31.533026+00:00"
     }
   ],
   "live_seen": [
     "401899473",
     "401878299",
     "401878901",
-    "tsdb2608820",
     "tsdb2608823",
+    "tsdb2608820",
     "tsdb2577342",
     "tsdb2546208",
     "tsdb2631192",
     "tsdb2603740",
-    "tsdb2585648",
     "tsdb2585647",
     "tsdb2585649",
+    "tsdb2585648",
     "tsdb2544313",
     "tsdb2544312",
     "tsdb2547007",
@@ -1091,8 +1099,8 @@
     "tsdb2625378",
     "tsdb2625377",
     "tsdb2625376",
-    "tsdb2580497",
-    "tsdb2580500"
+    "tsdb2580500",
+    "tsdb2580497"
   ],
   "ft_hold": {
     "tsdb2558211": "2026-12-27T13:24:22.353427+00:00",
@@ -1101,6 +1109,17 @@
     "tsdb2544311": "2026-12-27T13:22:22.353427+00:00"
   },
   "tsdb_live": {
+    "2580500": {
+      "idEvent": "2580500",
+      "idHomeTeam": "147555",
+      "idAwayTeam": "139098",
+      "strHomeTeam": "Mutondo Stars",
+      "strAwayTeam": "ZESCO United",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ndmlx51721323058.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/poicn31721323924.png",
+      "strLeague": "Zambia Super League",
+      "strTimestamp": "2026-12-27T13:00:00"
+    },
     "2553708": {
       "idEvent": "2553708",
       "idHomeTeam": "139866",
@@ -1110,17 +1129,6 @@
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/d89tpa1589898020.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/tpfo8k1753933830.png",
       "strLeague": "Tunisian Ligue 1",
-      "strTimestamp": "2026-12-27T13:00:00"
-    },
-    "2580497": {
-      "idEvent": "2580497",
-      "idHomeTeam": "144733",
-      "idAwayTeam": "143537",
-      "strHomeTeam": "Kansanshi Dynamos",
-      "strAwayTeam": "Zanaco",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/34e2f31753985380.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/5vn9kl1721323840.png",
-      "strLeague": "Zambia Super League",
       "strTimestamp": "2026-12-27T13:00:00"
     },
     "2553710": {
@@ -1156,26 +1164,15 @@
       "strLeague": "Tunisian Ligue 1",
       "strTimestamp": "2026-12-27T13:00:00"
     },
-    "2553713": {
-      "idEvent": "2553713",
-      "idHomeTeam": "139871",
-      "idAwayTeam": "140430",
-      "strHomeTeam": "US Monastir",
-      "strAwayTeam": "Olympique Béja",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/l0og3b1793659071.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/zhofzo1607356608.png",
-      "strLeague": "Tunisian Ligue 1",
-      "strTimestamp": "2026-12-27T13:00:00"
-    },
-    "2585648": {
-      "idEvent": "2585648",
-      "idHomeTeam": "149205",
-      "idAwayTeam": "139779",
-      "strHomeTeam": "Amagaju",
-      "strAwayTeam": "Rayon Sports",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/6by1kg1764193434.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/a8ptnh1764214223.png",
-      "strLeague": "Rwandan National Soccer League",
+    "2580497": {
+      "idEvent": "2580497",
+      "idHomeTeam": "144733",
+      "idAwayTeam": "143537",
+      "strHomeTeam": "Kansanshi Dynamos",
+      "strAwayTeam": "Zanaco",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/34e2f31753985380.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/5vn9kl1721323840.png",
+      "strLeague": "Zambia Super League",
       "strTimestamp": "2026-12-27T13:00:00"
     },
     "2585647": {
@@ -1211,6 +1208,28 @@
       "strLeague": "Rwandan National Soccer League",
       "strTimestamp": "2026-12-27T13:00:00"
     },
+    "2553713": {
+      "idEvent": "2553713",
+      "idHomeTeam": "139871",
+      "idAwayTeam": "140430",
+      "strHomeTeam": "US Monastir",
+      "strAwayTeam": "Olympique Béja",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/l0og3b1793659071.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/zhofzo1607356608.png",
+      "strLeague": "Tunisian Ligue 1",
+      "strTimestamp": "2026-12-27T13:00:00"
+    },
+    "2585648": {
+      "idEvent": "2585648",
+      "idHomeTeam": "149205",
+      "idAwayTeam": "139779",
+      "strHomeTeam": "Amagaju",
+      "strAwayTeam": "Rayon Sports",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/6by1kg1764193434.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/a8ptnh1764214223.png",
+      "strLeague": "Rwandan National Soccer League",
+      "strTimestamp": "2026-12-27T13:00:00"
+    },
     "2625378": {
       "idEvent": "2625378",
       "idHomeTeam": "157560",
@@ -1243,28 +1262,6 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/023gkb1625755739.png",
       "strLeague": "UAE First Division League",
       "strTimestamp": "2026-12-27T12:45:00"
-    },
-    "2608820": {
-      "idEvent": "2608820",
-      "idHomeTeam": "149377",
-      "idAwayTeam": "141032",
-      "strHomeTeam": "CBE SA",
-      "strAwayTeam": "Wolaitta Dicha",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/fn7am21727368578.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/zveh4e1615830076.png",
-      "strLeague": "Ethiopian Premier League",
-      "strTimestamp": "2026-12-27T12:30:00"
-    },
-    "2580500": {
-      "idEvent": "2580500",
-      "idHomeTeam": "147555",
-      "idAwayTeam": "139098",
-      "strHomeTeam": "Mutondo Stars",
-      "strAwayTeam": "ZESCO United",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ndmlx51721323058.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/poicn31721323924.png",
-      "strLeague": "Zambia Super League",
-      "strTimestamp": "2026-12-27T13:00:00"
     },
     "2608823": {
       "idEvent": "2608823",
@@ -1310,6 +1307,17 @@
       "strLeague": "Thai League 2",
       "strTimestamp": "2026-12-27T12:00:00"
     },
+    "2547006": {
+      "idEvent": "2547006",
+      "idHomeTeam": "152722",
+      "idAwayTeam": "139225",
+      "strHomeTeam": "Songkhla",
+      "strAwayTeam": "Kasetsart",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/uazloq1754281684.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/0ud63l1586457726.png",
+      "strLeague": "Thai League 2",
+      "strTimestamp": "2026-12-27T11:30:00"
+    },
     "2544312": {
       "idEvent": "2544312",
       "idHomeTeam": "149121",
@@ -1321,16 +1329,16 @@
       "strLeague": "Thai League 1",
       "strTimestamp": "2026-12-27T11:30:00"
     },
-    "2547006": {
-      "idEvent": "2547006",
-      "idHomeTeam": "152722",
-      "idAwayTeam": "139225",
-      "strHomeTeam": "Songkhla",
-      "strAwayTeam": "Kasetsart",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/uazloq1754281684.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/0ud63l1586457726.png",
-      "strLeague": "Thai League 2",
-      "strTimestamp": "2026-12-27T11:30:00"
+    "2608820": {
+      "idEvent": "2608820",
+      "idHomeTeam": "149377",
+      "idAwayTeam": "141032",
+      "strHomeTeam": "CBE SA",
+      "strAwayTeam": "Wolaitta Dicha",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/fn7am21727368578.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/zveh4e1615830076.png",
+      "strLeague": "Ethiopian Premier League",
+      "strTimestamp": "2026-12-27T12:30:00"
     },
     "2631192": {
       "idEvent": "2631192",
