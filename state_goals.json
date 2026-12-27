@@ -390,6 +390,10 @@
     "tsdb2938860": [
       1,
       0
+    ],
+    "tsdb2939125": [
+      0,
+      0
     ]
   },
   "recap": {
@@ -1220,11 +1224,6 @@
   },
   "live_posts": [
     {
-      "post_id": "1468199799703948_122123147607541129",
-      "created_at": "2026-12-27T17:30:23.677503+00:00",
-      "expire_at": "2026-12-27T17:52:23.677503+00:00"
-    },
-    {
       "post_id": "1468199799703948_122123148399541129",
       "created_at": "2026-12-27T17:35:20.744530+00:00",
       "expire_at": "2026-12-27T17:58:20.744530+00:00"
@@ -1243,6 +1242,11 @@
       "post_id": "1468199799703948_122123151765541129",
       "created_at": "2026-12-27T17:50:33.504868+00:00",
       "expire_at": "2026-12-27T18:20:33.504868+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123152383541129",
+      "created_at": "2026-12-27T17:55:22.053790+00:00",
+      "expire_at": "2026-12-27T18:12:22.053790+00:00"
     }
   ],
   "live_seen": [
@@ -1255,24 +1259,13 @@
     "tsdb2653290",
     "tsdb2653805",
     "tsdb2585650",
-    "tsdb2939125",
     "tsdb2938900",
     "tsdb2938879",
-    "tsdb2938860"
+    "tsdb2938860",
+    "tsdb2939125"
   ],
   "ft_hold": {},
   "tsdb_live": {
-    "2939125": {
-      "idEvent": "2939125",
-      "idHomeTeam": "139287",
-      "idAwayTeam": "139286",
-      "strHomeTeam": "Jaraaf",
-      "strAwayTeam": "Génération Foot",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/p25tdp1720157205.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/3wt4y51788217757.png",
-      "strLeague": "Senegal Ligue 1",
-      "strTimestamp": "2026-12-27T17:00:00"
-    },
     "2938900": {
       "idEvent": "2938900",
       "idHomeTeam": "149365",
@@ -1328,17 +1321,6 @@
       "strLeague": "Bahrain Premier League",
       "strTimestamp": "2026-12-27T16:00:00"
     },
-    "2653290": {
-      "idEvent": "2653290",
-      "idHomeTeam": "145515",
-      "idAwayTeam": "150051",
-      "strHomeTeam": "Gambia Ports Authority",
-      "strAwayTeam": "TMT",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/4rx99o1768776817.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/3mf05r1733072782.png",
-      "strLeague": "Gambia GFA League",
-      "strTimestamp": "2026-12-27T16:00:00"
-    },
     "2653805": {
       "idEvent": "2653805",
       "idHomeTeam": "153100",
@@ -1348,6 +1330,17 @@
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/yrui4p1788072068.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/1cg64m1551428003.png",
       "strLeague": "Moroccan Championship",
+      "strTimestamp": "2026-12-27T16:00:00"
+    },
+    "2653290": {
+      "idEvent": "2653290",
+      "idHomeTeam": "145515",
+      "idAwayTeam": "150051",
+      "strHomeTeam": "Gambia Ports Authority",
+      "strAwayTeam": "TMT",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/4rx99o1768776817.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/3mf05r1733072782.png",
+      "strLeague": "Gambia GFA League",
       "strTimestamp": "2026-12-27T16:00:00"
     },
     "2585650": {
@@ -1360,6 +1353,17 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/vnu9wg1759702976.png",
       "strLeague": "Rwandan National Soccer League",
       "strTimestamp": "2026-12-27T16:00:00"
+    },
+    "2939125": {
+      "idEvent": "2939125",
+      "idHomeTeam": "139287",
+      "idAwayTeam": "139286",
+      "strHomeTeam": "Jaraaf",
+      "strAwayTeam": "Génération Foot",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/p25tdp1720157205.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/3wt4y51788217757.png",
+      "strLeague": "Senegal Ligue 1",
+      "strTimestamp": "2026-12-27T17:00:00"
     }
   },
   "daily_schedule_date": "2026-12-27"
