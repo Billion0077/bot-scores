@@ -985,11 +985,6 @@
   },
   "live_posts": [
     {
-      "post_id": "1468199799703948_122123055117541129",
-      "created_at": "2026-12-27T10:35:28.749028+00:00",
-      "expire_at": "2026-12-27T11:01:28.749028+00:00"
-    },
-    {
       "post_id": "1468199799703948_122123056047541129",
       "created_at": "2026-12-27T10:40:23.020717+00:00",
       "expire_at": "2026-12-27T11:07:23.020717+00:00"
@@ -1013,15 +1008,116 @@
       "post_id": "1468199799703948_122123060211541129",
       "created_at": "2026-12-27T11:00:24.976809+00:00",
       "expire_at": "2026-12-27T11:28:24.976809+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123061381541129",
+      "created_at": "2026-12-27T11:05:22.933314+00:00",
+      "expire_at": "2026-12-27T11:30:22.933314+00:00"
     }
   ],
   "live_seen": [
-    "tsdb2577341"
+    "tsdb2558211",
+    "tsdb2558212",
+    "tsdb2558210",
+    "tsdb2577341",
+    "tsdb2513060",
+    "tsdb2544310",
+    "tsdb2544311",
+    "tsdb2547005",
+    "tsdb2547004"
   ],
   "ft_hold": {
     "401892114": "2026-12-27T11:13:20.082379+00:00"
   },
   "tsdb_live": {
+    "2513060": {
+      "idEvent": "2513060",
+      "idHomeTeam": "135674",
+      "idAwayTeam": "143720",
+      "strHomeTeam": "Chaves",
+      "strAwayTeam": "Torreense",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/0e88hj1628850708.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/byn6c21659694982.png",
+      "strLeague": "Portuguese LigaPro",
+      "strTimestamp": "2026-12-27T11:00:00"
+    },
+    "2558211": {
+      "idEvent": "2558211",
+      "idHomeTeam": "149110",
+      "idAwayTeam": "139410",
+      "strHomeTeam": "Life Sihanoukville",
+      "strAwayTeam": "NagaWorld",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/pntgr11721742045.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/7hdu231583341491.png",
+      "strLeague": "Cambodian Premier League",
+      "strTimestamp": "2026-12-27T11:00:00"
+    },
+    "2558212": {
+      "idEvent": "2558212",
+      "idHomeTeam": "139403",
+      "idAwayTeam": "152838",
+      "strHomeTeam": "Visakha",
+      "strAwayTeam": "MOI Kompong Dewa",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/oygtve1655553844.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/5a7nsh1754588145.png",
+      "strLeague": "Cambodian Premier League",
+      "strTimestamp": "2026-12-27T11:00:00"
+    },
+    "2544310": {
+      "idEvent": "2544310",
+      "idHomeTeam": "139209",
+      "idAwayTeam": "139211",
+      "strHomeTeam": "Chonburi",
+      "strAwayTeam": "Sukhothai",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ik5ifa1748658144.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/bshsc21582396522.png",
+      "strLeague": "Thai League 1",
+      "strTimestamp": "2026-12-27T11:00:00"
+    },
+    "2544311": {
+      "idEvent": "2544311",
+      "idHomeTeam": "139217",
+      "idAwayTeam": "152721",
+      "strHomeTeam": "Ratchaburi",
+      "strAwayTeam": "Rasisalai United",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ry5yrz1720546386.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/5nwvub1754281585.png",
+      "strLeague": "Thai League 1",
+      "strTimestamp": "2026-12-27T11:00:00"
+    },
+    "2547005": {
+      "idEvent": "2547005",
+      "idHomeTeam": "139259",
+      "idAwayTeam": "156315",
+      "strHomeTeam": "Khon Kaen United",
+      "strAwayTeam": "Uttaradit",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xtw2tc1586457867.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/bepq1y1784936867.png",
+      "strLeague": "Thai League 2",
+      "strTimestamp": "2026-12-27T11:00:00"
+    },
+    "2547004": {
+      "idEvent": "2547004",
+      "idHomeTeam": "139219",
+      "idAwayTeam": "156314",
+      "strHomeTeam": "Nakhon Ratchasima",
+      "strAwayTeam": "PT Satun",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/rkzds91582396449.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/7n2j8b1784936631.png",
+      "strLeague": "Thai League 2",
+      "strTimestamp": "2026-12-27T11:00:00"
+    },
+    "2558210": {
+      "idEvent": "2558210",
+      "idHomeTeam": "139401",
+      "idAwayTeam": "139406",
+      "strHomeTeam": "Phnom Penh Crown",
+      "strAwayTeam": "Angkor Tiger",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/gn6rcc1693035778.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/6mwizs1754588275.png",
+      "strLeague": "Cambodian Premier League",
+      "strTimestamp": "2026-12-27T11:00:00"
+    },
     "2577341": {
       "idEvent": "2577341",
       "idHomeTeam": "139350",
