@@ -1298,19 +1298,23 @@
       "post_id": "1468199799703948_122123186595541129",
       "created_at": "2026-12-27T20:45:33.542997+00:00",
       "expire_at": "2026-12-27T21:09:33.542997+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123187003541129",
+      "created_at": "2026-12-27T20:50:26.119104+00:00",
+      "expire_at": "2026-12-27T21:09:26.119104+00:00"
     }
   ],
   "live_seen": [
     "401878735",
+    "tsdb2939240",
     "tsdb2939190",
     "tsdb2939191",
     "tsdb2939189",
     "tsdb2653808",
     "tsdb2513062"
   ],
-  "ft_hold": {
-    "401899472": "2026-12-27T20:47:28.580797+00:00"
-  },
+  "ft_hold": {},
   "tsdb_live": {
     "2513062": {
       "idEvent": "2513062",
@@ -1322,6 +1326,17 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/9ccun71593020108.png",
       "strLeague": "Portuguese LigaPro",
       "strTimestamp": "2026-12-27T20:30:00"
+    },
+    "2939240": {
+      "idEvent": "2939240",
+      "idHomeTeam": "153076",
+      "idAwayTeam": "139116",
+      "strHomeTeam": "Treasure Beach",
+      "strAwayTeam": "Waterhouse",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/txibpd1756831730.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/a3feu21582145219.png",
+      "strLeague": "Jamaican Premier League",
+      "strTimestamp": "2026-12-27T20:00:00"
     },
     "2939190": {
       "idEvent": "2939190",
