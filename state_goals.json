@@ -351,18 +351,6 @@
       0,
       1
     ],
-    "tsdb2585649": [
-      0,
-      0
-    ],
-    "tsdb2585648": [
-      1,
-      2
-    ],
-    "tsdb2585647": [
-      1,
-      1
-    ],
     "tsdb2553708": [
       0,
       1
@@ -371,21 +359,13 @@
       0,
       0
     ],
-    "tsdb2553710": [
-      2,
-      0
-    ],
     "tsdb2553711": [
       0,
       1
     ],
-    "tsdb2625378": [
-      0,
-      1
-    ],
-    "tsdb2625377": [
-      0,
-      1
+    "tsdb2553710": [
+      2,
+      0
     ],
     "tsdb2617244": [
       1,
@@ -1133,11 +1113,6 @@
   },
   "live_posts": [
     {
-      "post_id": "1468199799703948_122123112459541129",
-      "created_at": "2026-12-27T14:30:21.997755+00:00",
-      "expire_at": "2026-12-27T14:58:21.997755+00:00"
-    },
-    {
       "post_id": "1468199799703948_122123113905541129",
       "created_at": "2026-12-27T14:35:21.499199+00:00",
       "expire_at": "2026-12-27T15:05:21.499199+00:00"
@@ -1161,6 +1136,11 @@
       "post_id": "1468199799703948_122123117415541129",
       "created_at": "2026-12-27T14:55:25.276922+00:00",
       "expire_at": "2026-12-27T15:10:25.276922+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123118441541129",
+      "created_at": "2026-12-27T15:00:29.528397+00:00",
+      "expire_at": "2026-12-27T15:18:29.528397+00:00"
     }
   ],
   "live_seen": [
@@ -1179,13 +1159,10 @@
     "tsdb2657243",
     "tsdb2513067",
     "tsdb2603740",
-    "tsdb2585649",
-    "tsdb2585648",
-    "tsdb2585647",
     "tsdb2553708",
     "tsdb2553713",
-    "tsdb2553710",
     "tsdb2553711",
+    "tsdb2553710",
     "tsdb2617244",
     "tsdb2580500",
     "tsdb2580497"
@@ -1217,17 +1194,6 @@
       "strLeague": "Cameroonian Elite One",
       "strTimestamp": "2026-12-27T14:30:00"
     },
-    "2628705": {
-      "idEvent": "2628705",
-      "idHomeTeam": "153214",
-      "idAwayTeam": "157545",
-      "strHomeTeam": "Aigle Royal",
-      "strAwayTeam": "Unisport du Haut-Nkam",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/m6avdf1759161434.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/g00t5a1793033949.png",
-      "strLeague": "Cameroonian Elite One",
-      "strTimestamp": "2026-12-27T14:30:00"
-    },
     "2657243": {
       "idEvent": "2657243",
       "idHomeTeam": "138840",
@@ -1237,6 +1203,17 @@
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/t2xqqm1674614389.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/imop7n1609282614.png",
       "strLeague": "Moroccan Botola 2",
+      "strTimestamp": "2026-12-27T14:30:00"
+    },
+    "2628705": {
+      "idEvent": "2628705",
+      "idHomeTeam": "153214",
+      "idAwayTeam": "157545",
+      "strHomeTeam": "Aigle Royal",
+      "strAwayTeam": "Unisport du Haut-Nkam",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/m6avdf1759161434.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/g00t5a1793033949.png",
+      "strLeague": "Cameroonian Elite One",
       "strTimestamp": "2026-12-27T14:30:00"
     },
     "2628709": {
@@ -1283,28 +1260,6 @@
       "strLeague": "Tunisian Ligue 1",
       "strTimestamp": "2026-12-27T13:00:00"
     },
-    "2546208": {
-      "idEvent": "2546208",
-      "idHomeTeam": "156307",
-      "idAwayTeam": "150506",
-      "strHomeTeam": "Kelantan Red Warrior",
-      "strAwayTeam": "Melaka",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xf7fjq1784826024.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ozqigw1735665211.png",
-      "strLeague": "Malaysian Super League",
-      "strTimestamp": "2026-12-27T13:00:00"
-    },
-    "2553710": {
-      "idEvent": "2553710",
-      "idHomeTeam": "139862",
-      "idAwayTeam": "139865",
-      "strHomeTeam": "Club Africain",
-      "strAwayTeam": "CS Hammam-Lif",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/2gijg71753933998.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/gj23q71589898013.png",
-      "strLeague": "Tunisian Ligue 1",
-      "strTimestamp": "2026-12-27T13:00:00"
-    },
     "2603740": {
       "idEvent": "2603740",
       "idHomeTeam": "138029",
@@ -1338,37 +1293,26 @@
       "strLeague": "Zambia Super League",
       "strTimestamp": "2026-12-27T13:00:00"
     },
-    "2585649": {
-      "idEvent": "2585649",
-      "idHomeTeam": "145576",
-      "idAwayTeam": "145577",
-      "strHomeTeam": "Etoile de l'Est",
-      "strAwayTeam": "Gasogi United",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/yesln01787610546.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/oh8rfm1764194405.png",
-      "strLeague": "Rwandan National Soccer League",
+    "2546208": {
+      "idEvent": "2546208",
+      "idHomeTeam": "156307",
+      "idAwayTeam": "150506",
+      "strHomeTeam": "Kelantan Red Warrior",
+      "strAwayTeam": "Melaka",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xf7fjq1784826024.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ozqigw1735665211.png",
+      "strLeague": "Malaysian Super League",
       "strTimestamp": "2026-12-27T13:00:00"
     },
-    "2585648": {
-      "idEvent": "2585648",
-      "idHomeTeam": "149205",
-      "idAwayTeam": "139779",
-      "strHomeTeam": "Amagaju",
-      "strAwayTeam": "Rayon Sports",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/6by1kg1764193434.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/a8ptnh1764214223.png",
-      "strLeague": "Rwandan National Soccer League",
-      "strTimestamp": "2026-12-27T13:00:00"
-    },
-    "2585647": {
-      "idEvent": "2585647",
-      "idHomeTeam": "142437",
-      "idAwayTeam": "145584",
-      "strHomeTeam": "Kigali",
-      "strAwayTeam": "Rwanda Police",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/18rnb81758073248.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/y4l8jd1764193894.png",
-      "strLeague": "Rwandan National Soccer League",
+    "2553710": {
+      "idEvent": "2553710",
+      "idHomeTeam": "139862",
+      "idAwayTeam": "139865",
+      "strHomeTeam": "Club Africain",
+      "strAwayTeam": "CS Hammam-Lif",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/2gijg71753933998.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/gj23q71589898013.png",
+      "strLeague": "Tunisian Ligue 1",
       "strTimestamp": "2026-12-27T13:00:00"
     },
     "2513067": {
