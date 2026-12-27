@@ -962,14 +962,14 @@
       "post_id": "1468199799703948_122123021385541129",
       "deleted": false,
       "created_at": "2026-12-27T07:50:41.915839+00:00"
+    },
+    "tsdb2661565": {
+      "post_id": "1468199799703948_122123025999541129",
+      "deleted": false,
+      "created_at": "2026-12-27T08:10:26.463526+00:00"
     }
   },
   "live_posts": [
-    {
-      "post_id": "1468199799703948_122123019825541129",
-      "created_at": "2026-12-27T07:40:21.397413+00:00",
-      "expire_at": "2026-12-27T08:08:21.397413+00:00"
-    },
     {
       "post_id": "1468199799703948_122123022591541129",
       "created_at": "2026-12-27T07:55:37.560864+00:00",
@@ -984,27 +984,19 @@
       "post_id": "1468199799703948_122123024937541129",
       "created_at": "2026-12-27T08:05:42.826538+00:00",
       "expire_at": "2026-12-27T08:20:42.826538+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123025951541129",
+      "created_at": "2026-12-27T08:10:17.520976+00:00",
+      "expire_at": "2026-12-27T08:30:17.520976+00:00"
     }
   ],
   "live_seen": [
-    "401892115",
-    "tsdb2661565"
+    "401892115"
   ],
   "ft_hold": {
-    "401913214": "2026-12-27T08:07:35.075918+00:00"
+    "tsdb2661565": "2026-12-27T08:26:17.520932+00:00"
   },
-  "tsdb_live": {
-    "2661565": {
-      "idEvent": "2661565",
-      "idHomeTeam": "137707",
-      "idAwayTeam": "137720",
-      "strHomeTeam": "Kashima Antlers",
-      "strAwayTeam": "Yokohama FC",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/2s8ady1578238881.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/k5f7kz1578240065.png",
-      "strLeague": "Japan Emperors Cup",
-      "strTimestamp": "2026-12-27T06:05:00"
-    }
-  },
+  "tsdb_live": {},
   "daily_schedule_date": "2026-12-27"
 }
