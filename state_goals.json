@@ -1177,14 +1177,14 @@
       "post_id": "1468199799703948_122123128917541129",
       "deleted": false,
       "created_at": "2026-12-27T16:00:32.368570+00:00"
+    },
+    "tsdb2617244": {
+      "post_id": "1468199799703948_122123130123541129",
+      "deleted": false,
+      "created_at": "2026-12-27T16:05:23.855487+00:00"
     }
   },
   "live_posts": [
-    {
-      "post_id": "1468199799703948_122123124627541129",
-      "created_at": "2026-12-27T15:35:18.599838+00:00",
-      "expire_at": "2026-12-27T16:01:18.599838+00:00"
-    },
     {
       "post_id": "1468199799703948_122123125347541129",
       "created_at": "2026-12-27T15:40:19.715257+00:00",
@@ -1209,11 +1209,18 @@
       "post_id": "1468199799703948_122123128863541129",
       "created_at": "2026-12-27T16:00:28.063930+00:00",
       "expire_at": "2026-12-27T16:21:28.063930+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123130075541129",
+      "created_at": "2026-12-27T16:05:20.457120+00:00",
+      "expire_at": "2026-12-27T16:21:20.457120+00:00"
     }
   ],
   "live_seen": [
     "401878905",
     "401885351",
+    "401912622",
+    "tsdb2631113",
     "tsdb2628717",
     "tsdb2628705",
     "tsdb2628709",
@@ -1229,7 +1236,7 @@
     "tsdb2513067",
     "tsdb2603742",
     "tsdb2603738",
-    "tsdb2617244"
+    "tsdb2585650"
   ],
   "ft_hold": {
     "401878736": "2026-12-27T16:15:19.752277+00:00",
@@ -1238,7 +1245,8 @@
     "401899477": "2026-12-27T16:18:28.063864+00:00",
     "401899475": "2026-12-27T16:15:28.063864+00:00",
     "401899474": "2026-12-27T16:17:28.063864+00:00",
-    "401899470": "2026-12-27T16:18:28.063864+00:00"
+    "401899470": "2026-12-27T16:18:28.063864+00:00",
+    "tsdb2617244": "2026-12-27T16:23:20.457075+00:00"
   },
   "tsdb_live": {
     "2603742": {
@@ -1262,6 +1270,28 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/uqfwdb1774579728.png",
       "strLeague": "Qatar QSL Cup",
       "strTimestamp": "2026-12-27T15:30:00"
+    },
+    "2585650": {
+      "idEvent": "2585650",
+      "idHomeTeam": "139750",
+      "idAwayTeam": "145580",
+      "strHomeTeam": "Al-Merrikh",
+      "strAwayTeam": "Kiyovu Sports",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ys6n6s1736436881.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/vnu9wg1759702976.png",
+      "strLeague": "Rwandan National Soccer League",
+      "strTimestamp": "2026-12-27T16:00:00"
+    },
+    "2631113": {
+      "idEvent": "2631113",
+      "idHomeTeam": "143645",
+      "idAwayTeam": "146981",
+      "strHomeTeam": "Khalidiya",
+      "strAwayTeam": "Sitra",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/h9pyg11720076059.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/llw5l71663005265.png",
+      "strLeague": "Bahrain Premier League",
+      "strTimestamp": "2026-12-27T16:00:00"
     },
     "2628717": {
       "idEvent": "2628717",
@@ -1317,17 +1347,6 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/kuayxa1793032301.png",
       "strLeague": "Cameroonian Elite One",
       "strTimestamp": "2026-12-27T14:30:00"
-    },
-    "2617244": {
-      "idEvent": "2617244",
-      "idHomeTeam": "157431",
-      "idAwayTeam": "148507",
-      "strHomeTeam": "Caerphilly Athletic",
-      "strAwayTeam": "Trethomas Bluebirds",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/0o6t2h1791736832.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/qt1fw11719236316.png",
-      "strLeague": "Welsh Cymru North-South",
-      "strTimestamp": "2026-12-27T14:00:00"
     },
     "2513067": {
       "idEvent": "2513067",
