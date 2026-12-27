@@ -361,19 +361,27 @@
       0,
       0
     ],
-    "tsdb2625376": [
+    "tsdb2553708": [
       0,
-      0
+      1
     ],
     "tsdb2625378": [
       0,
       1
+    ],
+    "tsdb2625376": [
+      0,
+      0
     ],
     "tsdb2625377": [
       0,
       1
     ],
     "tsdb2580497": [
+      0,
+      0
+    ],
+    "tsdb2580500": [
       0,
       0
     ]
@@ -1096,11 +1104,6 @@
   },
   "live_posts": [
     {
-      "post_id": "1468199799703948_122123097579541129",
-      "created_at": "2026-12-27T13:30:25.384936+00:00",
-      "expire_at": "2026-12-27T13:56:25.384936+00:00"
-    },
-    {
       "post_id": "1468199799703948_122123099751541129",
       "created_at": "2026-12-27T13:40:25.224266+00:00",
       "expire_at": "2026-12-27T14:01:25.224266+00:00"
@@ -1119,6 +1122,11 @@
       "post_id": "1468199799703948_122123102871541129",
       "created_at": "2026-12-27T13:55:23.599876+00:00",
       "expire_at": "2026-12-27T14:17:23.599876+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123103939541129",
+      "created_at": "2026-12-27T14:00:29.085599+00:00",
+      "expire_at": "2026-12-27T14:16:29.085599+00:00"
     }
   ],
   "live_seen": [
@@ -1133,41 +1141,41 @@
     "tsdb2585648",
     "tsdb2585647",
     "tsdb2544313",
-    "tsdb2553708",
     "tsdb2553710",
     "tsdb2553711",
     "tsdb2553713",
-    "tsdb2625376",
+    "tsdb2553708",
     "tsdb2625378",
+    "tsdb2625376",
     "tsdb2625377",
-    "tsdb2580500",
-    "tsdb2580497"
+    "tsdb2580497",
+    "tsdb2580500"
   ],
   "ft_hold": {
     "401878299": "2026-12-27T14:12:23.599834+00:00"
   },
   "tsdb_live": {
-    "2580500": {
-      "idEvent": "2580500",
-      "idHomeTeam": "147555",
-      "idAwayTeam": "139098",
-      "strHomeTeam": "Mutondo Stars",
-      "strAwayTeam": "ZESCO United",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ndmlx51721323058.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/poicn31721323924.png",
-      "strLeague": "Zambia Super League",
-      "strTimestamp": "2026-12-27T13:00:00"
+    "2625378": {
+      "idEvent": "2625378",
+      "idHomeTeam": "157560",
+      "idAwayTeam": "137840",
+      "strHomeTeam": "Al-Ittifaq Dubai",
+      "strAwayTeam": "Al Fujairah",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/fg9oz31793386633.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/29ca1g1796008935.png",
+      "strLeague": "UAE First Division League",
+      "strTimestamp": "2026-12-27T12:50:00"
     },
-    "2553708": {
-      "idEvent": "2553708",
-      "idHomeTeam": "139866",
-      "idAwayTeam": "139867",
-      "strHomeTeam": "CS Sfaxien",
-      "strAwayTeam": "ES Métlaoui",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/d89tpa1589898020.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/tpfo8k1753933830.png",
-      "strLeague": "Tunisian Ligue 1",
-      "strTimestamp": "2026-12-27T13:00:00"
+    "2625376": {
+      "idEvent": "2625376",
+      "idHomeTeam": "146536",
+      "idAwayTeam": "142320",
+      "strHomeTeam": "Dibba Al-Fujairah",
+      "strAwayTeam": "Al Urooba",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/5a1f5u1753982384.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/023gkb1625755739.png",
+      "strLeague": "UAE First Division League",
+      "strTimestamp": "2026-12-27T12:45:00"
     },
     "2608820": {
       "idEvent": "2608820",
@@ -1202,17 +1210,6 @@
       "strLeague": "Ethiopian Premier League",
       "strTimestamp": "2026-12-27T12:00:00"
     },
-    "2577342": {
-      "idEvent": "2577342",
-      "idHomeTeam": "139356",
-      "idAwayTeam": "152568",
-      "strHomeTeam": "Persib Bandung",
-      "strAwayTeam": "PSIM Yogyakarta",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/yicyke1733590181.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ve72hm1752706312.png",
-      "strLeague": "Indonesian Super League",
-      "strTimestamp": "2026-12-27T12:00:00"
-    },
     "2544313": {
       "idEvent": "2544313",
       "idHomeTeam": "139227",
@@ -1224,27 +1221,16 @@
       "strLeague": "Thai League 1",
       "strTimestamp": "2026-12-27T12:00:00"
     },
-    "2625376": {
-      "idEvent": "2625376",
-      "idHomeTeam": "146536",
-      "idAwayTeam": "142320",
-      "strHomeTeam": "Dibba Al-Fujairah",
-      "strAwayTeam": "Al Urooba",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/5a1f5u1753982384.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/023gkb1625755739.png",
-      "strLeague": "UAE First Division League",
-      "strTimestamp": "2026-12-27T12:45:00"
-    },
-    "2625378": {
-      "idEvent": "2625378",
-      "idHomeTeam": "157560",
-      "idAwayTeam": "137840",
-      "strHomeTeam": "Al-Ittifaq Dubai",
-      "strAwayTeam": "Al Fujairah",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/fg9oz31793386633.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/29ca1g1796008935.png",
-      "strLeague": "UAE First Division League",
-      "strTimestamp": "2026-12-27T12:50:00"
+    "2577342": {
+      "idEvent": "2577342",
+      "idHomeTeam": "139356",
+      "idAwayTeam": "152568",
+      "strHomeTeam": "Persib Bandung",
+      "strAwayTeam": "PSIM Yogyakarta",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/yicyke1733590181.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ve72hm1752706312.png",
+      "strLeague": "Indonesian Super League",
+      "strTimestamp": "2026-12-27T12:00:00"
     },
     "2553710": {
       "idEvent": "2553710",
@@ -1334,6 +1320,17 @@
       "strLeague": "Tunisian Ligue 1",
       "strTimestamp": "2026-12-27T13:00:00"
     },
+    "2580500": {
+      "idEvent": "2580500",
+      "idHomeTeam": "147555",
+      "idAwayTeam": "139098",
+      "strHomeTeam": "Mutondo Stars",
+      "strAwayTeam": "ZESCO United",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ndmlx51721323058.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/poicn31721323924.png",
+      "strLeague": "Zambia Super League",
+      "strTimestamp": "2026-12-27T13:00:00"
+    },
     "2553713": {
       "idEvent": "2553713",
       "idHomeTeam": "139871",
@@ -1354,6 +1351,17 @@
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xf7fjq1784826024.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ozqigw1735665211.png",
       "strLeague": "Malaysian Super League",
+      "strTimestamp": "2026-12-27T13:00:00"
+    },
+    "2553708": {
+      "idEvent": "2553708",
+      "idHomeTeam": "139866",
+      "idAwayTeam": "139867",
+      "strHomeTeam": "CS Sfaxien",
+      "strAwayTeam": "ES Métlaoui",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/d89tpa1589898020.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/tpfo8k1753933830.png",
+      "strLeague": "Tunisian Ligue 1",
       "strTimestamp": "2026-12-27T13:00:00"
     }
   },
