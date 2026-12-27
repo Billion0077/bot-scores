@@ -1046,19 +1046,14 @@
       "post_id": "1468199799703948_122123093025541129",
       "deleted": false,
       "created_at": "2026-12-27T13:05:24.554629+00:00"
+    },
+    "401899473": {
+      "post_id": "1468199799703948_122123096613541129",
+      "deleted": false,
+      "created_at": "2026-12-27T13:25:37.355218+00:00"
     }
   },
   "live_posts": [
-    {
-      "post_id": "1468199799703948_122123092041541129",
-      "created_at": "2026-12-27T13:00:29.100500+00:00",
-      "expire_at": "2026-12-27T13:22:29.100500+00:00"
-    },
-    {
-      "post_id": "1468199799703948_122123092983541129",
-      "created_at": "2026-12-27T13:05:22.353479+00:00",
-      "expire_at": "2026-12-27T13:21:22.353479+00:00"
-    },
     {
       "post_id": "1468199799703948_122123093943541129",
       "created_at": "2026-12-27T13:10:20.077036+00:00",
@@ -1073,10 +1068,14 @@
       "post_id": "1468199799703948_122123095965541129",
       "created_at": "2026-12-27T13:20:31.533026+00:00",
       "expire_at": "2026-12-27T13:42:31.533026+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123096571541129",
+      "created_at": "2026-12-27T13:25:35.150360+00:00",
+      "expire_at": "2026-12-27T13:40:35.150360+00:00"
     }
   ],
   "live_seen": [
-    "401899473",
     "401878299",
     "401878901",
     "tsdb2608823",
@@ -1103,10 +1102,7 @@
     "tsdb2580497"
   ],
   "ft_hold": {
-    "tsdb2558211": "2026-12-27T13:24:22.353427+00:00",
-    "tsdb2513060": "2026-12-27T13:21:22.353427+00:00",
-    "tsdb2547004": "2026-12-27T13:25:22.353427+00:00",
-    "tsdb2544311": "2026-12-27T13:22:22.353427+00:00"
+    "401899473": "2026-12-27T13:45:35.150311+00:00"
   },
   "tsdb_live": {
     "2580500": {
@@ -1263,6 +1259,17 @@
       "strLeague": "UAE First Division League",
       "strTimestamp": "2026-12-27T12:45:00"
     },
+    "2631192": {
+      "idEvent": "2631192",
+      "idHomeTeam": "139346",
+      "idAwayTeam": "152476",
+      "strHomeTeam": "Kuching City",
+      "strAwayTeam": "Star City",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/49xztr1614887710.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/dk1jzt1795448940.png",
+      "strLeague": "Malaysian Super League",
+      "strTimestamp": "2026-12-27T12:15:00"
+    },
     "2608823": {
       "idEvent": "2608823",
       "idHomeTeam": "153585",
@@ -1339,17 +1346,6 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/zveh4e1615830076.png",
       "strLeague": "Ethiopian Premier League",
       "strTimestamp": "2026-12-27T12:30:00"
-    },
-    "2631192": {
-      "idEvent": "2631192",
-      "idHomeTeam": "139346",
-      "idAwayTeam": "152476",
-      "strHomeTeam": "Kuching City",
-      "strAwayTeam": "Star City",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/49xztr1614887710.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/dk1jzt1795448940.png",
-      "strLeague": "Malaysian Super League",
-      "strTimestamp": "2026-12-27T12:15:00"
     }
   },
   "daily_schedule_date": "2026-12-27"
