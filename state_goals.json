@@ -371,10 +371,6 @@
       1,
       2
     ],
-    "tsdb2585650": [
-      0,
-      0
-    ],
     "tsdb2938900": [
       0,
       1
@@ -1226,6 +1222,21 @@
       "post_id": "1468199799703948_122123153655541129",
       "deleted": false,
       "created_at": "2026-12-27T18:05:22.851535+00:00"
+    },
+    "tsdb2631113": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true
+    },
+    "tsdb2653290": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true
+    },
+    "401899476": {
+      "post_id": "1468199799703948_122123154525541129",
+      "deleted": false,
+      "created_at": "2026-12-27T18:10:27.514177+00:00"
     }
   },
   "live_posts": [
@@ -1248,16 +1259,18 @@
       "post_id": "1468199799703948_122123153619541129",
       "created_at": "2026-12-27T18:05:20.316474+00:00",
       "expire_at": "2026-12-27T18:32:20.316474+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123154471541129",
+      "created_at": "2026-12-27T18:10:24.927075+00:00",
+      "expire_at": "2026-12-27T18:33:24.927075+00:00"
     }
   ],
   "live_seen": [
     "401879195",
-    "401899476",
     "401878904",
     "tsdb2631112",
-    "tsdb2631113",
     "tsdb2561195",
-    "tsdb2653290",
     "tsdb2653806",
     "tsdb2653807",
     "tsdb2513065",
@@ -1268,7 +1281,10 @@
   ],
   "ft_hold": {
     "401912622": "2026-12-27T18:15:27.258503+00:00",
-    "tsdb2585650": "2026-12-27T18:23:20.316418+00:00"
+    "tsdb2585650": "2026-12-27T18:23:20.316418+00:00",
+    "401899476": "2026-12-27T18:27:24.927016+00:00",
+    "tsdb2631113": "2026-12-27T18:27:24.927016+00:00",
+    "tsdb2653290": "2026-12-27T18:29:24.927016+00:00"
   },
   "tsdb_live": {
     "2653806": {
@@ -1357,28 +1373,6 @@
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/tqoqzy1589802047.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/m6bwxr1589801997.png",
       "strLeague": "Bahrain Premier League",
-      "strTimestamp": "2026-12-27T16:00:00"
-    },
-    "2631113": {
-      "idEvent": "2631113",
-      "idHomeTeam": "143645",
-      "idAwayTeam": "146981",
-      "strHomeTeam": "Khalidiya",
-      "strAwayTeam": "Sitra",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/h9pyg11720076059.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/llw5l71663005265.png",
-      "strLeague": "Bahrain Premier League",
-      "strTimestamp": "2026-12-27T16:00:00"
-    },
-    "2653290": {
-      "idEvent": "2653290",
-      "idHomeTeam": "145515",
-      "idAwayTeam": "150051",
-      "strHomeTeam": "Gambia Ports Authority",
-      "strAwayTeam": "TMT",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/4rx99o1768776817.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/3mf05r1733072782.png",
-      "strLeague": "Gambia GFA League",
       "strTimestamp": "2026-12-27T16:00:00"
     },
     "2939125": {
