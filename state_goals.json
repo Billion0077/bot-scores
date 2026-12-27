@@ -379,10 +379,6 @@
       0,
       0
     ],
-    "tsdb2657240": [
-      0,
-      0
-    ],
     "tsdb2603742": [
       0,
       1
@@ -1186,19 +1182,14 @@
       "post_id": "1468199799703948_122123135289541129",
       "deleted": false,
       "created_at": "2026-12-27T16:30:31.316323+00:00"
+    },
+    "tsdb2628717": {
+      "post_id": "1468199799703948_122123137275541129",
+      "deleted": false,
+      "created_at": "2026-12-27T16:40:27.996664+00:00"
     }
   },
   "live_posts": [
-    {
-      "post_id": "1468199799703948_122123131437541129",
-      "created_at": "2026-12-27T16:10:24.103773+00:00",
-      "expire_at": "2026-12-27T16:36:24.103773+00:00"
-    },
-    {
-      "post_id": "1468199799703948_122123133843541129",
-      "created_at": "2026-12-27T16:20:20.806342+00:00",
-      "expire_at": "2026-12-27T16:35:20.806342+00:00"
-    },
     {
       "post_id": "1468199799703948_122123134521541129",
       "created_at": "2026-12-27T16:25:25.416690+00:00",
@@ -1213,6 +1204,11 @@
       "post_id": "1468199799703948_122123136165541129",
       "created_at": "2026-12-27T16:35:19.254559+00:00",
       "expire_at": "2026-12-27T17:04:19.254559+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123137221541129",
+      "created_at": "2026-12-27T16:40:25.657580+00:00",
+      "expire_at": "2026-12-27T17:03:25.657580+00:00"
     }
   ],
   "live_seen": [
@@ -1224,7 +1220,6 @@
     "tsdb2631112",
     "tsdb2631113",
     "tsdb2628708",
-    "tsdb2628717",
     "tsdb2561191",
     "tsdb2608819",
     "tsdb2653290",
@@ -1232,16 +1227,17 @@
     "tsdb2547282",
     "tsdb2547280",
     "tsdb2547279",
-    "tsdb2657240",
     "tsdb2653805",
     "tsdb2603742",
     "tsdb2603738",
     "tsdb2585650",
+    "tsdb2938900",
     "tsdb2938879",
     "tsdb2938860"
   ],
   "ft_hold": {
-    "tsdb2628709": "2026-12-27T16:49:28.163843+00:00"
+    "tsdb2628709": "2026-12-27T16:49:28.163843+00:00",
+    "tsdb2628717": "2026-12-27T16:57:25.657525+00:00"
   },
   "tsdb_live": {
     "2653290": {
@@ -1277,6 +1273,17 @@
       "strLeague": "Moroccan Championship",
       "strTimestamp": "2026-12-27T16:00:00"
     },
+    "2585650": {
+      "idEvent": "2585650",
+      "idHomeTeam": "139750",
+      "idAwayTeam": "145580",
+      "strHomeTeam": "Al-Merrikh",
+      "strAwayTeam": "Kiyovu Sports",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ys6n6s1736436881.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/vnu9wg1759702976.png",
+      "strLeague": "Rwandan National Soccer League",
+      "strTimestamp": "2026-12-27T16:00:00"
+    },
     "2631113": {
       "idEvent": "2631113",
       "idHomeTeam": "143645",
@@ -1288,16 +1295,16 @@
       "strLeague": "Bahrain Premier League",
       "strTimestamp": "2026-12-27T16:00:00"
     },
-    "2585650": {
-      "idEvent": "2585650",
-      "idHomeTeam": "139750",
-      "idAwayTeam": "145580",
-      "strHomeTeam": "Al-Merrikh",
-      "strAwayTeam": "Kiyovu Sports",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ys6n6s1736436881.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/vnu9wg1759702976.png",
-      "strLeague": "Rwandan National Soccer League",
-      "strTimestamp": "2026-12-27T16:00:00"
+    "2938900": {
+      "idEvent": "2938900",
+      "idHomeTeam": "149365",
+      "idAwayTeam": "139292",
+      "strHomeTeam": "AJEL Rufisque",
+      "strAwayTeam": "Pikine",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/4dg71c1727194420.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xgrkyp1720157272.png",
+      "strLeague": "Senegal Ligue 1",
+      "strTimestamp": "2026-12-27T16:30:00"
     },
     "2938879": {
       "idEvent": "2938879",
@@ -1320,6 +1327,28 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/mn0xh51793141365.png",
       "strLeague": "Senegal Ligue 1",
       "strTimestamp": "2026-12-27T16:30:00"
+    },
+    "2603742": {
+      "idEvent": "2603742",
+      "idHomeTeam": "137995",
+      "idAwayTeam": "138052",
+      "strHomeTeam": "Qatar SC",
+      "strAwayTeam": "Umm-Salal",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/3c07ob1774579037.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/0sw0601635871111.png",
+      "strLeague": "Qatar QSL Cup",
+      "strTimestamp": "2026-12-27T15:30:00"
+    },
+    "2603738": {
+      "idEvent": "2603738",
+      "idHomeTeam": "138035",
+      "idAwayTeam": "141176",
+      "strHomeTeam": "Al-Sailiya",
+      "strAwayTeam": "Muaither SC",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/0h7hsd1784570223.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/uqfwdb1774579728.png",
+      "strLeague": "Qatar QSL Cup",
+      "strTimestamp": "2026-12-27T15:30:00"
     },
     "2561191": {
       "idEvent": "2561191",
@@ -1397,50 +1426,6 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/r5orqa1615830067.png",
       "strLeague": "Ethiopian Premier League",
       "strTimestamp": "2026-12-27T15:00:00"
-    },
-    "2657240": {
-      "idEvent": "2657240",
-      "idHomeTeam": "138851",
-      "idAwayTeam": "136411",
-      "strHomeTeam": "Chabab Ben Guerir",
-      "strAwayTeam": "Olympique Khouribga",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/nekdnw1674614179.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/sr09hr1609260910.png",
-      "strLeague": "Moroccan Botola 2",
-      "strTimestamp": "2026-12-27T14:30:00"
-    },
-    "2628717": {
-      "idEvent": "2628717",
-      "idHomeTeam": "157549",
-      "idAwayTeam": "142438",
-      "strHomeTeam": "Abong-Mbang",
-      "strAwayTeam": "Coton Sport de Garoua",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/sks4ad1793158653.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/qcn7721714346726.png",
-      "strLeague": "Cameroonian Elite One",
-      "strTimestamp": "2026-12-27T14:30:00"
-    },
-    "2603742": {
-      "idEvent": "2603742",
-      "idHomeTeam": "137995",
-      "idAwayTeam": "138052",
-      "strHomeTeam": "Qatar SC",
-      "strAwayTeam": "Umm-Salal",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/3c07ob1774579037.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/0sw0601635871111.png",
-      "strLeague": "Qatar QSL Cup",
-      "strTimestamp": "2026-12-27T15:30:00"
-    },
-    "2603738": {
-      "idEvent": "2603738",
-      "idHomeTeam": "138035",
-      "idAwayTeam": "141176",
-      "strHomeTeam": "Al-Sailiya",
-      "strAwayTeam": "Muaither SC",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/0h7hsd1784570223.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/uqfwdb1774579728.png",
-      "strLeague": "Qatar QSL Cup",
-      "strTimestamp": "2026-12-27T15:30:00"
     }
   },
   "daily_schedule_date": "2026-12-27"
