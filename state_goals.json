@@ -363,6 +363,10 @@
       0,
       0
     ],
+    "tsdb2653290": [
+      1,
+      2
+    ],
     "tsdb2547285": [
       0,
       1
@@ -379,6 +383,10 @@
       0,
       0
     ],
+    "tsdb2653805": [
+      1,
+      1
+    ],
     "tsdb2603742": [
       0,
       1
@@ -386,6 +394,10 @@
     "tsdb2603738": [
       1,
       2
+    ],
+    "tsdb2585650": [
+      0,
+      0
     ]
   },
   "recap": {
@@ -1209,6 +1221,11 @@
       "post_id": "1468199799703948_122123139759541129",
       "created_at": "2026-12-27T16:50:25.291465+00:00",
       "expire_at": "2026-12-27T17:16:25.291465+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123141079541129",
+      "created_at": "2026-12-27T16:55:16.895583+00:00",
+      "expire_at": "2026-12-27T17:22:16.895583+00:00"
     }
   ],
   "live_seen": [
@@ -1272,17 +1289,6 @@
       "strLeague": "Senegal Ligue 1",
       "strTimestamp": "2026-12-27T16:30:00"
     },
-    "2653290": {
-      "idEvent": "2653290",
-      "idHomeTeam": "145515",
-      "idAwayTeam": "150051",
-      "strHomeTeam": "Gambia Ports Authority",
-      "strAwayTeam": "TMT",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/4rx99o1768776817.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/3mf05r1733072782.png",
-      "strLeague": "Gambia GFA League",
-      "strTimestamp": "2026-12-27T16:00:00"
-    },
     "2631112": {
       "idEvent": "2631112",
       "idHomeTeam": "139832",
@@ -1292,28 +1298,6 @@
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/tqoqzy1589802047.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/m6bwxr1589801997.png",
       "strLeague": "Bahrain Premier League",
-      "strTimestamp": "2026-12-27T16:00:00"
-    },
-    "2653805": {
-      "idEvent": "2653805",
-      "idHomeTeam": "153100",
-      "idAwayTeam": "136404",
-      "strHomeTeam": "Amal Tiznit",
-      "strAwayTeam": "Raja Casablanca",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/yrui4p1788072068.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/1cg64m1551428003.png",
-      "strLeague": "Moroccan Championship",
-      "strTimestamp": "2026-12-27T16:00:00"
-    },
-    "2585650": {
-      "idEvent": "2585650",
-      "idHomeTeam": "139750",
-      "idAwayTeam": "145580",
-      "strHomeTeam": "Al-Merrikh",
-      "strAwayTeam": "Kiyovu Sports",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ys6n6s1736436881.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/vnu9wg1759702976.png",
-      "strLeague": "Rwandan National Soccer League",
       "strTimestamp": "2026-12-27T16:00:00"
     },
     "2631113": {
@@ -1425,6 +1409,39 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/r5orqa1615830067.png",
       "strLeague": "Ethiopian Premier League",
       "strTimestamp": "2026-12-27T15:00:00"
+    },
+    "2653805": {
+      "idEvent": "2653805",
+      "idHomeTeam": "153100",
+      "idAwayTeam": "136404",
+      "strHomeTeam": "Amal Tiznit",
+      "strAwayTeam": "Raja Casablanca",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/yrui4p1788072068.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/1cg64m1551428003.png",
+      "strLeague": "Moroccan Championship",
+      "strTimestamp": "2026-12-27T16:00:00"
+    },
+    "2653290": {
+      "idEvent": "2653290",
+      "idHomeTeam": "145515",
+      "idAwayTeam": "150051",
+      "strHomeTeam": "Gambia Ports Authority",
+      "strAwayTeam": "TMT",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/4rx99o1768776817.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/3mf05r1733072782.png",
+      "strLeague": "Gambia GFA League",
+      "strTimestamp": "2026-12-27T16:00:00"
+    },
+    "2585650": {
+      "idEvent": "2585650",
+      "idHomeTeam": "139750",
+      "idAwayTeam": "145580",
+      "strHomeTeam": "Al-Merrikh",
+      "strAwayTeam": "Kiyovu Sports",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ys6n6s1736436881.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/vnu9wg1759702976.png",
+      "strLeague": "Rwandan National Soccer League",
+      "strTimestamp": "2026-12-27T16:00:00"
     }
   },
   "daily_schedule_date": "2026-12-27"
