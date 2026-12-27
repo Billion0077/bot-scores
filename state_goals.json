@@ -926,11 +926,6 @@
   },
   "live_posts": [
     {
-      "post_id": "1468199799703948_122122967415541129",
-      "created_at": "2026-12-27T02:15:18.922074+00:00",
-      "expire_at": "2026-12-27T02:44:18.922074+00:00"
-    },
-    {
       "post_id": "1468199799703948_122122968255541129",
       "created_at": "2026-12-27T02:20:29.680082+00:00",
       "expire_at": "2026-12-27T02:47:29.680082+00:00"
@@ -954,24 +949,17 @@
       "post_id": "1468199799703948_122122970409541129",
       "created_at": "2026-12-27T02:40:23.107212+00:00",
       "expire_at": "2026-12-27T03:10:23.107212+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122122970871541129",
+      "created_at": "2026-12-27T02:45:23.856157+00:00",
+      "expire_at": "2026-12-27T03:13:23.856157+00:00"
     }
   ],
   "live_seen": [
-    "tsdb2649390"
+    "401915248"
   ],
   "ft_hold": {},
-  "tsdb_live": {
-    "2649390": {
-      "idEvent": "2649390",
-      "idHomeTeam": "139705",
-      "idAwayTeam": "139703",
-      "strHomeTeam": "Cartaginés",
-      "strAwayTeam": "Alajuelense",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/0mo64x1589122311.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/zi9ft21707630526.png",
-      "strLeague": "Costa-Rica Liga FPD",
-      "strTimestamp": "2026-12-27T02:00:00"
-    }
-  },
+  "tsdb_live": {},
   "daily_schedule_date": "2026-12-26"
 }
