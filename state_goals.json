@@ -311,10 +311,6 @@
       2,
       1
     ],
-    "tsdb2608820": [
-      0,
-      0
-    ],
     "tsdb2546208": [
       0,
       0
@@ -351,11 +347,11 @@
       0,
       1
     ],
-    "tsdb2625377": [
+    "tsdb2625378": [
       0,
       1
     ],
-    "tsdb2625378": [
+    "tsdb2625377": [
       0,
       1
     ],
@@ -1086,6 +1082,11 @@
       "post_id": "1468199799703948_122123102925541129",
       "deleted": false,
       "created_at": "2026-12-27T13:55:25.719720+00:00"
+    },
+    "401878901": {
+      "post_id": "1468199799703948_122123112519541129",
+      "deleted": false,
+      "created_at": "2026-12-27T14:30:24.992343+00:00"
     }
   },
   "live_posts": [
@@ -1108,6 +1109,11 @@
       "post_id": "1468199799703948_122123110995541129",
       "created_at": "2026-12-27T14:25:19.607176+00:00",
       "expire_at": "2026-12-27T14:50:19.607176+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123112459541129",
+      "created_at": "2026-12-27T14:30:21.997755+00:00",
+      "expire_at": "2026-12-27T14:58:21.997755+00:00"
     }
   ],
   "live_seen": [
@@ -1118,8 +1124,7 @@
     "401899474",
     "401899471",
     "401899470",
-    "401878901",
-    "tsdb2608820",
+    "tsdb2628709",
     "tsdb2546208",
     "tsdb2513067",
     "tsdb2603740",
@@ -1130,14 +1135,16 @@
     "tsdb2553713",
     "tsdb2553710",
     "tsdb2553711",
-    "tsdb2625377",
     "tsdb2625378",
+    "tsdb2625377",
     "tsdb2625376",
     "tsdb2617244",
     "tsdb2580500",
     "tsdb2580497"
   ],
-  "ft_hold": {},
+  "ft_hold": {
+    "401878901": "2026-12-27T14:49:21.997692+00:00"
+  },
   "tsdb_live": {
     "2513067": {
       "idEvent": "2513067",
@@ -1160,6 +1167,17 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/qt1fw11719236316.png",
       "strLeague": "Welsh Cymru North-South",
       "strTimestamp": "2026-12-27T14:00:00"
+    },
+    "2628709": {
+      "idEvent": "2628709",
+      "idHomeTeam": "154898",
+      "idAwayTeam": "157542",
+      "strHomeTeam": "Dynamo Douala",
+      "strAwayTeam": "Canon Yaoundé",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/2fhngs1793032676.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/kuayxa1793032301.png",
+      "strLeague": "Cameroonian Elite One",
+      "strTimestamp": "2026-12-27T14:30:00"
     },
     "2553708": {
       "idEvent": "2553708",
@@ -1216,17 +1234,6 @@
       "strLeague": "Tunisian Ligue 1",
       "strTimestamp": "2026-12-27T13:00:00"
     },
-    "2603740": {
-      "idEvent": "2603740",
-      "idHomeTeam": "138029",
-      "idAwayTeam": "138049",
-      "strHomeTeam": "Al-Gharafa",
-      "strAwayTeam": "Al-Ahli Doha",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/a2gm031796080607.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/k9f8x71787934388.png",
-      "strLeague": "Qatar QSL Cup",
-      "strTimestamp": "2026-12-27T13:00:00"
-    },
     "2553711": {
       "idEvent": "2553711",
       "idHomeTeam": "144134",
@@ -1247,6 +1254,17 @@
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/34e2f31753985380.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/5vn9kl1721323840.png",
       "strLeague": "Zambia Super League",
+      "strTimestamp": "2026-12-27T13:00:00"
+    },
+    "2603740": {
+      "idEvent": "2603740",
+      "idHomeTeam": "138029",
+      "idAwayTeam": "138049",
+      "strHomeTeam": "Al-Gharafa",
+      "strAwayTeam": "Al-Ahli Doha",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/a2gm031796080607.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/k9f8x71787934388.png",
+      "strLeague": "Qatar QSL Cup",
       "strTimestamp": "2026-12-27T13:00:00"
     },
     "2585648": {
@@ -1282,17 +1300,6 @@
       "strLeague": "Rwandan National Soccer League",
       "strTimestamp": "2026-12-27T13:00:00"
     },
-    "2625377": {
-      "idEvent": "2625377",
-      "idHomeTeam": "157557",
-      "idAwayTeam": "157559",
-      "strHomeTeam": "Gulf United",
-      "strAwayTeam": "Dubai City",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/x1lv0v1793379228.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/gytj4v1796009051.png",
-      "strLeague": "UAE First Division League",
-      "strTimestamp": "2026-12-27T12:50:00"
-    },
     "2625378": {
       "idEvent": "2625378",
       "idHomeTeam": "157560",
@@ -1301,6 +1308,17 @@
       "strAwayTeam": "Al Fujairah",
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/fg9oz31793386633.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/29ca1g1796008935.png",
+      "strLeague": "UAE First Division League",
+      "strTimestamp": "2026-12-27T12:50:00"
+    },
+    "2625377": {
+      "idEvent": "2625377",
+      "idHomeTeam": "157557",
+      "idAwayTeam": "157559",
+      "strHomeTeam": "Gulf United",
+      "strAwayTeam": "Dubai City",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/x1lv0v1793379228.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/gytj4v1796009051.png",
       "strLeague": "UAE First Division League",
       "strTimestamp": "2026-12-27T12:50:00"
     },
@@ -1314,17 +1332,6 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/023gkb1625755739.png",
       "strLeague": "UAE First Division League",
       "strTimestamp": "2026-12-27T12:45:00"
-    },
-    "2608820": {
-      "idEvent": "2608820",
-      "idHomeTeam": "149377",
-      "idAwayTeam": "141032",
-      "strHomeTeam": "CBE SA",
-      "strAwayTeam": "Wolaitta Dicha",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/fn7am21727368578.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/zveh4e1615830076.png",
-      "strLeague": "Ethiopian Premier League",
-      "strTimestamp": "2026-12-27T12:30:00"
     }
   },
   "daily_schedule_date": "2026-12-27"
