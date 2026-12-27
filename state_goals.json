@@ -336,6 +336,14 @@
     "tsdb2625376": [
       0,
       0
+    ],
+    "tsdb2625378": [
+      0,
+      1
+    ],
+    "tsdb2625377": [
+      0,
+      1
     ]
   },
   "recap": {
@@ -1051,16 +1059,6 @@
   },
   "live_posts": [
     {
-      "post_id": "1468199799703948_122123095965541129",
-      "created_at": "2026-12-27T13:20:31.533026+00:00",
-      "expire_at": "2026-12-27T13:42:31.533026+00:00"
-    },
-    {
-      "post_id": "1468199799703948_122123096571541129",
-      "created_at": "2026-12-27T13:25:35.150360+00:00",
-      "expire_at": "2026-12-27T13:40:35.150360+00:00"
-    },
-    {
       "post_id": "1468199799703948_122123097579541129",
       "created_at": "2026-12-27T13:30:25.384936+00:00",
       "expire_at": "2026-12-27T13:56:25.384936+00:00"
@@ -1074,6 +1072,11 @@
       "post_id": "1468199799703948_122123099751541129",
       "created_at": "2026-12-27T13:40:25.224266+00:00",
       "expire_at": "2026-12-27T14:01:25.224266+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123101137541129",
+      "created_at": "2026-12-27T13:45:30.188895+00:00",
+      "expire_at": "2026-12-27T14:10:30.188895+00:00"
     }
   ],
   "live_seen": [
@@ -1085,18 +1088,18 @@
     "tsdb2546208",
     "tsdb2631192",
     "tsdb2603740",
-    "tsdb2585647",
     "tsdb2585649",
     "tsdb2585648",
+    "tsdb2585647",
     "tsdb2544313",
     "tsdb2547007",
     "tsdb2553708",
-    "tsdb2553710",
     "tsdb2553711",
+    "tsdb2553710",
     "tsdb2553713",
+    "tsdb2625376",
     "tsdb2625378",
     "tsdb2625377",
-    "tsdb2625376",
     "tsdb2580500",
     "tsdb2580497"
   ],
@@ -1123,17 +1126,6 @@
       "strAwayTeam": "ES Métlaoui",
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/d89tpa1589898020.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/tpfo8k1753933830.png",
-      "strLeague": "Tunisian Ligue 1",
-      "strTimestamp": "2026-12-27T13:00:00"
-    },
-    "2553710": {
-      "idEvent": "2553710",
-      "idHomeTeam": "139862",
-      "idAwayTeam": "139865",
-      "strHomeTeam": "Club Africain",
-      "strAwayTeam": "CS Hammam-Lif",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/2gijg71753933998.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/gj23q71589898013.png",
       "strLeague": "Tunisian Ligue 1",
       "strTimestamp": "2026-12-27T13:00:00"
     },
@@ -1170,15 +1162,15 @@
       "strLeague": "Zambia Super League",
       "strTimestamp": "2026-12-27T13:00:00"
     },
-    "2585647": {
-      "idEvent": "2585647",
-      "idHomeTeam": "142437",
-      "idAwayTeam": "145584",
-      "strHomeTeam": "Kigali",
-      "strAwayTeam": "Rwanda Police",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/18rnb81758073248.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/y4l8jd1764193894.png",
-      "strLeague": "Rwandan National Soccer League",
+    "2553710": {
+      "idEvent": "2553710",
+      "idHomeTeam": "139862",
+      "idAwayTeam": "139865",
+      "strHomeTeam": "Club Africain",
+      "strAwayTeam": "CS Hammam-Lif",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/2gijg71753933998.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/gj23q71589898013.png",
+      "strLeague": "Tunisian Ligue 1",
       "strTimestamp": "2026-12-27T13:00:00"
     },
     "2603740": {
@@ -1225,27 +1217,16 @@
       "strLeague": "Rwandan National Soccer League",
       "strTimestamp": "2026-12-27T13:00:00"
     },
-    "2625378": {
-      "idEvent": "2625378",
-      "idHomeTeam": "157560",
-      "idAwayTeam": "137840",
-      "strHomeTeam": "Al-Ittifaq Dubai",
-      "strAwayTeam": "Al Fujairah",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/fg9oz31793386633.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/29ca1g1796008935.png",
-      "strLeague": "UAE First Division League",
-      "strTimestamp": "2026-12-27T12:50:00"
-    },
-    "2625377": {
-      "idEvent": "2625377",
-      "idHomeTeam": "157557",
-      "idAwayTeam": "157559",
-      "strHomeTeam": "Gulf United",
-      "strAwayTeam": "Dubai City",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/x1lv0v1793379228.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/gytj4v1796009051.png",
-      "strLeague": "UAE First Division League",
-      "strTimestamp": "2026-12-27T12:50:00"
+    "2585647": {
+      "idEvent": "2585647",
+      "idHomeTeam": "142437",
+      "idAwayTeam": "145584",
+      "strHomeTeam": "Kigali",
+      "strAwayTeam": "Rwanda Police",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/18rnb81758073248.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/y4l8jd1764193894.png",
+      "strLeague": "Rwandan National Soccer League",
+      "strTimestamp": "2026-12-27T13:00:00"
     },
     "2608820": {
       "idEvent": "2608820",
@@ -1323,6 +1304,28 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/023gkb1625755739.png",
       "strLeague": "UAE First Division League",
       "strTimestamp": "2026-12-27T12:45:00"
+    },
+    "2625378": {
+      "idEvent": "2625378",
+      "idHomeTeam": "157560",
+      "idAwayTeam": "137840",
+      "strHomeTeam": "Al-Ittifaq Dubai",
+      "strAwayTeam": "Al Fujairah",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/fg9oz31793386633.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/29ca1g1796008935.png",
+      "strLeague": "UAE First Division League",
+      "strTimestamp": "2026-12-27T12:50:00"
+    },
+    "2625377": {
+      "idEvent": "2625377",
+      "idHomeTeam": "157557",
+      "idAwayTeam": "157559",
+      "strHomeTeam": "Gulf United",
+      "strAwayTeam": "Dubai City",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/x1lv0v1793379228.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/gytj4v1796009051.png",
+      "strLeague": "UAE First Division League",
+      "strTimestamp": "2026-12-27T12:50:00"
     }
   },
   "daily_schedule_date": "2026-12-27"
