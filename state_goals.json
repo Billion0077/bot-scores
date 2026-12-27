@@ -1,7 +1,5 @@
 {
-  "goals": {
-    "401878736": 4
-  },
+  "goals": {},
   "ht": {
     "401878737": [
       2,
@@ -162,6 +160,10 @@
     "401878901": [
       2,
       1
+    ],
+    "401878905": [
+      0,
+      0
     ],
     "401915248": [
       1,
@@ -350,6 +352,30 @@
     "tsdb2628709": [
       0,
       2
+    ],
+    "tsdb2561191": [
+      1,
+      0
+    ],
+    "tsdb2608819": [
+      0,
+      0
+    ],
+    "tsdb2547279": [
+      0,
+      0
+    ],
+    "tsdb2547280": [
+      0,
+      1
+    ],
+    "tsdb2547285": [
+      0,
+      1
+    ],
+    "tsdb2547282": [
+      1,
+      0
     ],
     "tsdb2657240": [
       0,
@@ -1112,6 +1138,21 @@
       "post_id": "1468199799703948_122123121033541129",
       "deleted": false,
       "created_at": "2026-12-27T15:15:23.790303+00:00"
+    },
+    "401899471": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true
+    },
+    "401878736": {
+      "post_id": "1468199799703948_122123127645541129",
+      "deleted": false,
+      "created_at": "2026-12-27T15:55:21.926426+00:00"
+    },
+    "401899479": {
+      "post_id": "1468199799703948_122123127723541129",
+      "deleted": false,
+      "created_at": "2026-12-27T15:55:21.926426+00:00"
     }
   },
   "live_posts": [
@@ -1139,15 +1180,17 @@
       "post_id": "1468199799703948_122123126775541129",
       "created_at": "2026-12-27T15:50:24.876231+00:00",
       "expire_at": "2026-12-27T16:05:24.876231+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123127603541129",
+      "created_at": "2026-12-27T15:55:19.752331+00:00",
+      "expire_at": "2026-12-27T16:21:19.752331+00:00"
     }
   ],
   "live_seen": [
-    "401878736",
-    "401899479",
     "401899477",
     "401899475",
     "401899474",
-    "401899471",
     "401899470",
     "401878905",
     "401885351",
@@ -1157,9 +1200,9 @@
     "tsdb2628709",
     "tsdb2561191",
     "tsdb2608819",
+    "tsdb2547279",
     "tsdb2547280",
     "tsdb2547285",
-    "tsdb2547279",
     "tsdb2547282",
     "tsdb2657240",
     "tsdb2657243",
@@ -1168,7 +1211,11 @@
     "tsdb2603738",
     "tsdb2617244"
   ],
-  "ft_hold": {},
+  "ft_hold": {
+    "401878736": "2026-12-27T16:15:19.752277+00:00",
+    "401899479": "2026-12-27T16:10:19.752277+00:00",
+    "401899471": "2026-12-27T16:11:19.752277+00:00"
+  },
   "tsdb_live": {
     "2603742": {
       "idEvent": "2603742",
@@ -1201,72 +1248,6 @@
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/l8ph1z1776727063.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8o27ie1793033101.png",
       "strLeague": "Cameroonian Elite One",
-      "strTimestamp": "2026-12-27T15:00:00"
-    },
-    "2561191": {
-      "idEvent": "2561191",
-      "idHomeTeam": "139841",
-      "idAwayTeam": "140796",
-      "strHomeTeam": "ENPPI",
-      "strAwayTeam": "National Bank of Egypt",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/m6p9ml1787512639.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/p0j65z1614891546.png",
-      "strLeague": "Egyptian Premier League",
-      "strTimestamp": "2026-12-27T15:00:00"
-    },
-    "2547280": {
-      "idEvent": "2547280",
-      "idHomeTeam": "141192",
-      "idAwayTeam": "141205",
-      "strHomeTeam": "Bechem United",
-      "strAwayTeam": "Medeama",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/y3uo7z1720155733.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/p8p3jr1617287252.png",
-      "strLeague": "Ghanaian Premier League",
-      "strTimestamp": "2026-12-27T15:00:00"
-    },
-    "2547285": {
-      "idEvent": "2547285",
-      "idHomeTeam": "149204",
-      "idAwayTeam": "141190",
-      "strHomeTeam": "Basake Holy Stars",
-      "strAwayTeam": "Aduana Stars",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/leig6d1723611120.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/5qeyq71617287049.png",
-      "strLeague": "Ghanaian Premier League",
-      "strTimestamp": "2026-12-27T15:00:00"
-    },
-    "2608819": {
-      "idEvent": "2608819",
-      "idHomeTeam": "141031",
-      "idAwayTeam": "141030",
-      "strHomeTeam": "Sidama Bunna",
-      "strAwayTeam": "Kidus Giorgis",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/45f96b1790265577.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/r5orqa1615830067.png",
-      "strLeague": "Ethiopian Premier League",
-      "strTimestamp": "2026-12-27T15:00:00"
-    },
-    "2547279": {
-      "idEvent": "2547279",
-      "idHomeTeam": "141194",
-      "idAwayTeam": "149202",
-      "strHomeTeam": "Dreams FC",
-      "strAwayTeam": "Young Apostles",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/df5ms11617287185.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ii961c1723610998.png",
-      "strLeague": "Ghanaian Premier League",
-      "strTimestamp": "2026-12-27T15:00:00"
-    },
-    "2547282": {
-      "idEvent": "2547282",
-      "idHomeTeam": "141201",
-      "idAwayTeam": "147674",
-      "strHomeTeam": "Karela United",
-      "strAwayTeam": "Heart of Lions",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/wx2ydh1617287231.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/lzgll01691565376.png",
-      "strLeague": "Ghanaian Premier League",
       "strTimestamp": "2026-12-27T15:00:00"
     },
     "2628717": {
@@ -1345,6 +1326,72 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/qt1fw11719236316.png",
       "strLeague": "Welsh Cymru North-South",
       "strTimestamp": "2026-12-27T14:00:00"
+    },
+    "2608819": {
+      "idEvent": "2608819",
+      "idHomeTeam": "141031",
+      "idAwayTeam": "141030",
+      "strHomeTeam": "Sidama Bunna",
+      "strAwayTeam": "Kidus Giorgis",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/45f96b1790265577.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/r5orqa1615830067.png",
+      "strLeague": "Ethiopian Premier League",
+      "strTimestamp": "2026-12-27T15:00:00"
+    },
+    "2561191": {
+      "idEvent": "2561191",
+      "idHomeTeam": "139841",
+      "idAwayTeam": "140796",
+      "strHomeTeam": "ENPPI",
+      "strAwayTeam": "National Bank of Egypt",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/m6p9ml1787512639.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/p0j65z1614891546.png",
+      "strLeague": "Egyptian Premier League",
+      "strTimestamp": "2026-12-27T15:00:00"
+    },
+    "2547279": {
+      "idEvent": "2547279",
+      "idHomeTeam": "141194",
+      "idAwayTeam": "149202",
+      "strHomeTeam": "Dreams FC",
+      "strAwayTeam": "Young Apostles",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/df5ms11617287185.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ii961c1723610998.png",
+      "strLeague": "Ghanaian Premier League",
+      "strTimestamp": "2026-12-27T15:00:00"
+    },
+    "2547280": {
+      "idEvent": "2547280",
+      "idHomeTeam": "141192",
+      "idAwayTeam": "141205",
+      "strHomeTeam": "Bechem United",
+      "strAwayTeam": "Medeama",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/y3uo7z1720155733.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/p8p3jr1617287252.png",
+      "strLeague": "Ghanaian Premier League",
+      "strTimestamp": "2026-12-27T15:00:00"
+    },
+    "2547285": {
+      "idEvent": "2547285",
+      "idHomeTeam": "149204",
+      "idAwayTeam": "141190",
+      "strHomeTeam": "Basake Holy Stars",
+      "strAwayTeam": "Aduana Stars",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/leig6d1723611120.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/5qeyq71617287049.png",
+      "strLeague": "Ghanaian Premier League",
+      "strTimestamp": "2026-12-27T15:00:00"
+    },
+    "2547282": {
+      "idEvent": "2547282",
+      "idHomeTeam": "141201",
+      "idAwayTeam": "147674",
+      "strHomeTeam": "Karela United",
+      "strAwayTeam": "Heart of Lions",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/wx2ydh1617287231.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/lzgll01691565376.png",
+      "strLeague": "Ghanaian Premier League",
+      "strTimestamp": "2026-12-27T15:00:00"
     }
   },
   "daily_schedule_date": "2026-12-27"
