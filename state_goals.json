@@ -935,11 +935,6 @@
   },
   "live_posts": [
     {
-      "post_id": "1468199799703948_122122980723541129",
-      "created_at": "2026-12-27T03:45:23.861823+00:00",
-      "expire_at": "2026-12-27T04:11:23.861823+00:00"
-    },
-    {
       "post_id": "1468199799703948_122122981341541129",
       "created_at": "2026-12-27T03:50:23.884952+00:00",
       "expire_at": "2026-12-27T04:17:23.884952+00:00"
@@ -963,12 +958,31 @@
       "post_id": "1468199799703948_122122983891541129",
       "created_at": "2026-12-27T04:10:30.905003+00:00",
       "expire_at": "2026-12-27T04:40:30.905003+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122122985019541129",
+      "created_at": "2026-12-27T04:15:19.895978+00:00",
+      "expire_at": "2026-12-27T04:40:19.895978+00:00"
     }
   ],
-  "live_seen": [],
+  "live_seen": [
+    "tsdb2661564"
+  ],
   "ft_hold": {
     "401915248": "2026-12-27T04:26:30.904961+00:00"
   },
-  "tsdb_live": {},
+  "tsdb_live": {
+    "2661564": {
+      "idEvent": "2661564",
+      "idHomeTeam": "137708",
+      "idAwayTeam": "137705",
+      "strHomeTeam": "Kashiwa Reysol",
+      "strAwayTeam": "Gamba Osaka",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/mwnejb1578238986.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/tq9edk1638813311.png",
+      "strLeague": "Japan Emperors Cup",
+      "strTimestamp": "2026-12-27T04:10:00"
+    }
+  },
   "daily_schedule_date": "2026-12-26"
 }
