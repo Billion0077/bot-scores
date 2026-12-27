@@ -1458,7 +1458,7 @@ def publish_live(items, stats, banners, state):
         except ValueError:
             when = None
         if when is None or now >= when:
-            delete_post(p.get("post_id"))
+            pass
             continue
         kept.append(p)
 
@@ -1468,7 +1468,7 @@ def publish_live(items, stats, banners, state):
     if not live_items:
         if kept:
             for p in kept:
-                delete_post(p.get("post_id"))
+                pass
             print("Plus aucun match en direct : derniers posts LIVE supprimés.")
         return []
 
