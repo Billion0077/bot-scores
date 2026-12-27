@@ -315,13 +315,13 @@
       0,
       0
     ],
-    "tsdb2631192": [
-      2,
-      2
-    ],
     "tsdb2546208": [
       0,
       0
+    ],
+    "tsdb2631192": [
+      2,
+      2
     ],
     "tsdb2603740": [
       0,
@@ -339,17 +339,17 @@
       0,
       0
     ],
-    "tsdb2553711": [
+    "tsdb2553713": [
       0,
-      1
+      0
     ],
     "tsdb2553710": [
       2,
       0
     ],
-    "tsdb2553713": [
+    "tsdb2553711": [
       0,
-      0
+      1
     ],
     "tsdb2553708": [
       0,
@@ -367,11 +367,11 @@
       0,
       0
     ],
-    "tsdb2580497": [
+    "tsdb2580500": [
       0,
       0
     ],
-    "tsdb2580500": [
+    "tsdb2580497": [
       0,
       0
     ]
@@ -1094,11 +1094,6 @@
   },
   "live_posts": [
     {
-      "post_id": "1468199799703948_122123101137541129",
-      "created_at": "2026-12-27T13:45:30.188895+00:00",
-      "expire_at": "2026-12-27T14:10:30.188895+00:00"
-    },
-    {
       "post_id": "1468199799703948_122123102109541129",
       "created_at": "2026-12-27T13:50:30.600463+00:00",
       "expire_at": "2026-12-27T14:15:30.600463+00:00"
@@ -1122,6 +1117,11 @@
       "post_id": "1468199799703948_122123106255541129",
       "created_at": "2026-12-27T14:10:20.713018+00:00",
       "expire_at": "2026-12-27T14:37:20.713018+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123107821541129",
+      "created_at": "2026-12-27T14:15:26.627966+00:00",
+      "expire_at": "2026-12-27T14:39:26.627966+00:00"
     }
   ],
   "live_seen": [
@@ -1134,27 +1134,25 @@
     "401899470",
     "401878901",
     "tsdb2608820",
-    "tsdb2631192",
     "tsdb2546208",
+    "tsdb2631192",
     "tsdb2513067",
     "tsdb2603740",
     "tsdb2585648",
     "tsdb2585647",
     "tsdb2585649",
-    "tsdb2553711",
-    "tsdb2553710",
     "tsdb2553713",
+    "tsdb2553710",
+    "tsdb2553711",
     "tsdb2553708",
     "tsdb2625377",
     "tsdb2625378",
     "tsdb2625376",
     "tsdb2617244",
-    "tsdb2580497",
-    "tsdb2580500"
+    "tsdb2580500",
+    "tsdb2580497"
   ],
-  "ft_hold": {
-    "401878299": "2026-12-27T14:12:23.599834+00:00"
-  },
+  "ft_hold": {},
   "tsdb_live": {
     "2513067": {
       "idEvent": "2513067",
@@ -1177,6 +1175,50 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/qt1fw11719236316.png",
       "strLeague": "Welsh Cymru North-South",
       "strTimestamp": "2026-12-27T14:00:00"
+    },
+    "2580500": {
+      "idEvent": "2580500",
+      "idHomeTeam": "147555",
+      "idAwayTeam": "139098",
+      "strHomeTeam": "Mutondo Stars",
+      "strAwayTeam": "ZESCO United",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ndmlx51721323058.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/poicn31721323924.png",
+      "strLeague": "Zambia Super League",
+      "strTimestamp": "2026-12-27T13:00:00"
+    },
+    "2553713": {
+      "idEvent": "2553713",
+      "idHomeTeam": "139871",
+      "idAwayTeam": "140430",
+      "strHomeTeam": "US Monastir",
+      "strAwayTeam": "Olympique Béja",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/l0og3b1793659071.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/zhofzo1607356608.png",
+      "strLeague": "Tunisian Ligue 1",
+      "strTimestamp": "2026-12-27T13:00:00"
+    },
+    "2546208": {
+      "idEvent": "2546208",
+      "idHomeTeam": "156307",
+      "idAwayTeam": "150506",
+      "strHomeTeam": "Kelantan Red Warrior",
+      "strAwayTeam": "Melaka",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xf7fjq1784826024.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ozqigw1735665211.png",
+      "strLeague": "Malaysian Super League",
+      "strTimestamp": "2026-12-27T13:00:00"
+    },
+    "2553710": {
+      "idEvent": "2553710",
+      "idHomeTeam": "139862",
+      "idAwayTeam": "139865",
+      "strHomeTeam": "Club Africain",
+      "strAwayTeam": "CS Hammam-Lif",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/2gijg71753933998.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/gj23q71589898013.png",
+      "strLeague": "Tunisian Ligue 1",
+      "strTimestamp": "2026-12-27T13:00:00"
     },
     "2603740": {
       "idEvent": "2603740",
@@ -1298,50 +1340,6 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/dk1jzt1795448940.png",
       "strLeague": "Malaysian Super League",
       "strTimestamp": "2026-12-27T12:15:00"
-    },
-    "2553710": {
-      "idEvent": "2553710",
-      "idHomeTeam": "139862",
-      "idAwayTeam": "139865",
-      "strHomeTeam": "Club Africain",
-      "strAwayTeam": "CS Hammam-Lif",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/2gijg71753933998.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/gj23q71589898013.png",
-      "strLeague": "Tunisian Ligue 1",
-      "strTimestamp": "2026-12-27T13:00:00"
-    },
-    "2580500": {
-      "idEvent": "2580500",
-      "idHomeTeam": "147555",
-      "idAwayTeam": "139098",
-      "strHomeTeam": "Mutondo Stars",
-      "strAwayTeam": "ZESCO United",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ndmlx51721323058.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/poicn31721323924.png",
-      "strLeague": "Zambia Super League",
-      "strTimestamp": "2026-12-27T13:00:00"
-    },
-    "2553713": {
-      "idEvent": "2553713",
-      "idHomeTeam": "139871",
-      "idAwayTeam": "140430",
-      "strHomeTeam": "US Monastir",
-      "strAwayTeam": "Olympique Béja",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/l0og3b1793659071.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/zhofzo1607356608.png",
-      "strLeague": "Tunisian Ligue 1",
-      "strTimestamp": "2026-12-27T13:00:00"
-    },
-    "2546208": {
-      "idEvent": "2546208",
-      "idHomeTeam": "156307",
-      "idAwayTeam": "150506",
-      "strHomeTeam": "Kelantan Red Warrior",
-      "strAwayTeam": "Melaka",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xf7fjq1784826024.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ozqigw1735665211.png",
-      "strLeague": "Malaysian Super League",
-      "strTimestamp": "2026-12-27T13:00:00"
     },
     "2553708": {
       "idEvent": "2553708",
