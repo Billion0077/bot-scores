@@ -371,10 +371,6 @@
       1,
       2
     ],
-    "tsdb2653805": [
-      1,
-      1
-    ],
     "tsdb2585650": [
       0,
       0
@@ -1225,6 +1221,11 @@
       "post_id": "1468199799703948_122123153025541129",
       "deleted": false,
       "created_at": "2026-12-27T18:00:29.885910+00:00"
+    },
+    "tsdb2585650": {
+      "post_id": "1468199799703948_122123153655541129",
+      "deleted": false,
+      "created_at": "2026-12-27T18:05:22.851535+00:00"
     }
   },
   "live_posts": [
@@ -1242,6 +1243,11 @@
       "post_id": "1468199799703948_122123152971541129",
       "created_at": "2026-12-27T18:00:27.258557+00:00",
       "expire_at": "2026-12-27T18:24:27.258557+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123153619541129",
+      "created_at": "2026-12-27T18:05:20.316474+00:00",
+      "expire_at": "2026-12-27T18:32:20.316474+00:00"
     }
   ],
   "live_seen": [
@@ -1250,18 +1256,65 @@
     "401878904",
     "tsdb2631112",
     "tsdb2631113",
+    "tsdb2561195",
     "tsdb2653290",
-    "tsdb2653805",
-    "tsdb2585650",
+    "tsdb2653806",
+    "tsdb2653807",
+    "tsdb2513065",
     "tsdb2938900",
     "tsdb2938879",
     "tsdb2938860",
     "tsdb2939125"
   ],
   "ft_hold": {
-    "401912622": "2026-12-27T18:15:27.258503+00:00"
+    "401912622": "2026-12-27T18:15:27.258503+00:00",
+    "tsdb2585650": "2026-12-27T18:23:20.316418+00:00"
   },
   "tsdb_live": {
+    "2653806": {
+      "idEvent": "2653806",
+      "idHomeTeam": "136402",
+      "idAwayTeam": "136409",
+      "strHomeTeam": "Wydad Casablanca",
+      "strAwayTeam": "Hassania Agadir",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/vio4271750784379.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/0ps0811573417879.png",
+      "strLeague": "Moroccan Championship",
+      "strTimestamp": "2026-12-27T18:00:00"
+    },
+    "2561195": {
+      "idEvent": "2561195",
+      "idHomeTeam": "139838",
+      "idAwayTeam": "138997",
+      "strHomeTeam": "Pyramids",
+      "strAwayTeam": "Zamalek",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8liy611607352549.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/tgekj81580930027.png",
+      "strLeague": "Egyptian Premier League",
+      "strTimestamp": "2026-12-27T18:00:00"
+    },
+    "2653807": {
+      "idEvent": "2653807",
+      "idHomeTeam": "138846",
+      "idAwayTeam": "136414",
+      "strHomeTeam": "Widad Temara",
+      "strAwayTeam": "IR Tanger",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/5vkykt1609282577.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/mv4lnb1551975475.png",
+      "strLeague": "Moroccan Championship",
+      "strTimestamp": "2026-12-27T18:00:00"
+    },
+    "2513065": {
+      "idEvent": "2513065",
+      "idHomeTeam": "143710",
+      "idAwayTeam": "134118",
+      "strHomeTeam": "Felgueiras",
+      "strAwayTeam": "Académica de Coimbra",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/yt6cw41720545499.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/mwdq0z1593020085.png",
+      "strLeague": "Portuguese LigaPro",
+      "strTimestamp": "2026-12-27T18:00:00"
+    },
     "2938900": {
       "idEvent": "2938900",
       "idHomeTeam": "149365",
@@ -1326,28 +1379,6 @@
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/4rx99o1768776817.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/3mf05r1733072782.png",
       "strLeague": "Gambia GFA League",
-      "strTimestamp": "2026-12-27T16:00:00"
-    },
-    "2585650": {
-      "idEvent": "2585650",
-      "idHomeTeam": "139750",
-      "idAwayTeam": "145580",
-      "strHomeTeam": "Al-Merrikh",
-      "strAwayTeam": "Kiyovu Sports",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ys6n6s1736436881.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/vnu9wg1759702976.png",
-      "strLeague": "Rwandan National Soccer League",
-      "strTimestamp": "2026-12-27T16:00:00"
-    },
-    "2653805": {
-      "idEvent": "2653805",
-      "idHomeTeam": "153100",
-      "idAwayTeam": "136404",
-      "strHomeTeam": "Amal Tiznit",
-      "strAwayTeam": "Raja Casablanca",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/yrui4p1788072068.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/1cg64m1551428003.png",
-      "strLeague": "Moroccan Championship",
       "strTimestamp": "2026-12-27T16:00:00"
     },
     "2939125": {
