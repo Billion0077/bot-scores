@@ -1279,11 +1279,6 @@
   },
   "live_posts": [
     {
-      "post_id": "1468199799703948_122123178573541129",
-      "created_at": "2026-12-27T20:05:23.060572+00:00",
-      "expire_at": "2026-12-27T20:32:23.060572+00:00"
-    },
-    {
       "post_id": "1468199799703948_122123181219541129",
       "created_at": "2026-12-27T20:10:22.038362+00:00",
       "expire_at": "2026-12-27T20:38:22.038362+00:00"
@@ -1307,6 +1302,11 @@
       "post_id": "1468199799703948_122123184045541129",
       "created_at": "2026-12-27T20:30:28.580868+00:00",
       "expire_at": "2026-12-27T20:51:28.580868+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123185395541129",
+      "created_at": "2026-12-27T20:35:19.240605+00:00",
+      "expire_at": "2026-12-27T21:04:19.240605+00:00"
     }
   ],
   "live_seen": [
@@ -1314,7 +1314,8 @@
     "tsdb2939190",
     "tsdb2939191",
     "tsdb2939189",
-    "tsdb2653808"
+    "tsdb2653808",
+    "tsdb2513062"
   ],
   "ft_hold": {
     "401899472": "2026-12-27T20:47:28.580797+00:00"
@@ -1363,6 +1364,17 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8rgg2z1580932547.png",
       "strLeague": "Jamaican Premier League",
       "strTimestamp": "2026-12-27T20:00:00"
+    },
+    "2513062": {
+      "idEvent": "2513062",
+      "idHomeTeam": "138853",
+      "idAwayTeam": "136031",
+      "strHomeTeam": "Farense",
+      "strAwayTeam": "Portimonense",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/0a09qc1690493592.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/9ccun71593020108.png",
+      "strLeague": "Portuguese LigaPro",
+      "strTimestamp": "2026-12-27T20:30:00"
     }
   },
   "daily_schedule_date": "2026-12-27"
