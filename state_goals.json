@@ -353,6 +353,10 @@
       0,
       2
     ],
+    "tsdb2628708": [
+      0,
+      0
+    ],
     "tsdb2561191": [
       1,
       0
@@ -1153,14 +1157,29 @@
       "post_id": "1468199799703948_122123127723541129",
       "deleted": false,
       "created_at": "2026-12-27T15:55:21.926426+00:00"
+    },
+    "401899475": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true
+    },
+    "401899474": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true
+    },
+    "401899470": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true
+    },
+    "401899477": {
+      "post_id": "1468199799703948_122123128917541129",
+      "deleted": false,
+      "created_at": "2026-12-27T16:00:32.368570+00:00"
     }
   },
   "live_posts": [
-    {
-      "post_id": "1468199799703948_122123123715541129",
-      "created_at": "2026-12-27T15:30:27.788640+00:00",
-      "expire_at": "2026-12-27T15:57:27.788640+00:00"
-    },
     {
       "post_id": "1468199799703948_122123124627541129",
       "created_at": "2026-12-27T15:35:18.599838+00:00",
@@ -1185,19 +1204,20 @@
       "post_id": "1468199799703948_122123127603541129",
       "created_at": "2026-12-27T15:55:19.752331+00:00",
       "expire_at": "2026-12-27T16:21:19.752331+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123128863541129",
+      "created_at": "2026-12-27T16:00:28.063930+00:00",
+      "expire_at": "2026-12-27T16:21:28.063930+00:00"
     }
   ],
   "live_seen": [
-    "401899477",
-    "401899475",
-    "401899474",
-    "401899470",
     "401878905",
     "401885351",
-    "tsdb2628708",
     "tsdb2628717",
     "tsdb2628705",
     "tsdb2628709",
+    "tsdb2628708",
     "tsdb2561191",
     "tsdb2608819",
     "tsdb2547279",
@@ -1214,7 +1234,11 @@
   "ft_hold": {
     "401878736": "2026-12-27T16:15:19.752277+00:00",
     "401899479": "2026-12-27T16:10:19.752277+00:00",
-    "401899471": "2026-12-27T16:11:19.752277+00:00"
+    "401899471": "2026-12-27T16:11:19.752277+00:00",
+    "401899477": "2026-12-27T16:18:28.063864+00:00",
+    "401899475": "2026-12-27T16:15:28.063864+00:00",
+    "401899474": "2026-12-27T16:17:28.063864+00:00",
+    "401899470": "2026-12-27T16:18:28.063864+00:00"
   },
   "tsdb_live": {
     "2603742": {
@@ -1238,17 +1262,6 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/uqfwdb1774579728.png",
       "strLeague": "Qatar QSL Cup",
       "strTimestamp": "2026-12-27T15:30:00"
-    },
-    "2628708": {
-      "idEvent": "2628708",
-      "idHomeTeam": "153208",
-      "idAwayTeam": "156581",
-      "strHomeTeam": "Colombe Sportive",
-      "strAwayTeam": "Panthère du Ndé",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/l8ph1z1776727063.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8o27ie1793033101.png",
-      "strLeague": "Cameroonian Elite One",
-      "strTimestamp": "2026-12-27T15:00:00"
     },
     "2628717": {
       "idEvent": "2628717",
@@ -1305,17 +1318,6 @@
       "strLeague": "Cameroonian Elite One",
       "strTimestamp": "2026-12-27T14:30:00"
     },
-    "2513067": {
-      "idEvent": "2513067",
-      "idHomeTeam": "147479",
-      "idAwayTeam": "138861",
-      "strHomeTeam": "AVS",
-      "strAwayTeam": "Porto B",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xp8oqb1688676544.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/86rrtg1628850959.png",
-      "strLeague": "Portuguese LigaPro",
-      "strTimestamp": "2026-12-27T14:00:00"
-    },
     "2617244": {
       "idEvent": "2617244",
       "idHomeTeam": "157431",
@@ -1325,6 +1327,17 @@
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/0o6t2h1791736832.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/qt1fw11719236316.png",
       "strLeague": "Welsh Cymru North-South",
+      "strTimestamp": "2026-12-27T14:00:00"
+    },
+    "2513067": {
+      "idEvent": "2513067",
+      "idHomeTeam": "147479",
+      "idAwayTeam": "138861",
+      "strHomeTeam": "AVS",
+      "strAwayTeam": "Porto B",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xp8oqb1688676544.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/86rrtg1628850959.png",
+      "strLeague": "Portuguese LigaPro",
       "strTimestamp": "2026-12-27T14:00:00"
     },
     "2608819": {
@@ -1347,6 +1360,17 @@
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/m6p9ml1787512639.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/p0j65z1614891546.png",
       "strLeague": "Egyptian Premier League",
+      "strTimestamp": "2026-12-27T15:00:00"
+    },
+    "2628708": {
+      "idEvent": "2628708",
+      "idHomeTeam": "153208",
+      "idAwayTeam": "156581",
+      "strHomeTeam": "Colombe Sportive",
+      "strAwayTeam": "Panthère du Ndé",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/l8ph1z1776727063.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8o27ie1793033101.png",
+      "strLeague": "Cameroonian Elite One",
       "strTimestamp": "2026-12-27T15:00:00"
     },
     "2547279": {
