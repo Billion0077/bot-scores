@@ -325,10 +325,6 @@
       0,
       1
     ],
-    "tsdb2603736": [
-      1,
-      1
-    ],
     "tsdb2548432": [
       2,
       0
@@ -1669,6 +1665,11 @@
       "post_id": "1468199799703948_122123438505541129",
       "created_at": "2026-12-28T17:20:26.907629+00:00",
       "expire_at": "2026-12-28T17:48:26.907629+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123439327541129",
+      "created_at": "2026-12-28T17:25:23.800818+00:00",
+      "expire_at": "2026-12-28T17:42:23.800818+00:00"
     }
   ],
   "live_seen": [
@@ -1677,8 +1678,7 @@
     "tsdb2653294",
     "tsdb2653291",
     "tsdb2663372",
-    "tsdb2603737",
-    "tsdb2603736"
+    "tsdb2603737"
   ],
   "ft_hold": {
     "tsdb2542805": "2026-12-28T17:25:47.753755+00:00",
@@ -1751,17 +1751,6 @@
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/6tmlwe1790005388.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ja8ump1755366971.png",
       "strLeague": "Ivory Coast Ligue 1",
-      "strTimestamp": "2026-12-28T15:30:00"
-    },
-    "2603736": {
-      "idEvent": "2603736",
-      "idHomeTeam": "138030",
-      "idAwayTeam": "144756",
-      "strHomeTeam": "Al-Shahaniya",
-      "strAwayTeam": "Al Mesaimeer",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/k70rdq1787934947.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/em2iwv1796078714.png",
-      "strLeague": "Qatar QSL Cup",
       "strTimestamp": "2026-12-28T15:30:00"
     }
   },
