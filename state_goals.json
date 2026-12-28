@@ -141,13 +141,13 @@
       0,
       0
     ],
-    "tsdb2542805": [
-      1,
-      3
-    ],
     "tsdb2542804": [
       0,
       0
+    ],
+    "tsdb2542805": [
+      1,
+      3
     ],
     "tsdb2542801": [
       0,
@@ -157,32 +157,36 @@
       0,
       1
     ],
-    "tsdb2542806": [
-      0,
-      2
-    ],
     "tsdb2542799": [
       1,
       1
     ],
-    "tsdb2542802": [
-      1,
-      0
-    ],
-    "tsdb2542807": [
+    "tsdb2542806": [
       0,
-      0
+      2
     ],
     "tsdb2542803": [
       0,
       1
     ],
+    "tsdb2542807": [
+      0,
+      0
+    ],
     "tsdb2542808": [
       0,
       0
     ],
+    "tsdb2542802": [
+      1,
+      0
+    ],
     "tsdb2530336": [
       2,
+      0
+    ],
+    "tsdb2530331": [
+      0,
       0
     ],
     "tsdb2530340": [
@@ -190,6 +194,14 @@
       1
     ],
     "tsdb2530334": [
+      0,
+      0
+    ],
+    "tsdb2530339": [
+      0,
+      1
+    ],
+    "tsdb2530335": [
       0,
       0
     ],
@@ -205,36 +217,32 @@
       0,
       0
     ],
-    "tsdb2530333": [
-      0,
-      2
-    ],
     "tsdb2530332": [
       3,
       0
     ],
-    "tsdb2530331": [
+    "tsdb2530333": [
       0,
-      0
-    ],
-    "tsdb2530339": [
-      0,
-      1
-    ],
-    "tsdb2530335": [
-      0,
-      0
-    ],
-    "tsdb2529778": [
-      0,
-      0
+      2
     ],
     "tsdb2529770": [
       2,
       2
     ],
-    "tsdb2529771": [
-      2,
+    "tsdb2529780": [
+      0,
+      1
+    ],
+    "tsdb2529778": [
+      0,
+      0
+    ],
+    "tsdb2529774": [
+      1,
+      0
+    ],
+    "tsdb2529779": [
+      0,
       0
     ],
     "tsdb2529775": [
@@ -245,13 +253,17 @@
       0,
       0
     ],
-    "tsdb2529777": [
-      0,
+    "tsdb2529771": [
+      2,
       0
     ],
     "tsdb2529773": [
       0,
       1
+    ],
+    "tsdb2529777": [
+      0,
+      0
     ],
     "tsdb2529772": [
       1,
@@ -260,18 +272,6 @@
     "tsdb2529776": [
       0,
       1
-    ],
-    "tsdb2529780": [
-      0,
-      1
-    ],
-    "tsdb2529774": [
-      1,
-      0
-    ],
-    "tsdb2529779": [
-      0,
-      0
     ],
     "tsdb2543930": [
       1,
@@ -305,24 +305,20 @@
       1,
       0
     ],
-    "tsdb2940801": [
+    "tsdb2940805": [
       0,
+      2
+    ],
+    "tsdb2940803": [
+      2,
       0
     ],
     "tsdb2940802": [
       1,
       1
     ],
-    "tsdb2940803": [
-      2,
-      0
-    ],
-    "tsdb2940805": [
+    "tsdb2940801": [
       0,
-      2
-    ],
-    "tsdb2940799": [
-      1,
       0
     ],
     "tsdb2603737": [
@@ -1415,14 +1411,194 @@
       "deleted": true,
       "skipped": true,
       "created_at": "2026-12-28T17:00:33.221357+00:00"
+    },
+    "tsdb2561190": {
+      "post_id": "1468199799703948_122123429013541129",
+      "deleted": false,
+      "created_at": "2026-12-28T17:05:26.472011+00:00"
+    },
+    "tsdb2561193": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2026-12-28T17:05:26.472011+00:00"
+    },
+    "tsdb2542801": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2026-12-28T17:05:26.472011+00:00"
+    },
+    "tsdb2542800": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2026-12-28T17:05:26.472011+00:00"
+    },
+    "tsdb2542799": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2026-12-28T17:05:26.472011+00:00"
+    },
+    "tsdb2542806": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2026-12-28T17:05:26.472011+00:00"
+    },
+    "tsdb2542803": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2026-12-28T17:05:26.472011+00:00"
+    },
+    "tsdb2542807": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2026-12-28T17:05:26.472011+00:00"
+    },
+    "tsdb2542808": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2026-12-28T17:05:26.472011+00:00"
+    },
+    "tsdb2542802": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2026-12-28T17:05:26.472011+00:00"
+    },
+    "tsdb2530340": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2026-12-28T17:05:26.472011+00:00"
+    },
+    "tsdb2530334": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2026-12-28T17:05:26.472011+00:00"
+    },
+    "tsdb2530337": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2026-12-28T17:05:26.472011+00:00"
+    },
+    "tsdb2530338": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2026-12-28T17:05:26.472011+00:00"
+    },
+    "tsdb2530330": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2026-12-28T17:05:26.472011+00:00"
+    },
+    "tsdb2530332": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2026-12-28T17:05:26.472011+00:00"
+    },
+    "tsdb2530333": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2026-12-28T17:05:26.472011+00:00"
+    },
+    "tsdb2529778": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2026-12-28T17:05:26.472011+00:00"
+    },
+    "tsdb2529775": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2026-12-28T17:05:26.472011+00:00"
+    },
+    "tsdb2529769": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2026-12-28T17:05:26.472011+00:00"
+    },
+    "tsdb2529771": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2026-12-28T17:05:26.472011+00:00"
+    },
+    "tsdb2529773": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2026-12-28T17:05:26.472011+00:00"
+    },
+    "tsdb2529777": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2026-12-28T17:05:26.472011+00:00"
+    },
+    "tsdb2529772": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2026-12-28T17:05:26.472011+00:00"
+    },
+    "tsdb2529776": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2026-12-28T17:05:26.472011+00:00"
+    },
+    "tsdb2542363": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2026-12-28T17:05:26.472011+00:00"
+    },
+    "tsdb2542361": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2026-12-28T17:05:26.472011+00:00"
+    },
+    "tsdb2940804": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2026-12-28T17:05:26.472011+00:00"
+    },
+    "tsdb2940803": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2026-12-28T17:05:26.472011+00:00"
+    },
+    "tsdb2940802": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2026-12-28T17:05:26.472011+00:00"
+    },
+    "tsdb2940801": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2026-12-28T17:05:26.472011+00:00"
     }
   },
   "live_posts": [
-    {
-      "post_id": "1468199799703948_122123419935541129",
-      "created_at": "2026-12-28T16:40:23.725779+00:00",
-      "expire_at": "2026-12-28T17:04:23.725779+00:00"
-    },
     {
       "post_id": "1468199799703948_122123421645541129",
       "created_at": "2026-12-28T16:45:34.056144+00:00",
@@ -1442,52 +1618,26 @@
       "post_id": "1468199799703948_122123426751541129",
       "created_at": "2026-12-28T17:00:29.936504+00:00",
       "expire_at": "2026-12-28T17:29:29.936504+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123428959541129",
+      "created_at": "2026-12-28T17:05:23.539267+00:00",
+      "expire_at": "2026-12-28T17:29:23.539267+00:00"
     }
   ],
   "live_seen": [
-    "tsdb2561190",
-    "tsdb2561193",
-    "tsdb2542805",
     "tsdb2542804",
-    "tsdb2542801",
-    "tsdb2542800",
-    "tsdb2542806",
-    "tsdb2542799",
-    "tsdb2542802",
-    "tsdb2542807",
-    "tsdb2542803",
-    "tsdb2542808",
+    "tsdb2542805",
     "tsdb2530336",
-    "tsdb2530340",
-    "tsdb2530334",
-    "tsdb2530337",
-    "tsdb2530338",
-    "tsdb2530330",
-    "tsdb2530333",
-    "tsdb2530332",
-    "tsdb2529778",
     "tsdb2529770",
-    "tsdb2529771",
-    "tsdb2529775",
-    "tsdb2529769",
-    "tsdb2529777",
-    "tsdb2529773",
-    "tsdb2529772",
-    "tsdb2529776",
     "tsdb2543930",
-    "tsdb2542363",
-    "tsdb2542361",
     "tsdb2653291",
     "tsdb2653294",
     "tsdb2653292",
     "tsdb2663372",
-    "tsdb2940806",
-    "tsdb2940804",
-    "tsdb2940801",
-    "tsdb2940802",
-    "tsdb2940803",
-    "tsdb2940805",
     "tsdb2940800",
+    "tsdb2940806",
+    "tsdb2940805",
     "tsdb2603737",
     "tsdb2603736"
   ],
@@ -1507,9 +1657,51 @@
     "tsdb2530335": "2026-12-28T17:10:29.936425+00:00",
     "tsdb2529780": "2026-12-28T17:10:29.936425+00:00",
     "tsdb2529774": "2026-12-28T17:10:29.936425+00:00",
-    "tsdb2529779": "2026-12-28T17:10:29.936425+00:00"
+    "tsdb2529779": "2026-12-28T17:10:29.936425+00:00",
+    "tsdb2561190": "2026-12-28T17:15:23.539172+00:00",
+    "tsdb2561193": "2026-12-28T17:15:23.539172+00:00",
+    "tsdb2542801": "2026-12-28T17:15:23.539172+00:00",
+    "tsdb2542800": "2026-12-28T17:15:23.539172+00:00",
+    "tsdb2542799": "2026-12-28T17:15:23.539172+00:00",
+    "tsdb2542806": "2026-12-28T17:15:23.539172+00:00",
+    "tsdb2542803": "2026-12-28T17:15:23.539172+00:00",
+    "tsdb2542807": "2026-12-28T17:15:23.539172+00:00",
+    "tsdb2542808": "2026-12-28T17:15:23.539172+00:00",
+    "tsdb2542802": "2026-12-28T17:15:23.539172+00:00",
+    "tsdb2530340": "2026-12-28T17:15:23.539172+00:00",
+    "tsdb2530334": "2026-12-28T17:15:23.539172+00:00",
+    "tsdb2530337": "2026-12-28T17:15:23.539172+00:00",
+    "tsdb2530338": "2026-12-28T17:15:23.539172+00:00",
+    "tsdb2530330": "2026-12-28T17:15:23.539172+00:00",
+    "tsdb2530332": "2026-12-28T17:15:23.539172+00:00",
+    "tsdb2530333": "2026-12-28T17:15:23.539172+00:00",
+    "tsdb2529778": "2026-12-28T17:15:23.539172+00:00",
+    "tsdb2529775": "2026-12-28T17:15:23.539172+00:00",
+    "tsdb2529769": "2026-12-28T17:15:23.539172+00:00",
+    "tsdb2529771": "2026-12-28T17:15:23.539172+00:00",
+    "tsdb2529773": "2026-12-28T17:15:23.539172+00:00",
+    "tsdb2529777": "2026-12-28T17:15:23.539172+00:00",
+    "tsdb2529772": "2026-12-28T17:15:23.539172+00:00",
+    "tsdb2529776": "2026-12-28T17:15:23.539172+00:00",
+    "tsdb2542363": "2026-12-28T17:15:23.539172+00:00",
+    "tsdb2542361": "2026-12-28T17:15:23.539172+00:00",
+    "tsdb2940804": "2026-12-28T17:15:23.539172+00:00",
+    "tsdb2940803": "2026-12-28T17:15:23.539172+00:00",
+    "tsdb2940802": "2026-12-28T17:15:23.539172+00:00",
+    "tsdb2940801": "2026-12-28T17:15:23.539172+00:00"
   },
   "tsdb_live": {
+    "2653291": {
+      "idEvent": "2653291",
+      "idHomeTeam": "150050",
+      "idAwayTeam": "145516",
+      "strHomeTeam": "Bombada",
+      "strAwayTeam": "Banjul Hawks",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/oy6q521768754387.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/av3dbh1766164458.png",
+      "strLeague": "Gambia GFA League",
+      "strTimestamp": "2026-12-28T16:00:00"
+    },
     "2603737": {
       "idEvent": "2603737",
       "idHomeTeam": "140370",
@@ -1543,17 +1735,6 @@
       "strLeague": "Qatar QSL Cup",
       "strTimestamp": "2026-12-28T15:30:00"
     },
-    "2542805": {
-      "idEvent": "2542805",
-      "idHomeTeam": "137935",
-      "idAwayTeam": "137948",
-      "strHomeTeam": "Cheshunt",
-      "strAwayTeam": "Enfield Town",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/qdsdi31675970995.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/y0gefp1682312877.png",
-      "strLeague": "English Isthmian League Premier Division",
-      "strTimestamp": "2026-12-28T15:00:00"
-    },
     "2542804": {
       "idEvent": "2542804",
       "idHomeTeam": "145211",
@@ -1565,81 +1746,15 @@
       "strLeague": "English Isthmian League Premier Division",
       "strTimestamp": "2026-12-28T15:00:00"
     },
-    "2940806": {
-      "idEvent": "2940806",
-      "idHomeTeam": "139910",
-      "idAwayTeam": "139911",
-      "strHomeTeam": "Plateau United",
-      "strAwayTeam": "Rangers International",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/6otzjg1786856754.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/j6uqt31720154917.png",
-      "strLeague": "Nigerian NPFL",
-      "strTimestamp": "2026-12-28T15:00:00"
-    },
-    "2940804": {
-      "idEvent": "2940804",
-      "idHomeTeam": "152962",
-      "idAwayTeam": "149049",
-      "strHomeTeam": "Kun Khalifat",
-      "strAwayTeam": "Ikorodu City",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/0hhm211755988471.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/p05jag1721754543.png",
-      "strLeague": "Nigerian NPFL",
-      "strTimestamp": "2026-12-28T15:00:00"
-    },
-    "2530336": {
-      "idEvent": "2530336",
-      "idHomeTeam": "145207",
-      "idAwayTeam": "146607",
-      "strHomeTeam": "Spalding United",
-      "strAwayTeam": "Harborough Town",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/5wbo6m1685306395.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/tyexrx1701146532.png",
-      "strLeague": "English National League North",
-      "strTimestamp": "2026-12-28T15:00:00"
-    },
-    "2530340": {
-      "idEvent": "2530340",
-      "idHomeTeam": "137887",
-      "idAwayTeam": "140200",
-      "strHomeTeam": "Scarborough Athletic",
-      "strAwayTeam": "Worksop Town",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ufxi5l1690351408.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/4cjvi51598988955.png",
-      "strLeague": "English National League North",
-      "strTimestamp": "2026-12-28T15:00:00"
-    },
-    "2530334": {
-      "idEvent": "2530334",
-      "idHomeTeam": "136007",
-      "idAwayTeam": "145234",
-      "strHomeTeam": "Spennymoor Town",
-      "strAwayTeam": "Hebburn Town",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/hg0ffu1675965265.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/qqke4d1696312389.png",
-      "strLeague": "English National League North",
-      "strTimestamp": "2026-12-28T15:00:00"
-    },
-    "2529778": {
-      "idEvent": "2529778",
-      "idHomeTeam": "145168",
-      "idAwayTeam": "138028",
-      "strHomeTeam": "AFC Totton",
-      "strAwayTeam": "Farnborough",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/7upd2v1797138997.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/zcoh9a1690308121.png",
-      "strLeague": "English National League South",
-      "strTimestamp": "2026-12-28T15:00:00"
-    },
-    "2529770": {
-      "idEvent": "2529770",
-      "idHomeTeam": "134380",
-      "idAwayTeam": "138025",
-      "strHomeTeam": "Torquay United",
-      "strAwayTeam": "Salisbury",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/r60f421761791203.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/93wjuz1721324565.png",
-      "strLeague": "English National League South",
+    "2542805": {
+      "idEvent": "2542805",
+      "idHomeTeam": "137935",
+      "idAwayTeam": "137948",
+      "strHomeTeam": "Cheshunt",
+      "strAwayTeam": "Enfield Town",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/qdsdi31675970995.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/y0gefp1682312877.png",
+      "strLeague": "English Isthmian League Premier Division",
       "strTimestamp": "2026-12-28T15:00:00"
     },
     "2543930": {
@@ -1653,102 +1768,36 @@
       "strLeague": "English Southern Football League Division Central",
       "strTimestamp": "2026-12-28T15:00:00"
     },
-    "2940801": {
-      "idEvent": "2940801",
-      "idHomeTeam": "139746",
-      "idAwayTeam": "139921",
-      "strHomeTeam": "Enyimba",
-      "strAwayTeam": "Kwara United",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/uiz3l01786855143.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/p94hx51590183404.png",
+    "2940800": {
+      "idEvent": "2940800",
+      "idHomeTeam": "139915",
+      "idAwayTeam": "147118",
+      "strHomeTeam": "Katsina United",
+      "strAwayTeam": "Bendel Insurance",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/oyajem1590185640.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/p5th3c1714520172.png",
       "strLeague": "Nigerian NPFL",
       "strTimestamp": "2026-12-28T15:00:00"
     },
-    "2940802": {
-      "idEvent": "2940802",
-      "idHomeTeam": "156644",
-      "idAwayTeam": "144672",
-      "strHomeTeam": "Inter Lagos",
-      "strAwayTeam": "Niger Tornadoes",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xjfz2v1786690012.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/jofj4u1720154749.png",
+    "2940806": {
+      "idEvent": "2940806",
+      "idHomeTeam": "139910",
+      "idAwayTeam": "139911",
+      "strHomeTeam": "Plateau United",
+      "strAwayTeam": "Rangers International",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/6otzjg1786856754.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/j6uqt31720154917.png",
       "strLeague": "Nigerian NPFL",
       "strTimestamp": "2026-12-28T15:00:00"
     },
-    "2940803": {
-      "idEvent": "2940803",
-      "idHomeTeam": "139907",
-      "idAwayTeam": "139908",
-      "strHomeTeam": "Nasarawa United",
-      "strAwayTeam": "Abia Warriors",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/hbyfbc1590183432.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/getpvo1590183315.png",
-      "strLeague": "Nigerian NPFL",
-      "strTimestamp": "2026-12-28T15:00:00"
-    },
-    "2530337": {
-      "idEvent": "2530337",
-      "idHomeTeam": "137881",
-      "idAwayTeam": "137886",
-      "strHomeTeam": "Buxton",
-      "strAwayTeam": "Radcliffe",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/4cs1fc1675964304.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/i5udaq1689575068.png",
-      "strLeague": "English National League North",
-      "strTimestamp": "2026-12-28T15:00:00"
-    },
-    "2529771": {
-      "idEvent": "2529771",
-      "idHomeTeam": "134774",
-      "idAwayTeam": "136152",
-      "strHomeTeam": "Dover Athletic",
-      "strAwayTeam": "Ebbsfleet United",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/3k2poo1505666781.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/odsdni1797226553.png",
-      "strLeague": "English National League South",
-      "strTimestamp": "2026-12-28T15:00:00"
-    },
-    "2542801": {
-      "idEvent": "2542801",
-      "idHomeTeam": "135957",
-      "idAwayTeam": "136008",
-      "strHomeTeam": "Whitehawk",
-      "strAwayTeam": "Eastbourne Borough",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/h0pcot1685996784.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/bb5j121689076508.png",
-      "strLeague": "English Isthmian League Premier Division",
-      "strTimestamp": "2026-12-28T15:00:00"
-    },
-    "2561190": {
-      "idEvent": "2561190",
-      "idHomeTeam": "139845",
-      "idAwayTeam": "140794",
-      "strHomeTeam": "El Gouna",
-      "strAwayTeam": "Ghazl El Mahalla",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/6vdj631589807310.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/18f9091786058467.png",
-      "strLeague": "Egyptian Premier League",
-      "strTimestamp": "2026-12-28T15:00:00"
-    },
-    "2542800": {
-      "idEvent": "2542800",
-      "idHomeTeam": "136146",
-      "idAwayTeam": "137933",
-      "strHomeTeam": "Leatherhead",
-      "strAwayTeam": "Carshalton Athletic",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/89gsoh1685168269.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/nvf4kc1729184702.png",
-      "strLeague": "English Isthmian League Premier Division",
-      "strTimestamp": "2026-12-28T15:00:00"
-    },
-    "2529775": {
-      "idEvent": "2529775",
-      "idHomeTeam": "136672",
-      "idAwayTeam": "136261",
-      "strHomeTeam": "Hampton and Richmond Borough",
-      "strAwayTeam": "Hemel Hempstead Town",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ekfm851797227309.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/627t721690308224.png",
+    "2529770": {
+      "idEvent": "2529770",
+      "idHomeTeam": "134380",
+      "idAwayTeam": "138025",
+      "strHomeTeam": "Torquay United",
+      "strAwayTeam": "Salisbury",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/r60f421761791203.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/93wjuz1721324565.png",
       "strLeague": "English National League South",
       "strTimestamp": "2026-12-28T15:00:00"
     },
@@ -1763,225 +1812,16 @@
       "strLeague": "Nigerian NPFL",
       "strTimestamp": "2026-12-28T15:00:00"
     },
-    "2530338": {
-      "idEvent": "2530338",
-      "idHomeTeam": "140378",
-      "idAwayTeam": "136149",
-      "strHomeTeam": "Hednesford Town",
-      "strAwayTeam": "Chorley",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/mb5g6m1797222405.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/17bz981675964435.png",
+    "2530336": {
+      "idEvent": "2530336",
+      "idHomeTeam": "145207",
+      "idAwayTeam": "146607",
+      "strHomeTeam": "Spalding United",
+      "strAwayTeam": "Harborough Town",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/5wbo6m1685306395.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/tyexrx1701146532.png",
       "strLeague": "English National League North",
       "strTimestamp": "2026-12-28T15:00:00"
-    },
-    "2529769": {
-      "idEvent": "2529769",
-      "idHomeTeam": "134356",
-      "idAwayTeam": "135971",
-      "strHomeTeam": "Dagenham and Redbridge",
-      "strAwayTeam": "Maidstone United",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/4jp63p1675955495.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/14nf411690307824.png",
-      "strLeague": "English National League South",
-      "strTimestamp": "2026-12-28T15:00:00"
-    },
-    "2530330": {
-      "idEvent": "2530330",
-      "idHomeTeam": "134369",
-      "idAwayTeam": "140385",
-      "strHomeTeam": "Morecambe",
-      "strAwayTeam": "Marine",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/qaerfb1624973578.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/3gdt7q1603574867.png",
-      "strLeague": "English National League North",
-      "strTimestamp": "2026-12-28T15:00:00"
-    },
-    "2529777": {
-      "idEvent": "2529777",
-      "idHomeTeam": "135961",
-      "idAwayTeam": "136145",
-      "strHomeTeam": "Chesham United",
-      "strAwayTeam": "Slough Town",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/wyc80m1682317440.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/g580bs1783313206.png",
-      "strLeague": "English National League South",
-      "strTimestamp": "2026-12-28T15:00:00"
-    },
-    "2940800": {
-      "idEvent": "2940800",
-      "idHomeTeam": "139915",
-      "idAwayTeam": "147118",
-      "strHomeTeam": "Katsina United",
-      "strAwayTeam": "Bendel Insurance",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/oyajem1590185640.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/p5th3c1714520172.png",
-      "strLeague": "Nigerian NPFL",
-      "strTimestamp": "2026-12-28T15:00:00"
-    },
-    "2561193": {
-      "idEvent": "2561193",
-      "idHomeTeam": "139837",
-      "idAwayTeam": "156496",
-      "strHomeTeam": "Al-Mokawloon al-Arab",
-      "strAwayTeam": "Abou Qir Fertilizers",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/gi170k1589807275.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/i7rxde1786059556.png",
-      "strLeague": "Egyptian Premier League",
-      "strTimestamp": "2026-12-28T15:00:00"
-    },
-    "2542806": {
-      "idEvent": "2542806",
-      "idHomeTeam": "137946",
-      "idAwayTeam": "145299",
-      "strHomeTeam": "Cray Wanderers",
-      "strAwayTeam": "Whyteleafe",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/1wutjn1635866370.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/w3409w1645225512.png",
-      "strLeague": "English Isthmian League Premier Division",
-      "strTimestamp": "2026-12-28T15:00:00"
-    },
-    "2542363": {
-      "idEvent": "2542363",
-      "idHomeTeam": "145180",
-      "idAwayTeam": "138235",
-      "strHomeTeam": "Chichester City",
-      "strAwayTeam": "Gosport Borough",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/h5bbjg1727588133.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ir1is21682317621.png",
-      "strLeague": "English Southern Football League Division South",
-      "strTimestamp": "2026-12-28T15:00:00"
-    },
-    "2529773": {
-      "idEvent": "2529773",
-      "idHomeTeam": "135965",
-      "idAwayTeam": "146591",
-      "strHomeTeam": "Maidenhead United",
-      "strAwayTeam": "Walton and Hersham",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/vyrnbu1675956746.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/1rigw91658749446.png",
-      "strLeague": "English National League South",
-      "strTimestamp": "2026-12-28T15:00:00"
-    },
-    "2530333": {
-      "idEvent": "2530333",
-      "idHomeTeam": "136153",
-      "idAwayTeam": "146305",
-      "strHomeTeam": "AFC Telford United",
-      "strAwayTeam": "Macclesfield",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/c0vs7g1797136484.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/alt6oa1654546313.png",
-      "strLeague": "English National League North",
-      "strTimestamp": "2026-12-28T15:00:00"
-    },
-    "2530332": {
-      "idEvent": "2530332",
-      "idHomeTeam": "136147",
-      "idAwayTeam": "136144",
-      "strHomeTeam": "Oxford City",
-      "strAwayTeam": "Hereford",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/i2s4h31797223976.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/bmsuxp1685771256.png",
-      "strLeague": "English National League North",
-      "strTimestamp": "2026-12-28T15:00:00"
-    },
-    "2542799": {
-      "idEvent": "2542799",
-      "idHomeTeam": "135943",
-      "idAwayTeam": "138021",
-      "strHomeTeam": "Dartford",
-      "strAwayTeam": "Dulwich Hamlet",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/hruplo1512572564.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/jt4evu1682546086.png",
-      "strLeague": "English Isthmian League Premier Division",
-      "strTimestamp": "2026-12-28T15:00:00"
-    },
-    "2529772": {
-      "idEvent": "2529772",
-      "idHomeTeam": "135967",
-      "idAwayTeam": "137949",
-      "strHomeTeam": "Braintree Town",
-      "strAwayTeam": "Folkestone Invicta",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8rk4bg1797139473.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/h38vfd1762244415.png",
-      "strLeague": "English National League South",
-      "strTimestamp": "2026-12-28T15:00:00"
-    },
-    "2542802": {
-      "idEvent": "2542802",
-      "idHomeTeam": "140237",
-      "idAwayTeam": "134414",
-      "strHomeTeam": "Brentwood Town",
-      "strAwayTeam": "Aveley",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/b94pzb1714865212.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/k0oj7n1682312558.png",
-      "strLeague": "English Isthmian League Premier Division",
-      "strTimestamp": "2026-12-28T15:00:00"
-    },
-    "2529776": {
-      "idEvent": "2529776",
-      "idHomeTeam": "136258",
-      "idAwayTeam": "136150",
-      "strHomeTeam": "Weston-super-Mare",
-      "strAwayTeam": "Truro City",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/9et4jz1546024703.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/5ucbxf1718211366.png",
-      "strLeague": "English National League South",
-      "strTimestamp": "2026-12-28T15:00:00"
-    },
-    "2542807": {
-      "idEvent": "2542807",
-      "idHomeTeam": "137953",
-      "idAwayTeam": "135960",
-      "strHomeTeam": "Lewes",
-      "strAwayTeam": "Welling United",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/4qrhhr1579100798.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ej8nx51783311746.png",
-      "strLeague": "English Isthmian League Premier Division",
-      "strTimestamp": "2026-12-28T15:00:00"
-    },
-    "2542361": {
-      "idEvent": "2542361",
-      "idHomeTeam": "145157",
-      "idAwayTeam": "145179",
-      "strHomeTeam": "Uxbridge",
-      "strAwayTeam": "Chertsey Town",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/96wkle1693526205.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/jepo8z1685653667.png",
-      "strLeague": "English Southern Football League Division South",
-      "strTimestamp": "2026-12-28T15:00:00"
-    },
-    "2542803": {
-      "idEvent": "2542803",
-      "idHomeTeam": "145202",
-      "idAwayTeam": "146593",
-      "strHomeTeam": "Ramsgate",
-      "strAwayTeam": "Chatham Town",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/dcfhl81696312142.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/or5vzk1703219410.png",
-      "strLeague": "English Isthmian League Premier Division",
-      "strTimestamp": "2026-12-28T15:00:00"
-    },
-    "2542808": {
-      "idEvent": "2542808",
-      "idHomeTeam": "137932",
-      "idAwayTeam": "135942",
-      "strHomeTeam": "Wingate and Finchley",
-      "strAwayTeam": "St Albans City",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/p6fxyd1767207444.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/zfuuj91675969255.png",
-      "strLeague": "English Isthmian League Premier Division",
-      "strTimestamp": "2026-12-28T15:00:00"
-    },
-    "2653291": {
-      "idEvent": "2653291",
-      "idHomeTeam": "150050",
-      "idAwayTeam": "145516",
-      "strHomeTeam": "Bombada",
-      "strAwayTeam": "Banjul Hawks",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/oy6q521768754387.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/av3dbh1766164458.png",
-      "strLeague": "Gambia GFA League",
-      "strTimestamp": "2026-12-28T16:00:00"
     },
     "2653294": {
       "idEvent": "2653294",
