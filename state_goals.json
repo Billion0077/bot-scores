@@ -1031,6 +1031,11 @@
       "post_id": "1468199799703948_122123310183541129",
       "deleted": false,
       "created_at": "2026-12-28T09:55:21.995144+00:00"
+    },
+    "tsdb2577339": {
+      "post_id": "1468199799703948_122123316849541129",
+      "deleted": false,
+      "created_at": "2026-12-28T10:30:24.697424+00:00"
     }
   },
   "live_posts": [
@@ -1053,24 +1058,17 @@
       "post_id": "1468199799703948_122123316069541129",
       "created_at": "2026-12-28T10:25:40.419189+00:00",
       "expire_at": "2026-12-28T10:43:40.419189+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123316807541129",
+      "created_at": "2026-12-28T10:30:22.314717+00:00",
+      "expire_at": "2026-12-28T10:54:22.314717+00:00"
     }
   ],
-  "live_seen": [
-    "tsdb2577339"
-  ],
-  "ft_hold": {},
-  "tsdb_live": {
-    "2577339": {
-      "idEvent": "2577339",
-      "idHomeTeam": "139352",
-      "idAwayTeam": "139359",
-      "strHomeTeam": "Arema",
-      "strAwayTeam": "Persita Tangerang",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/13mb8o1583008030.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/mzsb671583012676.png",
-      "strLeague": "Indonesian Super League",
-      "strTimestamp": "2026-12-28T08:30:00"
-    }
+  "live_seen": [],
+  "ft_hold": {
+    "tsdb2577339": "2026-12-28T10:40:22.314681+00:00"
   },
+  "tsdb_live": {},
   "daily_schedule_date": "2026-12-28"
 }
