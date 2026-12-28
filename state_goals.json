@@ -97,6 +97,10 @@
       0,
       1
     ],
+    "tsdb2542809": [
+      0,
+      0
+    ],
     "tsdb2608821": [
       2,
       1
@@ -112,6 +116,10 @@
     "tsdb2548431": [
       0,
       1
+    ],
+    "tsdb2590968": [
+      0,
+      0
     ]
   },
   "recap": {
@@ -1052,21 +1060,6 @@
   },
   "live_posts": [
     {
-      "post_id": "1468199799703948_122123359191541129",
-      "created_at": "2026-12-28T13:20:29.451402+00:00",
-      "expire_at": "2026-12-28T13:46:29.451402+00:00"
-    },
-    {
-      "post_id": "1468199799703948_122123360835541129",
-      "created_at": "2026-12-28T13:25:25.604657+00:00",
-      "expire_at": "2026-12-28T13:48:25.604657+00:00"
-    },
-    {
-      "post_id": "1468199799703948_122123362635541129",
-      "created_at": "2026-12-28T13:30:26.090132+00:00",
-      "expire_at": "2026-12-28T13:46:26.090132+00:00"
-    },
-    {
       "post_id": "1468199799703948_122123364111541129",
       "created_at": "2026-12-28T13:35:41.377154+00:00",
       "expire_at": "2026-12-28T14:04:41.377154+00:00"
@@ -1080,6 +1073,11 @@
       "post_id": "1468199799703948_122123366097541129",
       "created_at": "2026-12-28T13:45:25.804098+00:00",
       "expire_at": "2026-12-28T14:04:25.804098+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123367093541129",
+      "created_at": "2026-12-28T13:50:21.309558+00:00",
+      "expire_at": "2026-12-28T14:16:21.309558+00:00"
     }
   ],
   "live_seen": [
@@ -1094,17 +1092,6 @@
   ],
   "ft_hold": {},
   "tsdb_live": {
-    "2542809": {
-      "idEvent": "2542809",
-      "idHomeTeam": "148966",
-      "idAwayTeam": "137702",
-      "strHomeTeam": "Stanway Rovers",
-      "strAwayTeam": "Maldon and Tiptree",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/1unwx51720849014.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ofddt41743070362.png",
-      "strLeague": "English Isthmian League Premier Division",
-      "strTimestamp": "2026-12-28T13:00:00"
-    },
     "2603741": {
       "idEvent": "2603741",
       "idHomeTeam": "135946",
@@ -1114,17 +1101,6 @@
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/9tudph1693026180.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/3w9syb1787934376.png",
       "strLeague": "Qatar QSL Cup",
-      "strTimestamp": "2026-12-28T13:00:00"
-    },
-    "2590968": {
-      "idEvent": "2590968",
-      "idHomeTeam": "149935",
-      "idAwayTeam": "140650",
-      "strHomeTeam": "NEC FC",
-      "strAwayTeam": "Vipers",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/kn45lw1732239756.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/4yw8a61674458369.png",
-      "strLeague": "Ugandan Premier League",
       "strTimestamp": "2026-12-28T13:00:00"
     },
     "2585651": {
@@ -1181,6 +1157,28 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8496t51583012769.png",
       "strLeague": "Indonesian Super League",
       "strTimestamp": "2026-12-28T12:00:00"
+    },
+    "2542809": {
+      "idEvent": "2542809",
+      "idHomeTeam": "148966",
+      "idAwayTeam": "137702",
+      "strHomeTeam": "Stanway Rovers",
+      "strAwayTeam": "Maldon and Tiptree",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/1unwx51720849014.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ofddt41743070362.png",
+      "strLeague": "English Isthmian League Premier Division",
+      "strTimestamp": "2026-12-28T13:00:00"
+    },
+    "2590968": {
+      "idEvent": "2590968",
+      "idHomeTeam": "149935",
+      "idAwayTeam": "140650",
+      "strHomeTeam": "NEC FC",
+      "strAwayTeam": "Vipers",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/kn45lw1732239756.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/4yw8a61674458369.png",
+      "strLeague": "Ugandan Premier League",
+      "strTimestamp": "2026-12-28T13:00:00"
     }
   },
   "daily_schedule_date": "2026-12-28"
