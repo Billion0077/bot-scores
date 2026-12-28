@@ -121,8 +121,8 @@ RECAP_MIN_MINUTES = 15      # temps minimum d'affichage d'un récap après la fi
 RECAP_MAX_MINUTES = 30      # temps maximum (tirage aléatoire entre les deux)
 LIVE_MIN_MINUTES = 15       # durée de vie d'un post LIVE SCORE (nouveau toutes les 5 min)
 LIVE_MAX_MINUTES = 30
-FT_HOLD_MIN_MINUTES = 15    # un match terminé reste dans la liste des scores (marqué FT)
-FT_HOLD_MAX_MINUTES = 20    # 15 à 20 minutes, puis il en disparaît
+FT_HOLD_MIN_MINUTES = 9     # un match terminé reste environ 10 min dans la liste (marqué FT)
+FT_HOLD_MAX_MINUTES = 9     # 9 = marge pour le passage du cron à 10 min
 UNNAMED = "Autres compétitions"
 
 PRIORITY = [
@@ -202,31 +202,23 @@ COUNTRIES = {
 }
 
 STATS = [
-    ("🚩", "wonCorners", True),
+    ("⛳", "wonCorners", True),
     ("🟨", "yellowCards", True),
     ("🟥", "redCards", False),
-    ("⛳", "offsides", True),
-    ("🧤", "saves", True),
-    ("🎯", "totalShots", True),
+    ("⚖️", "penaltyKickShots", False),
     ("🎯", "shotsOnTarget", True),
-    ("🦶", "foulsCommitted", True),
-    ("🥅", "penaltyKickShots", False),
-    ("📊", "possessionPct", True),
+    ("🅿️", "possessionPct", True),
 ]
 
 LEGEND = (
-    "\n──────────\n"
-    "🚩 Corners | Corners\n"
-    "🦶 Fouls | Fautes\n"
-    "⛳ Offsides | Hors-jeu\n"
-    "🎯 Shots on target | Tirs cadrés\n"
-    "🎯 Total shots | Total tirs\n"
-    "📊 Ball possession | Possession\n"
-    "🧤 Saves | Arrêts\n"
-    "🟨 Yellow cards | Cartons jaunes\n"
-    "🟥 Red cards | Cartons rouges\n"
-    "🥅 Penalties | Penalty\n"
-    "──────────"
+    "\n━━━━━━━━━━━━━━\n"
+    "🅿️ Ball possession | 𝐏𝐨𝐬𝐬𝐞𝐬𝐬𝐢𝐨𝐧\n"
+    "🟥 Red cards | 𝐂𝐚𝐫𝐭𝐨𝐧𝐬 𝐫𝐨𝐮𝐠𝐞𝐬\n"
+    "⚖️ Penalties | 𝐏𝐞𝐧𝐚𝐥𝐭𝐲\n"
+    "⛳ Corner kicks | 𝐂𝐨𝐫𝐧𝐞𝐫𝐬\n"
+    "🎯 Shots on target | 𝐓𝐢𝐫𝐬 𝐜𝐚𝐝𝐫𝐞𝐬\n"
+    "🟨 Yellow cards | 𝐂𝐚𝐫𝐭𝐨𝐧𝐬 𝐣𝐚𝐮𝐧𝐞𝐬\n"
+    "━━━━━━━━━━━━━━"
 )
 
 TEMPLATES = ["dates={d}&limit=1000", "dates={d}", ""]
@@ -440,7 +432,7 @@ def _tsdb_event(raw, state="in", status_name="STATUS_SECOND_HALF", clock=None):
     away = (raw.get("strAwayTeam") or "").strip()
     league = (raw.get("strLeague") or UNNAMED).strip()
     flag, country = _tsdb_country(league)
-    title = f"{flag} {country} › {league}" if country else f"{flag} {league}"
+    title = f"{flag} {country} ❥ {league}" if country else f"{flag} {league}"
     ts = raw.get("strTimestamp") or raw.get("dateEvent") or ""
     if ts and not ts.endswith("Z"):
         ts += "Z"
@@ -633,7 +625,7 @@ def enrich(items, extra):
             code = (info.get("slug") or "").split(".")[0]
             it["flag"], it["country"] = COUNTRIES.get(code, ("🏳️", None))
         if it["country"]:
-            it["title"] = f"{it['flag']} {it['country']} › {it['league']}"
+            it["title"] = f"{it['flag']} {it['country']} ❥ {it['league']}"
         else:
             it["title"] = f"{it['flag']} {it['league']}"
         if it["priority"]:
@@ -749,7 +741,8 @@ def clock_label(ev):
         return "MT"
     if name == "STATUS_SHOOTOUT":
         return "TAB"
-    return st.get("displayClock") or st["type"].get("shortDetail") or "?"
+    minute = st.get("displayClock") or st["type"].get("shortDetail") or "?"
+    return minute.replace("'+", "+")  # 90'+7' -> 90+7'
 
 
 def fmt(name, value):
@@ -841,16 +834,16 @@ def match_block(item, stats):
     name = ev["status"]["type"].get("name", "")
     score = bold(f"{home.get('score', 0)}-{away.get('score', 0)}")
     lines = [
-        f"{bold(clock_label(ev))} | {home['team']['displayName']} {score} "
+        f"◉ {bold(clock_label(ev))} | {home['team']['displayName']} {score} "
         f"{away['team']['displayName']}"
     ]
 
     first, second = half_scores(home, away, comp, item, name)
     if first:
-        half = f"· 1re MT : {first[0]}-{first[1]}"
+        half = f"➨ 1st Half : {first[0]}-{first[1]}"
         if second:
-            half += f" | 2e MT : {second[0]}-{second[1]}"
-        lines.append("   " + half)
+            half += f" | 2nd Half : {second[0]}-{second[1]}"
+        lines.append("     " + half)
 
     st = stats.get(ev["id"])
     parts = []
@@ -872,7 +865,7 @@ def match_block(item, stats):
         if rh or ra:
             parts.append(f"🟥{rh}-{ra}")
     if parts:
-        lines.append("   " + " ".join(parts))
+        lines.append("     " + "  ".join(parts))
     return "\n".join(lines)
 
 
@@ -1385,7 +1378,7 @@ def publish_daily_schedule(state):
                 continue
             seen.add(ev.get("id"))
             fixtures.append((0, order, ev.get("date", ""),
-                             f"{flag} {country} › {league}", ev))
+                             f"{flag} {country} ❥ {league}", ev))
 
     # 2) Tous les autres championnats du monde (flux "all")
     others = []
@@ -1458,7 +1451,7 @@ def publish_live(items, stats, banners, state):
         except ValueError:
             when = None
         if when is None or now >= when:
-            pass
+            delete_post(p.get("post_id"))
             continue
         kept.append(p)
 
@@ -1468,7 +1461,7 @@ def publish_live(items, stats, banners, state):
     if not live_items:
         if kept:
             for p in kept:
-                pass
+                delete_post(p.get("post_id"))
             print("Plus aucun match en direct : derniers posts LIVE supprimés.")
         return []
 
