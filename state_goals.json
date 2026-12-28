@@ -1486,14 +1486,14 @@
       "deleted": true,
       "skipped": true,
       "created_at": "2026-12-28T18:10:26.128610+00:00"
+    },
+    "tsdb2653293": {
+      "post_id": "1468199799703948_122123455473541129",
+      "deleted": false,
+      "created_at": "2026-12-28T18:50:50.332029+00:00"
     }
   },
   "live_posts": [
-    {
-      "post_id": "1468199799703948_122123451027541129",
-      "created_at": "2026-12-28T18:20:27.525710+00:00",
-      "expire_at": "2026-12-28T18:48:27.525710+00:00"
-    },
     {
       "post_id": "1468199799703948_122123451897541129",
       "created_at": "2026-12-28T18:25:38.606583+00:00",
@@ -1518,27 +1518,23 @@
       "post_id": "1468199799703948_122123454663541129",
       "created_at": "2026-12-28T18:45:22.704508+00:00",
       "expire_at": "2026-12-28T19:11:22.704508+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123455371541129",
+      "created_at": "2026-12-28T18:50:48.042003+00:00",
+      "expire_at": "2026-12-28T19:19:48.042003+00:00"
     }
   ],
   "live_seen": [
     "401885354",
-    "tsdb2561199",
+    "401885355",
     "tsdb2561197",
-    "tsdb2653293"
+    "tsdb2561199"
   ],
-  "ft_hold": {},
+  "ft_hold": {
+    "tsdb2653293": "2026-12-28T19:00:48.041960+00:00"
+  },
   "tsdb_live": {
-    "2561199": {
-      "idEvent": "2561199",
-      "idHomeTeam": "138995",
-      "idAwayTeam": "139839",
-      "strHomeTeam": "Al Ahly",
-      "strAwayTeam": "Al Ittihad Alexandria",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/x8753q1751421890.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/bqnmfm1786058466.png",
-      "strLeague": "Egyptian Premier League",
-      "strTimestamp": "2026-12-28T18:00:00"
-    },
     "2561197": {
       "idEvent": "2561197",
       "idHomeTeam": "156494",
@@ -1550,16 +1546,16 @@
       "strLeague": "Egyptian Premier League",
       "strTimestamp": "2026-12-28T18:00:00"
     },
-    "2653293": {
-      "idEvent": "2653293",
-      "idHomeTeam": "158069",
-      "idAwayTeam": "150048",
-      "strHomeTeam": "Colley Stars",
-      "strAwayTeam": "BST Galaxy",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/1feh2a1797524527.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/t0w52i1768776595.png",
-      "strLeague": "Gambia GFA League",
-      "strTimestamp": "2026-12-28T17:00:00"
+    "2561199": {
+      "idEvent": "2561199",
+      "idHomeTeam": "138995",
+      "idAwayTeam": "139839",
+      "strHomeTeam": "Al Ahly",
+      "strAwayTeam": "Al Ittihad Alexandria",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/x8753q1751421890.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/bqnmfm1786058466.png",
+      "strLeague": "Egyptian Premier League",
+      "strTimestamp": "2026-12-28T18:00:00"
     }
   },
   "daily_schedule_date": "2026-12-28"
