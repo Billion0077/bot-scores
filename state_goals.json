@@ -1040,11 +1040,6 @@
   },
   "live_posts": [
     {
-      "post_id": "1468199799703948_122123351193541129",
-      "created_at": "2026-12-28T12:45:28.670073+00:00",
-      "expire_at": "2026-12-28T13:14:28.670073+00:00"
-    },
-    {
       "post_id": "1468199799703948_122123353701541129",
       "created_at": "2026-12-28T12:55:48.782055+00:00",
       "expire_at": "2026-12-28T13:18:48.782055+00:00"
@@ -1063,6 +1058,11 @@
       "post_id": "1468199799703948_122123356503541129",
       "created_at": "2026-12-28T13:10:26.260405+00:00",
       "expire_at": "2026-12-28T13:32:26.260405+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123357517541129",
+      "created_at": "2026-12-28T13:15:23.896638+00:00",
+      "expire_at": "2026-12-28T13:36:23.896638+00:00"
     }
   ],
   "live_seen": [
@@ -1077,39 +1077,6 @@
   ],
   "ft_hold": {},
   "tsdb_live": {
-    "2548431": {
-      "idEvent": "2548431",
-      "idHomeTeam": "150644",
-      "idAwayTeam": "152473",
-      "strHomeTeam": "Al-Jandal",
-      "strAwayTeam": "Al-Ula",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/vhlr7b1737690044.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/9px2xb1755453358.png",
-      "strLeague": "Saudi First Division League",
-      "strTimestamp": "2026-12-28T12:30:00"
-    },
-    "2548430": {
-      "idEvent": "2548430",
-      "idHomeTeam": "143173",
-      "idAwayTeam": "156331",
-      "strHomeTeam": "Al-Tai",
-      "strAwayTeam": "Al-Jeel",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/1cluxn1694761982.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/le2ki41795449482.png",
-      "strLeague": "Saudi First Division League",
-      "strTimestamp": "2026-12-28T12:30:00"
-    },
-    "2608821": {
-      "idEvent": "2608821",
-      "idHomeTeam": "146921",
-      "idAwayTeam": "157333",
-      "strHomeTeam": "Ethiopian Medhin",
-      "strAwayTeam": "Halaba Ketema",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/oboroa1776295149.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ol9g9y1790265506.png",
-      "strLeague": "Ethiopian Premier League",
-      "strTimestamp": "2026-12-28T12:30:00"
-    },
     "2542809": {
       "idEvent": "2542809",
       "idHomeTeam": "148966",
@@ -1153,6 +1120,39 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/gug97o1764193721.png",
       "strLeague": "Rwandan National Soccer League",
       "strTimestamp": "2026-12-28T13:00:00"
+    },
+    "2548431": {
+      "idEvent": "2548431",
+      "idHomeTeam": "150644",
+      "idAwayTeam": "152473",
+      "strHomeTeam": "Al-Jandal",
+      "strAwayTeam": "Al-Ula",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/vhlr7b1737690044.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/9px2xb1755453358.png",
+      "strLeague": "Saudi First Division League",
+      "strTimestamp": "2026-12-28T12:30:00"
+    },
+    "2548430": {
+      "idEvent": "2548430",
+      "idHomeTeam": "143173",
+      "idAwayTeam": "156331",
+      "strHomeTeam": "Al-Tai",
+      "strAwayTeam": "Al-Jeel",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/1cluxn1694761982.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/le2ki41795449482.png",
+      "strLeague": "Saudi First Division League",
+      "strTimestamp": "2026-12-28T12:30:00"
+    },
+    "2608821": {
+      "idEvent": "2608821",
+      "idHomeTeam": "146921",
+      "idAwayTeam": "157333",
+      "strHomeTeam": "Ethiopian Medhin",
+      "strAwayTeam": "Halaba Ketema",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/oboroa1776295149.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ol9g9y1790265506.png",
+      "strLeague": "Ethiopian Premier League",
+      "strTimestamp": "2026-12-28T12:30:00"
     },
     "2577340": {
       "idEvent": "2577340",
