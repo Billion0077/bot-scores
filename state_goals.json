@@ -117,13 +117,13 @@
       1,
       0
     ],
-    "tsdb2548430": [
-      2,
-      0
-    ],
     "tsdb2548431": [
       0,
       1
+    ],
+    "tsdb2548430": [
+      2,
+      0
     ],
     "tsdb2590968": [
       0,
@@ -1080,19 +1080,15 @@
       "deleted": true,
       "skipped": true,
       "created_at": "2026-12-28T14:35:26.230153+00:00"
+    },
+    "tsdb2548430": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2026-12-28T14:40:27.917887+00:00"
     }
   },
   "live_posts": [
-    {
-      "post_id": "1468199799703948_122123372409541129",
-      "created_at": "2026-12-28T14:15:21.610587+00:00",
-      "expire_at": "2026-12-28T14:38:21.610587+00:00"
-    },
-    {
-      "post_id": "1468199799703948_122123373123541129",
-      "created_at": "2026-12-28T14:20:24.466339+00:00",
-      "expire_at": "2026-12-28T14:39:24.466339+00:00"
-    },
     {
       "post_id": "1468199799703948_122123374257541129",
       "created_at": "2026-12-28T14:25:27.904574+00:00",
@@ -1107,6 +1103,11 @@
       "post_id": "1468199799703948_122123376135541129",
       "created_at": "2026-12-28T14:35:22.923451+00:00",
       "expire_at": "2026-12-28T14:55:22.923451+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123377047541129",
+      "created_at": "2026-12-28T14:40:25.644155+00:00",
+      "expire_at": "2026-12-28T15:06:25.644155+00:00"
     }
   ],
   "live_seen": [
@@ -1114,12 +1115,12 @@
     "tsdb2940799",
     "tsdb2603741",
     "tsdb2585651",
-    "tsdb2548430",
     "tsdb2590968"
   ],
   "ft_hold": {
     "tsdb2608821": "2026-12-28T14:45:22.923403+00:00",
-    "tsdb2548431": "2026-12-28T14:45:22.923403+00:00"
+    "tsdb2548431": "2026-12-28T14:45:22.923403+00:00",
+    "tsdb2548430": "2026-12-28T14:50:25.644115+00:00"
   },
   "tsdb_live": {
     "2940799": {
@@ -1176,17 +1177,6 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ofddt41743070362.png",
       "strLeague": "English Isthmian League Premier Division",
       "strTimestamp": "2026-12-28T13:00:00"
-    },
-    "2548430": {
-      "idEvent": "2548430",
-      "idHomeTeam": "143173",
-      "idAwayTeam": "156331",
-      "strHomeTeam": "Al-Tai",
-      "strAwayTeam": "Al-Jeel",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/1cluxn1694761982.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/le2ki41795449482.png",
-      "strLeague": "Saudi First Division League",
-      "strTimestamp": "2026-12-28T12:30:00"
     }
   },
   "daily_schedule_date": "2026-12-28"
