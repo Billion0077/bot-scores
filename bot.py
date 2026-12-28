@@ -121,8 +121,8 @@ RECAP_MIN_MINUTES = 15      # temps minimum d'affichage d'un récap après la fi
 RECAP_MAX_MINUTES = 30      # temps maximum (tirage aléatoire entre les deux)
 LIVE_MIN_MINUTES = 15       # durée de vie d'un post LIVE SCORE (nouveau toutes les 5 min)
 LIVE_MAX_MINUTES = 30
-FT_HOLD_MIN_MINUTES = 9     # un match terminé reste environ 10 min dans la liste (marqué FT)
-FT_HOLD_MAX_MINUTES = 9     # 9 = marge pour le passage du cron à 10 min
+FT_HOLD_MIN_MINUTES = 10
+FT_HOLD_MAX_MINUTES = 10
 UNNAMED = "Autres compétitions"
 
 PRIORITY = [
@@ -201,24 +201,25 @@ COUNTRIES = {
     "nga": ("🇳🇬", "Nigeria"), "ken": ("🇰🇪", "Kenya"), "sen": ("🇸🇳", "Senegal"),
 }
 
+# (emoji, clé ESPN, libellé anglais, libellé français)
 STATS = [
-    ("⛳", "wonCorners", True),
-    ("🟨", "yellowCards", True),
-    ("🟥", "redCards", False),
-    ("⚖️", "penaltyKickShots", False),
-    ("🎯", "shotsOnTarget", True),
-    ("🅿️", "possessionPct", True),
+    ("⛳", "wonCorners", "Corner kicks", "Corners"),
+    ("🟨", "yellowCards", "Yellow cards", "Cartons jaunes"),
+    ("🟥", "redCards", "Red cards", "Cartons rouges"),
+    ("⛔", "offsides", "Offsides", "Hors-jeu"),
+    ("🔁", "substitutions", "Substitutions", "Remplacements"),
+    ("🧤", "saves", "Saves", "Arrêts"),
+    ("🏹", "totalShots", "Total shots", "Total des tirs"),
+    ("🎯", "shotsOnTarget", "Shots on target", "Tirs cadrés"),
+    ("⚖️", "penaltyKickShots", "Penalties", "Penalty"),
+    ("⚠️", "foulsCommitted", "Fouls", "Fautes"),
+    ("🅿️", "possessionPct", "Possession", "Possession"),
 ]
 
 LEGEND = (
     "\n━━━━━━━━━━━━━━\n"
-    "🅿️ Ball possession | 𝐏𝐨𝐬𝐬𝐞𝐬𝐬𝐢𝐨𝐧\n"
-    "🟥 Red cards | 𝐂𝐚𝐫𝐭𝐨𝐧𝐬 𝐫𝐨𝐮𝐠𝐞𝐬\n"
-    "⚖️ Penalties | 𝐏𝐞𝐧𝐚𝐥𝐭𝐲\n"
-    "⛳ Corner kicks | 𝐂𝐨𝐫𝐧𝐞𝐫𝐬\n"
-    "🎯 Shots on target | 𝐓𝐢𝐫𝐬 𝐜𝐚𝐝𝐫𝐞𝐬\n"
-    "🟨 Yellow cards | 𝐂𝐚𝐫𝐭𝐨𝐧𝐬 𝐣𝐚𝐮𝐧𝐞𝐬\n"
-    "━━━━━━━━━━━━━━"
+    + "".join(f"{e} {en}" + (f" ({fr})" if fr != en else "") + "\n" for e, _k, en, fr in STATS)
+    + "━━━━━━━━━━━━━━"
 )
 
 TEMPLATES = ["dates={d}&limit=1000", "dates={d}", ""]
@@ -463,7 +464,7 @@ def _tsdb_event(raw, state="in", status_name="STATUS_SECOND_HALF", clock=None):
         "priority": False, "order": 99, "slug": "tsdb",
         "flag": flag, "country": country, "league": league,
         "title": title, "sort": (1, 700, league.lower()), "ls": None,
-        "no_halves": True, "important": False, "cup": False,
+        "no_halves": False, "important": False, "cup": False,
     }
 
 
@@ -473,6 +474,17 @@ def _same_team(a, b):
     if not a or not b:
         return False
     return a == b or a in b or b in a
+
+
+def _minutes_since(stamp):
+    """Minutes écoulées depuis le coup d'envoi (UTC), ou None."""
+    try:
+        d = datetime.datetime.fromisoformat((stamp or "").replace("Z", "+00:00"))
+    except ValueError:
+        return None
+    if d.tzinfo is None:
+        d = d.replace(tzinfo=datetime.timezone.utc)
+    return (datetime.datetime.now(datetime.timezone.utc) - d).total_seconds() / 60
 
 
 def fetch_tsdb_live(existing_pairs):
@@ -496,15 +508,23 @@ def fetch_tsdb_live(existing_pairs):
         ):
             continue  # déjà couvert par ESPN
         status = (raw.get("strStatus") or "").strip().upper()
+        age = _minutes_since(raw.get("strTimestamp"))
+        over = status in ("FT", "AET", "MATCH FINISHED") and age is not None and age <= 360
+        # bloqué en 2e mi-temps plus de 2 h 30 après le coup d'envoi : terminé
+        stuck = status in ("2H", "2ND HALF") and age is not None and 150 <= age <= 360
+        if over or stuck:
+            items.append(_tsdb_event(raw, "post", "STATUS_FULL_TIME", "FT"))
+            continue
         if status not in ("1H", "2H", "HT", "ET", "PEN", "LIVE", "1ST HALF", "2ND HALF"):
             continue
         progress = str(raw.get("strProgress") or "").strip()
         if status == "HT":
-            name, clock = "STATUS_HALFTIME", "MT"
+            name, clock = "STATUS_HALFTIME", "HT"
         elif status in ("ET", "PEN"):
             name, clock = "STATUS_OVERTIME", status
         else:
-            name, clock = "STATUS_SECOND_HALF", (progress + "'" if progress.isdigit() else status)
+            name = "STATUS_FIRST_HALF" if status in ("1H", "1ST HALF") else "STATUS_SECOND_HALF"
+            clock = progress + "'" if progress.isdigit() else "LIVE"
         items.append(_tsdb_event(raw, "in", name, clock))
         tracking[str(raw.get("idEvent"))] = {
             k: raw.get(k) for k in (
@@ -583,6 +603,14 @@ def read_summary(it):
     for t in (data.get("boxscore") or {}).get("teams", []):
         tid = (t.get("team") or {}).get("id")
         teams[tid] = {s.get("name"): s.get("displayValue") for s in t.get("statistics", [])}
+    subs = {}
+    for e in data.get("keyEvents") or []:
+        if "substitution" in ((e.get("type") or {}).get("type") or "").lower():
+            tid = (e.get("team") or {}).get("id")
+            subs[tid] = subs.get(tid, 0) + 1
+    if subs:
+        for tid in teams:
+            teams[tid]["substitutions"] = str(subs.get(tid, 0))
     info = {}
     header = data.get("header") or {}
     lg = header.get("league") or {}
@@ -599,9 +627,54 @@ def read_summary(it):
     return eid, teams, info
 
 
+TSDB_MAX_STATS = 20  # limite gratuite : 30 requêtes/minute pour tout le bot
+TSDB_STAT_KEYS = {
+    "cornerkicks": "wonCorners", "corners": "wonCorners",
+    "yellowcards": "yellowCards", "redcards": "redCards", "offsides": "offsides",
+    "substitutions": "substitutions", "goalkeepersaves": "saves", "saves": "saves",
+    "totalshots": "totalShots", "shotsongoal": "shotsOnTarget",
+    "shotsontarget": "shotsOnTarget", "penalties": "penaltyKickShots",
+    "fouls": "foulsCommitted", "ballpossession": "possessionPct", "possession": "possessionPct",
+}
+
+
+def fetch_tsdb_stats(items):
+    """Statistiques TheSportsDB (5 lignes maximum par match avec la clé gratuite)."""
+    out = {}
+    # à chaque passage, les matchs terminés ou à la pause en premier
+    due = sorted(
+        (x for x in items if x.get("slug") == "tsdb"),
+        key=lambda x: not (state_of(x["ev"]) == "post"
+                           or x["ev"]["status"]["type"]["name"] == "STATUS_HALFTIME"))
+    for it in due[:TSDB_MAX_STATS]:
+        ev = it["ev"]
+        eid = ev["id"]
+        try:
+            data = get(f"{TSDB_BASE}/lookupeventstats.php?id={eid[4:]}")
+        except Exception as e:
+            print(f"TheSportsDB (stats {eid[4:]}) : erreur {e}")
+            if getattr(e, "code", None) == 429:
+                break  # limite atteinte : on reprendra au prochain passage
+            continue
+        _comp, home, away = teams_of(ev)
+        h, a = {}, {}
+        for row in data.get("eventstats") or []:
+            key = TSDB_STAT_KEYS.get(_norm_name(row.get("strStat")))
+            if not key:
+                continue
+            for side, field in ((h, "intHome"), (a, "intAway")):
+                value = row.get(field)
+                if value not in (None, ""):
+                    side[key] = str(value).rstrip("%")
+        if h or a:
+            out[eid] = {home["team"]["id"]: h, away["team"]["id"]: a}
+    print(f"TheSportsDB : statistiques pour {len(out)} match(s).")
+    return out
+
+
 def fetch_details(items):
     """Lit en parallèle les statistiques, mi-temps et nom de compétition."""
-    stats, extra = {}, {}
+    stats, extra = fetch_tsdb_stats(items), {}
     items = [it for it in items if it.get("slug") != "tsdb"]
     with concurrent.futures.ThreadPoolExecutor(max_workers=12) as ex:
         for eid, teams, info in ex.map(read_summary, items[:MAX_SUMMARIES]):
@@ -738,11 +811,11 @@ def clock_label(ev):
     if state_of(ev) == "post":
         return {"STATUS_FINAL_AET": "AET", "STATUS_FINAL_PEN": "PEN"}.get(name, "FT")
     if name == "STATUS_HALFTIME":
-        return "MT"
+        return "HT"
     if name == "STATUS_SHOOTOUT":
         return "TAB"
     minute = st.get("displayClock") or st["type"].get("shortDetail") or "?"
-    return minute.replace("'+", "+")  # 90'+7' -> 90+7'
+    return minute.replace("'+", "+")
 
 
 def fmt(name, value):
@@ -825,6 +898,21 @@ def half_scores(home, away, comp, item, name):
     return first, second
 
 
+def stats_lines(st, hid, aid):
+    """Statistiques d'un match sur une ligne, symboles seuls (voir la légende)."""
+    parts = []
+    for emoji, key, _en, _fr in STATS:
+        h = fmt(key, (st.get(hid) or {}).get(key))
+        a = fmt(key, (st.get(aid) or {}).get(key))
+        if h is None and a is None:
+            continue
+        h, a = h or "0", a or "0"
+        if key in ("redCards", "penaltyKickShots") and h == "0" and a == "0":
+            continue
+        parts.append(f"{emoji}{h}-{a}")
+    return ["     " + "  ".join(parts)] if parts else []
+
+
 def match_block(item, stats):
     ev = item["ev"]
     comp = ev["competitions"][0]
@@ -846,26 +934,13 @@ def match_block(item, stats):
         lines.append("     " + half)
 
     st = stats.get(ev["id"])
-    parts = []
     if st:
-        for emoji, key, always in STATS:
-            h = fmt(key, (st.get(hid) or {}).get(key))
-            a = fmt(key, (st.get(aid) or {}).get(key))
-            if h is None and a is None:
-                continue
-            h, a = h or "0", a or "0"
-            if not always and h == "0" and a == "0":
-                continue
-            parts.append(f"{emoji}{h}-{a}")
+        lines += stats_lines(st, hid, aid)
     else:
-        yh, ya = card_counts(comp, hid, "yellowCard"), card_counts(comp, aid, "yellowCard")
-        rh, ra = card_counts(comp, hid, "redCard"), card_counts(comp, aid, "redCard")
-        if yh or ya:
-            parts.append(f"🟨{yh}-{ya}")
-        if rh or ra:
-            parts.append(f"🟥{rh}-{ra}")
-    if parts:
-        lines.append("     " + "  ".join(parts))
+        for emoji, key in (("🟨", "yellowCard"), ("🟥", "redCard")):
+            h, a = card_counts(comp, hid, key), card_counts(comp, aid, key)
+            if h or a:
+                lines.append(f"     {emoji}{h}-{a}")
     return "\n".join(lines)
 
 
@@ -890,7 +965,7 @@ def build_posts(items, stats, banners):
 
     posts = []
     for i, (text, its) in enumerate(groups):
-        tail = "\n" + LEGEND if i == len(groups) - 1 else ""
+        tail = LEGEND if i == len(groups) - 1 else ""
         posts.append(text.rstrip() + tail + "\n\n" + hashtags_for(its))
     return posts
 
@@ -1033,16 +1108,9 @@ def recap_caption(it, stats):
     if reds:
         lines += [f"🟥 {m} {who} ({names[i]})" for i, m, who in reds]
 
-    rows = []
-    for label2, key, pct in (("Possession", "possessionPct", True), ("Tirs", "totalShots", False),
-                             ("Cadrés", "shotsOnTarget", False), ("Corners", "wonCorners", False),
-                             ("Fautes", "foulsCommitted", False)):
-        x, y = stat_pair(stats, eid, hid, aid, key)
-        x, y = fmt(key, x), fmt(key, y)
-        if x is not None and y is not None:
-            rows.append(f"{label2} {x}-{y}")
+    rows = stats_lines(stats.get(eid) or {}, hid, aid)
     if rows:
-        lines += ["", "📊 " + " | ".join(rows)]
+        lines += [""] + rows + [LEGEND]
     tags = " ".join(
         t for t in ("#INFOscore", hashtag(it["league"]), hashtag(h), hashtag(a), "#FullTime") if t
     )
@@ -1285,8 +1353,6 @@ def run_recaps(items, stats, state):
         selected.append(chosen)
         if skipped:
             extras[chosen["ev"]["id"]] = skipped
-        for it in skipped:
-            published[it["ev"]["id"]] = {"post_id": None, "deleted": True, "skipped": True}
     if MAX_RECAPS is not None:
         selected = selected[:MAX_RECAPS]
     print(f"Récaps à publier : {len(selected)} (importants : {len(important_todo)}, "
@@ -1296,9 +1362,8 @@ def run_recaps(items, stats, state):
         caption = recap_caption(it, stats)
         skipped = extras.get(eid)
         if skipped:
-            extra = "\n".join(result_line(x) for x in skipped[:10])
-            more = f"\n… et {len(skipped) - 10} autre(s)" if len(skipped) > 10 else ""
-            caption += f"\n\n📋 Autres résultats :\n{extra}{more}"
+            extra = "\n".join(result_line(x) for x in skipped)
+            caption += f"\n\n📋 Autres résultats :\n{extra}"
         png = None
         try:
             png = recap_image(it)
@@ -1311,6 +1376,9 @@ def run_recaps(items, stats, state):
                 "deleted": False,
                 "created_at": now.isoformat(),
             }
+            for x in skipped or []:
+                published[x["ev"]["id"]] = {"post_id": None, "deleted": True,
+                                            "skipped": True, "created_at": now.isoformat()}
 
     # 3) Ménage de l'état (pas de suppression des posts) : on oublie les
     #    vieilles entrées de plus de 3 jours (un match ne revient pas après 36 h)
@@ -1451,7 +1519,7 @@ def publish_live(items, stats, banners, state):
         except ValueError:
             when = None
         if when is None or now >= when:
-            delete_post(p.get("post_id"))
+            pass
             continue
         kept.append(p)
 
@@ -1461,7 +1529,7 @@ def publish_live(items, stats, banners, state):
     if not live_items:
         if kept:
             for p in kept:
-                delete_post(p.get("post_id"))
+                pass
             print("Plus aucun match en direct : derniers posts LIVE supprimés.")
         return []
 
@@ -1557,7 +1625,13 @@ def main():
         # --- Affiches des matchs terminés (15-30 min puis supprimées) ---
         #     prioritaires : systématique ; autres : une seule par passage
         try:
-            recap = run_recaps(ended_now, stats, {"recap": recap})
+            # Rattrapage : tout match terminé récent et pas encore publié.
+            # Seulement si l'état du passage précédent a bien été relu,
+            # sinon tout serait republié toutes les 5 minutes.
+            finished = ended_now
+            if "live_seen" in state:
+                finished = [it for it in items if state_of(it["ev"]) == "post"]
+            recap = run_recaps(finished, stats, {"recap": recap})
         except Exception as e:
             print(f"Récap après-match : erreur {e}")
     else:
