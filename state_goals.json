@@ -109,6 +109,10 @@
       2,
       0
     ],
+    "tsdb2940799": [
+      1,
+      0
+    ],
     "tsdb2603741": [
       1,
       1
@@ -1086,6 +1090,23 @@
       "deleted": true,
       "skipped": true,
       "created_at": "2026-12-28T14:40:27.917887+00:00"
+    },
+    "tsdb2542809": {
+      "post_id": "1468199799703948_122123382081541129",
+      "deleted": false,
+      "created_at": "2026-12-28T15:00:36.056402+00:00"
+    },
+    "tsdb2585651": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2026-12-28T15:00:36.056402+00:00"
+    },
+    "tsdb2590968": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2026-12-28T15:00:36.056402+00:00"
     }
   },
   "live_posts": [
@@ -1108,41 +1129,25 @@
       "post_id": "1468199799703948_122123379639541129",
       "created_at": "2026-12-28T14:55:27.970100+00:00",
       "expire_at": "2026-12-28T15:21:27.970100+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123382033541129",
+      "created_at": "2026-12-28T15:00:33.765633+00:00",
+      "expire_at": "2026-12-28T15:24:33.765633+00:00"
     }
   ],
   "live_seen": [
-    "tsdb2542809",
-    "tsdb2940799",
     "tsdb2940800",
+    "tsdb2940799",
     "tsdb2603741",
-    "tsdb2585651",
-    "tsdb2548432",
-    "tsdb2590968"
+    "tsdb2548432"
   ],
-  "ft_hold": {},
+  "ft_hold": {
+    "tsdb2542809": "2026-12-28T15:10:33.765583+00:00",
+    "tsdb2585651": "2026-12-28T15:10:33.765583+00:00",
+    "tsdb2590968": "2026-12-28T15:10:33.765583+00:00"
+  },
   "tsdb_live": {
-    "2548432": {
-      "idEvent": "2548432",
-      "idHomeTeam": "152918",
-      "idAwayTeam": "136016",
-      "strHomeTeam": "Al-Anwar",
-      "strAwayTeam": "Al-Raed",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/npw6c41755453653.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/96qzkv1795449394.png",
-      "strLeague": "Saudi First Division League",
-      "strTimestamp": "2026-12-28T14:50:00"
-    },
-    "2940799": {
-      "idEvent": "2940799",
-      "idHomeTeam": "147119",
-      "idAwayTeam": "144674",
-      "strHomeTeam": "Doma United",
-      "strAwayTeam": "Shooting Stars",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ymi8gh1720154468.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/uk3c7q1720155122.png",
-      "strLeague": "Nigerian NPFL",
-      "strTimestamp": "2026-12-28T14:00:00"
-    },
     "2940800": {
       "idEvent": "2940800",
       "idHomeTeam": "139915",
@@ -1153,6 +1158,17 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/p5th3c1714520172.png",
       "strLeague": "Nigerian NPFL",
       "strTimestamp": "2026-12-28T15:00:00"
+    },
+    "2548432": {
+      "idEvent": "2548432",
+      "idHomeTeam": "152918",
+      "idAwayTeam": "136016",
+      "strHomeTeam": "Al-Anwar",
+      "strAwayTeam": "Al-Raed",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/npw6c41755453653.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/96qzkv1795449394.png",
+      "strLeague": "Saudi First Division League",
+      "strTimestamp": "2026-12-28T14:50:00"
     },
     "2603741": {
       "idEvent": "2603741",
@@ -1165,38 +1181,16 @@
       "strLeague": "Qatar QSL Cup",
       "strTimestamp": "2026-12-28T13:00:00"
     },
-    "2585651": {
-      "idEvent": "2585651",
-      "idHomeTeam": "145583",
-      "idAwayTeam": "145573",
-      "strHomeTeam": "Musanze",
-      "strAwayTeam": "Bugesera",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/1qpukc1764194240.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/gug97o1764193721.png",
-      "strLeague": "Rwandan National Soccer League",
-      "strTimestamp": "2026-12-28T13:00:00"
-    },
-    "2590968": {
-      "idEvent": "2590968",
-      "idHomeTeam": "149935",
-      "idAwayTeam": "140650",
-      "strHomeTeam": "NEC FC",
-      "strAwayTeam": "Vipers",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/kn45lw1732239756.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/4yw8a61674458369.png",
-      "strLeague": "Ugandan Premier League",
-      "strTimestamp": "2026-12-28T13:00:00"
-    },
-    "2542809": {
-      "idEvent": "2542809",
-      "idHomeTeam": "148966",
-      "idAwayTeam": "137702",
-      "strHomeTeam": "Stanway Rovers",
-      "strAwayTeam": "Maldon and Tiptree",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/1unwx51720849014.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ofddt41743070362.png",
-      "strLeague": "English Isthmian League Premier Division",
-      "strTimestamp": "2026-12-28T13:00:00"
+    "2940799": {
+      "idEvent": "2940799",
+      "idHomeTeam": "147119",
+      "idAwayTeam": "144674",
+      "strHomeTeam": "Doma United",
+      "strAwayTeam": "Shooting Stars",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ymi8gh1720154468.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/uk3c7q1720155122.png",
+      "strLeague": "Nigerian NPFL",
+      "strTimestamp": "2026-12-28T14:00:00"
     }
   },
   "daily_schedule_date": "2026-12-28"
