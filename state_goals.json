@@ -1036,11 +1036,6 @@
   },
   "live_posts": [
     {
-      "post_id": "1468199799703948_122123340525541129",
-      "created_at": "2026-12-28T12:15:43.342447+00:00",
-      "expire_at": "2026-12-28T12:44:43.342447+00:00"
-    },
-    {
       "post_id": "1468199799703948_122123342853541129",
       "created_at": "2026-12-28T12:20:33.071052+00:00",
       "expire_at": "2026-12-28T12:48:33.071052+00:00"
@@ -1064,6 +1059,11 @@
       "post_id": "1468199799703948_122123350371541129",
       "created_at": "2026-12-28T12:40:25.331013+00:00",
       "expire_at": "2026-12-28T13:09:25.331013+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123351193541129",
+      "created_at": "2026-12-28T12:45:28.670073+00:00",
+      "expire_at": "2026-12-28T13:14:28.670073+00:00"
     }
   ],
   "live_seen": [
@@ -1074,17 +1074,6 @@
   ],
   "ft_hold": {},
   "tsdb_live": {
-    "2577340": {
-      "idEvent": "2577340",
-      "idHomeTeam": "139354",
-      "idAwayTeam": "139347",
-      "strHomeTeam": "Borneo Samarinda",
-      "strAwayTeam": "Madura United",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/61ii8h1661354521.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8496t51583012769.png",
-      "strLeague": "Indonesian Super League",
-      "strTimestamp": "2026-12-28T12:00:00"
-    },
     "2548431": {
       "idEvent": "2548431",
       "idHomeTeam": "150644",
@@ -1117,6 +1106,17 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ol9g9y1790265506.png",
       "strLeague": "Ethiopian Premier League",
       "strTimestamp": "2026-12-28T12:30:00"
+    },
+    "2577340": {
+      "idEvent": "2577340",
+      "idHomeTeam": "139354",
+      "idAwayTeam": "139347",
+      "strHomeTeam": "Borneo Samarinda",
+      "strAwayTeam": "Madura United",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/61ii8h1661354521.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8496t51583012769.png",
+      "strLeague": "Indonesian Super League",
+      "strTimestamp": "2026-12-28T12:00:00"
     }
   },
   "daily_schedule_date": "2026-12-28"
