@@ -297,6 +297,10 @@
       0,
       0
     ],
+    "tsdb2653293": [
+      0,
+      0
+    ],
     "tsdb2663372": [
       0,
       0
@@ -1659,11 +1663,6 @@
       "expire_at": "2026-12-28T17:48:26.907629+00:00"
     },
     {
-      "post_id": "1468199799703948_122123439327541129",
-      "created_at": "2026-12-28T17:25:23.800818+00:00",
-      "expire_at": "2026-12-28T17:42:23.800818+00:00"
-    },
-    {
       "post_id": "1468199799703948_122123440725541129",
       "created_at": "2026-12-28T17:30:27.263123+00:00",
       "expire_at": "2026-12-28T17:45:27.263123+00:00"
@@ -1677,30 +1676,24 @@
       "post_id": "1468199799703948_122123442777541129",
       "created_at": "2026-12-28T17:40:22.199237+00:00",
       "expire_at": "2026-12-28T18:09:22.199237+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123443515541129",
+      "created_at": "2026-12-28T17:45:24.349071+00:00",
+      "expire_at": "2026-12-28T18:04:24.349071+00:00"
     }
   ],
   "live_seen": [
-    "tsdb2653293",
     "tsdb2653292",
     "tsdb2653294",
-    "tsdb2653291"
+    "tsdb2653291",
+    "tsdb2653293"
   ],
   "ft_hold": {
     "tsdb2663372": "2026-12-28T17:45:24.413189+00:00",
     "tsdb2603737": "2026-12-28T17:45:24.413189+00:00"
   },
   "tsdb_live": {
-    "2653293": {
-      "idEvent": "2653293",
-      "idHomeTeam": "158069",
-      "idAwayTeam": "150048",
-      "strHomeTeam": "Colley Stars",
-      "strAwayTeam": "BST Galaxy",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/1feh2a1797524527.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/t0w52i1768776595.png",
-      "strLeague": "Gambia GFA League",
-      "strTimestamp": "2026-12-28T17:00:00"
-    },
     "2653292": {
       "idEvent": "2653292",
       "idHomeTeam": "150049",
@@ -1733,6 +1726,17 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/av3dbh1766164458.png",
       "strLeague": "Gambia GFA League",
       "strTimestamp": "2026-12-28T16:00:00"
+    },
+    "2653293": {
+      "idEvent": "2653293",
+      "idHomeTeam": "158069",
+      "idAwayTeam": "150048",
+      "strHomeTeam": "Colley Stars",
+      "strAwayTeam": "BST Galaxy",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/1feh2a1797524527.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/t0w52i1768776595.png",
+      "strLeague": "Gambia GFA League",
+      "strTimestamp": "2026-12-28T17:00:00"
     }
   },
   "daily_schedule_date": "2026-12-28"
