@@ -1638,19 +1638,21 @@
       "deleted": true,
       "skipped": true,
       "created_at": "2026-12-28T17:20:29.429148+00:00"
+    },
+    "tsdb2663372": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2026-12-28T17:35:26.503926+00:00"
+    },
+    "tsdb2603737": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2026-12-28T17:35:26.503926+00:00"
     }
   },
   "live_posts": [
-    {
-      "post_id": "1468199799703948_122123431539541129",
-      "created_at": "2026-12-28T17:10:24.324518+00:00",
-      "expire_at": "2026-12-28T17:32:24.324518+00:00"
-    },
-    {
-      "post_id": "1468199799703948_122123437323541129",
-      "created_at": "2026-12-28T17:15:47.753816+00:00",
-      "expire_at": "2026-12-28T17:30:47.753816+00:00"
-    },
     {
       "post_id": "1468199799703948_122123438505541129",
       "created_at": "2026-12-28T17:20:26.907629+00:00",
@@ -1665,17 +1667,23 @@
       "post_id": "1468199799703948_122123440725541129",
       "created_at": "2026-12-28T17:30:27.263123+00:00",
       "expire_at": "2026-12-28T17:45:27.263123+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123442021541129",
+      "created_at": "2026-12-28T17:35:24.413239+00:00",
+      "expire_at": "2026-12-28T18:04:24.413239+00:00"
     }
   ],
   "live_seen": [
     "tsdb2653293",
     "tsdb2653292",
     "tsdb2653294",
-    "tsdb2653291",
-    "tsdb2663372",
-    "tsdb2603737"
+    "tsdb2653291"
   ],
-  "ft_hold": {},
+  "ft_hold": {
+    "tsdb2663372": "2026-12-28T17:45:24.413189+00:00",
+    "tsdb2603737": "2026-12-28T17:45:24.413189+00:00"
+  },
   "tsdb_live": {
     "2653293": {
       "idEvent": "2653293",
@@ -1720,28 +1728,6 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/av3dbh1766164458.png",
       "strLeague": "Gambia GFA League",
       "strTimestamp": "2026-12-28T16:00:00"
-    },
-    "2603737": {
-      "idEvent": "2603737",
-      "idHomeTeam": "140370",
-      "idAwayTeam": "155253",
-      "strHomeTeam": "Al Kharaitiyat",
-      "strAwayTeam": "Al Bidda",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ozw1m31796832580.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8o5whf1774576272.png",
-      "strLeague": "Qatar QSL Cup",
-      "strTimestamp": "2026-12-28T15:30:00"
-    },
-    "2663372": {
-      "idEvent": "2663372",
-      "idHomeTeam": "145378",
-      "idAwayTeam": "152895",
-      "strHomeTeam": "AFAD Djékanou",
-      "strAwayTeam": "Mouna",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/6tmlwe1790005388.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ja8ump1755366971.png",
-      "strLeague": "Ivory Coast Ligue 1",
-      "strTimestamp": "2026-12-28T15:30:00"
     }
   },
   "daily_schedule_date": "2026-12-28"
