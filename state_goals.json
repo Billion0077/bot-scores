@@ -1636,14 +1636,15 @@
       "deleted": true,
       "skipped": true,
       "created_at": "2026-12-28T17:15:50.162972+00:00"
+    },
+    "tsdb2940800": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2026-12-28T17:20:29.429148+00:00"
     }
   },
   "live_posts": [
-    {
-      "post_id": "1468199799703948_122123423571541129",
-      "created_at": "2026-12-28T16:50:22.846277+00:00",
-      "expire_at": "2026-12-28T17:17:22.846277+00:00"
-    },
     {
       "post_id": "1468199799703948_122123426751541129",
       "created_at": "2026-12-28T17:00:29.936504+00:00",
@@ -1663,6 +1664,11 @@
       "post_id": "1468199799703948_122123437323541129",
       "created_at": "2026-12-28T17:15:47.753816+00:00",
       "expire_at": "2026-12-28T17:30:47.753816+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123438505541129",
+      "created_at": "2026-12-28T17:20:26.907629+00:00",
+      "expire_at": "2026-12-28T17:48:26.907629+00:00"
     }
   ],
   "live_seen": [
@@ -1671,18 +1677,14 @@
     "tsdb2653294",
     "tsdb2653291",
     "tsdb2663372",
-    "tsdb2940800",
     "tsdb2603737",
     "tsdb2603736"
   ],
   "ft_hold": {
-    "tsdb2542804": "2026-12-28T17:20:24.324434+00:00",
-    "tsdb2529770": "2026-12-28T17:20:24.324434+00:00",
-    "tsdb2543930": "2026-12-28T17:20:24.324434+00:00",
-    "tsdb2940805": "2026-12-28T17:20:24.324434+00:00",
     "tsdb2542805": "2026-12-28T17:25:47.753755+00:00",
     "tsdb2530336": "2026-12-28T17:25:47.753755+00:00",
-    "tsdb2940806": "2026-12-28T17:25:47.753755+00:00"
+    "tsdb2940806": "2026-12-28T17:25:47.753755+00:00",
+    "tsdb2940800": "2026-12-28T17:30:26.907582+00:00"
   },
   "tsdb_live": {
     "2653293": {
@@ -1761,17 +1763,6 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/em2iwv1796078714.png",
       "strLeague": "Qatar QSL Cup",
       "strTimestamp": "2026-12-28T15:30:00"
-    },
-    "2940800": {
-      "idEvent": "2940800",
-      "idHomeTeam": "139915",
-      "idAwayTeam": "147118",
-      "strHomeTeam": "Katsina United",
-      "strAwayTeam": "Bendel Insurance",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/oyajem1590185640.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/p5th3c1714520172.png",
-      "strLeague": "Nigerian NPFL",
-      "strTimestamp": "2026-12-28T15:00:00"
     }
   },
   "daily_schedule_date": "2026-12-28"
