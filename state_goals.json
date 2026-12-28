@@ -129,19 +129,7 @@
       0,
       1
     ],
-    "tsdb2561190": [
-      0,
-      1
-    ],
-    "tsdb2561193": [
-      0,
-      0
-    ],
     "tsdb2542804": [
-      0,
-      0
-    ],
-    "tsdb2542801": [
       0,
       0
     ],
@@ -149,113 +137,17 @@
       1,
       3
     ],
-    "tsdb2542800": [
-      0,
-      1
-    ],
-    "tsdb2542799": [
-      1,
-      1
-    ],
-    "tsdb2542806": [
-      0,
-      2
-    ],
-    "tsdb2542803": [
-      0,
-      1
-    ],
-    "tsdb2542807": [
-      0,
-      0
-    ],
-    "tsdb2542808": [
-      0,
-      0
-    ],
-    "tsdb2542802": [
-      1,
-      0
-    ],
-    "tsdb2530340": [
-      0,
-      1
-    ],
-    "tsdb2530334": [
-      0,
-      0
-    ],
-    "tsdb2530337": [
-      2,
-      0
-    ],
-    "tsdb2530338": [
-      0,
-      1
-    ],
-    "tsdb2530330": [
-      0,
-      0
-    ],
-    "tsdb2530332": [
-      3,
-      0
-    ],
-    "tsdb2530333": [
-      0,
-      2
-    ],
     "tsdb2530336": [
       2,
-      0
-    ],
-    "tsdb2529778": [
-      0,
-      0
-    ],
-    "tsdb2529775": [
-      3,
-      2
-    ],
-    "tsdb2529769": [
-      0,
-      0
-    ],
-    "tsdb2529771": [
-      2,
-      0
-    ],
-    "tsdb2529773": [
-      0,
-      1
-    ],
-    "tsdb2529777": [
-      0,
-      0
-    ],
-    "tsdb2529772": [
-      1,
       0
     ],
     "tsdb2529770": [
       2,
       2
     ],
-    "tsdb2529776": [
-      0,
-      1
-    ],
     "tsdb2543930": [
       1,
       1
-    ],
-    "tsdb2542363": [
-      0,
-      0
-    ],
-    "tsdb2542361": [
-      0,
-      0
     ],
     "tsdb2653293": [
       0,
@@ -265,27 +157,15 @@
       0,
       0
     ],
-    "tsdb2653294": [
-      1,
-      0
-    ],
     "tsdb2653291": [
       0,
       0
     ],
-    "tsdb2663372": [
-      0,
-      0
-    ],
-    "tsdb2940803": [
-      2,
-      0
-    ],
-    "tsdb2940802": [
+    "tsdb2653294": [
       1,
-      1
+      0
     ],
-    "tsdb2940801": [
+    "tsdb2663372": [
       0,
       0
     ],
@@ -1627,23 +1507,18 @@
       "post_id": "1468199799703948_122123445921541129",
       "deleted": false,
       "created_at": "2026-12-28T18:00:32.558069+00:00"
+    },
+    "tsdb2653294": {
+      "post_id": "1468199799703948_122123447889541129",
+      "deleted": false,
+      "created_at": "2026-12-28T18:05:33.867904+00:00"
     }
   },
   "live_posts": [
     {
-      "post_id": "1468199799703948_122123442021541129",
-      "created_at": "2026-12-28T17:35:24.413239+00:00",
-      "expire_at": "2026-12-28T18:04:24.413239+00:00"
-    },
-    {
       "post_id": "1468199799703948_122123442777541129",
       "created_at": "2026-12-28T17:40:22.199237+00:00",
       "expire_at": "2026-12-28T18:09:22.199237+00:00"
-    },
-    {
-      "post_id": "1468199799703948_122123443515541129",
-      "created_at": "2026-12-28T17:45:24.349071+00:00",
-      "expire_at": "2026-12-28T18:04:24.349071+00:00"
     },
     {
       "post_id": "1468199799703948_122123444427541129",
@@ -1659,18 +1534,47 @@
       "post_id": "1468199799703948_122123445879541129",
       "created_at": "2026-12-28T18:00:29.977655+00:00",
       "expire_at": "2026-12-28T18:22:29.977655+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123447841541129",
+      "created_at": "2026-12-28T18:05:32.000140+00:00",
+      "expire_at": "2026-12-28T18:25:32.000140+00:00"
     }
   ],
   "live_seen": [
     "401885354",
+    "tsdb2561197",
+    "tsdb2561199",
     "tsdb2653293",
-    "tsdb2653292",
-    "tsdb2653294"
+    "tsdb2653292"
   ],
   "ft_hold": {
-    "tsdb2653291": "2026-12-28T18:10:29.977617+00:00"
+    "tsdb2653291": "2026-12-28T18:10:29.977617+00:00",
+    "tsdb2653294": "2026-12-28T18:15:32.000099+00:00"
   },
   "tsdb_live": {
+    "2561197": {
+      "idEvent": "2561197",
+      "idHomeTeam": "156494",
+      "idAwayTeam": "149410",
+      "strHomeTeam": "El Qanah",
+      "strAwayTeam": "Petrojet",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/9amngv1786057661.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/gy9ge11729783347.png",
+      "strLeague": "Egyptian Premier League",
+      "strTimestamp": "2026-12-28T18:00:00"
+    },
+    "2561199": {
+      "idEvent": "2561199",
+      "idHomeTeam": "138995",
+      "idAwayTeam": "139839",
+      "strHomeTeam": "Al Ahly",
+      "strAwayTeam": "Al Ittihad Alexandria",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/x8753q1751421890.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/bqnmfm1786058466.png",
+      "strLeague": "Egyptian Premier League",
+      "strTimestamp": "2026-12-28T18:00:00"
+    },
     "2653293": {
       "idEvent": "2653293",
       "idHomeTeam": "158069",
@@ -1690,17 +1594,6 @@
       "strAwayTeam": "Gambian Dutch Lions",
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/csgtsg1733071990.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/7tlp5x1768753502.png",
-      "strLeague": "Gambia GFA League",
-      "strTimestamp": "2026-12-28T16:00:00"
-    },
-    "2653294": {
-      "idEvent": "2653294",
-      "idHomeTeam": "158070",
-      "idAwayTeam": "139772",
-      "strHomeTeam": "Kanifing East",
-      "strAwayTeam": "Brikama United",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/kp9j9y1797524260.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/hith7h1768776474.png",
       "strLeague": "Gambia GFA League",
       "strTimestamp": "2026-12-28T16:00:00"
     }
