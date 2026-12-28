@@ -88,10 +88,6 @@
     "401913214": [
       0,
       0
-    ],
-    "tsdb2939379": [
-      2,
-      1
     ]
   },
   "recap": {
@@ -1010,54 +1006,9 @@
       "created_at": "2026-12-27T22:35:33.032902+00:00"
     }
   },
-  "live_posts": [
-    {
-      "post_id": "1468199799703948_122123234919541129",
-      "created_at": "2026-12-28T02:30:26.299866+00:00",
-      "expire_at": "2026-12-28T02:55:26.299866+00:00"
-    },
-    {
-      "post_id": "1468199799703948_122123235615541129",
-      "created_at": "2026-12-28T02:35:22.498730+00:00",
-      "expire_at": "2026-12-28T03:02:22.498730+00:00"
-    },
-    {
-      "post_id": "1468199799703948_122123236143541129",
-      "created_at": "2026-12-28T02:40:20.235772+00:00",
-      "expire_at": "2026-12-28T02:59:20.235772+00:00"
-    },
-    {
-      "post_id": "1468199799703948_122123236935541129",
-      "created_at": "2026-12-28T02:45:22.897290+00:00",
-      "expire_at": "2026-12-28T03:10:22.897290+00:00"
-    },
-    {
-      "post_id": "1468199799703948_122123238213541129",
-      "created_at": "2026-12-28T02:50:36.289814+00:00",
-      "expire_at": "2026-12-28T03:13:36.289814+00:00"
-    },
-    {
-      "post_id": "1468199799703948_122123238873541129",
-      "created_at": "2026-12-28T02:55:18.142202+00:00",
-      "expire_at": "2026-12-28T03:12:18.142202+00:00"
-    }
-  ],
-  "live_seen": [
-    "tsdb2939379"
-  ],
+  "live_posts": [],
+  "live_seen": [],
   "ft_hold": {},
-  "tsdb_live": {
-    "2939379": {
-      "idEvent": "2939379",
-      "idHomeTeam": "144757",
-      "idAwayTeam": "149293",
-      "strHomeTeam": "Montego Bay United",
-      "strAwayTeam": "Racing United",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xmp5y51726276300.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/7t3pxc1726257381.png",
-      "strLeague": "Jamaican Premier League",
-      "strTimestamp": "2026-12-28T00:00:00"
-    }
-  },
+  "tsdb_live": {},
   "daily_schedule_date": "2026-12-27"
 }
