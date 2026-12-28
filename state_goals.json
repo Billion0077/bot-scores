@@ -117,13 +117,13 @@
       1,
       0
     ],
-    "tsdb2548431": [
-      0,
-      1
-    ],
     "tsdb2548430": [
       2,
       0
+    ],
+    "tsdb2548431": [
+      0,
+      1
     ],
     "tsdb2590968": [
       0,
@@ -1069,14 +1069,20 @@
       "post_id": "1468199799703948_122123369289541129",
       "deleted": false,
       "created_at": "2026-12-28T14:00:31.830413+00:00"
+    },
+    "tsdb2608821": {
+      "post_id": "1468199799703948_122123376177541129",
+      "deleted": false,
+      "created_at": "2026-12-28T14:35:26.230153+00:00"
+    },
+    "tsdb2548431": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2026-12-28T14:35:26.230153+00:00"
     }
   },
   "live_posts": [
-    {
-      "post_id": "1468199799703948_122123371281541129",
-      "created_at": "2026-12-28T14:10:44.113357+00:00",
-      "expire_at": "2026-12-28T14:32:44.113357+00:00"
-    },
     {
       "post_id": "1468199799703948_122123372409541129",
       "created_at": "2026-12-28T14:15:21.610587+00:00",
@@ -1096,19 +1102,25 @@
       "post_id": "1468199799703948_122123375145541129",
       "created_at": "2026-12-28T14:30:44.948210+00:00",
       "expire_at": "2026-12-28T14:47:44.948210+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123376135541129",
+      "created_at": "2026-12-28T14:35:22.923451+00:00",
+      "expire_at": "2026-12-28T14:55:22.923451+00:00"
     }
   ],
   "live_seen": [
     "tsdb2542809",
-    "tsdb2608821",
     "tsdb2940799",
     "tsdb2603741",
     "tsdb2585651",
-    "tsdb2548431",
     "tsdb2548430",
     "tsdb2590968"
   ],
-  "ft_hold": {},
+  "ft_hold": {
+    "tsdb2608821": "2026-12-28T14:45:22.923403+00:00",
+    "tsdb2548431": "2026-12-28T14:45:22.923403+00:00"
+  },
   "tsdb_live": {
     "2940799": {
       "idEvent": "2940799",
@@ -1165,17 +1177,6 @@
       "strLeague": "English Isthmian League Premier Division",
       "strTimestamp": "2026-12-28T13:00:00"
     },
-    "2548431": {
-      "idEvent": "2548431",
-      "idHomeTeam": "150644",
-      "idAwayTeam": "152473",
-      "strHomeTeam": "Al-Jandal",
-      "strAwayTeam": "Al-Ula",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/vhlr7b1737690044.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/9px2xb1755453358.png",
-      "strLeague": "Saudi First Division League",
-      "strTimestamp": "2026-12-28T12:30:00"
-    },
     "2548430": {
       "idEvent": "2548430",
       "idHomeTeam": "143173",
@@ -1185,17 +1186,6 @@
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/1cluxn1694761982.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/le2ki41795449482.png",
       "strLeague": "Saudi First Division League",
-      "strTimestamp": "2026-12-28T12:30:00"
-    },
-    "2608821": {
-      "idEvent": "2608821",
-      "idHomeTeam": "146921",
-      "idAwayTeam": "157333",
-      "strHomeTeam": "Ethiopian Medhin",
-      "strAwayTeam": "Halaba Ketema",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/oboroa1776295149.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ol9g9y1790265506.png",
-      "strLeague": "Ethiopian Premier League",
       "strTimestamp": "2026-12-28T12:30:00"
     }
   },
