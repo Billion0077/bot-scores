@@ -1058,7 +1058,7 @@ def stat_pair(stats, eid, hid, aid, key):
 
 def recap_sentences(h, a, hs, as_, stats, eid, hid, aid):
     if hs == as_:
-        text = (f"Match nul et vierge entre {h} et {a} (0-0)." if hs == 0
+        text = (f"Match nul : {h} et {a} se quittent sans but (0-0)." if hs == 0
                 else f"Match nul {hs}-{as_} entre {h} et {a}.")
     else:
         if hs > as_:
