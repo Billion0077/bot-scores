@@ -1040,19 +1040,9 @@
   },
   "live_posts": [
     {
-      "post_id": "1468199799703948_122123350371541129",
-      "created_at": "2026-12-28T12:40:25.331013+00:00",
-      "expire_at": "2026-12-28T13:09:25.331013+00:00"
-    },
-    {
       "post_id": "1468199799703948_122123351193541129",
       "created_at": "2026-12-28T12:45:28.670073+00:00",
       "expire_at": "2026-12-28T13:14:28.670073+00:00"
-    },
-    {
-      "post_id": "1468199799703948_122123352849541129",
-      "created_at": "2026-12-28T12:50:26.373538+00:00",
-      "expire_at": "2026-12-28T13:09:26.373538+00:00"
     },
     {
       "post_id": "1468199799703948_122123353701541129",
@@ -1068,6 +1058,11 @@
       "post_id": "1468199799703948_122123355663541129",
       "created_at": "2026-12-28T13:05:20.248369+00:00",
       "expire_at": "2026-12-28T13:27:20.248369+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123356503541129",
+      "created_at": "2026-12-28T13:10:26.260405+00:00",
+      "expire_at": "2026-12-28T13:32:26.260405+00:00"
     }
   ],
   "live_seen": [
@@ -1082,28 +1077,6 @@
   ],
   "ft_hold": {},
   "tsdb_live": {
-    "2542809": {
-      "idEvent": "2542809",
-      "idHomeTeam": "148966",
-      "idAwayTeam": "137702",
-      "strHomeTeam": "Stanway Rovers",
-      "strAwayTeam": "Maldon and Tiptree",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/1unwx51720849014.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ofddt41743070362.png",
-      "strLeague": "English Isthmian League Premier Division",
-      "strTimestamp": "2026-12-28T13:00:00"
-    },
-    "2603741": {
-      "idEvent": "2603741",
-      "idHomeTeam": "135946",
-      "idAwayTeam": "155255",
-      "strHomeTeam": "Al-Arabi",
-      "strAwayTeam": "Lusail",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/9tudph1693026180.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/3w9syb1787934376.png",
-      "strLeague": "Qatar QSL Cup",
-      "strTimestamp": "2026-12-28T13:00:00"
-    },
     "2548431": {
       "idEvent": "2548431",
       "idHomeTeam": "150644",
@@ -1136,6 +1109,28 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ol9g9y1790265506.png",
       "strLeague": "Ethiopian Premier League",
       "strTimestamp": "2026-12-28T12:30:00"
+    },
+    "2542809": {
+      "idEvent": "2542809",
+      "idHomeTeam": "148966",
+      "idAwayTeam": "137702",
+      "strHomeTeam": "Stanway Rovers",
+      "strAwayTeam": "Maldon and Tiptree",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/1unwx51720849014.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ofddt41743070362.png",
+      "strLeague": "English Isthmian League Premier Division",
+      "strTimestamp": "2026-12-28T13:00:00"
+    },
+    "2603741": {
+      "idEvent": "2603741",
+      "idHomeTeam": "135946",
+      "idAwayTeam": "155255",
+      "strHomeTeam": "Al-Arabi",
+      "strAwayTeam": "Lusail",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/9tudph1693026180.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/3w9syb1787934376.png",
+      "strLeague": "Qatar QSL Cup",
+      "strTimestamp": "2026-12-28T13:00:00"
     },
     "2590968": {
       "idEvent": "2590968",
