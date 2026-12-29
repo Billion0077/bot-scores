@@ -103,16 +103,6 @@
       "post_id": null,
       "deleted": true
     },
-    "tsdb2657236": {
-      "post_id": "1468199799703948_122122840929541129",
-      "deleted": true,
-      "expire_at": "2026-12-26T17:05:31.194231+00:00"
-    },
-    "tsdb2657237": {
-      "post_id": "1468199799703948_122122841979541129",
-      "deleted": true,
-      "expire_at": "2026-12-26T17:08:24.983205+00:00"
-    },
     "401878497": {
       "post_id": "1468199799703948_122122843803541129",
       "deleted": true,
@@ -1434,14 +1424,15 @@
       "deleted": true,
       "skipped": true,
       "created_at": "2026-12-29T17:05:23.702815+00:00"
+    },
+    "tsdb2578804": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2026-12-29T17:10:29.846505+00:00"
     }
   },
   "live_posts": [
-    {
-      "post_id": "1468199799703948_122123681877541129",
-      "created_at": "2026-12-29T16:45:32.136939+00:00",
-      "expire_at": "2026-12-29T17:09:32.136939+00:00"
-    },
     {
       "post_id": "1468199799703948_122123684661541129",
       "created_at": "2026-12-29T16:50:24.239071+00:00",
@@ -1461,13 +1452,17 @@
       "post_id": "1468199799703948_122123688435541129",
       "created_at": "2026-12-29T17:05:21.264469+00:00",
       "expire_at": "2026-12-29T17:23:21.264469+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123689635541129",
+      "created_at": "2026-12-29T17:10:27.514560+00:00",
+      "expire_at": "2026-12-29T17:33:27.514560+00:00"
     }
   ],
   "live_seen": [
     "tsdb2558965",
     "tsdb2653296",
     "tsdb2653295",
-    "tsdb2578804",
     "tsdb2627964",
     "tsdb2941347",
     "tsdb2548435",
@@ -1475,7 +1470,8 @@
   ],
   "ft_hold": {
     "tsdb2561198": "2026-12-29T17:15:21.264430+00:00",
-    "tsdb2561196": "2026-12-29T17:15:21.264430+00:00"
+    "tsdb2561196": "2026-12-29T17:15:21.264430+00:00",
+    "tsdb2578804": "2026-12-29T17:20:27.514496+00:00"
   },
   "tsdb_live": {
     "2558965": {
@@ -1488,6 +1484,17 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8tf8my1776275531.png",
       "strLeague": "Algerian Ligue 1",
       "strTimestamp": "2026-12-29T16:45:00"
+    },
+    "2653296": {
+      "idEvent": "2653296",
+      "idHomeTeam": "147408",
+      "idAwayTeam": "143541",
+      "strHomeTeam": "Greater Tomorrow",
+      "strAwayTeam": "Fortune",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/57boi31766164327.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/lsok891768753276.png",
+      "strLeague": "Gambia GFA League",
+      "strTimestamp": "2026-12-29T16:00:00"
     },
     "2627964": {
       "idEvent": "2627964",
@@ -1532,28 +1539,6 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/x20iu71737688665.png",
       "strLeague": "Saudi First Division League",
       "strTimestamp": "2026-12-29T15:25:00"
-    },
-    "2578804": {
-      "idEvent": "2578804",
-      "idHomeTeam": "141851",
-      "idAwayTeam": "153176",
-      "strHomeTeam": "Al-Talaba",
-      "strAwayTeam": "Al-Mosul",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/m1hs731624721375.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/7khvw01780420866.png",
-      "strLeague": "Iraqi Premier League",
-      "strTimestamp": "2026-12-29T15:00:00"
-    },
-    "2653296": {
-      "idEvent": "2653296",
-      "idHomeTeam": "147408",
-      "idAwayTeam": "143541",
-      "strHomeTeam": "Greater Tomorrow",
-      "strAwayTeam": "Fortune",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/57boi31766164327.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/lsok891768753276.png",
-      "strLeague": "Gambia GFA League",
-      "strTimestamp": "2026-12-29T16:00:00"
     },
     "2653295": {
       "idEvent": "2653295",
