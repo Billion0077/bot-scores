@@ -53,6 +53,10 @@
       0,
       4
     ],
+    "401879677": [
+      1,
+      2
+    ],
     "401885354": [
       0,
       0
@@ -237,19 +241,15 @@
       1,
       1
     ],
-    "tsdb2493656": [
-      1,
-      2
-    ],
     "tsdb2493654": [
       0,
       0
     ],
-    "tsdb2503317": [
+    "tsdb2503313": [
       0,
       0
     ],
-    "tsdb2503313": [
+    "tsdb2503317": [
       0,
       0
     ],
@@ -1286,11 +1286,6 @@
   },
   "live_posts": [
     {
-      "post_id": "1468199799703948_122123750337541129",
-      "created_at": "2026-12-29T20:25:25.686538+00:00",
-      "expire_at": "2026-12-29T20:48:25.686538+00:00"
-    },
-    {
       "post_id": "1468199799703948_122123751561541129",
       "created_at": "2026-12-29T20:30:46.503121+00:00",
       "expire_at": "2026-12-29T21:00:46.503121+00:00"
@@ -1309,6 +1304,11 @@
       "post_id": "1468199799703948_122123756361541129",
       "created_at": "2026-12-29T20:45:23.345508+00:00",
       "expire_at": "2026-12-29T21:10:23.345508+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123758503541129",
+      "created_at": "2026-12-29T20:50:26.481023+00:00",
+      "expire_at": "2026-12-29T21:07:26.481023+00:00"
     }
   ],
   "live_seen": [
@@ -1326,6 +1326,7 @@
     "401879667",
     "401879677",
     "401879670",
+    "401885350",
     "401880037",
     "401880036",
     "401880035",
@@ -1357,16 +1358,25 @@
     "tsdb2530341",
     "tsdb2543211",
     "tsdb2494174",
-    "tsdb2503317",
     "tsdb2503313",
+    "tsdb2503317",
     "tsdb2503314",
     "tsdb2503312",
     "tsdb2503315"
   ],
-  "ft_hold": {
-    "401885357": "2026-12-29T20:50:22.770349+00:00"
-  },
+  "ft_hold": {},
   "tsdb_live": {
+    "2503313": {
+      "idEvent": "2503313",
+      "idHomeTeam": "138009",
+      "idAwayTeam": "142372",
+      "strHomeTeam": "Ballymena United",
+      "strAwayTeam": "Bangor",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/2pd9ra1579374984.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/2lujwq1625850183.png",
+      "strLeague": "Northern Irish Premiership",
+      "strTimestamp": "2026-12-29T19:45:00"
+    },
     "2494174": {
       "idEvent": "2494174",
       "idHomeTeam": "133616",
@@ -1397,17 +1407,6 @@
       "strAwayTeam": "Crusaders",
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/k5f6p41625850193.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/qmld3x1717396833.png",
-      "strLeague": "Northern Irish Premiership",
-      "strTimestamp": "2026-12-29T19:45:00"
-    },
-    "2503313": {
-      "idEvent": "2503313",
-      "idHomeTeam": "138009",
-      "idAwayTeam": "142372",
-      "strHomeTeam": "Ballymena United",
-      "strAwayTeam": "Bangor",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/2pd9ra1579374984.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/2lujwq1625850183.png",
       "strLeague": "Northern Irish Premiership",
       "strTimestamp": "2026-12-29T19:45:00"
     },
