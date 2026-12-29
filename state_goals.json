@@ -24,10 +24,6 @@
       1,
       1
     ],
-    "401892113": [
-      0,
-      1
-    ],
     "401892112": [
       0,
       2
@@ -1110,6 +1106,11 @@
       "post_id": "1468199799703948_122123739579541129",
       "created_at": "2026-12-29T19:55:22.205496+00:00",
       "expire_at": "2026-12-29T20:20:22.205496+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123741685541129",
+      "created_at": "2026-12-29T20:00:26.549527+00:00",
+      "expire_at": "2026-12-29T20:30:26.549527+00:00"
     }
   ],
   "live_seen": [
@@ -1166,21 +1167,9 @@
     "tsdb2513063"
   ],
   "ft_hold": {
-    "tsdb2493656": "2026-12-29T19:55:24.525427+00:00",
     "401879666": "2026-12-29T20:05:22.205440+00:00"
   },
   "tsdb_live": {
-    "2494174": {
-      "idEvent": "2494174",
-      "idHomeTeam": "133616",
-      "idAwayTeam": "133619",
-      "strHomeTeam": "Tottenham Hotspur",
-      "strAwayTeam": "Brighton and Hove Albion",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/dfyfhl1604094109.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ywypts1448810904.png",
-      "strLeague": "English Premier League",
-      "strTimestamp": "2026-12-29T19:30:00"
-    },
     "2503315": {
       "idEvent": "2503315",
       "idHomeTeam": "134025",
@@ -1236,6 +1225,17 @@
       "strLeague": "English National League North",
       "strTimestamp": "2026-12-29T19:45:00"
     },
+    "2503313": {
+      "idEvent": "2503313",
+      "idHomeTeam": "138009",
+      "idAwayTeam": "142372",
+      "strHomeTeam": "Ballymena United",
+      "strAwayTeam": "Bangor",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/2pd9ra1579374984.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/2lujwq1625850183.png",
+      "strLeague": "Northern Irish Premiership",
+      "strTimestamp": "2026-12-29T19:45:00"
+    },
     "2543211": {
       "idEvent": "2543211",
       "idHomeTeam": "145141",
@@ -1247,16 +1247,16 @@
       "strLeague": "English Northern Premier League Premier Division",
       "strTimestamp": "2026-12-29T19:45:00"
     },
-    "2503313": {
-      "idEvent": "2503313",
-      "idHomeTeam": "138009",
-      "idAwayTeam": "142372",
-      "strHomeTeam": "Ballymena United",
-      "strAwayTeam": "Bangor",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/2pd9ra1579374984.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/2lujwq1625850183.png",
-      "strLeague": "Northern Irish Premiership",
-      "strTimestamp": "2026-12-29T19:45:00"
+    "2494174": {
+      "idEvent": "2494174",
+      "idHomeTeam": "133616",
+      "idAwayTeam": "133619",
+      "strHomeTeam": "Tottenham Hotspur",
+      "strAwayTeam": "Brighton and Hove Albion",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/dfyfhl1604094109.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ywypts1448810904.png",
+      "strLeague": "English Premier League",
+      "strTimestamp": "2026-12-29T19:30:00"
     },
     "2561192": {
       "idEvent": "2561192",
