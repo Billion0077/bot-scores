@@ -1,7 +1,7 @@
 {
   "goals": {
     "401879190": 1,
-    "401879186": 1
+    "401879186": 2
   },
   "ht": {
     "401879666": [
@@ -68,10 +68,6 @@
       3,
       0
     ],
-    "tsdb2558965": [
-      0,
-      0
-    ],
     "tsdb2558960": [
       0,
       1
@@ -81,10 +77,6 @@
       0
     ],
     "tsdb2561194": [
-      0,
-      0
-    ],
-    "tsdb2493654": [
       0,
       0
     ],
@@ -99,6 +91,10 @@
     "tsdb2493656": [
       1,
       2
+    ],
+    "tsdb2493654": [
+      0,
+      0
     ],
     "tsdb2513063": [
       1,
@@ -1084,6 +1080,24 @@
       "post_id": "1468199799703948_122123739621541129",
       "deleted": false,
       "created_at": "2026-12-29T19:55:24.681022+00:00"
+    },
+    "tsdb2561194": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2026-12-29T20:05:44.507946+00:00"
+    },
+    "tsdb2493654": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2026-12-29T20:05:44.507946+00:00"
+    },
+    "tsdb2513063": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2026-12-29T20:05:44.507946+00:00"
     }
   },
   "live_posts": [
@@ -1111,6 +1125,11 @@
       "post_id": "1468199799703948_122123741685541129",
       "created_at": "2026-12-29T20:00:26.549527+00:00",
       "expire_at": "2026-12-29T20:30:26.549527+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123743335541129",
+      "created_at": "2026-12-29T20:05:41.670495+00:00",
+      "expire_at": "2026-12-29T20:22:41.670495+00:00"
     }
   ],
   "live_seen": [
@@ -1125,6 +1144,7 @@
     "401879669",
     "401879668",
     "401879667",
+    "401879677",
     "401885357",
     "401880037",
     "401880036",
@@ -1137,6 +1157,7 @@
     "401880029",
     "401880028",
     "401880027",
+    "401880026",
     "401880688",
     "401880687",
     "401880686",
@@ -1154,20 +1175,19 @@
     "401889116",
     "tsdb2558960",
     "tsdb2561192",
-    "tsdb2561194",
     "tsdb2530341",
     "tsdb2543211",
     "tsdb2494174",
-    "tsdb2493654",
     "tsdb2503315",
     "tsdb2503314",
     "tsdb2503312",
     "tsdb2503317",
-    "tsdb2503313",
-    "tsdb2513063"
+    "tsdb2503313"
   ],
   "ft_hold": {
-    "401879666": "2026-12-29T20:05:22.205440+00:00"
+    "tsdb2561194": "2026-12-29T20:15:41.670392+00:00",
+    "tsdb2493654": "2026-12-29T20:15:41.670392+00:00",
+    "tsdb2513063": "2026-12-29T20:15:41.670392+00:00"
   },
   "tsdb_live": {
     "2503315": {
@@ -1267,39 +1287,6 @@
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/larnky1729784569.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/3aw86h1589807260.png",
       "strLeague": "Egyptian Premier League",
-      "strTimestamp": "2026-12-29T18:00:00"
-    },
-    "2561194": {
-      "idEvent": "2561194",
-      "idHomeTeam": "139852",
-      "idAwayTeam": "139840",
-      "strHomeTeam": "ZED",
-      "strAwayTeam": "Smouha",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/dfpdle1729784943.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/qq4pkd1589807413.png",
-      "strLeague": "Egyptian Premier League",
-      "strTimestamp": "2026-12-29T18:00:00"
-    },
-    "2513063": {
-      "idEvent": "2513063",
-      "idHomeTeam": "134587",
-      "idAwayTeam": "149021",
-      "strHomeTeam": "Penafiel",
-      "strAwayTeam": "Amarante",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/91hl741593020134.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/oo1lqi1720941451.png",
-      "strLeague": "Portuguese LigaPro",
-      "strTimestamp": "2026-12-29T18:00:00"
-    },
-    "2493654": {
-      "idEvent": "2493654",
-      "idHomeTeam": "135992",
-      "idAwayTeam": "135994",
-      "strHomeTeam": "Beitar Jerusalem",
-      "strAwayTeam": "Bnei Sakhnin",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/lsg64h1781239463.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/u65rj91781805478.png",
-      "strLeague": "Israeli Premier League",
       "strTimestamp": "2026-12-29T18:00:00"
     },
     "2558960": {
