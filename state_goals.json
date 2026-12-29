@@ -77,10 +77,6 @@
       0,
       0
     ],
-    "tsdb2653296": [
-      0,
-      1
-    ],
     "tsdb2493656": [
       1,
       2
@@ -111,11 +107,6 @@
       "post_id": null,
       "deleted": true,
       "skipped": true
-    },
-    "tsdb2657239": {
-      "post_id": "1468199799703948_122122889631541129",
-      "deleted": false,
-      "created_at": "2026-12-26T19:05:31.525081+00:00"
     },
     "401878902": {
       "post_id": "1468199799703948_122122890513541129",
@@ -1074,19 +1065,15 @@
       "deleted": true,
       "skipped": true,
       "created_at": "2026-12-29T18:15:24.061829+00:00"
+    },
+    "tsdb2558965": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2026-12-29T19:05:46.529148+00:00"
     }
   },
   "live_posts": [
-    {
-      "post_id": "1468199799703948_122123715249541129",
-      "created_at": "2026-12-29T18:35:41.847366+00:00",
-      "expire_at": "2026-12-29T19:05:41.847366+00:00"
-    },
-    {
-      "post_id": "1468199799703948_122123716293541129",
-      "created_at": "2026-12-29T18:40:24.036634+00:00",
-      "expire_at": "2026-12-29T19:02:24.036634+00:00"
-    },
     {
       "post_id": "1468199799703948_122123717049541129",
       "created_at": "2026-12-29T18:45:22.083178+00:00",
@@ -1106,12 +1093,18 @@
       "post_id": "1468199799703948_122123719725541129",
       "created_at": "2026-12-29T19:00:41.931602+00:00",
       "expire_at": "2026-12-29T19:23:41.931602+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123720379541129",
+      "created_at": "2026-12-29T19:05:44.273878+00:00",
+      "expire_at": "2026-12-29T19:30:44.273878+00:00"
     }
   ],
   "live_seen": [
     "401879666",
     "401885357",
-    "tsdb2558965",
+    "401889119",
+    "tsdb2558960",
     "tsdb2561192",
     "tsdb2561194",
     "tsdb2493656",
@@ -1120,8 +1113,21 @@
     "tsdb2493654",
     "tsdb2513063"
   ],
-  "ft_hold": {},
+  "ft_hold": {
+    "tsdb2558965": "2026-12-29T19:15:44.273837+00:00"
+  },
   "tsdb_live": {
+    "2558960": {
+      "idEvent": "2558960",
+      "idHomeTeam": "139283",
+      "idAwayTeam": "139320",
+      "strHomeTeam": "MC Alger",
+      "strAwayTeam": "JS Saoura",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xxr6gc1776382874.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/cnm0241793846639.png",
+      "strLeague": "Algerian Ligue 1",
+      "strTimestamp": "2026-12-29T19:00:00"
+    },
     "2493656": {
       "idEvent": "2493656",
       "idHomeTeam": "141238",
@@ -1154,17 +1160,6 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/3bvby91720417514.png",
       "strLeague": "Israeli Premier League",
       "strTimestamp": "2026-12-29T17:30:00"
-    },
-    "2558965": {
-      "idEvent": "2558965",
-      "idHomeTeam": "156491",
-      "idAwayTeam": "139096",
-      "strHomeTeam": "CR Témouchent",
-      "strAwayTeam": "USM Alger",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/jznjj61785948641.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8tf8my1776275531.png",
-      "strLeague": "Algerian Ligue 1",
-      "strTimestamp": "2026-12-29T16:45:00"
     },
     "2513063": {
       "idEvent": "2513063",
