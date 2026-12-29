@@ -1473,11 +1473,6 @@
       "expire_at": "2026-12-29T12:53:19.463310+00:00"
     },
     {
-      "post_id": "1468199799703948_122123614623541129",
-      "created_at": "2026-12-29T12:30:23.995058+00:00",
-      "expire_at": "2026-12-29T12:49:23.995058+00:00"
-    },
-    {
       "post_id": "1468199799703948_122123615427541129",
       "created_at": "2026-12-29T12:35:21.729825+00:00",
       "expire_at": "2026-12-29T13:02:21.729825+00:00"
@@ -1491,14 +1486,32 @@
       "post_id": "1468199799703948_122123617647541129",
       "created_at": "2026-12-29T12:45:24.729406+00:00",
       "expire_at": "2026-12-29T13:12:24.729406+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123619135541129",
+      "created_at": "2026-12-29T12:50:27.766154+00:00",
+      "expire_at": "2026-12-29T13:07:27.766154+00:00"
     }
   ],
   "live_seen": [
+    "tsdb2627899",
     "tsdb2627897",
-    "tsdb2548433"
+    "tsdb2548433",
+    "tsdb2548434"
   ],
   "ft_hold": {},
   "tsdb_live": {
+    "2627899": {
+      "idEvent": "2627899",
+      "idHomeTeam": "144140",
+      "idAwayTeam": "139162",
+      "strHomeTeam": "Mes Shahr-e Babak",
+      "strAwayTeam": "Tractor",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8s7tnh1725939085.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/url13x1722468959.png",
+      "strLeague": "Iranian Persian Gulf Pro League",
+      "strTimestamp": "2026-12-29T12:45:00"
+    },
     "2548433": {
       "idEvent": "2548433",
       "idHomeTeam": "150640",
@@ -1509,6 +1522,17 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/o65fn01737686968.png",
       "strLeague": "Saudi First Division League",
       "strTimestamp": "2026-12-29T12:25:00"
+    },
+    "2548434": {
+      "idEvent": "2548434",
+      "idHomeTeam": "147444",
+      "idAwayTeam": "149111",
+      "strHomeTeam": "Al-Okhdood",
+      "strAwayTeam": "Al-Orobah",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ub1l7h1755193155.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/y1rnl91721742609.png",
+      "strLeague": "Saudi First Division League",
+      "strTimestamp": "2026-12-29T12:45:00"
     },
     "2627897": {
       "idEvent": "2627897",
