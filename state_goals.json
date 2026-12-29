@@ -61,33 +61,21 @@
       0,
       1
     ],
-    "tsdb2654306": [
-      1,
-      0
-    ],
     "tsdb2654308": [
       0,
       0
-    ],
-    "tsdb2654305": [
-      0,
-      1
     ],
     "tsdb2654312": [
       1,
       0
     ],
-    "tsdb2654311": [
+    "tsdb2561196": [
       1,
       1
     ],
     "tsdb2561198": [
       0,
       0
-    ],
-    "tsdb2561196": [
-      1,
-      1
     ],
     "tsdb2578804": [
       1,
@@ -1461,16 +1449,6 @@
   },
   "live_posts": [
     {
-      "post_id": "1468199799703948_122123668293541129",
-      "created_at": "2026-12-29T15:40:24.879549+00:00",
-      "expire_at": "2026-12-29T16:07:24.879549+00:00"
-    },
-    {
-      "post_id": "1468199799703948_122123669139541129",
-      "created_at": "2026-12-29T15:45:48.145045+00:00",
-      "expire_at": "2026-12-29T16:08:48.145045+00:00"
-    },
-    {
       "post_id": "1468199799703948_122123669943541129",
       "created_at": "2026-12-29T15:50:25.054092+00:00",
       "expire_at": "2026-12-29T16:14:25.054092+00:00"
@@ -1489,11 +1467,16 @@
       "post_id": "1468199799703948_122123672685541129",
       "created_at": "2026-12-29T16:05:24.305575+00:00",
       "expire_at": "2026-12-29T16:27:24.305575+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123673777541129",
+      "created_at": "2026-12-29T16:10:27.352178+00:00",
+      "expire_at": "2026-12-29T16:37:27.352178+00:00"
     }
   ],
   "live_seen": [
-    "tsdb2561198",
     "tsdb2561196",
+    "tsdb2561198",
     "tsdb2653296",
     "tsdb2578804",
     "tsdb2627964",
@@ -1513,17 +1496,6 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/zohyna1677576452.png",
       "strLeague": "UAE Pro League",
       "strTimestamp": "2026-12-29T15:45:00"
-    },
-    "2653296": {
-      "idEvent": "2653296",
-      "idHomeTeam": "147408",
-      "idAwayTeam": "143541",
-      "strHomeTeam": "Greater Tomorrow",
-      "strAwayTeam": "Fortune",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/57boi31766164327.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/lsok891768753276.png",
-      "strLeague": "Gambia GFA League",
-      "strTimestamp": "2026-12-29T16:00:00"
     },
     "2548435": {
       "idEvent": "2548435",
@@ -1547,6 +1519,17 @@
       "strLeague": "Oman Professional League",
       "strTimestamp": "2026-12-29T15:25:00"
     },
+    "2653296": {
+      "idEvent": "2653296",
+      "idHomeTeam": "147408",
+      "idAwayTeam": "143541",
+      "strHomeTeam": "Greater Tomorrow",
+      "strAwayTeam": "Fortune",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/57boi31766164327.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/lsok891768753276.png",
+      "strLeague": "Gambia GFA League",
+      "strTimestamp": "2026-12-29T16:00:00"
+    },
     "2627964": {
       "idEvent": "2627964",
       "idHomeTeam": "141297",
@@ -1557,6 +1540,17 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/6yt0y51753204931.png",
       "strLeague": "Jordanian Pro League",
       "strTimestamp": "2026-12-29T16:00:00"
+    },
+    "2561196": {
+      "idEvent": "2561196",
+      "idHomeTeam": "139850",
+      "idAwayTeam": "156495",
+      "strHomeTeam": "Wadi Degla",
+      "strAwayTeam": "Asyut Petroleum",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/2rchzz1589807440.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/kkohuv1786057778.png",
+      "strLeague": "Egyptian Premier League",
+      "strTimestamp": "2026-12-29T15:00:00"
     },
     "2561198": {
       "idEvent": "2561198",
@@ -1578,17 +1572,6 @@
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/m1hs731624721375.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/7khvw01780420866.png",
       "strLeague": "Iraqi Premier League",
-      "strTimestamp": "2026-12-29T15:00:00"
-    },
-    "2561196": {
-      "idEvent": "2561196",
-      "idHomeTeam": "139850",
-      "idAwayTeam": "156495",
-      "strHomeTeam": "Wadi Degla",
-      "strAwayTeam": "Asyut Petroleum",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/2rchzz1589807440.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/kkohuv1786057778.png",
-      "strLeague": "Egyptian Premier League",
       "strTimestamp": "2026-12-29T15:00:00"
     }
   },
