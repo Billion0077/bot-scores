@@ -93,7 +93,15 @@
       1,
       1
     ],
+    "tsdb2561198": [
+      0,
+      0
+    ],
     "tsdb2561196": [
+      1,
+      1
+    ],
+    "tsdb2578804": [
       1,
       1
     ],
@@ -103,10 +111,6 @@
     ],
     "tsdb2941344": [
       1,
-      0
-    ],
-    "tsdb2611412": [
-      3,
       0
     ],
     "tsdb2611408": [
@@ -122,11 +126,6 @@
     "401892116": {
       "post_id": null,
       "deleted": true
-    },
-    "tsdb2580411": {
-      "post_id": "1468199799703948_122122826979541129",
-      "deleted": true,
-      "expire_at": "2026-12-26T15:52:30.913580+00:00"
     },
     "tsdb2617232": {
       "post_id": "1468199799703948_122122833237541129",
@@ -1486,16 +1485,6 @@
   },
   "live_posts": [
     {
-      "post_id": "1468199799703948_122123666529541129",
-      "created_at": "2026-12-29T15:30:28.143854+00:00",
-      "expire_at": "2026-12-29T15:54:28.143854+00:00"
-    },
-    {
-      "post_id": "1468199799703948_122123667429541129",
-      "created_at": "2026-12-29T15:35:22.437873+00:00",
-      "expire_at": "2026-12-29T15:54:22.437873+00:00"
-    },
-    {
       "post_id": "1468199799703948_122123668293541129",
       "created_at": "2026-12-29T15:40:24.879549+00:00",
       "expire_at": "2026-12-29T16:07:24.879549+00:00"
@@ -1509,6 +1498,11 @@
       "post_id": "1468199799703948_122123669943541129",
       "created_at": "2026-12-29T15:50:25.054092+00:00",
       "expire_at": "2026-12-29T16:14:25.054092+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123670975541129",
+      "created_at": "2026-12-29T15:55:21.239636+00:00",
+      "expire_at": "2026-12-29T16:13:21.239636+00:00"
     }
   ],
   "live_seen": [
@@ -1521,6 +1515,17 @@
   ],
   "ft_hold": {},
   "tsdb_live": {
+    "2611406": {
+      "idEvent": "2611406",
+      "idHomeTeam": "137832",
+      "idAwayTeam": "137838",
+      "strHomeTeam": "Al Ain",
+      "strAwayTeam": "Ajman",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/0w2bk51747334688.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/zohyna1677576452.png",
+      "strLeague": "UAE Pro League",
+      "strTimestamp": "2026-12-29T15:45:00"
+    },
     "2548435": {
       "idEvent": "2548435",
       "idHomeTeam": "136199",
@@ -1542,17 +1547,6 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/rwx3kr1787785758.png",
       "strLeague": "Oman Professional League",
       "strTimestamp": "2026-12-29T15:25:00"
-    },
-    "2611406": {
-      "idEvent": "2611406",
-      "idHomeTeam": "137832",
-      "idAwayTeam": "137838",
-      "strHomeTeam": "Al Ain",
-      "strAwayTeam": "Ajman",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/0w2bk51747334688.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/zohyna1677576452.png",
-      "strLeague": "UAE Pro League",
-      "strTimestamp": "2026-12-29T15:45:00"
     },
     "2561198": {
       "idEvent": "2561198",
