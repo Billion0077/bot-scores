@@ -69,6 +69,10 @@
       1,
       1
     ],
+    "tsdb2653296": [
+      0,
+      1
+    ],
     "tsdb2578804": [
       1,
       1
@@ -95,11 +99,6 @@
       "post_id": null,
       "deleted": true
     },
-    "tsdb2657238": {
-      "post_id": "1468199799703948_122122840863541129",
-      "deleted": true,
-      "expire_at": "2026-12-26T16:52:31.194231+00:00"
-    },
     "tsdb2657236": {
       "post_id": "1468199799703948_122122840929541129",
       "deleted": true,
@@ -109,11 +108,6 @@
       "post_id": "1468199799703948_122122841025541129",
       "deleted": true,
       "expire_at": "2026-12-26T16:58:31.194231+00:00"
-    },
-    "tsdb2513836": {
-      "post_id": "1468199799703948_122122841109541129",
-      "deleted": true,
-      "expire_at": "2026-12-26T16:54:31.194231+00:00"
     },
     "tsdb2657237": {
       "post_id": "1468199799703948_122122841979541129",
@@ -1433,16 +1427,6 @@
   },
   "live_posts": [
     {
-      "post_id": "1468199799703948_122123677989541129",
-      "created_at": "2026-12-29T16:30:33.533902+00:00",
-      "expire_at": "2026-12-29T16:54:33.533902+00:00"
-    },
-    {
-      "post_id": "1468199799703948_122123679447541129",
-      "created_at": "2026-12-29T16:35:45.037469+00:00",
-      "expire_at": "2026-12-29T16:51:45.037469+00:00"
-    },
-    {
       "post_id": "1468199799703948_122123680515541129",
       "created_at": "2026-12-29T16:40:40.589297+00:00",
       "expire_at": "2026-12-29T17:01:40.589297+00:00"
@@ -1456,6 +1440,11 @@
       "post_id": "1468199799703948_122123684661541129",
       "created_at": "2026-12-29T16:50:24.239071+00:00",
       "expire_at": "2026-12-29T17:12:24.239071+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123686017541129",
+      "created_at": "2026-12-29T16:55:27.443805+00:00",
+      "expire_at": "2026-12-29T17:13:27.443805+00:00"
     }
   ],
   "live_seen": [
@@ -1472,6 +1461,17 @@
   ],
   "ft_hold": {},
   "tsdb_live": {
+    "2558965": {
+      "idEvent": "2558965",
+      "idHomeTeam": "156491",
+      "idAwayTeam": "139096",
+      "strHomeTeam": "CR Témouchent",
+      "strAwayTeam": "USM Alger",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/jznjj61785948641.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8tf8my1776275531.png",
+      "strLeague": "Algerian Ligue 1",
+      "strTimestamp": "2026-12-29T16:45:00"
+    },
     "2653295": {
       "idEvent": "2653295",
       "idHomeTeam": "145521",
@@ -1483,27 +1483,16 @@
       "strLeague": "Gambia GFA League",
       "strTimestamp": "2026-12-29T16:00:00"
     },
-    "2653296": {
-      "idEvent": "2653296",
-      "idHomeTeam": "147408",
-      "idAwayTeam": "143541",
-      "strHomeTeam": "Greater Tomorrow",
-      "strAwayTeam": "Fortune",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/57boi31766164327.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/lsok891768753276.png",
-      "strLeague": "Gambia GFA League",
-      "strTimestamp": "2026-12-29T16:00:00"
-    },
-    "2558965": {
-      "idEvent": "2558965",
-      "idHomeTeam": "156491",
-      "idAwayTeam": "139096",
-      "strHomeTeam": "CR Témouchent",
-      "strAwayTeam": "USM Alger",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/jznjj61785948641.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8tf8my1776275531.png",
-      "strLeague": "Algerian Ligue 1",
-      "strTimestamp": "2026-12-29T16:45:00"
+    "2611406": {
+      "idEvent": "2611406",
+      "idHomeTeam": "137832",
+      "idAwayTeam": "137838",
+      "strHomeTeam": "Al Ain",
+      "strAwayTeam": "Ajman",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/0w2bk51747334688.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/zohyna1677576452.png",
+      "strLeague": "UAE Pro League",
+      "strTimestamp": "2026-12-29T15:45:00"
     },
     "2941347": {
       "idEvent": "2941347",
@@ -1560,17 +1549,6 @@
       "strLeague": "Egyptian Premier League",
       "strTimestamp": "2026-12-29T15:00:00"
     },
-    "2611406": {
-      "idEvent": "2611406",
-      "idHomeTeam": "137832",
-      "idAwayTeam": "137838",
-      "strHomeTeam": "Al Ain",
-      "strAwayTeam": "Ajman",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/0w2bk51747334688.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/zohyna1677576452.png",
-      "strLeague": "UAE Pro League",
-      "strTimestamp": "2026-12-29T15:45:00"
-    },
     "2627964": {
       "idEvent": "2627964",
       "idHomeTeam": "141297",
@@ -1580,6 +1558,17 @@
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/82f0fc1617889632.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/6yt0y51753204931.png",
       "strLeague": "Jordanian Pro League",
+      "strTimestamp": "2026-12-29T16:00:00"
+    },
+    "2653296": {
+      "idEvent": "2653296",
+      "idHomeTeam": "147408",
+      "idAwayTeam": "143541",
+      "strHomeTeam": "Greater Tomorrow",
+      "strAwayTeam": "Fortune",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/57boi31766164327.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/lsok891768753276.png",
+      "strLeague": "Gambia GFA League",
       "strTimestamp": "2026-12-29T16:00:00"
     }
   },
