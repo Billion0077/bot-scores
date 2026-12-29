@@ -65,12 +65,12 @@
       0,
       0
     ],
-    "tsdb2654312": [
-      1,
-      0
-    ],
     "tsdb2654303": [
       2,
+      0
+    ],
+    "tsdb2654312": [
+      1,
       0
     ],
     "tsdb2654305": [
@@ -1513,24 +1513,14 @@
       "deleted": true,
       "skipped": true,
       "created_at": "2026-12-29T14:15:24.861078+00:00"
+    },
+    "tsdb2548433": {
+      "post_id": "1468199799703948_122123646633541129",
+      "deleted": false,
+      "created_at": "2026-12-29T14:25:39.003813+00:00"
     }
   },
   "live_posts": [
-    {
-      "post_id": "1468199799703948_122123631225541129",
-      "created_at": "2026-12-29T13:55:25.537838+00:00",
-      "expire_at": "2026-12-29T14:21:25.537838+00:00"
-    },
-    {
-      "post_id": "1468199799703948_122123631909541129",
-      "created_at": "2026-12-29T14:00:31.739260+00:00",
-      "expire_at": "2026-12-29T14:25:31.739260+00:00"
-    },
-    {
-      "post_id": "1468199799703948_122123633775541129",
-      "created_at": "2026-12-29T14:05:25.267789+00:00",
-      "expire_at": "2026-12-29T14:23:25.267789+00:00"
-    },
     {
       "post_id": "1468199799703948_122123638077541129",
       "created_at": "2026-12-29T14:10:24.512440+00:00",
@@ -1545,12 +1535,17 @@
       "post_id": "1468199799703948_122123644143541129",
       "created_at": "2026-12-29T14:20:20.356568+00:00",
       "expire_at": "2026-12-29T14:35:20.356568+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123646591541129",
+      "created_at": "2026-12-29T14:25:36.717462+00:00",
+      "expire_at": "2026-12-29T14:47:36.717462+00:00"
     }
   ],
   "live_seen": [
     "tsdb2654308",
-    "tsdb2654312",
     "tsdb2654303",
+    "tsdb2654312",
     "tsdb2654305",
     "tsdb2654306",
     "tsdb2654310",
@@ -1560,15 +1555,25 @@
     "tsdb2627968",
     "tsdb2941344",
     "tsdb2548434",
-    "tsdb2548433",
     "tsdb2611408",
     "tsdb2611412",
     "tsdb2590964"
   ],
   "ft_hold": {
-    "tsdb2627897": "2026-12-29T14:25:22.874485+00:00"
+    "tsdb2548433": "2026-12-29T14:35:36.717417+00:00"
   },
   "tsdb_live": {
+    "2941344": {
+      "idEvent": "2941344",
+      "idHomeTeam": "141306",
+      "idAwayTeam": "152596",
+      "strHomeTeam": "Al-Nasr Salalah",
+      "strAwayTeam": "Samail",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/bcwk261724605869.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/2a5twa1754026526.png",
+      "strLeague": "Oman Professional League",
+      "strTimestamp": "2026-12-29T13:15:00"
+    },
     "2654308": {
       "idEvent": "2654308",
       "idHomeTeam": "157691",
@@ -1580,17 +1585,6 @@
       "strLeague": "Algerian League 2",
       "strTimestamp": "2026-12-29T13:00:00"
     },
-    "2654312": {
-      "idEvent": "2654312",
-      "idHomeTeam": "157687",
-      "idAwayTeam": "139274",
-      "strHomeTeam": "JSM Tiaret",
-      "strAwayTeam": "NA Hussein Dey",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/fnqn931794328730.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/iftchj1794412559.png",
-      "strLeague": "Algerian League 2",
-      "strTimestamp": "2026-12-29T13:00:00"
-    },
     "2654303": {
       "idEvent": "2654303",
       "idHomeTeam": "157667",
@@ -1599,6 +1593,17 @@
       "strAwayTeam": "WA Tlemcen",
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/kbb45y1794262856.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/stnjao1606155870.png",
+      "strLeague": "Algerian League 2",
+      "strTimestamp": "2026-12-29T13:00:00"
+    },
+    "2654312": {
+      "idEvent": "2654312",
+      "idHomeTeam": "157687",
+      "idAwayTeam": "139274",
+      "strHomeTeam": "JSM Tiaret",
+      "strAwayTeam": "NA Hussein Dey",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/fnqn931794328730.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/iftchj1794412559.png",
       "strLeague": "Algerian League 2",
       "strTimestamp": "2026-12-29T13:00:00"
     },
@@ -1722,28 +1727,6 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/y1rnl91721742609.png",
       "strLeague": "Saudi First Division League",
       "strTimestamp": "2026-12-29T12:45:00"
-    },
-    "2548433": {
-      "idEvent": "2548433",
-      "idHomeTeam": "150640",
-      "idAwayTeam": "150638",
-      "strHomeTeam": "Al-Bukiryah",
-      "strAwayTeam": "Al-Najma Unaizah",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ifq6301737687657.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/o65fn01737686968.png",
-      "strLeague": "Saudi First Division League",
-      "strTimestamp": "2026-12-29T12:25:00"
-    },
-    "2941344": {
-      "idEvent": "2941344",
-      "idHomeTeam": "141306",
-      "idAwayTeam": "152596",
-      "strHomeTeam": "Al-Nasr Salalah",
-      "strAwayTeam": "Samail",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/bcwk261724605869.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/2a5twa1754026526.png",
-      "strLeague": "Oman Professional League",
-      "strTimestamp": "2026-12-29T13:15:00"
     }
   },
   "daily_schedule_date": "2026-12-29"
