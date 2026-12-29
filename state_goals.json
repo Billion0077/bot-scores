@@ -65,21 +65,9 @@
       1,
       0
     ],
-    "tsdb2654303": [
-      2,
-      0
-    ],
     "tsdb2654308": [
       0,
       0
-    ],
-    "tsdb2654310": [
-      0,
-      2
-    ],
-    "tsdb2654307": [
-      1,
-      1
     ],
     "tsdb2654305": [
       0,
@@ -105,16 +93,8 @@
       1,
       1
     ],
-    "tsdb2627968": [
-      1,
-      2
-    ],
     "tsdb2941344": [
       1,
-      0
-    ],
-    "tsdb2590964": [
-      0,
       0
     ]
   },
@@ -1504,12 +1484,19 @@
       "post_id": "1468199799703948_122123671863541129",
       "created_at": "2026-12-29T16:00:31.529838+00:00",
       "expire_at": "2026-12-29T16:24:31.529838+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123672685541129",
+      "created_at": "2026-12-29T16:05:24.305575+00:00",
+      "expire_at": "2026-12-29T16:27:24.305575+00:00"
     }
   ],
   "live_seen": [
     "tsdb2561198",
     "tsdb2561196",
+    "tsdb2653296",
     "tsdb2578804",
+    "tsdb2627964",
     "tsdb2941347",
     "tsdb2548435",
     "tsdb2611406"
@@ -1526,6 +1513,17 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/zohyna1677576452.png",
       "strLeague": "UAE Pro League",
       "strTimestamp": "2026-12-29T15:45:00"
+    },
+    "2653296": {
+      "idEvent": "2653296",
+      "idHomeTeam": "147408",
+      "idAwayTeam": "143541",
+      "strHomeTeam": "Greater Tomorrow",
+      "strAwayTeam": "Fortune",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/57boi31766164327.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/lsok891768753276.png",
+      "strLeague": "Gambia GFA League",
+      "strTimestamp": "2026-12-29T16:00:00"
     },
     "2548435": {
       "idEvent": "2548435",
@@ -1548,6 +1546,17 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/rwx3kr1787785758.png",
       "strLeague": "Oman Professional League",
       "strTimestamp": "2026-12-29T15:25:00"
+    },
+    "2627964": {
+      "idEvent": "2627964",
+      "idHomeTeam": "141297",
+      "idAwayTeam": "139507",
+      "strHomeTeam": "Al-Wehdat",
+      "strAwayTeam": "Al-Jazeera Club",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/82f0fc1617889632.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/6yt0y51753204931.png",
+      "strLeague": "Jordanian Pro League",
+      "strTimestamp": "2026-12-29T16:00:00"
     },
     "2561198": {
       "idEvent": "2561198",
