@@ -73,6 +73,10 @@
       1,
       1
     ],
+    "tsdb2627964": [
+      1,
+      0
+    ],
     "tsdb2941347": [
       1,
       1
@@ -90,11 +94,6 @@
     "401892116": {
       "post_id": null,
       "deleted": true
-    },
-    "tsdb2513837": {
-      "post_id": "1468199799703948_122122840161541129",
-      "deleted": true,
-      "expire_at": "2026-12-26T16:47:29.211574+00:00"
     },
     "tsdb2657238": {
       "post_id": "1468199799703948_122122840863541129",
@@ -1452,6 +1451,11 @@
       "post_id": "1468199799703948_122123681877541129",
       "created_at": "2026-12-29T16:45:32.136939+00:00",
       "expire_at": "2026-12-29T17:09:32.136939+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123684661541129",
+      "created_at": "2026-12-29T16:50:24.239071+00:00",
+      "expire_at": "2026-12-29T17:12:24.239071+00:00"
     }
   ],
   "live_seen": [
@@ -1468,17 +1472,6 @@
   ],
   "ft_hold": {},
   "tsdb_live": {
-    "2558965": {
-      "idEvent": "2558965",
-      "idHomeTeam": "156491",
-      "idAwayTeam": "139096",
-      "strHomeTeam": "CR Témouchent",
-      "strAwayTeam": "USM Alger",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/jznjj61785948641.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8tf8my1776275531.png",
-      "strLeague": "Algerian Ligue 1",
-      "strTimestamp": "2026-12-29T16:45:00"
-    },
     "2653295": {
       "idEvent": "2653295",
       "idHomeTeam": "145521",
@@ -1501,16 +1494,16 @@
       "strLeague": "Gambia GFA League",
       "strTimestamp": "2026-12-29T16:00:00"
     },
-    "2627964": {
-      "idEvent": "2627964",
-      "idHomeTeam": "141297",
-      "idAwayTeam": "139507",
-      "strHomeTeam": "Al-Wehdat",
-      "strAwayTeam": "Al-Jazeera Club",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/82f0fc1617889632.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/6yt0y51753204931.png",
-      "strLeague": "Jordanian Pro League",
-      "strTimestamp": "2026-12-29T16:00:00"
+    "2558965": {
+      "idEvent": "2558965",
+      "idHomeTeam": "156491",
+      "idAwayTeam": "139096",
+      "strHomeTeam": "CR Témouchent",
+      "strAwayTeam": "USM Alger",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/jznjj61785948641.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8tf8my1776275531.png",
+      "strLeague": "Algerian Ligue 1",
+      "strTimestamp": "2026-12-29T16:45:00"
     },
     "2941347": {
       "idEvent": "2941347",
@@ -1577,6 +1570,17 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/zohyna1677576452.png",
       "strLeague": "UAE Pro League",
       "strTimestamp": "2026-12-29T15:45:00"
+    },
+    "2627964": {
+      "idEvent": "2627964",
+      "idHomeTeam": "141297",
+      "idAwayTeam": "139507",
+      "strHomeTeam": "Al-Wehdat",
+      "strAwayTeam": "Al-Jazeera Club",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/82f0fc1617889632.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/6yt0y51753204931.png",
+      "strLeague": "Jordanian Pro League",
+      "strTimestamp": "2026-12-29T16:00:00"
     }
   },
   "daily_schedule_date": "2026-12-29"
