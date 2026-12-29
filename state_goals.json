@@ -21,10 +21,6 @@
       0,
       2
     ],
-    "401913213": [
-      0,
-      1
-    ],
     "401889124": [
       1,
       0
@@ -106,11 +102,6 @@
     "401892116": {
       "post_id": null,
       "deleted": true
-    },
-    "tsdb2543931": {
-      "post_id": "1468199799703948_122122867491541129",
-      "deleted": true,
-      "expire_at": "2026-12-26T17:59:32.234104+00:00"
     },
     "tsdb2653802": {
       "post_id": "1468199799703948_122122875141541129",
@@ -1071,19 +1062,15 @@
       "post_id": "1468199799703948_122123703285541129",
       "deleted": false,
       "created_at": "2026-12-29T17:50:28.797802+00:00"
+    },
+    "tsdb2627964": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2026-12-29T18:00:33.345882+00:00"
     }
   },
   "live_posts": [
-    {
-      "post_id": "1468199799703948_122123700069541129",
-      "created_at": "2026-12-29T17:35:26.757566+00:00",
-      "expire_at": "2026-12-29T18:00:26.757566+00:00"
-    },
-    {
-      "post_id": "1468199799703948_122123701185541129",
-      "created_at": "2026-12-29T17:40:22.172198+00:00",
-      "expire_at": "2026-12-29T17:56:22.172198+00:00"
-    },
     {
       "post_id": "1468199799703948_122123702175541129",
       "created_at": "2026-12-29T17:45:23.292482+00:00",
@@ -1098,21 +1085,36 @@
       "post_id": "1468199799703948_122123704473541129",
       "created_at": "2026-12-29T17:55:25.956224+00:00",
       "expire_at": "2026-12-29T18:24:25.956224+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123705553541129",
+      "created_at": "2026-12-29T18:00:30.169927+00:00",
+      "expire_at": "2026-12-29T18:19:30.169927+00:00"
     }
   ],
   "live_seen": [
     "tsdb2558965",
     "tsdb2653295",
     "tsdb2653296",
-    "tsdb2493659",
-    "tsdb2493658",
     "tsdb2493656",
-    "tsdb2627964"
+    "tsdb2493659",
+    "tsdb2493658"
   ],
   "ft_hold": {
-    "tsdb2611406": "2026-12-29T18:00:26.583514+00:00"
+    "tsdb2627964": "2026-12-29T18:10:30.169883+00:00"
   },
   "tsdb_live": {
+    "2493656": {
+      "idEvent": "2493656",
+      "idHomeTeam": "141238",
+      "idAwayTeam": "134400",
+      "strHomeTeam": "Hapoel Petah Tikva",
+      "strAwayTeam": "Maccabi Haifa",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/yots411781805526.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/kh3psh1781805608.png",
+      "strLeague": "Israeli Premier League",
+      "strTimestamp": "2026-12-29T17:45:00"
+    },
     "2493659": {
       "idEvent": "2493659",
       "idHomeTeam": "146401",
@@ -1134,17 +1136,6 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/cvh4ec1639431062.png",
       "strLeague": "Israeli Premier League",
       "strTimestamp": "2026-12-29T17:30:00"
-    },
-    "2493656": {
-      "idEvent": "2493656",
-      "idHomeTeam": "141238",
-      "idAwayTeam": "134400",
-      "strHomeTeam": "Hapoel Petah Tikva",
-      "strAwayTeam": "Maccabi Haifa",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/yots411781805526.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/kh3psh1781805608.png",
-      "strLeague": "Israeli Premier League",
-      "strTimestamp": "2026-12-29T17:45:00"
     },
     "2558965": {
       "idEvent": "2558965",
@@ -1177,17 +1168,6 @@
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/57boi31766164327.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/lsok891768753276.png",
       "strLeague": "Gambia GFA League",
-      "strTimestamp": "2026-12-29T16:00:00"
-    },
-    "2627964": {
-      "idEvent": "2627964",
-      "idHomeTeam": "141297",
-      "idAwayTeam": "139507",
-      "strHomeTeam": "Al-Wehdat",
-      "strAwayTeam": "Al-Jazeera Club",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/82f0fc1617889632.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/6yt0y51753204931.png",
-      "strLeague": "Jordanian Pro League",
       "strTimestamp": "2026-12-29T16:00:00"
     }
   },
