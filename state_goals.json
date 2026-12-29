@@ -76,17 +76,20 @@
     "tsdb2941344": [
       1,
       0
+    ],
+    "tsdb2941347": [
+      1,
+      1
+    ],
+    "tsdb2548435": [
+      1,
+      0
     ]
   },
   "recap": {
     "401892116": {
       "post_id": null,
       "deleted": true
-    },
-    "tsdb2617232": {
-      "post_id": "1468199799703948_122122833237541129",
-      "deleted": true,
-      "expire_at": "2026-12-26T16:19:43.260137+00:00"
     },
     "tsdb2578797": {
       "post_id": "1468199799703948_122122834431541129",
@@ -1437,6 +1440,11 @@
       "deleted": true,
       "skipped": true,
       "created_at": "2026-12-29T15:25:26.037820+00:00"
+    },
+    "401950492": {
+      "post_id": "1468199799703948_122123675751541129",
+      "deleted": false,
+      "created_at": "2026-12-29T16:20:34.853278+00:00"
     }
   },
   "live_posts": [
@@ -1459,6 +1467,11 @@
       "post_id": "1468199799703948_122123674611541129",
       "created_at": "2026-12-29T16:15:21.179400+00:00",
       "expire_at": "2026-12-29T16:43:21.179400+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123675709541129",
+      "created_at": "2026-12-29T16:20:30.206126+00:00",
+      "expire_at": "2026-12-29T16:39:30.206126+00:00"
     }
   ],
   "live_seen": [
@@ -1507,28 +1520,6 @@
       "strLeague": "UAE Pro League",
       "strTimestamp": "2026-12-29T15:45:00"
     },
-    "2548435": {
-      "idEvent": "2548435",
-      "idHomeTeam": "136199",
-      "idAwayTeam": "150641",
-      "strHomeTeam": "Al-Wehda",
-      "strAwayTeam": "Jeddah Club",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/j4nvuy1677530944.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/x20iu71737688665.png",
-      "strLeague": "Saudi First Division League",
-      "strTimestamp": "2026-12-29T15:25:00"
-    },
-    "2941347": {
-      "idEvent": "2941347",
-      "idHomeTeam": "145459",
-      "idAwayTeam": "145455",
-      "strHomeTeam": "Bahla",
-      "strAwayTeam": "Al-Musannah",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/g6p9zo1754027057.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/rwx3kr1787785758.png",
-      "strLeague": "Oman Professional League",
-      "strTimestamp": "2026-12-29T15:25:00"
-    },
     "2653295": {
       "idEvent": "2653295",
       "idHomeTeam": "145521",
@@ -1572,6 +1563,28 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/kkohuv1786057778.png",
       "strLeague": "Egyptian Premier League",
       "strTimestamp": "2026-12-29T15:00:00"
+    },
+    "2548435": {
+      "idEvent": "2548435",
+      "idHomeTeam": "136199",
+      "idAwayTeam": "150641",
+      "strHomeTeam": "Al-Wehda",
+      "strAwayTeam": "Jeddah Club",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/j4nvuy1677530944.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/x20iu71737688665.png",
+      "strLeague": "Saudi First Division League",
+      "strTimestamp": "2026-12-29T15:25:00"
+    },
+    "2941347": {
+      "idEvent": "2941347",
+      "idHomeTeam": "145459",
+      "idAwayTeam": "145455",
+      "strHomeTeam": "Bahla",
+      "strAwayTeam": "Al-Musannah",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/g6p9zo1754027057.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/rwx3kr1787785758.png",
+      "strLeague": "Oman Professional League",
+      "strTimestamp": "2026-12-29T15:25:00"
     }
   },
   "daily_schedule_date": "2026-12-29"
