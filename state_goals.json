@@ -60,6 +60,10 @@
     "401889114": [
       0,
       1
+    ],
+    "tsdb2627897": [
+      2,
+      0
     ]
   },
   "recap": {
@@ -1491,38 +1495,23 @@
       "post_id": "1468199799703948_122123619831541129",
       "created_at": "2026-12-29T12:55:24.649636+00:00",
       "expire_at": "2026-12-29T13:15:24.649636+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123620263541129",
+      "created_at": "2026-12-29T13:00:33.852776+00:00",
+      "expire_at": "2026-12-29T13:19:33.852776+00:00"
     }
   ],
   "live_seen": [
-    "tsdb2627897",
     "tsdb2627899",
+    "tsdb2627897",
+    "tsdb2548434",
     "tsdb2548433",
-    "tsdb2548434"
+    "tsdb2611408",
+    "tsdb2611412"
   ],
   "ft_hold": {},
   "tsdb_live": {
-    "2548433": {
-      "idEvent": "2548433",
-      "idHomeTeam": "150640",
-      "idAwayTeam": "150638",
-      "strHomeTeam": "Al-Bukiryah",
-      "strAwayTeam": "Al-Najma Unaizah",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ifq6301737687657.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/o65fn01737686968.png",
-      "strLeague": "Saudi First Division League",
-      "strTimestamp": "2026-12-29T12:25:00"
-    },
-    "2627897": {
-      "idEvent": "2627897",
-      "idHomeTeam": "141318",
-      "idAwayTeam": "139012",
-      "strHomeTeam": "Kheybar Khorramabad",
-      "strAwayTeam": "Esteghlal",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/7lap4f1725937149.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/kfsec31795880437.png",
-      "strLeague": "Iranian Persian Gulf Pro League",
-      "strTimestamp": "2026-12-29T12:00:00"
-    },
     "2627899": {
       "idEvent": "2627899",
       "idHomeTeam": "144140",
@@ -1544,6 +1533,50 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/y1rnl91721742609.png",
       "strLeague": "Saudi First Division League",
       "strTimestamp": "2026-12-29T12:45:00"
+    },
+    "2611408": {
+      "idEvent": "2611408",
+      "idHomeTeam": "156157",
+      "idAwayTeam": "137842",
+      "strHomeTeam": "United FC Dubai",
+      "strAwayTeam": "Khorfakkan",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ko3xtx1783529180.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/kah4n11578860369.png",
+      "strLeague": "UAE Pro League",
+      "strTimestamp": "2026-12-29T12:55:00"
+    },
+    "2611412": {
+      "idEvent": "2611412",
+      "idHomeTeam": "137829",
+      "idAwayTeam": "137831",
+      "strHomeTeam": "Sharjah",
+      "strAwayTeam": "Al Nasr",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/kccfg11753982654.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/oy1zwv1753982526.png",
+      "strLeague": "UAE Pro League",
+      "strTimestamp": "2026-12-29T12:55:00"
+    },
+    "2548433": {
+      "idEvent": "2548433",
+      "idHomeTeam": "150640",
+      "idAwayTeam": "150638",
+      "strHomeTeam": "Al-Bukiryah",
+      "strAwayTeam": "Al-Najma Unaizah",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ifq6301737687657.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/o65fn01737686968.png",
+      "strLeague": "Saudi First Division League",
+      "strTimestamp": "2026-12-29T12:25:00"
+    },
+    "2627897": {
+      "idEvent": "2627897",
+      "idHomeTeam": "141318",
+      "idAwayTeam": "139012",
+      "strHomeTeam": "Kheybar Khorramabad",
+      "strAwayTeam": "Esteghlal",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/7lap4f1725937149.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/kfsec31795880437.png",
+      "strLeague": "Iranian Persian Gulf Pro League",
+      "strTimestamp": "2026-12-29T12:00:00"
     }
   },
   "daily_schedule_date": "2026-12-29"
