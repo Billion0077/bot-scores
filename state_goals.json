@@ -61,14 +61,6 @@
       0,
       0
     ],
-    "tsdb2561198": [
-      0,
-      0
-    ],
-    "tsdb2561196": [
-      1,
-      1
-    ],
     "tsdb2653295": [
       0,
       0
@@ -1068,14 +1060,15 @@
       "deleted": true,
       "skipped": true,
       "created_at": "2026-12-29T18:00:33.345882+00:00"
+    },
+    "tsdb2653296": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2026-12-29T18:05:27.636195+00:00"
     }
   },
   "live_posts": [
-    {
-      "post_id": "1468199799703948_122123702175541129",
-      "created_at": "2026-12-29T17:45:23.292482+00:00",
-      "expire_at": "2026-12-29T18:02:23.292482+00:00"
-    },
     {
       "post_id": "1468199799703948_122123703225541129",
       "created_at": "2026-12-29T17:50:26.583558+00:00",
@@ -1090,20 +1083,52 @@
       "post_id": "1468199799703948_122123705553541129",
       "created_at": "2026-12-29T18:00:30.169927+00:00",
       "expire_at": "2026-12-29T18:19:30.169927+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123709459541129",
+      "created_at": "2026-12-29T18:05:24.647510+00:00",
+      "expire_at": "2026-12-29T18:25:24.647510+00:00"
     }
   ],
   "live_seen": [
+    "401879666",
     "tsdb2558965",
+    "tsdb2561194",
+    "tsdb2561192",
     "tsdb2653295",
-    "tsdb2653296",
+    "tsdb2493654",
     "tsdb2493656",
     "tsdb2493659",
-    "tsdb2493658"
+    "tsdb2493658",
+    "tsdb2513063"
   ],
   "ft_hold": {
-    "tsdb2627964": "2026-12-29T18:10:30.169883+00:00"
+    "tsdb2627964": "2026-12-29T18:10:30.169883+00:00",
+    "tsdb2653296": "2026-12-29T18:15:24.647467+00:00"
   },
   "tsdb_live": {
+    "2493654": {
+      "idEvent": "2493654",
+      "idHomeTeam": "135992",
+      "idAwayTeam": "135994",
+      "strHomeTeam": "Beitar Jerusalem",
+      "strAwayTeam": "Bnei Sakhnin",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/lsg64h1781239463.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/u65rj91781805478.png",
+      "strLeague": "Israeli Premier League",
+      "strTimestamp": "2026-12-29T18:00:00"
+    },
+    "2561194": {
+      "idEvent": "2561194",
+      "idHomeTeam": "139852",
+      "idAwayTeam": "139840",
+      "strHomeTeam": "ZED",
+      "strAwayTeam": "Smouha",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/dfpdle1729784943.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/qq4pkd1589807413.png",
+      "strLeague": "Egyptian Premier League",
+      "strTimestamp": "2026-12-29T18:00:00"
+    },
     "2493656": {
       "idEvent": "2493656",
       "idHomeTeam": "141238",
@@ -1114,6 +1139,17 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/kh3psh1781805608.png",
       "strLeague": "Israeli Premier League",
       "strTimestamp": "2026-12-29T17:45:00"
+    },
+    "2561192": {
+      "idEvent": "2561192",
+      "idHomeTeam": "144160",
+      "idAwayTeam": "139844",
+      "strHomeTeam": "Modern Sport",
+      "strAwayTeam": "Al Masry",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/larnky1729784569.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/3aw86h1589807260.png",
+      "strLeague": "Egyptian Premier League",
+      "strTimestamp": "2026-12-29T18:00:00"
     },
     "2493659": {
       "idEvent": "2493659",
@@ -1137,6 +1173,17 @@
       "strLeague": "Israeli Premier League",
       "strTimestamp": "2026-12-29T17:30:00"
     },
+    "2513063": {
+      "idEvent": "2513063",
+      "idHomeTeam": "134587",
+      "idAwayTeam": "149021",
+      "strHomeTeam": "Penafiel",
+      "strAwayTeam": "Amarante",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/91hl741593020134.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/oo1lqi1720941451.png",
+      "strLeague": "Portuguese LigaPro",
+      "strTimestamp": "2026-12-29T18:00:00"
+    },
     "2558965": {
       "idEvent": "2558965",
       "idHomeTeam": "156491",
@@ -1156,17 +1203,6 @@
       "strAwayTeam": "Medina United",
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/orpapu1645466539.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/w9fl8s1766163557.png",
-      "strLeague": "Gambia GFA League",
-      "strTimestamp": "2026-12-29T16:00:00"
-    },
-    "2653296": {
-      "idEvent": "2653296",
-      "idHomeTeam": "147408",
-      "idAwayTeam": "143541",
-      "strHomeTeam": "Greater Tomorrow",
-      "strAwayTeam": "Fortune",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/57boi31766164327.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/lsok891768753276.png",
       "strLeague": "Gambia GFA League",
       "strTimestamp": "2026-12-29T16:00:00"
     }
