@@ -107,16 +107,6 @@
       "post_id": null,
       "deleted": true
     },
-    "tsdb2529762": {
-      "post_id": "1468199799703948_122122864053541129",
-      "deleted": true,
-      "expire_at": "2026-12-26T17:48:29.604142+00:00"
-    },
-    "tsdb2663366": {
-      "post_id": "1468199799703948_122122866579541129",
-      "deleted": true,
-      "expire_at": "2026-12-26T17:45:31.444504+00:00"
-    },
     "tsdb2543931": {
       "post_id": "1468199799703948_122122867491541129",
       "deleted": true,
@@ -1081,24 +1071,14 @@
       "deleted": true,
       "skipped": true,
       "created_at": "2026-12-29T17:35:29.287333+00:00"
+    },
+    "tsdb2611406": {
+      "post_id": "1468199799703948_122123703285541129",
+      "deleted": false,
+      "created_at": "2026-12-29T17:50:28.797802+00:00"
     }
   },
   "live_posts": [
-    {
-      "post_id": "1468199799703948_122123697267541129",
-      "created_at": "2026-12-29T17:20:23.996372+00:00",
-      "expire_at": "2026-12-29T17:46:23.996372+00:00"
-    },
-    {
-      "post_id": "1468199799703948_122123698323541129",
-      "created_at": "2026-12-29T17:25:23.861186+00:00",
-      "expire_at": "2026-12-29T17:49:23.861186+00:00"
-    },
-    {
-      "post_id": "1468199799703948_122123699055541129",
-      "created_at": "2026-12-29T17:30:26.919199+00:00",
-      "expire_at": "2026-12-29T17:46:26.919199+00:00"
-    },
     {
       "post_id": "1468199799703948_122123700069541129",
       "created_at": "2026-12-29T17:35:26.757566+00:00",
@@ -1113,6 +1093,11 @@
       "post_id": "1468199799703948_122123702175541129",
       "created_at": "2026-12-29T17:45:23.292482+00:00",
       "expire_at": "2026-12-29T18:02:23.292482+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123703225541129",
+      "created_at": "2026-12-29T17:50:26.583558+00:00",
+      "expire_at": "2026-12-29T18:10:26.583558+00:00"
     }
   ],
   "live_seen": [
@@ -1121,11 +1106,11 @@
     "tsdb2653296",
     "tsdb2493659",
     "tsdb2493658",
-    "tsdb2627964",
-    "tsdb2611406"
+    "tsdb2493656",
+    "tsdb2627964"
   ],
   "ft_hold": {
-    "tsdb2941347": "2026-12-29T17:45:26.757523+00:00"
+    "tsdb2611406": "2026-12-29T18:00:26.583514+00:00"
   },
   "tsdb_live": {
     "2493659": {
@@ -1149,6 +1134,28 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/cvh4ec1639431062.png",
       "strLeague": "Israeli Premier League",
       "strTimestamp": "2026-12-29T17:30:00"
+    },
+    "2493656": {
+      "idEvent": "2493656",
+      "idHomeTeam": "141238",
+      "idAwayTeam": "134400",
+      "strHomeTeam": "Hapoel Petah Tikva",
+      "strAwayTeam": "Maccabi Haifa",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/yots411781805526.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/kh3psh1781805608.png",
+      "strLeague": "Israeli Premier League",
+      "strTimestamp": "2026-12-29T17:45:00"
+    },
+    "2558965": {
+      "idEvent": "2558965",
+      "idHomeTeam": "156491",
+      "idAwayTeam": "139096",
+      "strHomeTeam": "CR Témouchent",
+      "strAwayTeam": "USM Alger",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/jznjj61785948641.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8tf8my1776275531.png",
+      "strLeague": "Algerian Ligue 1",
+      "strTimestamp": "2026-12-29T16:45:00"
     },
     "2653295": {
       "idEvent": "2653295",
@@ -1182,28 +1189,6 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/6yt0y51753204931.png",
       "strLeague": "Jordanian Pro League",
       "strTimestamp": "2026-12-29T16:00:00"
-    },
-    "2611406": {
-      "idEvent": "2611406",
-      "idHomeTeam": "137832",
-      "idAwayTeam": "137838",
-      "strHomeTeam": "Al Ain",
-      "strAwayTeam": "Ajman",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/0w2bk51747334688.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/zohyna1677576452.png",
-      "strLeague": "UAE Pro League",
-      "strTimestamp": "2026-12-29T15:45:00"
-    },
-    "2558965": {
-      "idEvent": "2558965",
-      "idHomeTeam": "156491",
-      "idAwayTeam": "139096",
-      "strHomeTeam": "CR Témouchent",
-      "strAwayTeam": "USM Alger",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/jznjj61785948641.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8tf8my1776275531.png",
-      "strLeague": "Algerian Ligue 1",
-      "strTimestamp": "2026-12-29T16:45:00"
     }
   },
   "daily_schedule_date": "2026-12-29"
