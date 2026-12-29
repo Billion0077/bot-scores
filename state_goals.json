@@ -1472,16 +1472,6 @@
   },
   "live_posts": [
     {
-      "post_id": "1468199799703948_122123615427541129",
-      "created_at": "2026-12-29T12:35:21.729825+00:00",
-      "expire_at": "2026-12-29T13:02:21.729825+00:00"
-    },
-    {
-      "post_id": "1468199799703948_122123616459541129",
-      "created_at": "2026-12-29T12:40:20.626688+00:00",
-      "expire_at": "2026-12-29T13:03:20.626688+00:00"
-    },
-    {
       "post_id": "1468199799703948_122123617647541129",
       "created_at": "2026-12-29T12:45:24.729406+00:00",
       "expire_at": "2026-12-29T13:12:24.729406+00:00"
@@ -1500,18 +1490,39 @@
       "post_id": "1468199799703948_122123620263541129",
       "created_at": "2026-12-29T13:00:33.852776+00:00",
       "expire_at": "2026-12-29T13:19:33.852776+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123621067541129",
+      "created_at": "2026-12-29T13:05:22.150849+00:00",
+      "expire_at": "2026-12-29T13:23:22.150849+00:00"
     }
   ],
   "live_seen": [
+    "tsdb2654306",
+    "tsdb2654310",
+    "tsdb2654307",
     "tsdb2627899",
     "tsdb2627897",
+    "tsdb2627968",
     "tsdb2548434",
     "tsdb2548433",
     "tsdb2611408",
-    "tsdb2611412"
+    "tsdb2611412",
+    "tsdb2590964"
   ],
   "ft_hold": {},
   "tsdb_live": {
+    "2654306": {
+      "idEvent": "2654306",
+      "idHomeTeam": "144138",
+      "idAwayTeam": "157683",
+      "strHomeTeam": "RC Arbaâ",
+      "strAwayTeam": "IRB Sidi M'hamed Benali",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xahklq1795731357.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/j0d7uj1794325888.png",
+      "strLeague": "Algerian League 2",
+      "strTimestamp": "2026-12-29T13:00:00"
+    },
     "2627899": {
       "idEvent": "2627899",
       "idHomeTeam": "144140",
@@ -1534,6 +1545,61 @@
       "strLeague": "Saudi First Division League",
       "strTimestamp": "2026-12-29T12:45:00"
     },
+    "2654310": {
+      "idEvent": "2654310",
+      "idHomeTeam": "157669",
+      "idAwayTeam": "139281",
+      "strHomeTeam": "CR Béni Thour",
+      "strAwayTeam": "JSM Skikda",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/vwt7tl1794263411.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/sa0tjn1794328387.png",
+      "strLeague": "Algerian League 2",
+      "strTimestamp": "2026-12-29T13:00:00"
+    },
+    "2654307": {
+      "idEvent": "2654307",
+      "idHomeTeam": "139275",
+      "idAwayTeam": "157666",
+      "strHomeTeam": "NC Magra",
+      "strAwayTeam": "AS Khroub",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/h3plue1794412861.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/fypul51794262669.png",
+      "strLeague": "Algerian League 2",
+      "strTimestamp": "2026-12-29T13:00:00"
+    },
+    "2548433": {
+      "idEvent": "2548433",
+      "idHomeTeam": "150640",
+      "idAwayTeam": "150638",
+      "strHomeTeam": "Al-Bukiryah",
+      "strAwayTeam": "Al-Najma Unaizah",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ifq6301737687657.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/o65fn01737686968.png",
+      "strLeague": "Saudi First Division League",
+      "strTimestamp": "2026-12-29T12:25:00"
+    },
+    "2590964": {
+      "idEvent": "2590964",
+      "idHomeTeam": "139758",
+      "idAwayTeam": "149934",
+      "strHomeTeam": "Kampala Capital City Authority",
+      "strAwayTeam": "Kitara",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/5gr0b21787593963.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/iky32j1732239409.png",
+      "strLeague": "Ugandan Premier League",
+      "strTimestamp": "2026-12-29T13:00:00"
+    },
+    "2627968": {
+      "idEvent": "2627968",
+      "idHomeTeam": "156692",
+      "idAwayTeam": "142130",
+      "strHomeTeam": "Al-Arabi Irbid",
+      "strAwayTeam": "Al-Hussein Irbid",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/96ad9u1786985546.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ijbwwm1753204799.png",
+      "strLeague": "Jordanian Pro League",
+      "strTimestamp": "2026-12-29T13:00:00"
+    },
     "2611408": {
       "idEvent": "2611408",
       "idHomeTeam": "156157",
@@ -1555,17 +1621,6 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/oy1zwv1753982526.png",
       "strLeague": "UAE Pro League",
       "strTimestamp": "2026-12-29T12:55:00"
-    },
-    "2548433": {
-      "idEvent": "2548433",
-      "idHomeTeam": "150640",
-      "idAwayTeam": "150638",
-      "strHomeTeam": "Al-Bukiryah",
-      "strAwayTeam": "Al-Najma Unaizah",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ifq6301737687657.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/o65fn01737686968.png",
-      "strLeague": "Saudi First Division League",
-      "strTimestamp": "2026-12-29T12:25:00"
     },
     "2627897": {
       "idEvent": "2627897",
