@@ -65,12 +65,12 @@
       0,
       0
     ],
-    "tsdb2654303": [
-      2,
-      0
-    ],
     "tsdb2654312": [
       1,
+      0
+    ],
+    "tsdb2654303": [
+      2,
       0
     ],
     "tsdb2654305": [
@@ -134,16 +134,6 @@
     "401892116": {
       "post_id": null,
       "deleted": true
-    },
-    "401879681": {
-      "post_id": "1468199799703948_122122804707541129",
-      "deleted": true,
-      "expire_at": "2026-12-26T14:38:32.103696+00:00"
-    },
-    "tsdb2595192": {
-      "post_id": "1468199799703948_122122804785541129",
-      "deleted": true,
-      "expire_at": "2026-12-26T14:35:32.103696+00:00"
     },
     "401878737": {
       "post_id": "1468199799703948_122122806597541129",
@@ -1522,11 +1512,6 @@
   },
   "live_posts": [
     {
-      "post_id": "1468199799703948_122123638077541129",
-      "created_at": "2026-12-29T14:10:24.512440+00:00",
-      "expire_at": "2026-12-29T14:39:24.512440+00:00"
-    },
-    {
       "post_id": "1468199799703948_122123640987541129",
       "created_at": "2026-12-29T14:15:22.874520+00:00",
       "expire_at": "2026-12-29T14:43:22.874520+00:00"
@@ -1545,12 +1530,17 @@
       "post_id": "1468199799703948_122123651985541129",
       "created_at": "2026-12-29T14:35:27.077746+00:00",
       "expire_at": "2026-12-29T14:53:27.077746+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123653473541129",
+      "created_at": "2026-12-29T14:40:29.708961+00:00",
+      "expire_at": "2026-12-29T15:07:29.708961+00:00"
     }
   ],
   "live_seen": [
     "tsdb2654308",
-    "tsdb2654303",
     "tsdb2654312",
+    "tsdb2654303",
     "tsdb2654305",
     "tsdb2654306",
     "tsdb2654310",
@@ -1564,9 +1554,7 @@
     "tsdb2611412",
     "tsdb2590964"
   ],
-  "ft_hold": {
-    "tsdb2548433": "2026-12-29T14:35:36.717417+00:00"
-  },
+  "ft_hold": {},
   "tsdb_live": {
     "2941344": {
       "idEvent": "2941344",
@@ -1590,17 +1578,6 @@
       "strLeague": "Algerian League 2",
       "strTimestamp": "2026-12-29T13:00:00"
     },
-    "2654303": {
-      "idEvent": "2654303",
-      "idHomeTeam": "157667",
-      "idAwayTeam": "140406",
-      "strHomeTeam": "ASM Oran",
-      "strAwayTeam": "WA Tlemcen",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/kbb45y1794262856.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/stnjao1606155870.png",
-      "strLeague": "Algerian League 2",
-      "strTimestamp": "2026-12-29T13:00:00"
-    },
     "2654312": {
       "idEvent": "2654312",
       "idHomeTeam": "157687",
@@ -1609,6 +1586,17 @@
       "strAwayTeam": "NA Hussein Dey",
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/fnqn931794328730.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/iftchj1794412559.png",
+      "strLeague": "Algerian League 2",
+      "strTimestamp": "2026-12-29T13:00:00"
+    },
+    "2654303": {
+      "idEvent": "2654303",
+      "idHomeTeam": "157667",
+      "idAwayTeam": "140406",
+      "strHomeTeam": "ASM Oran",
+      "strAwayTeam": "WA Tlemcen",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/kbb45y1794262856.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/stnjao1606155870.png",
       "strLeague": "Algerian League 2",
       "strTimestamp": "2026-12-29T13:00:00"
     },
