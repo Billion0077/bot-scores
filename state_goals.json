@@ -69,6 +69,10 @@
       0,
       1
     ],
+    "tsdb2493659": [
+      0,
+      0
+    ],
     "tsdb2627964": [
       1,
       0
@@ -1072,11 +1076,6 @@
       "expire_at": "2026-12-29T18:24:25.956224+00:00"
     },
     {
-      "post_id": "1468199799703948_122123705553541129",
-      "created_at": "2026-12-29T18:00:30.169927+00:00",
-      "expire_at": "2026-12-29T18:19:30.169927+00:00"
-    },
-    {
       "post_id": "1468199799703948_122123709459541129",
       "created_at": "2026-12-29T18:05:24.647510+00:00",
       "expire_at": "2026-12-29T18:25:24.647510+00:00"
@@ -1090,6 +1089,11 @@
       "post_id": "1468199799703948_122123711523541129",
       "created_at": "2026-12-29T18:15:21.768196+00:00",
       "expire_at": "2026-12-29T18:45:21.768196+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123712393541129",
+      "created_at": "2026-12-29T18:20:29.366532+00:00",
+      "expire_at": "2026-12-29T18:37:29.366532+00:00"
     }
   ],
   "live_seen": [
@@ -1099,12 +1103,11 @@
     "tsdb2561192",
     "tsdb2493654",
     "tsdb2493656",
-    "tsdb2493659",
     "tsdb2493658",
+    "tsdb2493659",
     "tsdb2513063"
   ],
   "ft_hold": {
-    "tsdb2653296": "2026-12-29T18:15:24.647467+00:00",
     "tsdb2653295": "2026-12-29T18:25:21.768153+00:00"
   },
   "tsdb_live": {
@@ -1163,17 +1166,6 @@
       "strLeague": "Israeli Premier League",
       "strTimestamp": "2026-12-29T17:45:00"
     },
-    "2493659": {
-      "idEvent": "2493659",
-      "idHomeTeam": "146401",
-      "idAwayTeam": "135998",
-      "strHomeTeam": "Ironi Tiberias",
-      "strAwayTeam": "Maccabi Petah Tikva",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/78q5ez1656067666.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/3bvby91720417514.png",
-      "strLeague": "Israeli Premier League",
-      "strTimestamp": "2026-12-29T17:30:00"
-    },
     "2493658": {
       "idEvent": "2493658",
       "idHomeTeam": "133950",
@@ -1195,6 +1187,17 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8tf8my1776275531.png",
       "strLeague": "Algerian Ligue 1",
       "strTimestamp": "2026-12-29T16:45:00"
+    },
+    "2493659": {
+      "idEvent": "2493659",
+      "idHomeTeam": "146401",
+      "idAwayTeam": "135998",
+      "strHomeTeam": "Ironi Tiberias",
+      "strAwayTeam": "Maccabi Petah Tikva",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/78q5ez1656067666.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/3bvby91720417514.png",
+      "strLeague": "Israeli Premier League",
+      "strTimestamp": "2026-12-29T17:30:00"
     }
   },
   "daily_schedule_date": "2026-12-29"
