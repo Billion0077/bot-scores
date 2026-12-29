@@ -73,10 +73,6 @@
       0,
       0
     ],
-    "tsdb2653295": [
-      0,
-      0
-    ],
     "tsdb2493654": [
       0,
       0
@@ -1070,16 +1066,6 @@
   },
   "live_posts": [
     {
-      "post_id": "1468199799703948_122123717049541129",
-      "created_at": "2026-12-29T18:45:22.083178+00:00",
-      "expire_at": "2026-12-29T19:14:22.083178+00:00"
-    },
-    {
-      "post_id": "1468199799703948_122123717907541129",
-      "created_at": "2026-12-29T18:50:21.387679+00:00",
-      "expire_at": "2026-12-29T19:11:21.387679+00:00"
-    },
-    {
       "post_id": "1468199799703948_122123719725541129",
       "created_at": "2026-12-29T19:00:41.931602+00:00",
       "expire_at": "2026-12-29T19:23:41.931602+00:00"
@@ -1093,6 +1079,11 @@
       "post_id": "1468199799703948_122123721255541129",
       "created_at": "2026-12-29T19:10:23.502284+00:00",
       "expire_at": "2026-12-29T19:38:23.502284+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123722131541129",
+      "created_at": "2026-12-29T19:15:52.746030+00:00",
+      "expire_at": "2026-12-29T19:34:52.746030+00:00"
     }
   ],
   "live_seen": [
@@ -1108,9 +1099,7 @@
     "tsdb2493659",
     "tsdb2513063"
   ],
-  "ft_hold": {
-    "tsdb2558965": "2026-12-29T19:15:44.273837+00:00"
-  },
+  "ft_hold": {},
   "tsdb_live": {
     "2558960": {
       "idEvent": "2558960",
@@ -1122,6 +1111,28 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/cnm0241793846639.png",
       "strLeague": "Algerian Ligue 1",
       "strTimestamp": "2026-12-29T19:00:00"
+    },
+    "2561192": {
+      "idEvent": "2561192",
+      "idHomeTeam": "144160",
+      "idAwayTeam": "139844",
+      "strHomeTeam": "Modern Sport",
+      "strAwayTeam": "Al Masry",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/larnky1729784569.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/3aw86h1589807260.png",
+      "strLeague": "Egyptian Premier League",
+      "strTimestamp": "2026-12-29T18:00:00"
+    },
+    "2561194": {
+      "idEvent": "2561194",
+      "idHomeTeam": "139852",
+      "idAwayTeam": "139840",
+      "strHomeTeam": "ZED",
+      "strAwayTeam": "Smouha",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/dfpdle1729784943.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/qq4pkd1589807413.png",
+      "strLeague": "Egyptian Premier League",
+      "strTimestamp": "2026-12-29T18:00:00"
     },
     "2513063": {
       "idEvent": "2513063",
@@ -1177,28 +1188,6 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/3bvby91720417514.png",
       "strLeague": "Israeli Premier League",
       "strTimestamp": "2026-12-29T17:30:00"
-    },
-    "2561192": {
-      "idEvent": "2561192",
-      "idHomeTeam": "144160",
-      "idAwayTeam": "139844",
-      "strHomeTeam": "Modern Sport",
-      "strAwayTeam": "Al Masry",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/larnky1729784569.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/3aw86h1589807260.png",
-      "strLeague": "Egyptian Premier League",
-      "strTimestamp": "2026-12-29T18:00:00"
-    },
-    "2561194": {
-      "idEvent": "2561194",
-      "idHomeTeam": "139852",
-      "idAwayTeam": "139840",
-      "strHomeTeam": "ZED",
-      "strAwayTeam": "Smouha",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/dfpdle1729784943.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/qq4pkd1589807413.png",
-      "strLeague": "Egyptian Premier League",
-      "strTimestamp": "2026-12-29T18:00:00"
     }
   },
   "daily_schedule_date": "2026-12-29"
