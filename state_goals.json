@@ -13,6 +13,10 @@
       1,
       1
     ],
+    "401879192": [
+      0,
+      0
+    ],
     "401879666": [
       0,
       0
@@ -56,6 +60,10 @@
     "401879677": [
       1,
       2
+    ],
+    "401879670": [
+      0,
+      0
     ],
     "401885354": [
       0,
@@ -225,10 +233,6 @@
       0,
       1
     ],
-    "tsdb2561194": [
-      0,
-      0
-    ],
     "tsdb2561192": [
       0,
       0
@@ -245,15 +249,15 @@
       1,
       1
     ],
-    "tsdb2493654": [
-      0,
-      0
-    ],
     "tsdb2503315": [
       0,
       0
     ],
     "tsdb2503314": [
+      0,
+      0
+    ],
+    "tsdb2503312": [
       0,
       0
     ],
@@ -264,14 +268,6 @@
     "tsdb2503313": [
       0,
       0
-    ],
-    "tsdb2503312": [
-      0,
-      0
-    ],
-    "tsdb2513063": [
-      1,
-      1
     ]
   },
   "recap": {
@@ -1291,19 +1287,15 @@
       "post_id": "1468199799703948_122123761455541129",
       "deleted": false,
       "created_at": "2026-12-29T21:00:37.121427+00:00"
+    },
+    "tsdb2558960": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2026-12-29T21:05:22.283307+00:00"
     }
   },
   "live_posts": [
-    {
-      "post_id": "1468199799703948_122123751561541129",
-      "created_at": "2026-12-29T20:30:46.503121+00:00",
-      "expire_at": "2026-12-29T21:00:46.503121+00:00"
-    },
-    {
-      "post_id": "1468199799703948_122123753061541129",
-      "created_at": "2026-12-29T20:35:24.476508+00:00",
-      "expire_at": "2026-12-29T21:01:24.476508+00:00"
-    },
     {
       "post_id": "1468199799703948_122123756361541129",
       "created_at": "2026-12-29T20:45:23.345508+00:00",
@@ -1323,6 +1315,11 @@
       "post_id": "1468199799703948_122123761401541129",
       "created_at": "2026-12-29T21:00:33.950796+00:00",
       "expire_at": "2026-12-29T21:21:33.950796+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123763573541129",
+      "created_at": "2026-12-29T21:05:19.879581+00:00",
+      "expire_at": "2026-12-29T21:29:19.879581+00:00"
     }
   ],
   "live_seen": [
@@ -1367,18 +1364,18 @@
     "401880677",
     "401889122",
     "401889116",
-    "tsdb2558960",
     "tsdb2530341",
     "tsdb2543211",
     "tsdb2494174",
     "tsdb2503315",
     "tsdb2503314",
+    "tsdb2503312",
     "tsdb2503317",
-    "tsdb2503313",
-    "tsdb2503312"
+    "tsdb2503313"
   ],
   "ft_hold": {
-    "401889119": "2026-12-29T21:10:33.950740+00:00"
+    "401889119": "2026-12-29T21:10:33.950740+00:00",
+    "tsdb2558960": "2026-12-29T21:15:19.879525+00:00"
   },
   "tsdb_live": {
     "2503315": {
@@ -1414,17 +1411,6 @@
       "strLeague": "Northern Irish Premiership",
       "strTimestamp": "2026-12-29T19:45:00"
     },
-    "2503317": {
-      "idEvent": "2503317",
-      "idHomeTeam": "142374",
-      "idAwayTeam": "134078",
-      "strHomeTeam": "Limavady United",
-      "strAwayTeam": "Crusaders",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/k5f6p41625850193.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/qmld3x1717396833.png",
-      "strLeague": "Northern Irish Premiership",
-      "strTimestamp": "2026-12-29T19:45:00"
-    },
     "2543211": {
       "idEvent": "2543211",
       "idHomeTeam": "145141",
@@ -1434,6 +1420,28 @@
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/6we49y1685649497.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/fr8yvi1675967820.png",
       "strLeague": "English Northern Premier League Premier Division",
+      "strTimestamp": "2026-12-29T19:45:00"
+    },
+    "2503312": {
+      "idEvent": "2503312",
+      "idHomeTeam": "133964",
+      "idAwayTeam": "138006",
+      "strHomeTeam": "Linfield",
+      "strAwayTeam": "Coleraine",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ltysm01595013702.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/uwt05l1615586079.png",
+      "strLeague": "Northern Irish Premiership",
+      "strTimestamp": "2026-12-29T19:45:00"
+    },
+    "2503317": {
+      "idEvent": "2503317",
+      "idHomeTeam": "142374",
+      "idAwayTeam": "134078",
+      "strHomeTeam": "Limavady United",
+      "strAwayTeam": "Crusaders",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/k5f6p41625850193.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/qmld3x1717396833.png",
+      "strLeague": "Northern Irish Premiership",
       "strTimestamp": "2026-12-29T19:45:00"
     },
     "2503313": {
@@ -1457,28 +1465,6 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ywypts1448810904.png",
       "strLeague": "English Premier League",
       "strTimestamp": "2026-12-29T19:30:00"
-    },
-    "2558960": {
-      "idEvent": "2558960",
-      "idHomeTeam": "139283",
-      "idAwayTeam": "139320",
-      "strHomeTeam": "MC Alger",
-      "strAwayTeam": "JS Saoura",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xxr6gc1776382874.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/cnm0241793846639.png",
-      "strLeague": "Algerian Ligue 1",
-      "strTimestamp": "2026-12-29T19:00:00"
-    },
-    "2503312": {
-      "idEvent": "2503312",
-      "idHomeTeam": "133964",
-      "idAwayTeam": "138006",
-      "strHomeTeam": "Linfield",
-      "strAwayTeam": "Coleraine",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ltysm01595013702.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/uwt05l1615586079.png",
-      "strLeague": "Northern Irish Premiership",
-      "strTimestamp": "2026-12-29T19:45:00"
     }
   },
   "daily_schedule_date": "2026-12-29"
