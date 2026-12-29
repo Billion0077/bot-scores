@@ -1297,19 +1297,14 @@
       "post_id": "1468199799703948_122123769879541129",
       "deleted": false,
       "created_at": "2026-12-29T21:25:31.517235+00:00"
+    },
+    "tsdb2494174": {
+      "post_id": "1468199799703948_122123771745541129",
+      "deleted": false,
+      "created_at": "2026-12-29T21:30:43.559046+00:00"
     }
   },
   "live_posts": [
-    {
-      "post_id": "1468199799703948_122123763573541129",
-      "created_at": "2026-12-29T21:05:19.879581+00:00",
-      "expire_at": "2026-12-29T21:29:19.879581+00:00"
-    },
-    {
-      "post_id": "1468199799703948_122123765139541129",
-      "created_at": "2026-12-29T21:10:24.781601+00:00",
-      "expire_at": "2026-12-29T21:30:24.781601+00:00"
-    },
     {
       "post_id": "1468199799703948_122123766537541129",
       "created_at": "2026-12-29T21:15:34.781828+00:00",
@@ -1324,6 +1319,11 @@
       "post_id": "1468199799703948_122123769735541129",
       "created_at": "2026-12-29T21:25:26.752449+00:00",
       "expire_at": "2026-12-29T21:55:26.752449+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123771673541129",
+      "created_at": "2026-12-29T21:30:39.804611+00:00",
+      "expire_at": "2026-12-29T21:58:39.804611+00:00"
     }
   ],
   "live_seen": [
@@ -1368,7 +1368,6 @@
     "401889116",
     "tsdb2530341",
     "tsdb2543211",
-    "tsdb2494174",
     "tsdb2503315",
     "tsdb2503314",
     "tsdb2503313",
@@ -1377,7 +1376,8 @@
   ],
   "ft_hold": {
     "401879190": "2026-12-29T21:35:26.752395+00:00",
-    "401879186": "2026-12-29T21:35:26.752395+00:00"
+    "401879186": "2026-12-29T21:35:26.752395+00:00",
+    "tsdb2494174": "2026-12-29T21:40:39.804552+00:00"
   },
   "tsdb_live": {
     "2503315": {
@@ -1456,17 +1456,6 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/qmld3x1717396833.png",
       "strLeague": "Northern Irish Premiership",
       "strTimestamp": "2026-12-29T19:45:00"
-    },
-    "2494174": {
-      "idEvent": "2494174",
-      "idHomeTeam": "133616",
-      "idAwayTeam": "133619",
-      "strHomeTeam": "Tottenham Hotspur",
-      "strAwayTeam": "Brighton and Hove Albion",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/dfyfhl1604094109.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ywypts1448810904.png",
-      "strLeague": "English Premier League",
-      "strTimestamp": "2026-12-29T19:30:00"
     }
   },
   "daily_schedule_date": "2026-12-29"
