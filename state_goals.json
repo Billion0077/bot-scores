@@ -73,6 +73,10 @@
       0,
       1
     ],
+    "tsdb2653295": [
+      0,
+      0
+    ],
     "tsdb2578804": [
       1,
       1
@@ -103,11 +107,6 @@
       "post_id": "1468199799703948_122122840929541129",
       "deleted": true,
       "expire_at": "2026-12-26T17:05:31.194231+00:00"
-    },
-    "tsdb2513834": {
-      "post_id": "1468199799703948_122122841025541129",
-      "deleted": true,
-      "expire_at": "2026-12-26T16:58:31.194231+00:00"
     },
     "tsdb2657237": {
       "post_id": "1468199799703948_122122841979541129",
@@ -1445,14 +1444,19 @@
       "post_id": "1468199799703948_122123686017541129",
       "created_at": "2026-12-29T16:55:27.443805+00:00",
       "expire_at": "2026-12-29T17:13:27.443805+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123687349541129",
+      "created_at": "2026-12-29T17:00:30.723148+00:00",
+      "expire_at": "2026-12-29T17:23:30.723148+00:00"
     }
   ],
   "live_seen": [
     "tsdb2558965",
     "tsdb2561198",
     "tsdb2561196",
-    "tsdb2653295",
     "tsdb2653296",
+    "tsdb2653295",
     "tsdb2578804",
     "tsdb2627964",
     "tsdb2941347",
@@ -1471,17 +1475,6 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8tf8my1776275531.png",
       "strLeague": "Algerian Ligue 1",
       "strTimestamp": "2026-12-29T16:45:00"
-    },
-    "2653295": {
-      "idEvent": "2653295",
-      "idHomeTeam": "145521",
-      "idAwayTeam": "154085",
-      "strHomeTeam": "Team Rhino",
-      "strAwayTeam": "Medina United",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/orpapu1645466539.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/w9fl8s1766163557.png",
-      "strLeague": "Gambia GFA League",
-      "strTimestamp": "2026-12-29T16:00:00"
     },
     "2611406": {
       "idEvent": "2611406",
@@ -1516,17 +1509,6 @@
       "strLeague": "Saudi First Division League",
       "strTimestamp": "2026-12-29T15:25:00"
     },
-    "2578804": {
-      "idEvent": "2578804",
-      "idHomeTeam": "141851",
-      "idAwayTeam": "153176",
-      "strHomeTeam": "Al-Talaba",
-      "strAwayTeam": "Al-Mosul",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/m1hs731624721375.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/7khvw01780420866.png",
-      "strLeague": "Iraqi Premier League",
-      "strTimestamp": "2026-12-29T15:00:00"
-    },
     "2561198": {
       "idEvent": "2561198",
       "idHomeTeam": "139848",
@@ -1549,6 +1531,17 @@
       "strLeague": "Egyptian Premier League",
       "strTimestamp": "2026-12-29T15:00:00"
     },
+    "2578804": {
+      "idEvent": "2578804",
+      "idHomeTeam": "141851",
+      "idAwayTeam": "153176",
+      "strHomeTeam": "Al-Talaba",
+      "strAwayTeam": "Al-Mosul",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/m1hs731624721375.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/7khvw01780420866.png",
+      "strLeague": "Iraqi Premier League",
+      "strTimestamp": "2026-12-29T15:00:00"
+    },
     "2627964": {
       "idEvent": "2627964",
       "idHomeTeam": "141297",
@@ -1568,6 +1561,17 @@
       "strAwayTeam": "Fortune",
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/57boi31766164327.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/lsok891768753276.png",
+      "strLeague": "Gambia GFA League",
+      "strTimestamp": "2026-12-29T16:00:00"
+    },
+    "2653295": {
+      "idEvent": "2653295",
+      "idHomeTeam": "145521",
+      "idAwayTeam": "154085",
+      "strHomeTeam": "Team Rhino",
+      "strAwayTeam": "Medina United",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/orpapu1645466539.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/w9fl8s1766163557.png",
       "strLeague": "Gambia GFA League",
       "strTimestamp": "2026-12-29T16:00:00"
     }
