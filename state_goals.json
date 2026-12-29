@@ -103,65 +103,15 @@
       "post_id": null,
       "deleted": true
     },
-    "401880073": {
-      "post_id": "1468199799703948_122122854015541129",
-      "deleted": true,
-      "expire_at": "2026-12-26T17:26:43.717550+00:00"
-    },
-    "401878903": {
-      "post_id": "1468199799703948_122122854561541129",
-      "deleted": true,
-      "expire_at": "2026-12-26T17:26:43.717550+00:00"
-    },
-    "401880699": {
-      "post_id": "1468199799703948_122122855119541129",
-      "deleted": true,
-      "expire_at": "2026-12-26T17:29:43.717550+00:00"
-    },
-    "401889411": {
-      "post_id": "1468199799703948_122122855641541129",
-      "deleted": true,
-      "expire_at": "2026-12-26T17:29:43.717550+00:00"
-    },
     "tsdb2503308": {
       "post_id": "1468199799703948_122122856607541129",
       "deleted": true,
       "expire_at": "2026-12-26T17:30:43.717550+00:00"
     },
-    "tsdb2503306": {
-      "post_id": "1468199799703948_122122857207541129",
-      "deleted": true,
-      "expire_at": "2026-12-26T17:29:43.717550+00:00"
-    },
-    "tsdb2631110": {
-      "post_id": "1468199799703948_122122859109541129",
-      "deleted": true,
-      "expire_at": "2026-12-26T17:26:31.020284+00:00"
-    },
-    "tsdb2530321": {
-      "post_id": "1468199799703948_122122859175541129",
-      "deleted": true,
-      "expire_at": "2026-12-26T17:28:31.020284+00:00"
-    },
-    "tsdb2530318": {
-      "post_id": "1468199799703948_122122859349541129",
-      "deleted": true,
-      "expire_at": "2026-12-26T17:26:31.020284+00:00"
-    },
     "tsdb2529767": {
       "post_id": "1468199799703948_122122859493541129",
       "deleted": true,
       "expire_at": "2026-12-26T17:33:31.020284+00:00"
-    },
-    "tsdb2529765": {
-      "post_id": "1468199799703948_122122859589541129",
-      "deleted": true,
-      "expire_at": "2026-12-26T17:26:31.020284+00:00"
-    },
-    "tsdb2542364": {
-      "post_id": "1468199799703948_122122859805541129",
-      "deleted": true,
-      "expire_at": "2026-12-26T17:29:31.020284+00:00"
     },
     "tsdb2529759": {
       "post_id": "1468199799703948_122122861647541129",
@@ -1145,6 +1095,12 @@
       "deleted": true,
       "skipped": true,
       "created_at": "2026-12-29T17:10:29.846505+00:00"
+    },
+    "tsdb2548435": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2026-12-29T17:30:29.040237+00:00"
     }
   },
   "live_posts": [
@@ -1167,6 +1123,11 @@
       "post_id": "1468199799703948_122123698323541129",
       "created_at": "2026-12-29T17:25:23.861186+00:00",
       "expire_at": "2026-12-29T17:49:23.861186+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123699055541129",
+      "created_at": "2026-12-29T17:30:26.919199+00:00",
+      "expire_at": "2026-12-29T17:46:26.919199+00:00"
     }
   ],
   "live_seen": [
@@ -1175,10 +1136,11 @@
     "tsdb2653296",
     "tsdb2627964",
     "tsdb2941347",
-    "tsdb2548435",
     "tsdb2611406"
   ],
-  "ft_hold": {},
+  "ft_hold": {
+    "tsdb2548435": "2026-12-29T17:40:26.919159+00:00"
+  },
   "tsdb_live": {
     "2558965": {
       "idEvent": "2558965",
@@ -1234,17 +1196,6 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/zohyna1677576452.png",
       "strLeague": "UAE Pro League",
       "strTimestamp": "2026-12-29T15:45:00"
-    },
-    "2548435": {
-      "idEvent": "2548435",
-      "idHomeTeam": "136199",
-      "idAwayTeam": "150641",
-      "strHomeTeam": "Al-Wehda",
-      "strAwayTeam": "Jeddah Club",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/j4nvuy1677530944.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/x20iu71737688665.png",
-      "strLeague": "Saudi First Division League",
-      "strTimestamp": "2026-12-29T15:25:00"
     },
     "2941347": {
       "idEvent": "2941347",
