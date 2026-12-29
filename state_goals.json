@@ -73,6 +73,10 @@
       0,
       0
     ],
+    "tsdb2493658": [
+      0,
+      0
+    ],
     "tsdb2627964": [
       1,
       0
@@ -94,11 +98,6 @@
     "401892116": {
       "post_id": null,
       "deleted": true
-    },
-    "tsdb2653802": {
-      "post_id": "1468199799703948_122122875141541129",
-      "deleted": false,
-      "expire_at": "2026-12-26T18:24:29.562997+00:00"
     },
     "tsdb2667631": {
       "post_id": null,
@@ -1071,11 +1070,6 @@
   },
   "live_posts": [
     {
-      "post_id": "1468199799703948_122123704473541129",
-      "created_at": "2026-12-29T17:55:25.956224+00:00",
-      "expire_at": "2026-12-29T18:24:25.956224+00:00"
-    },
-    {
       "post_id": "1468199799703948_122123709459541129",
       "created_at": "2026-12-29T18:05:24.647510+00:00",
       "expire_at": "2026-12-29T18:25:24.647510+00:00"
@@ -1094,6 +1088,11 @@
       "post_id": "1468199799703948_122123712393541129",
       "created_at": "2026-12-29T18:20:29.366532+00:00",
       "expire_at": "2026-12-29T18:37:29.366532+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123713245541129",
+      "created_at": "2026-12-29T18:25:24.278138+00:00",
+      "expire_at": "2026-12-29T18:40:24.278138+00:00"
     }
   ],
   "live_seen": [
@@ -1103,13 +1102,11 @@
     "tsdb2561192",
     "tsdb2493654",
     "tsdb2493656",
-    "tsdb2493658",
     "tsdb2493659",
+    "tsdb2493658",
     "tsdb2513063"
   ],
-  "ft_hold": {
-    "tsdb2653295": "2026-12-29T18:25:21.768153+00:00"
-  },
+  "ft_hold": {},
   "tsdb_live": {
     "2493654": {
       "idEvent": "2493654",
@@ -1166,17 +1163,6 @@
       "strLeague": "Israeli Premier League",
       "strTimestamp": "2026-12-29T17:45:00"
     },
-    "2493658": {
-      "idEvent": "2493658",
-      "idHomeTeam": "133950",
-      "idAwayTeam": "141235",
-      "strHomeTeam": "Hapoel Ironi Kiryat Shmona",
-      "strAwayTeam": "Hapoel Jerusalem",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/401ntu1579020023.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/cvh4ec1639431062.png",
-      "strLeague": "Israeli Premier League",
-      "strTimestamp": "2026-12-29T17:30:00"
-    },
     "2558965": {
       "idEvent": "2558965",
       "idHomeTeam": "156491",
@@ -1196,6 +1182,17 @@
       "strAwayTeam": "Maccabi Petah Tikva",
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/78q5ez1656067666.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/3bvby91720417514.png",
+      "strLeague": "Israeli Premier League",
+      "strTimestamp": "2026-12-29T17:30:00"
+    },
+    "2493658": {
+      "idEvent": "2493658",
+      "idHomeTeam": "133950",
+      "idAwayTeam": "141235",
+      "strHomeTeam": "Hapoel Ironi Kiryat Shmona",
+      "strAwayTeam": "Hapoel Jerusalem",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/401ntu1579020023.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/cvh4ec1639431062.png",
       "strLeague": "Israeli Premier League",
       "strTimestamp": "2026-12-29T17:30:00"
     }
