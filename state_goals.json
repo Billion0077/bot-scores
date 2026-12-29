@@ -140,20 +140,10 @@
       "deleted": true,
       "expire_at": "2026-12-26T14:54:20.602258+00:00"
     },
-    "401880075": {
-      "post_id": "1468199799703948_122122806657541129",
-      "deleted": true,
-      "expire_at": "2026-12-26T14:41:20.602258+00:00"
-    },
     "401889135": {
       "post_id": "1468199799703948_122122806759541129",
       "deleted": true,
       "expire_at": "2026-12-26T14:49:20.602258+00:00"
-    },
-    "401889132": {
-      "post_id": "1468199799703948_122122806849541129",
-      "deleted": true,
-      "expire_at": "2026-12-26T14:44:20.602258+00:00"
     },
     "401878906": {
       "post_id": "1468199799703948_122122808457541129",
@@ -1508,14 +1498,20 @@
       "post_id": "1468199799703948_122123646633541129",
       "deleted": false,
       "created_at": "2026-12-29T14:25:39.003813+00:00"
+    },
+    "tsdb2627899": {
+      "post_id": "1468199799703948_122123654907541129",
+      "deleted": false,
+      "created_at": "2026-12-29T14:45:23.536829+00:00"
+    },
+    "tsdb2548434": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2026-12-29T14:45:23.536829+00:00"
     }
   },
   "live_posts": [
-    {
-      "post_id": "1468199799703948_122123640987541129",
-      "created_at": "2026-12-29T14:15:22.874520+00:00",
-      "expire_at": "2026-12-29T14:43:22.874520+00:00"
-    },
     {
       "post_id": "1468199799703948_122123646591541129",
       "created_at": "2026-12-29T14:25:36.717462+00:00",
@@ -1535,6 +1531,11 @@
       "post_id": "1468199799703948_122123653473541129",
       "created_at": "2026-12-29T14:40:29.708961+00:00",
       "expire_at": "2026-12-29T15:07:29.708961+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123654853541129",
+      "created_at": "2026-12-29T14:45:20.856423+00:00",
+      "expire_at": "2026-12-29T15:13:20.856423+00:00"
     }
   ],
   "live_seen": [
@@ -1546,15 +1547,16 @@
     "tsdb2654310",
     "tsdb2654307",
     "tsdb2654311",
-    "tsdb2627899",
     "tsdb2627968",
     "tsdb2941344",
-    "tsdb2548434",
     "tsdb2611408",
     "tsdb2611412",
     "tsdb2590964"
   ],
-  "ft_hold": {},
+  "ft_hold": {
+    "tsdb2627899": "2026-12-29T14:55:20.856372+00:00",
+    "tsdb2548434": "2026-12-29T14:55:20.856372+00:00"
+  },
   "tsdb_live": {
     "2941344": {
       "idEvent": "2941344",
@@ -1698,28 +1700,6 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/oy1zwv1753982526.png",
       "strLeague": "UAE Pro League",
       "strTimestamp": "2026-12-29T12:55:00"
-    },
-    "2627899": {
-      "idEvent": "2627899",
-      "idHomeTeam": "144140",
-      "idAwayTeam": "139162",
-      "strHomeTeam": "Mes Shahr-e Babak",
-      "strAwayTeam": "Tractor",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8s7tnh1725939085.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/url13x1722468959.png",
-      "strLeague": "Iranian Persian Gulf Pro League",
-      "strTimestamp": "2026-12-29T12:45:00"
-    },
-    "2548434": {
-      "idEvent": "2548434",
-      "idHomeTeam": "147444",
-      "idAwayTeam": "149111",
-      "strHomeTeam": "Al-Okhdood",
-      "strAwayTeam": "Al-Orobah",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ub1l7h1755193155.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/y1rnl91721742609.png",
-      "strLeague": "Saudi First Division League",
-      "strTimestamp": "2026-12-29T12:45:00"
     }
   },
   "daily_schedule_date": "2026-12-29"
