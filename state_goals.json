@@ -1057,6 +1057,12 @@
       "deleted": true,
       "skipped": true,
       "created_at": "2026-12-29T18:05:27.636195+00:00"
+    },
+    "tsdb2653295": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2026-12-29T18:15:24.061829+00:00"
     }
   },
   "live_posts": [
@@ -1079,6 +1085,11 @@
       "post_id": "1468199799703948_122123710515541129",
       "created_at": "2026-12-29T18:10:29.053131+00:00",
       "expire_at": "2026-12-29T18:37:29.053131+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123711523541129",
+      "created_at": "2026-12-29T18:15:21.768196+00:00",
+      "expire_at": "2026-12-29T18:45:21.768196+00:00"
     }
   ],
   "live_seen": [
@@ -1086,51 +1097,17 @@
     "tsdb2558965",
     "tsdb2561194",
     "tsdb2561192",
-    "tsdb2653295",
+    "tsdb2493654",
     "tsdb2493656",
     "tsdb2493659",
     "tsdb2493658",
-    "tsdb2493654",
     "tsdb2513063"
   ],
   "ft_hold": {
-    "tsdb2627964": "2026-12-29T18:10:30.169883+00:00",
-    "tsdb2653296": "2026-12-29T18:15:24.647467+00:00"
+    "tsdb2653296": "2026-12-29T18:15:24.647467+00:00",
+    "tsdb2653295": "2026-12-29T18:25:21.768153+00:00"
   },
   "tsdb_live": {
-    "2493656": {
-      "idEvent": "2493656",
-      "idHomeTeam": "141238",
-      "idAwayTeam": "134400",
-      "strHomeTeam": "Hapoel Petah Tikva",
-      "strAwayTeam": "Maccabi Haifa",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/yots411781805526.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/kh3psh1781805608.png",
-      "strLeague": "Israeli Premier League",
-      "strTimestamp": "2026-12-29T17:45:00"
-    },
-    "2493659": {
-      "idEvent": "2493659",
-      "idHomeTeam": "146401",
-      "idAwayTeam": "135998",
-      "strHomeTeam": "Ironi Tiberias",
-      "strAwayTeam": "Maccabi Petah Tikva",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/78q5ez1656067666.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/3bvby91720417514.png",
-      "strLeague": "Israeli Premier League",
-      "strTimestamp": "2026-12-29T17:30:00"
-    },
-    "2493658": {
-      "idEvent": "2493658",
-      "idHomeTeam": "133950",
-      "idAwayTeam": "141235",
-      "strHomeTeam": "Hapoel Ironi Kiryat Shmona",
-      "strAwayTeam": "Hapoel Jerusalem",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/401ntu1579020023.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/cvh4ec1639431062.png",
-      "strLeague": "Israeli Premier League",
-      "strTimestamp": "2026-12-29T17:30:00"
-    },
     "2493654": {
       "idEvent": "2493654",
       "idHomeTeam": "135992",
@@ -1175,6 +1152,39 @@
       "strLeague": "Portuguese LigaPro",
       "strTimestamp": "2026-12-29T18:00:00"
     },
+    "2493656": {
+      "idEvent": "2493656",
+      "idHomeTeam": "141238",
+      "idAwayTeam": "134400",
+      "strHomeTeam": "Hapoel Petah Tikva",
+      "strAwayTeam": "Maccabi Haifa",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/yots411781805526.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/kh3psh1781805608.png",
+      "strLeague": "Israeli Premier League",
+      "strTimestamp": "2026-12-29T17:45:00"
+    },
+    "2493659": {
+      "idEvent": "2493659",
+      "idHomeTeam": "146401",
+      "idAwayTeam": "135998",
+      "strHomeTeam": "Ironi Tiberias",
+      "strAwayTeam": "Maccabi Petah Tikva",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/78q5ez1656067666.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/3bvby91720417514.png",
+      "strLeague": "Israeli Premier League",
+      "strTimestamp": "2026-12-29T17:30:00"
+    },
+    "2493658": {
+      "idEvent": "2493658",
+      "idHomeTeam": "133950",
+      "idAwayTeam": "141235",
+      "strHomeTeam": "Hapoel Ironi Kiryat Shmona",
+      "strAwayTeam": "Hapoel Jerusalem",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/401ntu1579020023.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/cvh4ec1639431062.png",
+      "strLeague": "Israeli Premier League",
+      "strTimestamp": "2026-12-29T17:30:00"
+    },
     "2558965": {
       "idEvent": "2558965",
       "idHomeTeam": "156491",
@@ -1185,17 +1195,6 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8tf8my1776275531.png",
       "strLeague": "Algerian Ligue 1",
       "strTimestamp": "2026-12-29T16:45:00"
-    },
-    "2653295": {
-      "idEvent": "2653295",
-      "idHomeTeam": "145521",
-      "idAwayTeam": "154085",
-      "strHomeTeam": "Team Rhino",
-      "strAwayTeam": "Medina United",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/orpapu1645466539.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/w9fl8s1766163557.png",
-      "strLeague": "Gambia GFA League",
-      "strTimestamp": "2026-12-29T16:00:00"
     }
   },
   "daily_schedule_date": "2026-12-29"
