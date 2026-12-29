@@ -61,6 +61,22 @@
       0,
       1
     ],
+    "tsdb2654312": [
+      1,
+      0
+    ],
+    "tsdb2654303": [
+      2,
+      0
+    ],
+    "tsdb2654305": [
+      0,
+      1
+    ],
+    "tsdb2654306": [
+      1,
+      0
+    ],
     "tsdb2654310": [
       0,
       2
@@ -71,22 +87,6 @@
     ],
     "tsdb2654311": [
       1,
-      1
-    ],
-    "tsdb2654303": [
-      2,
-      0
-    ],
-    "tsdb2654312": [
-      1,
-      0
-    ],
-    "tsdb2654306": [
-      1,
-      0
-    ],
-    "tsdb2654305": [
-      0,
       1
     ],
     "tsdb2654308": [
@@ -1507,19 +1507,15 @@
       "post_id": "1468199799703948_122123598657541129",
       "deleted": false,
       "created_at": "2026-12-29T10:45:22.365735+00:00"
+    },
+    "tsdb2627897": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2026-12-29T14:15:24.861078+00:00"
     }
   },
   "live_posts": [
-    {
-      "post_id": "1468199799703948_122123629923541129",
-      "created_at": "2026-12-29T13:45:24.991360+00:00",
-      "expire_at": "2026-12-29T14:11:24.991360+00:00"
-    },
-    {
-      "post_id": "1468199799703948_122123630403541129",
-      "created_at": "2026-12-29T13:50:23.740606+00:00",
-      "expire_at": "2026-12-29T14:12:23.740606+00:00"
-    },
     {
       "post_id": "1468199799703948_122123631225541129",
       "created_at": "2026-12-29T13:55:25.537838+00:00",
@@ -1539,19 +1535,23 @@
       "post_id": "1468199799703948_122123638077541129",
       "created_at": "2026-12-29T14:10:24.512440+00:00",
       "expire_at": "2026-12-29T14:39:24.512440+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123640987541129",
+      "created_at": "2026-12-29T14:15:22.874520+00:00",
+      "expire_at": "2026-12-29T14:43:22.874520+00:00"
     }
   ],
   "live_seen": [
+    "tsdb2654312",
+    "tsdb2654303",
+    "tsdb2654305",
+    "tsdb2654306",
     "tsdb2654310",
     "tsdb2654307",
     "tsdb2654311",
-    "tsdb2654303",
-    "tsdb2654312",
-    "tsdb2654306",
-    "tsdb2654305",
     "tsdb2654308",
     "tsdb2627899",
-    "tsdb2627897",
     "tsdb2627968",
     "tsdb2941344",
     "tsdb2548434",
@@ -1560,8 +1560,65 @@
     "tsdb2611412",
     "tsdb2590964"
   ],
-  "ft_hold": {},
+  "ft_hold": {
+    "tsdb2627897": "2026-12-29T14:25:22.874485+00:00"
+  },
   "tsdb_live": {
+    "2654312": {
+      "idEvent": "2654312",
+      "idHomeTeam": "157687",
+      "idAwayTeam": "139274",
+      "strHomeTeam": "JSM Tiaret",
+      "strAwayTeam": "NA Hussein Dey",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/fnqn931794328730.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/iftchj1794412559.png",
+      "strLeague": "Algerian League 2",
+      "strTimestamp": "2026-12-29T13:00:00"
+    },
+    "2654303": {
+      "idEvent": "2654303",
+      "idHomeTeam": "157667",
+      "idAwayTeam": "140406",
+      "strHomeTeam": "ASM Oran",
+      "strAwayTeam": "WA Tlemcen",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/kbb45y1794262856.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/stnjao1606155870.png",
+      "strLeague": "Algerian League 2",
+      "strTimestamp": "2026-12-29T13:00:00"
+    },
+    "2654305": {
+      "idEvent": "2654305",
+      "idHomeTeam": "157695",
+      "idAwayTeam": "157671",
+      "strHomeTeam": "RC Kouba",
+      "strAwayTeam": "GC Mascara",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/bkeiwj1794413685.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/n0cwjr1794264183.png",
+      "strLeague": "Algerian League 2",
+      "strTimestamp": "2026-12-29T13:00:00"
+    },
+    "2627968": {
+      "idEvent": "2627968",
+      "idHomeTeam": "156692",
+      "idAwayTeam": "142130",
+      "strHomeTeam": "Al-Arabi Irbid",
+      "strAwayTeam": "Al-Hussein Irbid",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/96ad9u1786985546.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ijbwwm1753204799.png",
+      "strLeague": "Jordanian Pro League",
+      "strTimestamp": "2026-12-29T13:00:00"
+    },
+    "2654306": {
+      "idEvent": "2654306",
+      "idHomeTeam": "144138",
+      "idAwayTeam": "157683",
+      "strHomeTeam": "RC Arbaâ",
+      "strAwayTeam": "IRB Sidi M'hamed Benali",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xahklq1795731357.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/j0d7uj1794325888.png",
+      "strLeague": "Algerian League 2",
+      "strTimestamp": "2026-12-29T13:00:00"
+    },
     "2654310": {
       "idEvent": "2654310",
       "idHomeTeam": "157669",
@@ -1661,50 +1718,6 @@
       "strLeague": "Saudi First Division League",
       "strTimestamp": "2026-12-29T12:25:00"
     },
-    "2627897": {
-      "idEvent": "2627897",
-      "idHomeTeam": "141318",
-      "idAwayTeam": "139012",
-      "strHomeTeam": "Kheybar Khorramabad",
-      "strAwayTeam": "Esteghlal",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/7lap4f1725937149.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/kfsec31795880437.png",
-      "strLeague": "Iranian Persian Gulf Pro League",
-      "strTimestamp": "2026-12-29T12:00:00"
-    },
-    "2654303": {
-      "idEvent": "2654303",
-      "idHomeTeam": "157667",
-      "idAwayTeam": "140406",
-      "strHomeTeam": "ASM Oran",
-      "strAwayTeam": "WA Tlemcen",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/kbb45y1794262856.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/stnjao1606155870.png",
-      "strLeague": "Algerian League 2",
-      "strTimestamp": "2026-12-29T13:00:00"
-    },
-    "2654312": {
-      "idEvent": "2654312",
-      "idHomeTeam": "157687",
-      "idAwayTeam": "139274",
-      "strHomeTeam": "JSM Tiaret",
-      "strAwayTeam": "NA Hussein Dey",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/fnqn931794328730.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/iftchj1794412559.png",
-      "strLeague": "Algerian League 2",
-      "strTimestamp": "2026-12-29T13:00:00"
-    },
-    "2654306": {
-      "idEvent": "2654306",
-      "idHomeTeam": "144138",
-      "idAwayTeam": "157683",
-      "strHomeTeam": "RC Arbaâ",
-      "strAwayTeam": "IRB Sidi M'hamed Benali",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xahklq1795731357.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/j0d7uj1794325888.png",
-      "strLeague": "Algerian League 2",
-      "strTimestamp": "2026-12-29T13:00:00"
-    },
     "2941344": {
       "idEvent": "2941344",
       "idHomeTeam": "141306",
@@ -1716,17 +1729,6 @@
       "strLeague": "Oman Professional League",
       "strTimestamp": "2026-12-29T13:15:00"
     },
-    "2654305": {
-      "idEvent": "2654305",
-      "idHomeTeam": "157695",
-      "idAwayTeam": "157671",
-      "strHomeTeam": "RC Kouba",
-      "strAwayTeam": "GC Mascara",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/bkeiwj1794413685.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/n0cwjr1794264183.png",
-      "strLeague": "Algerian League 2",
-      "strTimestamp": "2026-12-29T13:00:00"
-    },
     "2654308": {
       "idEvent": "2654308",
       "idHomeTeam": "157691",
@@ -1736,17 +1738,6 @@
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/rfu3tn1794412477.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/2cdglf1794413932.png",
       "strLeague": "Algerian League 2",
-      "strTimestamp": "2026-12-29T13:00:00"
-    },
-    "2627968": {
-      "idEvent": "2627968",
-      "idHomeTeam": "156692",
-      "idAwayTeam": "142130",
-      "strHomeTeam": "Al-Arabi Irbid",
-      "strAwayTeam": "Al-Hussein Irbid",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/96ad9u1786985546.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ijbwwm1753204799.png",
-      "strLeague": "Jordanian Pro League",
       "strTimestamp": "2026-12-29T13:00:00"
     }
   },
