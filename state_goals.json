@@ -289,16 +289,6 @@
       "deleted": true,
       "skipped": true
     },
-    "401878905": {
-      "post_id": "1468199799703948_122123142123541129",
-      "deleted": false,
-      "created_at": "2026-12-27T17:00:31.813876+00:00"
-    },
-    "tsdb2547280": {
-      "post_id": "1468199799703948_122123142867541129",
-      "deleted": false,
-      "created_at": "2026-12-27T17:05:25.701580+00:00"
-    },
     "tsdb2561191": {
       "post_id": "1468199799703948_122123144955541129",
       "deleted": false,
@@ -1520,6 +1510,11 @@
       "post_id": "1468199799703948_122123984127541129",
       "deleted": false,
       "created_at": "2026-12-30T16:45:26.249071+00:00"
+    },
+    "tsdb2590969": {
+      "post_id": "1468199799703948_122123990091541129",
+      "deleted": false,
+      "created_at": "2026-12-30T17:05:28.770015+00:00"
     }
   },
   "live_posts": [
@@ -1547,6 +1542,11 @@
       "post_id": "1468199799703948_122123988189541129",
       "created_at": "2026-12-30T17:00:27.970587+00:00",
       "expire_at": "2026-12-30T17:27:27.970587+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123990031541129",
+      "created_at": "2026-12-30T17:05:26.430444+00:00",
+      "expire_at": "2026-12-30T17:33:26.430444+00:00"
     }
   ],
   "live_seen": [
@@ -1554,14 +1554,27 @@
     "tsdb2578802",
     "tsdb2578809",
     "tsdb2627966",
+    "tsdb2656338",
     "tsdb2653809",
     "tsdb2941851",
     "tsdb2565292",
-    "tsdb2611411",
-    "tsdb2590969"
+    "tsdb2611411"
   ],
-  "ft_hold": {},
+  "ft_hold": {
+    "tsdb2590969": "2026-12-30T17:15:26.430406+00:00"
+  },
   "tsdb_live": {
+    "2656338": {
+      "idEvent": "2656338",
+      "idHomeTeam": "145452",
+      "idAwayTeam": "145444",
+      "strHomeTeam": "Chemal",
+      "strAwayTeam": "Armée",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/6ok5cm1687175247.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/bne3f21793845302.png",
+      "strLeague": "Mauritania Premier League",
+      "strTimestamp": "2026-12-30T17:00:00"
+    },
     "2653297": {
       "idEvent": "2653297",
       "idHomeTeam": "145514",
@@ -1594,17 +1607,6 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/l64quu1723610337.png",
       "strLeague": "Oman Professional League",
       "strTimestamp": "2026-12-30T15:15:00"
-    },
-    "2590969": {
-      "idEvent": "2590969",
-      "idHomeTeam": "145552",
-      "idAwayTeam": "145556",
-      "strHomeTeam": "Entebbe UPPC",
-      "strAwayTeam": "SC Villa",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/sx92du1787593904.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/75vbkt1674458196.png",
-      "strLeague": "Ugandan Premier League",
-      "strTimestamp": "2026-12-30T15:00:00"
     },
     "2578802": {
       "idEvent": "2578802",
