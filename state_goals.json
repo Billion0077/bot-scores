@@ -197,6 +197,22 @@
       1,
       0
     ],
+    "tsdb2578802": [
+      1,
+      0
+    ],
+    "tsdb2578809": [
+      2,
+      1
+    ],
+    "tsdb2627966": [
+      0,
+      0
+    ],
+    "tsdb2653809": [
+      1,
+      0
+    ],
     "tsdb2941851": [
       0,
       0
@@ -204,6 +220,10 @@
     "tsdb2548438": [
       0,
       0
+    ],
+    "tsdb2565292": [
+      1,
+      1
     ],
     "tsdb2611411": [
       2,
@@ -1527,12 +1547,17 @@
       "post_id": "1468199799703948_122123986245541129",
       "created_at": "2026-12-30T16:50:41.684396+00:00",
       "expire_at": "2026-12-30T17:20:41.684396+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123987235541129",
+      "created_at": "2026-12-30T16:55:25.589211+00:00",
+      "expire_at": "2026-12-30T17:22:25.589211+00:00"
     }
   ],
   "live_seen": [
     "tsdb2653297",
-    "tsdb2578809",
     "tsdb2578802",
+    "tsdb2578809",
     "tsdb2627966",
     "tsdb2653809",
     "tsdb2941851",
@@ -1540,10 +1565,7 @@
     "tsdb2611411",
     "tsdb2590969"
   ],
-  "ft_hold": {
-    "tsdb2548438": "2026-12-30T16:50:46.755434+00:00",
-    "tsdb2628707": "2026-12-30T16:55:24.598854+00:00"
-  },
+  "ft_hold": {},
   "tsdb_live": {
     "2653297": {
       "idEvent": "2653297",
@@ -1556,60 +1578,16 @@
       "strLeague": "Gambia GFA League",
       "strTimestamp": "2026-12-30T16:00:00"
     },
-    "2565292": {
-      "idEvent": "2565292",
-      "idHomeTeam": "156516",
-      "idAwayTeam": "149525",
-      "strHomeTeam": "Cantoria",
-      "strAwayTeam": "UD San Pedro",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/jsnum21786147611.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/hc0jvg1730738337.png",
-      "strLeague": "Spanish Tercera Federación Group 9",
-      "strTimestamp": "2026-12-30T16:00:00"
-    },
-    "2653809": {
-      "idEvent": "2653809",
-      "idHomeTeam": "138846",
-      "idAwayTeam": "136404",
-      "strHomeTeam": "Widad Temara",
-      "strAwayTeam": "Raja Casablanca",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/5vkykt1609282577.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/1cg64m1551428003.png",
-      "strLeague": "Moroccan Championship",
-      "strTimestamp": "2026-12-30T16:00:00"
-    },
-    "2578809": {
-      "idEvent": "2578809",
-      "idHomeTeam": "143884",
-      "idAwayTeam": "141853",
-      "strHomeTeam": "Newroz",
-      "strAwayTeam": "Erbil",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/9liw3m1786942161.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/b41q2g1624721445.png",
-      "strLeague": "Iraqi Premier League",
-      "strTimestamp": "2026-12-30T16:00:00"
-    },
-    "2627966": {
-      "idEvent": "2627966",
-      "idHomeTeam": "139529",
-      "idAwayTeam": "141302",
-      "strHomeTeam": "Al-Faisaly Amman",
-      "strAwayTeam": "Al-Salt",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ja0udy1753205043.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/5808ya1618585977.png",
-      "strLeague": "Jordanian Pro League",
-      "strTimestamp": "2026-12-30T16:00:00"
-    },
-    "2578802": {
-      "idEvent": "2578802",
-      "idHomeTeam": "141296",
-      "idAwayTeam": "156678",
-      "strHomeTeam": "Al-Quwa Al-Jawiya",
-      "strAwayTeam": "Al-Jolan",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/oyq9801617889653.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/3m8aoq1786942038.png",
-      "strLeague": "Iraqi Premier League",
-      "strTimestamp": "2026-12-30T16:00:00"
+    "2611411": {
+      "idEvent": "2611411",
+      "idHomeTeam": "137830",
+      "idAwayTeam": "137839",
+      "strHomeTeam": "Al Jazira",
+      "strAwayTeam": "Baniyas",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/uknsoq1642708421.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ps3a4d1578859691.png",
+      "strLeague": "UAE Pro League",
+      "strTimestamp": "2026-12-30T15:45:00"
     },
     "2941851": {
       "idEvent": "2941851",
@@ -1633,16 +1611,60 @@
       "strLeague": "Ugandan Premier League",
       "strTimestamp": "2026-12-30T15:00:00"
     },
-    "2611411": {
-      "idEvent": "2611411",
-      "idHomeTeam": "137830",
-      "idAwayTeam": "137839",
-      "strHomeTeam": "Al Jazira",
-      "strAwayTeam": "Baniyas",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/uknsoq1642708421.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ps3a4d1578859691.png",
-      "strLeague": "UAE Pro League",
-      "strTimestamp": "2026-12-30T15:45:00"
+    "2578802": {
+      "idEvent": "2578802",
+      "idHomeTeam": "141296",
+      "idAwayTeam": "156678",
+      "strHomeTeam": "Al-Quwa Al-Jawiya",
+      "strAwayTeam": "Al-Jolan",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/oyq9801617889653.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/3m8aoq1786942038.png",
+      "strLeague": "Iraqi Premier League",
+      "strTimestamp": "2026-12-30T16:00:00"
+    },
+    "2578809": {
+      "idEvent": "2578809",
+      "idHomeTeam": "143884",
+      "idAwayTeam": "141853",
+      "strHomeTeam": "Newroz",
+      "strAwayTeam": "Erbil",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/9liw3m1786942161.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/b41q2g1624721445.png",
+      "strLeague": "Iraqi Premier League",
+      "strTimestamp": "2026-12-30T16:00:00"
+    },
+    "2653809": {
+      "idEvent": "2653809",
+      "idHomeTeam": "138846",
+      "idAwayTeam": "136404",
+      "strHomeTeam": "Widad Temara",
+      "strAwayTeam": "Raja Casablanca",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/5vkykt1609282577.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/1cg64m1551428003.png",
+      "strLeague": "Moroccan Championship",
+      "strTimestamp": "2026-12-30T16:00:00"
+    },
+    "2565292": {
+      "idEvent": "2565292",
+      "idHomeTeam": "156516",
+      "idAwayTeam": "149525",
+      "strHomeTeam": "Cantoria",
+      "strAwayTeam": "UD San Pedro",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/jsnum21786147611.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/hc0jvg1730738337.png",
+      "strLeague": "Spanish Tercera Federación Group 9",
+      "strTimestamp": "2026-12-30T16:00:00"
+    },
+    "2627966": {
+      "idEvent": "2627966",
+      "idHomeTeam": "139529",
+      "idAwayTeam": "141302",
+      "strHomeTeam": "Al-Faisaly Amman",
+      "strAwayTeam": "Al-Salt",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ja0udy1753205043.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/5808ya1618585977.png",
+      "strLeague": "Jordanian Pro League",
+      "strTimestamp": "2026-12-30T16:00:00"
     }
   },
   "daily_schedule_date": "2026-12-30"
