@@ -209,6 +209,10 @@
       0,
       0
     ],
+    "tsdb2611411": [
+      2,
+      0
+    ],
     "tsdb2590969": [
       0,
       0
@@ -268,11 +272,6 @@
       "post_id": null,
       "deleted": true,
       "skipped": true
-    },
-    "tsdb2628709": {
-      "post_id": "1468199799703948_122123135289541129",
-      "deleted": false,
-      "created_at": "2026-12-27T16:30:31.316323+00:00"
     },
     "tsdb2628717": {
       "post_id": "1468199799703948_122123137275541129",
@@ -1503,11 +1502,6 @@
   },
   "live_posts": [
     {
-      "post_id": "1468199799703948_122123971233541129",
-      "created_at": "2026-12-30T16:05:29.086221+00:00",
-      "expire_at": "2026-12-30T16:34:29.086221+00:00"
-    },
-    {
       "post_id": "1468199799703948_122123972583541129",
       "created_at": "2026-12-30T16:10:24.645406+00:00",
       "expire_at": "2026-12-30T16:38:24.645406+00:00"
@@ -1531,6 +1525,11 @@
       "post_id": "1468199799703948_122123978343541129",
       "created_at": "2026-12-30T16:30:26.496625+00:00",
       "expire_at": "2026-12-30T16:57:26.496625+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123980581541129",
+      "created_at": "2026-12-30T16:35:23.624127+00:00",
+      "expire_at": "2026-12-30T16:57:23.624127+00:00"
     }
   ],
   "live_seen": [
@@ -1594,17 +1593,6 @@
       "strLeague": "Iraqi Premier League",
       "strTimestamp": "2026-12-30T16:00:00"
     },
-    "2578802": {
-      "idEvent": "2578802",
-      "idHomeTeam": "141296",
-      "idAwayTeam": "156678",
-      "strHomeTeam": "Al-Quwa Al-Jawiya",
-      "strAwayTeam": "Al-Jolan",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/oyq9801617889653.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/3m8aoq1786942038.png",
-      "strLeague": "Iraqi Premier League",
-      "strTimestamp": "2026-12-30T16:00:00"
-    },
     "2627966": {
       "idEvent": "2627966",
       "idHomeTeam": "139529",
@@ -1616,16 +1604,16 @@
       "strLeague": "Jordanian Pro League",
       "strTimestamp": "2026-12-30T16:00:00"
     },
-    "2611411": {
-      "idEvent": "2611411",
-      "idHomeTeam": "137830",
-      "idAwayTeam": "137839",
-      "strHomeTeam": "Al Jazira",
-      "strAwayTeam": "Baniyas",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/uknsoq1642708421.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ps3a4d1578859691.png",
-      "strLeague": "UAE Pro League",
-      "strTimestamp": "2026-12-30T15:45:00"
+    "2578802": {
+      "idEvent": "2578802",
+      "idHomeTeam": "141296",
+      "idAwayTeam": "156678",
+      "strHomeTeam": "Al-Quwa Al-Jawiya",
+      "strAwayTeam": "Al-Jolan",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/oyq9801617889653.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/3m8aoq1786942038.png",
+      "strLeague": "Iraqi Premier League",
+      "strTimestamp": "2026-12-30T16:00:00"
     },
     "2941851": {
       "idEvent": "2941851",
@@ -1670,6 +1658,17 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8tbxbo1793160693.png",
       "strLeague": "Cameroonian Elite One",
       "strTimestamp": "2026-12-30T14:30:00"
+    },
+    "2611411": {
+      "idEvent": "2611411",
+      "idHomeTeam": "137830",
+      "idAwayTeam": "137839",
+      "strHomeTeam": "Al Jazira",
+      "strAwayTeam": "Baniyas",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/uknsoq1642708421.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ps3a4d1578859691.png",
+      "strLeague": "UAE Pro League",
+      "strTimestamp": "2026-12-30T15:45:00"
     }
   },
   "daily_schedule_date": "2026-12-30"
