@@ -289,11 +289,6 @@
       "deleted": true,
       "skipped": true
     },
-    "tsdb2561191": {
-      "post_id": "1468199799703948_122123144955541129",
-      "deleted": false,
-      "created_at": "2026-12-27T17:15:25.316277+00:00"
-    },
     "401885351": {
       "post_id": "1468199799703948_122123146707541129",
       "deleted": false,
@@ -1515,6 +1510,11 @@
       "post_id": "1468199799703948_122123990091541129",
       "deleted": false,
       "created_at": "2026-12-30T17:05:28.770015+00:00"
+    },
+    "tsdb2941851": {
+      "post_id": "1468199799703948_122123996247541129",
+      "deleted": false,
+      "created_at": "2026-12-30T17:20:31.827978+00:00"
     }
   },
   "live_posts": [
@@ -1547,6 +1547,11 @@
       "post_id": "1468199799703948_122123993415541129",
       "created_at": "2026-12-30T17:15:21.439269+00:00",
       "expire_at": "2026-12-30T17:40:21.439269+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123996193541129",
+      "created_at": "2026-12-30T17:20:29.693041+00:00",
+      "expire_at": "2026-12-30T17:48:29.693041+00:00"
     }
   ],
   "live_seen": [
@@ -1556,12 +1561,11 @@
     "tsdb2627966",
     "tsdb2656338",
     "tsdb2653809",
-    "tsdb2941851",
     "tsdb2565292",
     "tsdb2611411"
   ],
   "ft_hold": {
-    "tsdb2590969": "2026-12-30T17:15:26.430406+00:00"
+    "tsdb2941851": "2026-12-30T17:30:29.692999+00:00"
   },
   "tsdb_live": {
     "2656338": {
@@ -1651,17 +1655,6 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ps3a4d1578859691.png",
       "strLeague": "UAE Pro League",
       "strTimestamp": "2026-12-30T15:45:00"
-    },
-    "2941851": {
-      "idEvent": "2941851",
-      "idHomeTeam": "141307",
-      "idAwayTeam": "149206",
-      "strHomeTeam": "Al-Seeb",
-      "strAwayTeam": "Al-Shabab Seeb",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xlskhy1693027251.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/l64quu1723610337.png",
-      "strLeague": "Oman Professional League",
-      "strTimestamp": "2026-12-30T15:15:00"
     }
   },
   "daily_schedule_date": "2026-12-30"
