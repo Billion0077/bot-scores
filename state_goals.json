@@ -197,10 +197,6 @@
       1,
       0
     ],
-    "tsdb2578805": [
-      1,
-      1
-    ],
     "tsdb2941851": [
       0,
       0
@@ -272,11 +268,6 @@
       "post_id": null,
       "deleted": true,
       "skipped": true
-    },
-    "tsdb2628717": {
-      "post_id": "1468199799703948_122123137275541129",
-      "deleted": false,
-      "created_at": "2026-12-27T16:40:27.996664+00:00"
     },
     "401878905": {
       "post_id": "1468199799703948_122123142123541129",
@@ -1498,24 +1489,15 @@
       "post_id": "1468199799703948_122123978391541129",
       "deleted": false,
       "created_at": "2026-12-30T16:30:28.662031+00:00"
+    },
+    "tsdb2548438": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2026-12-30T16:40:48.912555+00:00"
     }
   },
   "live_posts": [
-    {
-      "post_id": "1468199799703948_122123972583541129",
-      "created_at": "2026-12-30T16:10:24.645406+00:00",
-      "expire_at": "2026-12-30T16:38:24.645406+00:00"
-    },
-    {
-      "post_id": "1468199799703948_122123974119541129",
-      "created_at": "2026-12-30T16:15:27.767099+00:00",
-      "expire_at": "2026-12-30T16:37:27.767099+00:00"
-    },
-    {
-      "post_id": "1468199799703948_122123975373541129",
-      "created_at": "2026-12-30T16:20:30.132849+00:00",
-      "expire_at": "2026-12-30T16:39:30.132849+00:00"
-    },
     {
       "post_id": "1468199799703948_122123976879541129",
       "created_at": "2026-12-30T16:25:27.227038+00:00",
@@ -1530,6 +1512,11 @@
       "post_id": "1468199799703948_122123980581541129",
       "created_at": "2026-12-30T16:35:23.624127+00:00",
       "expire_at": "2026-12-30T16:57:23.624127+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123982483541129",
+      "created_at": "2026-12-30T16:40:46.755482+00:00",
+      "expire_at": "2026-12-30T17:05:46.755482+00:00"
     }
   ],
   "live_seen": [
@@ -1540,13 +1527,12 @@
     "tsdb2627966",
     "tsdb2653809",
     "tsdb2941851",
-    "tsdb2548438",
     "tsdb2565292",
     "tsdb2611411",
     "tsdb2590969"
   ],
   "ft_hold": {
-    "tsdb2628710": "2026-12-30T16:40:26.496586+00:00"
+    "tsdb2548438": "2026-12-30T16:50:46.755434+00:00"
   },
   "tsdb_live": {
     "2653297": {
@@ -1571,17 +1557,6 @@
       "strLeague": "Spanish Tercera Federación Group 9",
       "strTimestamp": "2026-12-30T16:00:00"
     },
-    "2653809": {
-      "idEvent": "2653809",
-      "idHomeTeam": "138846",
-      "idAwayTeam": "136404",
-      "strHomeTeam": "Widad Temara",
-      "strAwayTeam": "Raja Casablanca",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/5vkykt1609282577.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/1cg64m1551428003.png",
-      "strLeague": "Moroccan Championship",
-      "strTimestamp": "2026-12-30T16:00:00"
-    },
     "2578809": {
       "idEvent": "2578809",
       "idHomeTeam": "143884",
@@ -1591,6 +1566,17 @@
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/9liw3m1786942161.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/b41q2g1624721445.png",
       "strLeague": "Iraqi Premier League",
+      "strTimestamp": "2026-12-30T16:00:00"
+    },
+    "2653809": {
+      "idEvent": "2653809",
+      "idHomeTeam": "138846",
+      "idAwayTeam": "136404",
+      "strHomeTeam": "Widad Temara",
+      "strAwayTeam": "Raja Casablanca",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/5vkykt1609282577.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/1cg64m1551428003.png",
+      "strLeague": "Moroccan Championship",
       "strTimestamp": "2026-12-30T16:00:00"
     },
     "2627966": {
@@ -1636,17 +1622,6 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/75vbkt1674458196.png",
       "strLeague": "Ugandan Premier League",
       "strTimestamp": "2026-12-30T15:00:00"
-    },
-    "2548438": {
-      "idEvent": "2548438",
-      "idHomeTeam": "137854",
-      "idAwayTeam": "150643",
-      "strHomeTeam": "Al-Adalah",
-      "strAwayTeam": "Al-Zulfi",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ugjap61737684503.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/jc0zbl1795449403.png",
-      "strLeague": "Saudi First Division League",
-      "strTimestamp": "2026-12-30T14:40:00"
     },
     "2628707": {
       "idEvent": "2628707",
