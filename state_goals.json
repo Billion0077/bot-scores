@@ -193,11 +193,15 @@
       0,
       0
     ],
-    "tsdb2544243": [
+    "tsdb2546213": [
       0,
       0
     ],
     "tsdb2544260": [
+      0,
+      0
+    ],
+    "tsdb2544243": [
       0,
       0
     ]
@@ -217,11 +221,6 @@
       "deleted": true,
       "skipped": true
     },
-    "tsdb2547005": {
-      "post_id": "1468199799703948_122123092083541129",
-      "deleted": false,
-      "created_at": "2026-12-27T13:00:31.940949+00:00"
-    },
     "tsdb2513060": {
       "post_id": null,
       "deleted": true,
@@ -236,11 +235,6 @@
       "post_id": null,
       "deleted": true,
       "skipped": true
-    },
-    "tsdb2558211": {
-      "post_id": "1468199799703948_122123093025541129",
-      "deleted": false,
-      "created_at": "2026-12-27T13:05:24.554629+00:00"
     },
     "401899473": {
       "post_id": "1468199799703948_122123096613541129",
@@ -1458,6 +1452,18 @@
       "post_id": "1468199799703948_122123900745541129",
       "deleted": false,
       "created_at": "2026-12-30T10:45:27.062826+00:00"
+    },
+    "tsdb2544260": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2026-12-30T13:05:27.907926+00:00"
+    },
+    "tsdb2544243": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2026-12-30T13:05:27.907926+00:00"
     }
   },
   "live_posts": [
@@ -1485,20 +1491,40 @@
       "post_id": "1468199799703948_122123928189541129",
       "created_at": "2026-12-30T13:00:27.770508+00:00",
       "expire_at": "2026-12-30T13:16:27.770508+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123929581541129",
+      "created_at": "2026-12-30T13:05:25.031070+00:00",
+      "expire_at": "2026-12-30T13:26:25.031070+00:00"
     }
   ],
   "live_seen": [
     "tsdb2558191",
+    "tsdb2627965",
     "tsdb2546213",
     "tsdb2941849",
+    "tsdb2941850",
+    "tsdb2585598",
     "tsdb2548436",
-    "tsdb2544243",
-    "tsdb2544260",
     "tsdb2611409",
     "tsdb2611410"
   ],
-  "ft_hold": {},
+  "ft_hold": {
+    "tsdb2544260": "2026-12-30T13:15:25.031023+00:00",
+    "tsdb2544243": "2026-12-30T13:15:25.031023+00:00"
+  },
   "tsdb_live": {
+    "2627965": {
+      "idEvent": "2627965",
+      "idHomeTeam": "142129",
+      "idAwayTeam": "142136",
+      "strHomeTeam": "Al-Baqa'a",
+      "strAwayTeam": "Shabab Al-Ordon",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ng6x581625310975.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/knxyd41786985786.png",
+      "strLeague": "Jordanian Pro League",
+      "strTimestamp": "2026-12-30T13:00:00"
+    },
     "2941849": {
       "idEvent": "2941849",
       "idHomeTeam": "145462",
@@ -1509,6 +1535,39 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/qlifms1723610017.png",
       "strLeague": "Oman Professional League",
       "strTimestamp": "2026-12-30T12:45:00"
+    },
+    "2585598": {
+      "idEvent": "2585598",
+      "idHomeTeam": "139094",
+      "idAwayTeam": "149205",
+      "strHomeTeam": "Al-Hilal Omdurman",
+      "strAwayTeam": "Amagaju",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/b3sks31787610209.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/6by1kg1764193434.png",
+      "strLeague": "Rwandan National Soccer League",
+      "strTimestamp": "2026-12-30T13:00:00"
+    },
+    "2548436": {
+      "idEvent": "2548436",
+      "idHomeTeam": "156329",
+      "idAwayTeam": "156330",
+      "strHomeTeam": "Al-Saqer",
+      "strAwayTeam": "Hajer",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/7b5ttd1795449464.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/in5ins1785175044.png",
+      "strLeague": "Saudi First Division League",
+      "strTimestamp": "2026-12-30T12:20:00"
+    },
+    "2941850": {
+      "idEvent": "2941850",
+      "idHomeTeam": "145457",
+      "idAwayTeam": "156922",
+      "strHomeTeam": "Al-Nahda",
+      "strAwayTeam": "Fanja",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/2bbb0l1724605751.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/acer9l1787785914.png",
+      "strLeague": "Oman Professional League",
+      "strTimestamp": "2026-12-30T12:55:00"
     },
     "2611409": {
       "idEvent": "2611409",
@@ -1532,16 +1591,16 @@
       "strLeague": "UAE Pro League",
       "strTimestamp": "2026-12-30T12:55:00"
     },
-    "2548436": {
-      "idEvent": "2548436",
-      "idHomeTeam": "156329",
-      "idAwayTeam": "156330",
-      "strHomeTeam": "Al-Saqer",
-      "strAwayTeam": "Hajer",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/7b5ttd1795449464.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/in5ins1785175044.png",
-      "strLeague": "Saudi First Division League",
-      "strTimestamp": "2026-12-30T12:20:00"
+    "2558191": {
+      "idEvent": "2558191",
+      "idHomeTeam": "139407",
+      "idAwayTeam": "139401",
+      "strHomeTeam": "Svay Rieng",
+      "strAwayTeam": "Phnom Penh Crown",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/lko9bw1583341546.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/gn6rcc1693035778.png",
+      "strLeague": "Cambodian Premier League",
+      "strTimestamp": "2026-12-30T11:00:00"
     },
     "2546213": {
       "idEvent": "2546213",
@@ -1553,39 +1612,6 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/q4arb31614888155.png",
       "strLeague": "Malaysian Super League",
       "strTimestamp": "2026-12-30T12:15:00"
-    },
-    "2544243": {
-      "idEvent": "2544243",
-      "idHomeTeam": "139019",
-      "idAwayTeam": "139221",
-      "strHomeTeam": "Chiangrai United",
-      "strAwayTeam": "Port",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/rtw1vo1580936277.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/fmn4hj1582396491.png",
-      "strLeague": "Thai League 1",
-      "strTimestamp": "2026-12-30T11:00:00"
-    },
-    "2544260": {
-      "idEvent": "2544260",
-      "idHomeTeam": "139208",
-      "idAwayTeam": "139227",
-      "strHomeTeam": "Buriram United",
-      "strAwayTeam": "BG Pathum United",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/0z45791784587806.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/pyrvk31582396407.png",
-      "strLeague": "Thai League 1",
-      "strTimestamp": "2026-12-30T11:00:00"
-    },
-    "2558191": {
-      "idEvent": "2558191",
-      "idHomeTeam": "139407",
-      "idAwayTeam": "139401",
-      "strHomeTeam": "Svay Rieng",
-      "strAwayTeam": "Phnom Penh Crown",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/lko9bw1583341546.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/gn6rcc1693035778.png",
-      "strLeague": "Cambodian Premier League",
-      "strTimestamp": "2026-12-30T11:00:00"
     }
   },
   "daily_schedule_date": "2026-12-30"
