@@ -197,6 +197,10 @@
       0,
       0
     ],
+    "tsdb2548436": [
+      1,
+      1
+    ],
     "tsdb2544260": [
       0,
       0
@@ -1474,19 +1478,9 @@
   },
   "live_posts": [
     {
-      "post_id": "1468199799703948_122123926785541129",
-      "created_at": "2026-12-30T12:50:43.170424+00:00",
-      "expire_at": "2026-12-30T13:17:43.170424+00:00"
-    },
-    {
       "post_id": "1468199799703948_122123927583541129",
       "created_at": "2026-12-30T12:55:21.946997+00:00",
       "expire_at": "2026-12-30T13:24:21.946997+00:00"
-    },
-    {
-      "post_id": "1468199799703948_122123928189541129",
-      "created_at": "2026-12-30T13:00:27.770508+00:00",
-      "expire_at": "2026-12-30T13:16:27.770508+00:00"
     },
     {
       "post_id": "1468199799703948_122123929581541129",
@@ -1502,6 +1496,11 @@
       "post_id": "1468199799703948_122123932125541129",
       "created_at": "2026-12-30T13:15:20.002465+00:00",
       "expire_at": "2026-12-30T13:42:20.002465+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123933457541129",
+      "created_at": "2026-12-30T13:20:25.911853+00:00",
+      "expire_at": "2026-12-30T13:39:25.911853+00:00"
     }
   ],
   "live_seen": [
@@ -1515,11 +1514,7 @@
     "tsdb2611410",
     "tsdb2580464"
   ],
-  "ft_hold": {
-    "tsdb2544260": "2026-12-30T13:15:25.031023+00:00",
-    "tsdb2544243": "2026-12-30T13:15:25.031023+00:00",
-    "tsdb2558191": "2026-12-30T13:20:24.871232+00:00"
-  },
+  "ft_hold": {},
   "tsdb_live": {
     "2580464": {
       "idEvent": "2580464",
@@ -1598,17 +1593,6 @@
       "strLeague": "Oman Professional League",
       "strTimestamp": "2026-12-30T12:45:00"
     },
-    "2548436": {
-      "idEvent": "2548436",
-      "idHomeTeam": "156329",
-      "idAwayTeam": "156330",
-      "strHomeTeam": "Al-Saqer",
-      "strAwayTeam": "Hajer",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/7b5ttd1795449464.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/in5ins1785175044.png",
-      "strLeague": "Saudi First Division League",
-      "strTimestamp": "2026-12-30T12:20:00"
-    },
     "2546213": {
       "idEvent": "2546213",
       "idHomeTeam": "139346",
@@ -1619,6 +1603,17 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/q4arb31614888155.png",
       "strLeague": "Malaysian Super League",
       "strTimestamp": "2026-12-30T12:15:00"
+    },
+    "2548436": {
+      "idEvent": "2548436",
+      "idHomeTeam": "156329",
+      "idAwayTeam": "156330",
+      "strHomeTeam": "Al-Saqer",
+      "strAwayTeam": "Hajer",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/7b5ttd1795449464.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/in5ins1785175044.png",
+      "strLeague": "Saudi First Division League",
+      "strTimestamp": "2026-12-30T12:20:00"
     }
   },
   "daily_schedule_date": "2026-12-30"
