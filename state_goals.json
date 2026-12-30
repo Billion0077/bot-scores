@@ -1,8 +1,8 @@
 {
   "goals": {
-    "401878730": 2,
+    "401878730": 3,
     "401879193": 0,
-    "401879191": 2,
+    "401879191": 3,
     "401879188": 1,
     "401879187": 2
   },
@@ -199,12 +199,12 @@
       0,
       0
     ],
-    "tsdb2942992": [
-      1,
-      0
-    ],
     "tsdb2942993": [
       0,
+      0
+    ],
+    "tsdb2942992": [
+      1,
       0
     ],
     "tsdb2493653": [
@@ -1531,11 +1531,6 @@
   },
   "live_posts": [
     {
-      "post_id": "1468199799703948_122124026835541129",
-      "created_at": "2026-12-30T19:45:25.391199+00:00",
-      "expire_at": "2026-12-30T20:15:25.391199+00:00"
-    },
-    {
       "post_id": "1468199799703948_122124029145541129",
       "created_at": "2026-12-30T19:55:20.854951+00:00",
       "expire_at": "2026-12-30T20:20:20.854951+00:00"
@@ -1554,6 +1549,11 @@
       "post_id": "1468199799703948_122124033129541129",
       "created_at": "2026-12-30T20:10:23.622562+00:00",
       "expire_at": "2026-12-30T20:30:23.622562+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122124034281541129",
+      "created_at": "2026-12-30T20:15:48.628306+00:00",
+      "expire_at": "2026-12-30T20:40:48.628306+00:00"
     }
   ],
   "live_seen": [
@@ -1570,22 +1570,30 @@
     "401878291",
     "tsdb2558951",
     "tsdb2628699",
-    "tsdb2942992",
     "tsdb2942993",
+    "tsdb2942992",
     "tsdb2493653",
+    "tsdb2942996",
     "tsdb2942995",
     "tsdb2656339",
-    "tsdb2653812",
     "tsdb2653811",
+    "tsdb2653812",
     "tsdb2503316",
     "tsdb2562344"
   ],
-  "ft_hold": {
-    "tsdb2493657": "2026-12-30T20:15:23.990794+00:00",
-    "tsdb2653810": "2026-12-30T20:15:23.990794+00:00",
-    "tsdb2513059": "2026-12-30T20:15:23.990794+00:00"
-  },
+  "ft_hold": {},
   "tsdb_live": {
+    "2653811": {
+      "idEvent": "2653811",
+      "idHomeTeam": "137425",
+      "idAwayTeam": "136410",
+      "strHomeTeam": "RS Berkane",
+      "strAwayTeam": "FUS Rabat",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/f296p91743053568.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/vxk3aj1551518378.png",
+      "strLeague": "Moroccan Championship",
+      "strTimestamp": "2026-12-30T20:00:00"
+    },
     "2653812": {
       "idEvent": "2653812",
       "idHomeTeam": "137426",
@@ -1607,17 +1615,6 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ockak01589465000.png",
       "strLeague": "Mauritania Premier League",
       "strTimestamp": "2026-12-30T19:50:00"
-    },
-    "2942995": {
-      "idEvent": "2942995",
-      "idHomeTeam": "141866",
-      "idAwayTeam": "153076",
-      "strHomeTeam": "Humble Lions",
-      "strAwayTeam": "Treasure Beach",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/0buhly1789230532.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/txibpd1756831730.png",
-      "strLeague": "Jamaican Premier League",
-      "strTimestamp": "2026-12-30T20:00:00"
     },
     "2503316": {
       "idEvent": "2503316",
@@ -1641,16 +1638,38 @@
       "strLeague": "Cameroonian Elite One",
       "strTimestamp": "2026-12-30T18:00:00"
     },
-    "2653811": {
-      "idEvent": "2653811",
-      "idHomeTeam": "137425",
-      "idAwayTeam": "136410",
-      "strHomeTeam": "RS Berkane",
-      "strAwayTeam": "FUS Rabat",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/f296p91743053568.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/vxk3aj1551518378.png",
-      "strLeague": "Moroccan Championship",
+    "2942996": {
+      "idEvent": "2942996",
+      "idHomeTeam": "141865",
+      "idAwayTeam": "144757",
+      "strHomeTeam": "Dunbeholden",
+      "strAwayTeam": "Montego Bay United",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/kau9lb1624889070.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xmp5y51726276300.png",
+      "strLeague": "Jamaican Premier League",
       "strTimestamp": "2026-12-30T20:00:00"
+    },
+    "2942995": {
+      "idEvent": "2942995",
+      "idHomeTeam": "141866",
+      "idAwayTeam": "153076",
+      "strHomeTeam": "Humble Lions",
+      "strAwayTeam": "Treasure Beach",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/0buhly1789230532.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/txibpd1756831730.png",
+      "strLeague": "Jamaican Premier League",
+      "strTimestamp": "2026-12-30T20:00:00"
+    },
+    "2942993": {
+      "idEvent": "2942993",
+      "idHomeTeam": "134745",
+      "idAwayTeam": "147314",
+      "strHomeTeam": "Sampaio Corrêa",
+      "strAwayTeam": "Maranhão",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/2jjjlk1701366513.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/rkxo201679387874.png",
+      "strLeague": "Club Friendlies",
+      "strTimestamp": "2026-12-30T19:00:00"
     },
     "2558951": {
       "idEvent": "2558951",
@@ -1695,17 +1714,6 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/r7vork1754161834.png",
       "strLeague": "Club Friendlies",
       "strTimestamp": "2026-12-30T18:15:00"
-    },
-    "2942993": {
-      "idEvent": "2942993",
-      "idHomeTeam": "134745",
-      "idAwayTeam": "147314",
-      "strHomeTeam": "Sampaio Corrêa",
-      "strAwayTeam": "Maranhão",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/2jjjlk1701366513.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/rkxo201679387874.png",
-      "strLeague": "Club Friendlies",
-      "strTimestamp": "2026-12-30T19:00:00"
     }
   },
   "daily_schedule_date": "2026-12-30"
