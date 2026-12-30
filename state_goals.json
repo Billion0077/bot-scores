@@ -189,10 +189,6 @@
       1,
       0
     ],
-    "tsdb2628707": [
-      3,
-      1
-    ],
     "tsdb2578809": [
       2,
       1
@@ -1503,14 +1499,14 @@
       "deleted": true,
       "skipped": true,
       "created_at": "2026-12-30T17:45:24.079196+00:00"
+    },
+    "401944163": {
+      "post_id": "1468199799703948_122124003375541129",
+      "deleted": false,
+      "created_at": "2026-12-30T17:50:29.575234+00:00"
     }
   },
   "live_posts": [
-    {
-      "post_id": "1468199799703948_122123996193541129",
-      "created_at": "2026-12-30T17:20:29.693041+00:00",
-      "expire_at": "2026-12-30T17:48:29.693041+00:00"
-    },
     {
       "post_id": "1468199799703948_122123997027541129",
       "created_at": "2026-12-30T17:25:25.357240+00:00",
@@ -1535,12 +1531,18 @@
       "post_id": "1468199799703948_122124002337541129",
       "created_at": "2026-12-30T17:45:21.169010+00:00",
       "expire_at": "2026-12-30T18:01:21.169010+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122124003327541129",
+      "created_at": "2026-12-30T17:50:22.939409+00:00",
+      "expire_at": "2026-12-30T18:17:22.939409+00:00"
     }
   ],
   "live_seen": [
     "tsdb2653297",
     "tsdb2578809",
     "tsdb2578802",
+    "tsdb2493655",
     "tsdb2627966",
     "tsdb2656338",
     "tsdb2653809",
@@ -1550,6 +1552,17 @@
     "tsdb2611411": "2026-12-30T17:55:21.168965+00:00"
   },
   "tsdb_live": {
+    "2493655": {
+      "idEvent": "2493655",
+      "idHomeTeam": "135995",
+      "idAwayTeam": "134087",
+      "strHomeTeam": "Hapoel Haifa",
+      "strAwayTeam": "Maccabi Netanya",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ytmoe71639433126.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/s51yht1781805956.png",
+      "strLeague": "Israeli Premier League",
+      "strTimestamp": "2026-12-30T17:45:00"
+    },
     "2656338": {
       "idEvent": "2656338",
       "idHomeTeam": "145452",
@@ -1561,17 +1574,6 @@
       "strLeague": "Mauritania Premier League",
       "strTimestamp": "2026-12-30T17:00:00"
     },
-    "2653297": {
-      "idEvent": "2653297",
-      "idHomeTeam": "145514",
-      "idAwayTeam": "145518",
-      "strHomeTeam": "Falcons",
-      "strAwayTeam": "Real de Banjul",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/b7rq281768776699.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/c6syge1768777254.png",
-      "strLeague": "Gambia GFA League",
-      "strTimestamp": "2026-12-30T16:00:00"
-    },
     "2578809": {
       "idEvent": "2578809",
       "idHomeTeam": "143884",
@@ -1581,6 +1583,17 @@
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/9liw3m1786942161.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/b41q2g1624721445.png",
       "strLeague": "Iraqi Premier League",
+      "strTimestamp": "2026-12-30T16:00:00"
+    },
+    "2653297": {
+      "idEvent": "2653297",
+      "idHomeTeam": "145514",
+      "idAwayTeam": "145518",
+      "strHomeTeam": "Falcons",
+      "strAwayTeam": "Real de Banjul",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/b7rq281768776699.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/c6syge1768777254.png",
+      "strLeague": "Gambia GFA League",
       "strTimestamp": "2026-12-30T16:00:00"
     },
     "2627966": {
