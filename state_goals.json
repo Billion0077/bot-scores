@@ -41,6 +41,10 @@
       2,
       0
     ],
+    "401879194": [
+      2,
+      1
+    ],
     "401879189": [
       0,
       1
@@ -264,6 +268,10 @@
     "tsdb2942996": [
       2,
       0
+    ],
+    "tsdb2942995": [
+      1,
+      1
     ],
     "tsdb2656339": [
       1,
@@ -1613,6 +1621,12 @@
       "post_id": "1468199799703948_122124050025541129",
       "deleted": false,
       "created_at": "2026-12-30T21:10:31.758181+00:00"
+    },
+    "tsdb2942993": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2026-12-30T21:15:59.552015+00:00"
     }
   },
   "live_posts": [
@@ -1620,11 +1634,6 @@
       "post_id": "1468199799703948_122124044811541129",
       "created_at": "2026-12-30T20:50:24.196059+00:00",
       "expire_at": "2026-12-30T21:20:24.196059+00:00"
-    },
-    {
-      "post_id": "1468199799703948_122124046509541129",
-      "created_at": "2026-12-30T20:55:22.680153+00:00",
-      "expire_at": "2026-12-30T21:13:22.680153+00:00"
     },
     {
       "post_id": "1468199799703948_122124047409541129",
@@ -1640,6 +1649,11 @@
       "post_id": "1468199799703948_122124049971541129",
       "created_at": "2026-12-30T21:10:29.064313+00:00",
       "expire_at": "2026-12-30T21:31:29.064313+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122124050931541129",
+      "created_at": "2026-12-30T21:15:56.748333+00:00",
+      "expire_at": "2026-12-30T21:45:56.748333+00:00"
     }
   ],
   "live_seen": [
@@ -1658,9 +1672,8 @@
     "401878291",
     "401885356",
     "tsdb2628699",
-    "tsdb2942993",
-    "tsdb2942995",
     "tsdb2942996",
+    "tsdb2942995",
     "tsdb2656339",
     "tsdb2653812",
     "tsdb2653811",
@@ -1668,8 +1681,7 @@
     "tsdb2513066"
   ],
   "ft_hold": {
-    "tsdb2558951": "2026-12-30T21:10:34.838942+00:00",
-    "tsdb2562344": "2026-12-30T21:10:34.838942+00:00"
+    "tsdb2942993": "2026-12-30T21:25:56.748256+00:00"
   },
   "tsdb_live": {
     "2628699": {
@@ -1683,14 +1695,14 @@
       "strLeague": "Cameroonian Elite One",
       "strTimestamp": "2026-12-30T18:00:00"
     },
-    "2942995": {
-      "idEvent": "2942995",
-      "idHomeTeam": "141866",
-      "idAwayTeam": "153076",
-      "strHomeTeam": "Humble Lions",
-      "strAwayTeam": "Treasure Beach",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/0buhly1789230532.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/txibpd1756831730.png",
+    "2942996": {
+      "idEvent": "2942996",
+      "idHomeTeam": "141865",
+      "idAwayTeam": "144757",
+      "strHomeTeam": "Dunbeholden",
+      "strAwayTeam": "Montego Bay United",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/kau9lb1624889070.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xmp5y51726276300.png",
       "strLeague": "Jamaican Premier League",
       "strTimestamp": "2026-12-30T20:00:00"
     },
@@ -1738,17 +1750,6 @@
       "strLeague": "Northern Irish Premiership",
       "strTimestamp": "2026-12-30T19:45:00"
     },
-    "2942993": {
-      "idEvent": "2942993",
-      "idHomeTeam": "134745",
-      "idAwayTeam": "147314",
-      "strHomeTeam": "Sampaio Corrêa",
-      "strAwayTeam": "Maranhão",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/2jjjlk1701366513.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/rkxo201679387874.png",
-      "strLeague": "Club Friendlies",
-      "strTimestamp": "2026-12-30T19:00:00"
-    },
     "2513066": {
       "idEvent": "2513066",
       "idHomeTeam": "143711",
@@ -1760,14 +1761,14 @@
       "strLeague": "Portuguese LigaPro",
       "strTimestamp": "2026-12-30T20:15:00"
     },
-    "2942996": {
-      "idEvent": "2942996",
-      "idHomeTeam": "141865",
-      "idAwayTeam": "144757",
-      "strHomeTeam": "Dunbeholden",
-      "strAwayTeam": "Montego Bay United",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/kau9lb1624889070.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xmp5y51726276300.png",
+    "2942995": {
+      "idEvent": "2942995",
+      "idHomeTeam": "141866",
+      "idAwayTeam": "153076",
+      "strHomeTeam": "Humble Lions",
+      "strAwayTeam": "Treasure Beach",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/0buhly1789230532.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/txibpd1756831730.png",
       "strLeague": "Jamaican Premier League",
       "strTimestamp": "2026-12-30T20:00:00"
     }
