@@ -197,6 +197,14 @@
       1,
       1
     ],
+    "tsdb2628710": [
+      1,
+      0
+    ],
+    "tsdb2628707": [
+      3,
+      1
+    ],
     "tsdb2578805": [
       1,
       1
@@ -220,10 +228,6 @@
     "tsdb2585598": [
       1,
       0
-    ],
-    "tsdb2548436": [
-      1,
-      1
     ],
     "tsdb2611409": [
       1,
@@ -1536,11 +1540,6 @@
       "expire_at": "2026-12-30T15:27:37.004910+00:00"
     },
     {
-      "post_id": "1468199799703948_122123957037541129",
-      "created_at": "2026-12-30T15:05:25.473178+00:00",
-      "expire_at": "2026-12-30T15:21:25.473178+00:00"
-    },
-    {
       "post_id": "1468199799703948_122123958741541129",
       "created_at": "2026-12-30T15:10:30.067890+00:00",
       "expire_at": "2026-12-30T15:30:30.067890+00:00"
@@ -1554,6 +1553,11 @@
       "post_id": "1468199799703948_122123961801541129",
       "created_at": "2026-12-30T15:20:27.407840+00:00",
       "expire_at": "2026-12-30T15:35:27.407840+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123962503541129",
+      "created_at": "2026-12-30T15:25:20.530638+00:00",
+      "expire_at": "2026-12-30T15:51:20.530638+00:00"
     }
   ],
   "live_seen": [
@@ -1565,22 +1569,8 @@
     "tsdb2548438",
     "tsdb2590969"
   ],
-  "ft_hold": {
-    "tsdb2941850": "2026-12-30T15:20:30.067838+00:00",
-    "tsdb2580464": "2026-12-30T15:20:30.067838+00:00"
-  },
+  "ft_hold": {},
   "tsdb_live": {
-    "2941851": {
-      "idEvent": "2941851",
-      "idHomeTeam": "141307",
-      "idAwayTeam": "149206",
-      "strHomeTeam": "Al-Seeb",
-      "strAwayTeam": "Al-Shabab Seeb",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xlskhy1693027251.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/l64quu1723610337.png",
-      "strLeague": "Oman Professional League",
-      "strTimestamp": "2026-12-30T15:15:00"
-    },
     "2590969": {
       "idEvent": "2590969",
       "idHomeTeam": "145552",
@@ -1603,27 +1593,16 @@
       "strLeague": "Saudi First Division League",
       "strTimestamp": "2026-12-30T14:40:00"
     },
-    "2628710": {
-      "idEvent": "2628710",
-      "idHomeTeam": "157544",
-      "idAwayTeam": "157540",
-      "strHomeTeam": "Stade Renard de Melong",
-      "strAwayTeam": "Aigle Royal du Moungo",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/faahj71793033630.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/73x8wd1793031432.png",
-      "strLeague": "Cameroonian Elite One",
-      "strTimestamp": "2026-12-30T14:30:00"
-    },
-    "2628707": {
-      "idEvent": "2628707",
-      "idHomeTeam": "140648",
-      "idAwayTeam": "157550",
-      "strHomeTeam": "PWD Bamenda",
-      "strAwayTeam": "Victoria United",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/vibyhr1793033375.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8tbxbo1793160693.png",
-      "strLeague": "Cameroonian Elite One",
-      "strTimestamp": "2026-12-30T14:30:00"
+    "2941851": {
+      "idEvent": "2941851",
+      "idHomeTeam": "141307",
+      "idAwayTeam": "149206",
+      "strHomeTeam": "Al-Seeb",
+      "strAwayTeam": "Al-Shabab Seeb",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xlskhy1693027251.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/l64quu1723610337.png",
+      "strLeague": "Oman Professional League",
+      "strTimestamp": "2026-12-30T15:15:00"
     },
     "2578805": {
       "idEvent": "2578805",
@@ -1646,6 +1625,28 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/357uy81782794401.png",
       "strLeague": "Iraqi Premier League",
       "strTimestamp": "2026-12-30T13:30:00"
+    },
+    "2628710": {
+      "idEvent": "2628710",
+      "idHomeTeam": "157544",
+      "idAwayTeam": "157540",
+      "strHomeTeam": "Stade Renard de Melong",
+      "strAwayTeam": "Aigle Royal du Moungo",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/faahj71793033630.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/73x8wd1793031432.png",
+      "strLeague": "Cameroonian Elite One",
+      "strTimestamp": "2026-12-30T14:30:00"
+    },
+    "2628707": {
+      "idEvent": "2628707",
+      "idHomeTeam": "140648",
+      "idAwayTeam": "157550",
+      "strHomeTeam": "PWD Bamenda",
+      "strAwayTeam": "Victoria United",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/vibyhr1793033375.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8tbxbo1793160693.png",
+      "strLeague": "Cameroonian Elite One",
+      "strTimestamp": "2026-12-30T14:30:00"
     }
   },
   "daily_schedule_date": "2026-12-30"
