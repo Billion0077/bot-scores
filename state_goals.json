@@ -1494,14 +1494,14 @@
       "post_id": "1468199799703948_122123971275541129",
       "deleted": false,
       "created_at": "2026-12-30T16:05:31.116477+00:00"
+    },
+    "tsdb2628710": {
+      "post_id": "1468199799703948_122123978391541129",
+      "deleted": false,
+      "created_at": "2026-12-30T16:30:28.662031+00:00"
     }
   },
   "live_posts": [
-    {
-      "post_id": "1468199799703948_122123969889541129",
-      "created_at": "2026-12-30T16:00:29.845763+00:00",
-      "expire_at": "2026-12-30T16:27:29.845763+00:00"
-    },
     {
       "post_id": "1468199799703948_122123971233541129",
       "created_at": "2026-12-30T16:05:29.086221+00:00",
@@ -1526,11 +1526,15 @@
       "post_id": "1468199799703948_122123976879541129",
       "created_at": "2026-12-30T16:25:27.227038+00:00",
       "expire_at": "2026-12-30T16:48:27.227038+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123978343541129",
+      "created_at": "2026-12-30T16:30:26.496625+00:00",
+      "expire_at": "2026-12-30T16:57:26.496625+00:00"
     }
   ],
   "live_seen": [
     "tsdb2628707",
-    "tsdb2628710",
     "tsdb2653297",
     "tsdb2578809",
     "tsdb2578802",
@@ -1542,7 +1546,9 @@
     "tsdb2611411",
     "tsdb2590969"
   ],
-  "ft_hold": {},
+  "ft_hold": {
+    "tsdb2628710": "2026-12-30T16:40:26.496586+00:00"
+  },
   "tsdb_live": {
     "2653297": {
       "idEvent": "2653297",
@@ -1588,17 +1594,6 @@
       "strLeague": "Iraqi Premier League",
       "strTimestamp": "2026-12-30T16:00:00"
     },
-    "2627966": {
-      "idEvent": "2627966",
-      "idHomeTeam": "139529",
-      "idAwayTeam": "141302",
-      "strHomeTeam": "Al-Faisaly Amman",
-      "strAwayTeam": "Al-Salt",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ja0udy1753205043.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/5808ya1618585977.png",
-      "strLeague": "Jordanian Pro League",
-      "strTimestamp": "2026-12-30T16:00:00"
-    },
     "2578802": {
       "idEvent": "2578802",
       "idHomeTeam": "141296",
@@ -1608,6 +1603,17 @@
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/oyq9801617889653.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/3m8aoq1786942038.png",
       "strLeague": "Iraqi Premier League",
+      "strTimestamp": "2026-12-30T16:00:00"
+    },
+    "2627966": {
+      "idEvent": "2627966",
+      "idHomeTeam": "139529",
+      "idAwayTeam": "141302",
+      "strHomeTeam": "Al-Faisaly Amman",
+      "strAwayTeam": "Al-Salt",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ja0udy1753205043.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/5808ya1618585977.png",
+      "strLeague": "Jordanian Pro League",
       "strTimestamp": "2026-12-30T16:00:00"
     },
     "2611411": {
@@ -1662,17 +1668,6 @@
       "strAwayTeam": "Victoria United",
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/vibyhr1793033375.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8tbxbo1793160693.png",
-      "strLeague": "Cameroonian Elite One",
-      "strTimestamp": "2026-12-30T14:30:00"
-    },
-    "2628710": {
-      "idEvent": "2628710",
-      "idHomeTeam": "157544",
-      "idAwayTeam": "157540",
-      "strHomeTeam": "Stade Renard de Melong",
-      "strAwayTeam": "Aigle Royal du Moungo",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/faahj71793033630.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/73x8wd1793031432.png",
       "strLeague": "Cameroonian Elite One",
       "strTimestamp": "2026-12-30T14:30:00"
     }
