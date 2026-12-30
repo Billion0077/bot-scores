@@ -201,6 +201,10 @@
       0,
       0
     ],
+    "tsdb2493653": [
+      2,
+      1
+    ],
     "tsdb2656338": [
       1,
       0
@@ -1501,11 +1505,6 @@
   },
   "live_posts": [
     {
-      "post_id": "1468199799703948_122124017463541129",
-      "created_at": "2026-12-30T18:55:23.368993+00:00",
-      "expire_at": "2026-12-30T19:25:23.368993+00:00"
-    },
-    {
       "post_id": "1468199799703948_122124019281541129",
       "created_at": "2026-12-30T19:05:21.034692+00:00",
       "expire_at": "2026-12-30T19:26:21.034692+00:00"
@@ -1524,6 +1523,11 @@
       "post_id": "1468199799703948_122124022113541129",
       "created_at": "2026-12-30T19:20:42.247518+00:00",
       "expire_at": "2026-12-30T19:44:42.247518+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122124023265541129",
+      "created_at": "2026-12-30T19:25:23.664312+00:00",
+      "expire_at": "2026-12-30T19:41:23.664312+00:00"
     }
   ],
   "live_seen": [
@@ -1531,9 +1535,9 @@
     "tsdb2628699",
     "tsdb2942993",
     "tsdb2942992",
-    "tsdb2493653",
     "tsdb2493657",
     "tsdb2493655",
+    "tsdb2493653",
     "tsdb2653810",
     "tsdb2513059",
     "tsdb2562344"
@@ -1584,17 +1588,6 @@
       "strLeague": "Cameroonian Elite One",
       "strTimestamp": "2026-12-30T18:00:00"
     },
-    "2493653": {
-      "idEvent": "2493653",
-      "idHomeTeam": "134315",
-      "idAwayTeam": "134799",
-      "strHomeTeam": "Maccabi Tel Aviv",
-      "strAwayTeam": "Hapoel Be'er Sheva",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/oeer261781239315.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ar5zft1781239007.png",
-      "strLeague": "Israeli Premier League",
-      "strTimestamp": "2026-12-30T18:30:00"
-    },
     "2493657": {
       "idEvent": "2493657",
       "idHomeTeam": "134796",
@@ -1638,6 +1631,17 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/s51yht1781805956.png",
       "strLeague": "Israeli Premier League",
       "strTimestamp": "2026-12-30T17:45:00"
+    },
+    "2493653": {
+      "idEvent": "2493653",
+      "idHomeTeam": "134315",
+      "idAwayTeam": "134799",
+      "strHomeTeam": "Maccabi Tel Aviv",
+      "strAwayTeam": "Hapoel Be'er Sheva",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/oeer261781239315.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ar5zft1781239007.png",
+      "strLeague": "Israeli Premier League",
+      "strTimestamp": "2026-12-30T18:30:00"
     },
     "2942992": {
       "idEvent": "2942992",
