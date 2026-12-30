@@ -289,11 +289,6 @@
       "deleted": true,
       "skipped": true
     },
-    "401885351": {
-      "post_id": "1468199799703948_122123146707541129",
-      "deleted": false,
-      "created_at": "2026-12-27T17:25:25.628849+00:00"
-    },
     "tsdb2603742": {
       "post_id": "1468199799703948_122123148441541129",
       "deleted": false,
@@ -1519,16 +1514,6 @@
   },
   "live_posts": [
     {
-      "post_id": "1468199799703948_122123986245541129",
-      "created_at": "2026-12-30T16:50:41.684396+00:00",
-      "expire_at": "2026-12-30T17:20:41.684396+00:00"
-    },
-    {
-      "post_id": "1468199799703948_122123987235541129",
-      "created_at": "2026-12-30T16:55:25.589211+00:00",
-      "expire_at": "2026-12-30T17:22:25.589211+00:00"
-    },
-    {
       "post_id": "1468199799703948_122123988189541129",
       "created_at": "2026-12-30T17:00:27.970587+00:00",
       "expire_at": "2026-12-30T17:27:27.970587+00:00"
@@ -1552,6 +1537,11 @@
       "post_id": "1468199799703948_122123996193541129",
       "created_at": "2026-12-30T17:20:29.693041+00:00",
       "expire_at": "2026-12-30T17:48:29.693041+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123997027541129",
+      "created_at": "2026-12-30T17:25:25.357240+00:00",
+      "expire_at": "2026-12-30T17:52:25.357240+00:00"
     }
   ],
   "live_seen": [
@@ -1579,17 +1569,6 @@
       "strLeague": "Mauritania Premier League",
       "strTimestamp": "2026-12-30T17:00:00"
     },
-    "2578809": {
-      "idEvent": "2578809",
-      "idHomeTeam": "143884",
-      "idAwayTeam": "141853",
-      "strHomeTeam": "Newroz",
-      "strAwayTeam": "Erbil",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/9liw3m1786942161.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/b41q2g1624721445.png",
-      "strLeague": "Iraqi Premier League",
-      "strTimestamp": "2026-12-30T16:00:00"
-    },
     "2653297": {
       "idEvent": "2653297",
       "idHomeTeam": "145514",
@@ -1599,6 +1578,17 @@
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/b7rq281768776699.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/c6syge1768777254.png",
       "strLeague": "Gambia GFA League",
+      "strTimestamp": "2026-12-30T16:00:00"
+    },
+    "2578809": {
+      "idEvent": "2578809",
+      "idHomeTeam": "143884",
+      "idAwayTeam": "141853",
+      "strHomeTeam": "Newroz",
+      "strAwayTeam": "Erbil",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/9liw3m1786942161.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/b41q2g1624721445.png",
+      "strLeague": "Iraqi Premier League",
       "strTimestamp": "2026-12-30T16:00:00"
     },
     "2627966": {
