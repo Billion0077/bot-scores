@@ -1,5 +1,11 @@
 {
-  "goals": {},
+  "goals": {
+    "401878730": 1,
+    "401879193": 0,
+    "401879191": 0,
+    "401879188": 1,
+    "401879187": 0
+  },
   "ht": {
     "401879190": [
       0,
@@ -282,11 +288,6 @@
       "post_id": null,
       "deleted": true,
       "skipped": true
-    },
-    "401878904": {
-      "post_id": "1468199799703948_122123169243541129",
-      "deleted": false,
-      "created_at": "2026-12-27T19:30:30.346819+00:00"
     },
     "tsdb2653807": {
       "post_id": "1468199799703948_122123178615541129",
@@ -1505,11 +1506,6 @@
   },
   "live_posts": [
     {
-      "post_id": "1468199799703948_122124020583541129",
-      "created_at": "2026-12-30T19:10:20.558120+00:00",
-      "expire_at": "2026-12-30T19:31:20.558120+00:00"
-    },
-    {
       "post_id": "1468199799703948_122124021417541129",
       "created_at": "2026-12-30T19:15:22.966245+00:00",
       "expire_at": "2026-12-30T19:44:22.966245+00:00"
@@ -1528,9 +1524,19 @@
       "post_id": "1468199799703948_122124024075541129",
       "created_at": "2026-12-30T19:30:23.637494+00:00",
       "expire_at": "2026-12-30T19:49:23.637494+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122124024825541129",
+      "created_at": "2026-12-30T19:35:46.013495+00:00",
+      "expire_at": "2026-12-30T20:01:46.013495+00:00"
     }
   ],
   "live_seen": [
+    "401878730",
+    "401879193",
+    "401879191",
+    "401879188",
+    "401879187",
     "tsdb2558951",
     "tsdb2628699",
     "tsdb2942993",
@@ -1566,6 +1572,17 @@
       "strLeague": "Club Friendlies",
       "strTimestamp": "2026-12-30T19:00:00"
     },
+    "2628699": {
+      "idEvent": "2628699",
+      "idHomeTeam": "157545",
+      "idAwayTeam": "153208",
+      "strHomeTeam": "Unisport du Haut-Nkam",
+      "strAwayTeam": "Colombe Sportive",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/g00t5a1793033949.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/l8ph1z1776727063.png",
+      "strLeague": "Cameroonian Elite One",
+      "strTimestamp": "2026-12-30T18:00:00"
+    },
     "2558951": {
       "idEvent": "2558951",
       "idHomeTeam": "139278",
@@ -1577,16 +1594,16 @@
       "strLeague": "Algerian Ligue 1",
       "strTimestamp": "2026-12-30T19:00:00"
     },
-    "2628699": {
-      "idEvent": "2628699",
-      "idHomeTeam": "157545",
-      "idAwayTeam": "153208",
-      "strHomeTeam": "Unisport du Haut-Nkam",
-      "strAwayTeam": "Colombe Sportive",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/g00t5a1793033949.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/l8ph1z1776727063.png",
-      "strLeague": "Cameroonian Elite One",
-      "strTimestamp": "2026-12-30T18:00:00"
+    "2942992": {
+      "idEvent": "2942992",
+      "idHomeTeam": "136187",
+      "idAwayTeam": "152676",
+      "strHomeTeam": "CSA",
+      "strAwayTeam": "América de Propriá",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ekzl671560365911.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/r7vork1754161834.png",
+      "strLeague": "Club Friendlies",
+      "strTimestamp": "2026-12-30T18:15:00"
     },
     "2493657": {
       "idEvent": "2493657",
@@ -1642,17 +1659,6 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ar5zft1781239007.png",
       "strLeague": "Israeli Premier League",
       "strTimestamp": "2026-12-30T18:30:00"
-    },
-    "2942992": {
-      "idEvent": "2942992",
-      "idHomeTeam": "136187",
-      "idAwayTeam": "152676",
-      "strHomeTeam": "CSA",
-      "strAwayTeam": "América de Propriá",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ekzl671560365911.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/r7vork1754161834.png",
-      "strLeague": "Club Friendlies",
-      "strTimestamp": "2026-12-30T18:15:00"
     }
   },
   "daily_schedule_date": "2026-12-30"
