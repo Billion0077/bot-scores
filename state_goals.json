@@ -189,13 +189,13 @@
       1,
       0
     ],
-    "tsdb2654304": [
-      1,
-      1
-    ],
     "tsdb2654315": [
       0,
       2
+    ],
+    "tsdb2654304": [
+      1,
+      1
     ],
     "tsdb2578805": [
       1,
@@ -1513,14 +1513,14 @@
       "deleted": true,
       "skipped": true,
       "created_at": "2026-12-30T14:55:54.147294+00:00"
+    },
+    "tsdb2627965": {
+      "post_id": "1468199799703948_122123956059541129",
+      "deleted": false,
+      "created_at": "2026-12-30T15:00:39.949097+00:00"
     }
   },
   "live_posts": [
-    {
-      "post_id": "1468199799703948_122123948229541129",
-      "created_at": "2026-12-30T14:30:30.744891+00:00",
-      "expire_at": "2026-12-30T14:56:30.744891+00:00"
-    },
     {
       "post_id": "1468199799703948_122123950095541129",
       "created_at": "2026-12-30T14:40:20.071433+00:00",
@@ -1540,38 +1540,31 @@
       "post_id": "1468199799703948_122123954541541129",
       "created_at": "2026-12-30T14:55:51.726381+00:00",
       "expire_at": "2026-12-30T15:13:51.726381+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123956011541129",
+      "created_at": "2026-12-30T15:00:37.004910+00:00",
+      "expire_at": "2026-12-30T15:27:37.004910+00:00"
     }
   ],
   "live_seen": [
-    "tsdb2654304",
     "tsdb2654315",
+    "tsdb2654304",
     "tsdb2628710",
     "tsdb2628707",
     "tsdb2578805",
     "tsdb2578803",
-    "tsdb2627965",
     "tsdb2941850",
     "tsdb2585598",
     "tsdb2548438",
     "tsdb2580464"
   ],
   "ft_hold": {
-    "tsdb2941849": "2026-12-30T15:00:28.222222+00:00",
     "tsdb2611409": "2026-12-30T15:05:51.726332+00:00",
-    "tsdb2611410": "2026-12-30T15:05:51.726332+00:00"
+    "tsdb2611410": "2026-12-30T15:05:51.726332+00:00",
+    "tsdb2627965": "2026-12-30T15:10:37.004846+00:00"
   },
   "tsdb_live": {
-    "2628710": {
-      "idEvent": "2628710",
-      "idHomeTeam": "157544",
-      "idAwayTeam": "157540",
-      "strHomeTeam": "Stade Renard de Melong",
-      "strAwayTeam": "Aigle Royal du Moungo",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/faahj71793033630.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/73x8wd1793031432.png",
-      "strLeague": "Cameroonian Elite One",
-      "strTimestamp": "2026-12-30T14:30:00"
-    },
     "2548438": {
       "idEvent": "2548438",
       "idHomeTeam": "137854",
@@ -1582,6 +1575,17 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/jc0zbl1795449403.png",
       "strLeague": "Saudi First Division League",
       "strTimestamp": "2026-12-30T14:40:00"
+    },
+    "2628710": {
+      "idEvent": "2628710",
+      "idHomeTeam": "157544",
+      "idAwayTeam": "157540",
+      "strHomeTeam": "Stade Renard de Melong",
+      "strAwayTeam": "Aigle Royal du Moungo",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/faahj71793033630.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/73x8wd1793031432.png",
+      "strLeague": "Cameroonian Elite One",
+      "strTimestamp": "2026-12-30T14:30:00"
     },
     "2628707": {
       "idEvent": "2628707",
@@ -1616,6 +1620,17 @@
       "strLeague": "Iraqi Premier League",
       "strTimestamp": "2026-12-30T13:30:00"
     },
+    "2654315": {
+      "idEvent": "2654315",
+      "idHomeTeam": "157700",
+      "idAwayTeam": "157699",
+      "strHomeTeam": "WA Mostaganem",
+      "strAwayTeam": "USM El Harrach",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/tldwg01794415689.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/h7ha8z1794415323.png",
+      "strLeague": "Algerian League 2",
+      "strTimestamp": "2026-12-30T13:00:00"
+    },
     "2580464": {
       "idEvent": "2580464",
       "idHomeTeam": "147554",
@@ -1626,17 +1641,6 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/uopu1o1721323610.png",
       "strLeague": "Zambia Super League",
       "strTimestamp": "2026-12-30T13:00:00"
-    },
-    "2941850": {
-      "idEvent": "2941850",
-      "idHomeTeam": "145457",
-      "idAwayTeam": "156922",
-      "strHomeTeam": "Al-Nahda",
-      "strAwayTeam": "Fanja",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/2bbb0l1724605751.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/acer9l1787785914.png",
-      "strLeague": "Oman Professional League",
-      "strTimestamp": "2026-12-30T12:55:00"
     },
     "2654304": {
       "idEvent": "2654304",
@@ -1649,27 +1653,16 @@
       "strLeague": "Algerian League 2",
       "strTimestamp": "2026-12-30T13:00:00"
     },
-    "2654315": {
-      "idEvent": "2654315",
-      "idHomeTeam": "157700",
-      "idAwayTeam": "157699",
-      "strHomeTeam": "WA Mostaganem",
-      "strAwayTeam": "USM El Harrach",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/tldwg01794415689.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/h7ha8z1794415323.png",
-      "strLeague": "Algerian League 2",
-      "strTimestamp": "2026-12-30T13:00:00"
-    },
-    "2627965": {
-      "idEvent": "2627965",
-      "idHomeTeam": "142129",
-      "idAwayTeam": "142136",
-      "strHomeTeam": "Al-Baqa'a",
-      "strAwayTeam": "Shabab Al-Ordon",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ng6x581625310975.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/knxyd41786985786.png",
-      "strLeague": "Jordanian Pro League",
-      "strTimestamp": "2026-12-30T13:00:00"
+    "2941850": {
+      "idEvent": "2941850",
+      "idHomeTeam": "145457",
+      "idAwayTeam": "156922",
+      "strHomeTeam": "Al-Nahda",
+      "strAwayTeam": "Fanja",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/2bbb0l1724605751.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/acer9l1787785914.png",
+      "strLeague": "Oman Professional League",
+      "strTimestamp": "2026-12-30T12:55:00"
     },
     "2585598": {
       "idEvent": "2585598",
