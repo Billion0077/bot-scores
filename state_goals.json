@@ -1506,11 +1506,6 @@
   },
   "live_posts": [
     {
-      "post_id": "1468199799703948_122123945577541129",
-      "created_at": "2026-12-30T14:15:23.209962+00:00",
-      "expire_at": "2026-12-30T14:37:23.209962+00:00"
-    },
-    {
       "post_id": "1468199799703948_122123946309541129",
       "created_at": "2026-12-30T14:20:21.573056+00:00",
       "expire_at": "2026-12-30T14:49:21.573056+00:00"
@@ -1529,11 +1524,17 @@
       "post_id": "1468199799703948_122123949195541129",
       "created_at": "2026-12-30T14:35:22.286595+00:00",
       "expire_at": "2026-12-30T14:55:22.286595+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123950095541129",
+      "created_at": "2026-12-30T14:40:20.071433+00:00",
+      "expire_at": "2026-12-30T15:06:20.071433+00:00"
     }
   ],
   "live_seen": [
     "tsdb2654304",
     "tsdb2654315",
+    "tsdb2628707",
     "tsdb2578803",
     "tsdb2578805",
     "tsdb2627965",
@@ -1544,10 +1545,30 @@
     "tsdb2611410",
     "tsdb2580464"
   ],
-  "ft_hold": {
-    "tsdb2548436": "2026-12-30T14:35:30.836067+00:00"
-  },
+  "ft_hold": {},
   "tsdb_live": {
+    "2628707": {
+      "idEvent": "2628707",
+      "idHomeTeam": "140648",
+      "idAwayTeam": "157550",
+      "strHomeTeam": "PWD Bamenda",
+      "strAwayTeam": "Victoria United",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/vibyhr1793033375.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8tbxbo1793160693.png",
+      "strLeague": "Cameroonian Elite One",
+      "strTimestamp": "2026-12-30T14:30:00"
+    },
+    "2578803": {
+      "idEvent": "2578803",
+      "idHomeTeam": "141845",
+      "idAwayTeam": "139016",
+      "strHomeTeam": "Al-Minaa",
+      "strAwayTeam": "Al-Shorta",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ih73d51792706401.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/357uy81782794401.png",
+      "strLeague": "Iraqi Premier League",
+      "strTimestamp": "2026-12-30T13:30:00"
+    },
     "2580464": {
       "idEvent": "2580464",
       "idHomeTeam": "147554",
@@ -1557,6 +1578,17 @@
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/fuyy381721322990.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/uopu1o1721323610.png",
       "strLeague": "Zambia Super League",
+      "strTimestamp": "2026-12-30T13:00:00"
+    },
+    "2654304": {
+      "idEvent": "2654304",
+      "idHomeTeam": "157688",
+      "idAwayTeam": "157670",
+      "strHomeTeam": "MC Saïda",
+      "strAwayTeam": "ESM Koléa",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/gwq9221794329307.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/q81xbu1794263942.png",
+      "strLeague": "Algerian League 2",
       "strTimestamp": "2026-12-30T13:00:00"
     },
     "2941850": {
@@ -1569,17 +1601,6 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/acer9l1787785914.png",
       "strLeague": "Oman Professional League",
       "strTimestamp": "2026-12-30T12:55:00"
-    },
-    "2654304": {
-      "idEvent": "2654304",
-      "idHomeTeam": "157688",
-      "idAwayTeam": "157670",
-      "strHomeTeam": "MC Saïda",
-      "strAwayTeam": "ESM Koléa",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/gwq9221794329307.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/q81xbu1794263942.png",
-      "strLeague": "Algerian League 2",
-      "strTimestamp": "2026-12-30T13:00:00"
     },
     "2654315": {
       "idEvent": "2654315",
@@ -1646,17 +1667,6 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/qlifms1723610017.png",
       "strLeague": "Oman Professional League",
       "strTimestamp": "2026-12-30T12:45:00"
-    },
-    "2578803": {
-      "idEvent": "2578803",
-      "idHomeTeam": "141845",
-      "idAwayTeam": "139016",
-      "strHomeTeam": "Al-Minaa",
-      "strAwayTeam": "Al-Shorta",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ih73d51792706401.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/357uy81782794401.png",
-      "strLeague": "Iraqi Premier League",
-      "strTimestamp": "2026-12-30T13:30:00"
     },
     "2578805": {
       "idEvent": "2578805",
