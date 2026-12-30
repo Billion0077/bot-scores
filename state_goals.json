@@ -1707,6 +1707,12 @@
       "post_id": "1468199799703948_122124077751541129",
       "deleted": false,
       "created_at": "2026-12-30T23:15:24.481026+00:00"
+    },
+    "tsdb2942997": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2026-12-30T23:45:23.800182+00:00"
     }
   },
   "live_posts": [
@@ -1734,14 +1740,20 @@
       "post_id": "1468199799703948_122124080781541129",
       "created_at": "2026-12-30T23:40:26.122627+00:00",
       "expire_at": "2026-12-31T00:04:26.122627+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122124081183541129",
+      "created_at": "2026-12-30T23:45:21.064308+00:00",
+      "expire_at": "2026-12-31T00:12:21.064308+00:00"
     }
   ],
   "live_seen": [
     "tsdb2942998",
-    "tsdb2942997",
     "tsdb2648589"
   ],
-  "ft_hold": {},
+  "ft_hold": {
+    "tsdb2942997": "2026-12-30T23:55:21.064251+00:00"
+  },
   "tsdb_live": {
     "2942998": {
       "idEvent": "2942998",
@@ -1753,17 +1765,6 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/wo1fah1769036541.png",
       "strLeague": "Club Friendlies",
       "strTimestamp": "2026-12-30T22:00:00"
-    },
-    "2942997": {
-      "idEvent": "2942997",
-      "idHomeTeam": "138057",
-      "idAwayTeam": "145393",
-      "strHomeTeam": "Ypiranga",
-      "strAwayTeam": "São Luiz",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ryok221688146977.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/o1tviq1688105899.png",
-      "strLeague": "Club Friendlies",
-      "strTimestamp": "2026-12-30T21:30:00"
     },
     "2648589": {
       "idEvent": "2648589",
