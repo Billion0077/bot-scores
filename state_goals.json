@@ -241,17 +241,13 @@
       1,
       0
     ],
-    "tsdb2942997": [
-      0,
-      0
-    ],
     "tsdb2942998": [
       2,
       0
     ],
-    "tsdb2513066": [
+    "tsdb2942997": [
       0,
-      1
+      0
     ]
   },
   "recap": {
@@ -1702,23 +1698,18 @@
       "post_id": "1468199799703948_122124072585541129",
       "deleted": false,
       "created_at": "2026-12-30T23:00:31.211565+00:00"
+    },
+    "401946425": {
+      "post_id": "1468199799703948_122124077751541129",
+      "deleted": false,
+      "created_at": "2026-12-30T23:15:24.481026+00:00"
     }
   },
   "live_posts": [
     {
-      "post_id": "1468199799703948_122124068835541129",
-      "created_at": "2026-12-30T22:45:28.867287+00:00",
-      "expire_at": "2026-12-30T23:12:28.867287+00:00"
-    },
-    {
       "post_id": "1468199799703948_122124069369541129",
       "created_at": "2026-12-30T22:50:28.210106+00:00",
       "expire_at": "2026-12-30T23:15:28.210106+00:00"
-    },
-    {
-      "post_id": "1468199799703948_122124069933541129",
-      "created_at": "2026-12-30T22:55:24.910203+00:00",
-      "expire_at": "2026-12-30T23:13:24.910203+00:00"
     },
     {
       "post_id": "1468199799703948_122124072465541129",
@@ -1734,12 +1725,17 @@
       "post_id": "1468199799703948_122124077103541129",
       "created_at": "2026-12-30T23:10:21.590704+00:00",
       "expire_at": "2026-12-30T23:28:21.590704+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122124077697541129",
+      "created_at": "2026-12-30T23:15:20.563324+00:00",
+      "expire_at": "2026-12-30T23:33:20.563324+00:00"
     }
   ],
   "live_seen": [
     "tsdb2648589",
-    "tsdb2942997",
-    "tsdb2942998"
+    "tsdb2942998",
+    "tsdb2942997"
   ],
   "ft_hold": {},
   "tsdb_live": {
@@ -1754,17 +1750,6 @@
       "strLeague": "Club Friendlies",
       "strTimestamp": "2026-12-30T22:30:00"
     },
-    "2942997": {
-      "idEvent": "2942997",
-      "idHomeTeam": "138057",
-      "idAwayTeam": "145393",
-      "strHomeTeam": "Ypiranga",
-      "strAwayTeam": "São Luiz",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ryok221688146977.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/o1tviq1688105899.png",
-      "strLeague": "Club Friendlies",
-      "strTimestamp": "2026-12-30T21:30:00"
-    },
     "2942998": {
       "idEvent": "2942998",
       "idHomeTeam": "134747",
@@ -1775,6 +1760,17 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/wo1fah1769036541.png",
       "strLeague": "Club Friendlies",
       "strTimestamp": "2026-12-30T22:00:00"
+    },
+    "2942997": {
+      "idEvent": "2942997",
+      "idHomeTeam": "138057",
+      "idAwayTeam": "145393",
+      "strHomeTeam": "Ypiranga",
+      "strAwayTeam": "São Luiz",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ryok221688146977.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/o1tviq1688105899.png",
+      "strLeague": "Club Friendlies",
+      "strTimestamp": "2026-12-30T21:30:00"
     }
   },
   "daily_schedule_date": "2026-12-30"
