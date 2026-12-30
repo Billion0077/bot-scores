@@ -209,10 +209,6 @@
       0,
       1
     ],
-    "tsdb2627965": [
-      0,
-      0
-    ],
     "tsdb2941850": [
       1,
       0
@@ -1551,6 +1547,11 @@
       "post_id": "1468199799703948_122123968893541129",
       "created_at": "2026-12-30T15:55:44.845473+00:00",
       "expire_at": "2026-12-30T16:14:44.845473+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123969889541129",
+      "created_at": "2026-12-30T16:00:29.845763+00:00",
+      "expire_at": "2026-12-30T16:27:29.845763+00:00"
     }
   ],
   "live_seen": [
@@ -1563,17 +1564,6 @@
   ],
   "ft_hold": {},
   "tsdb_live": {
-    "2941851": {
-      "idEvent": "2941851",
-      "idHomeTeam": "141307",
-      "idAwayTeam": "149206",
-      "strHomeTeam": "Al-Seeb",
-      "strAwayTeam": "Al-Shabab Seeb",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xlskhy1693027251.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/l64quu1723610337.png",
-      "strLeague": "Oman Professional League",
-      "strTimestamp": "2026-12-30T15:15:00"
-    },
     "2611411": {
       "idEvent": "2611411",
       "idHomeTeam": "137830",
@@ -1584,6 +1574,17 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ps3a4d1578859691.png",
       "strLeague": "UAE Pro League",
       "strTimestamp": "2026-12-30T15:45:00"
+    },
+    "2941851": {
+      "idEvent": "2941851",
+      "idHomeTeam": "141307",
+      "idAwayTeam": "149206",
+      "strHomeTeam": "Al-Seeb",
+      "strAwayTeam": "Al-Shabab Seeb",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xlskhy1693027251.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/l64quu1723610337.png",
+      "strLeague": "Oman Professional League",
+      "strTimestamp": "2026-12-30T15:15:00"
     },
     "2548438": {
       "idEvent": "2548438",
