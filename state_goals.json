@@ -213,10 +213,6 @@
       0,
       0
     ],
-    "tsdb2548438": [
-      0,
-      0
-    ],
     "tsdb2565292": [
       1,
       1
@@ -1501,14 +1497,15 @@
       "post_id": "1468199799703948_122123996247541129",
       "deleted": false,
       "created_at": "2026-12-30T17:20:31.827978+00:00"
+    },
+    "tsdb2611411": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2026-12-30T17:45:24.079196+00:00"
     }
   },
   "live_posts": [
-    {
-      "post_id": "1468199799703948_122123991657541129",
-      "created_at": "2026-12-30T17:10:49.128037+00:00",
-      "expire_at": "2026-12-30T17:40:49.128037+00:00"
-    },
     {
       "post_id": "1468199799703948_122123996193541129",
       "created_at": "2026-12-30T17:20:29.693041+00:00",
@@ -1533,6 +1530,11 @@
       "post_id": "1468199799703948_122124001617541129",
       "created_at": "2026-12-30T17:40:26.866748+00:00",
       "expire_at": "2026-12-30T17:56:26.866748+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122124002337541129",
+      "created_at": "2026-12-30T17:45:21.169010+00:00",
+      "expire_at": "2026-12-30T18:01:21.169010+00:00"
     }
   ],
   "live_seen": [
@@ -1542,10 +1544,11 @@
     "tsdb2627966",
     "tsdb2656338",
     "tsdb2653809",
-    "tsdb2565292",
-    "tsdb2611411"
+    "tsdb2565292"
   ],
-  "ft_hold": {},
+  "ft_hold": {
+    "tsdb2611411": "2026-12-30T17:55:21.168965+00:00"
+  },
   "tsdb_live": {
     "2656338": {
       "idEvent": "2656338",
@@ -1558,17 +1561,6 @@
       "strLeague": "Mauritania Premier League",
       "strTimestamp": "2026-12-30T17:00:00"
     },
-    "2578809": {
-      "idEvent": "2578809",
-      "idHomeTeam": "143884",
-      "idAwayTeam": "141853",
-      "strHomeTeam": "Newroz",
-      "strAwayTeam": "Erbil",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/9liw3m1786942161.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/b41q2g1624721445.png",
-      "strLeague": "Iraqi Premier League",
-      "strTimestamp": "2026-12-30T16:00:00"
-    },
     "2653297": {
       "idEvent": "2653297",
       "idHomeTeam": "145514",
@@ -1578,6 +1570,17 @@
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/b7rq281768776699.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/c6syge1768777254.png",
       "strLeague": "Gambia GFA League",
+      "strTimestamp": "2026-12-30T16:00:00"
+    },
+    "2578809": {
+      "idEvent": "2578809",
+      "idHomeTeam": "143884",
+      "idAwayTeam": "141853",
+      "strHomeTeam": "Newroz",
+      "strAwayTeam": "Erbil",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/9liw3m1786942161.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/b41q2g1624721445.png",
+      "strLeague": "Iraqi Premier League",
       "strTimestamp": "2026-12-30T16:00:00"
     },
     "2627966": {
@@ -1623,17 +1626,6 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/hc0jvg1730738337.png",
       "strLeague": "Spanish Tercera Federación Group 9",
       "strTimestamp": "2026-12-30T16:00:00"
-    },
-    "2611411": {
-      "idEvent": "2611411",
-      "idHomeTeam": "137830",
-      "idAwayTeam": "137839",
-      "strHomeTeam": "Al Jazira",
-      "strAwayTeam": "Baniyas",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/uknsoq1642708421.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ps3a4d1578859691.png",
-      "strLeague": "UAE Pro League",
-      "strTimestamp": "2026-12-30T15:45:00"
     }
   },
   "daily_schedule_date": "2026-12-30"
