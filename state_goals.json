@@ -5,7 +5,7 @@
     "401879191": 3,
     "401879188": 1,
     "401879187": 3,
-    "401879194": 1,
+    "401879194": 2,
     "401879189": 0
   },
   "ht": {
@@ -120,10 +120,6 @@
     "401885350": [
       2,
       1
-    ],
-    "401892112": [
-      0,
-      2
     ],
     "401892111": [
       1,
@@ -251,10 +247,6 @@
     ],
     "tsdb2942992": [
       1,
-      0
-    ],
-    "tsdb2493655": [
-      0,
       0
     ],
     "tsdb2493657": [
@@ -1596,24 +1588,9 @@
   },
   "live_posts": [
     {
-      "post_id": "1468199799703948_122124034281541129",
-      "created_at": "2026-12-30T20:15:48.628306+00:00",
-      "expire_at": "2026-12-30T20:40:48.628306+00:00"
-    },
-    {
-      "post_id": "1468199799703948_122124035835541129",
-      "created_at": "2026-12-30T20:20:29.512878+00:00",
-      "expire_at": "2026-12-30T20:45:29.512878+00:00"
-    },
-    {
       "post_id": "1468199799703948_122124036819541129",
       "created_at": "2026-12-30T20:25:24.972361+00:00",
       "expire_at": "2026-12-30T20:54:24.972361+00:00"
-    },
-    {
-      "post_id": "1468199799703948_122124037803541129",
-      "created_at": "2026-12-30T20:30:23.632623+00:00",
-      "expire_at": "2026-12-30T20:45:23.632623+00:00"
     },
     {
       "post_id": "1468199799703948_122124039477541129",
@@ -1624,6 +1601,11 @@
       "post_id": "1468199799703948_122124041451541129",
       "created_at": "2026-12-30T20:40:23.745941+00:00",
       "expire_at": "2026-12-30T21:01:23.745941+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122124042657541129",
+      "created_at": "2026-12-30T20:45:53.398693+00:00",
+      "expire_at": "2026-12-30T21:02:53.398693+00:00"
     }
   ],
   "live_seen": [
@@ -1644,8 +1626,8 @@
     "tsdb2558951",
     "tsdb2628699",
     "tsdb2942993",
-    "tsdb2942996",
     "tsdb2942995",
+    "tsdb2942996",
     "tsdb2656339",
     "tsdb2653811",
     "tsdb2653812",
@@ -1653,9 +1635,7 @@
     "tsdb2513066",
     "tsdb2562344"
   ],
-  "ft_hold": {
-    "tsdb2493653": "2026-12-30T20:45:28.341779+00:00"
-  },
+  "ft_hold": {},
   "tsdb_live": {
     "2513066": {
       "idEvent": "2513066",
@@ -1668,16 +1648,16 @@
       "strLeague": "Portuguese LigaPro",
       "strTimestamp": "2026-12-30T20:15:00"
     },
-    "2942996": {
-      "idEvent": "2942996",
-      "idHomeTeam": "141865",
-      "idAwayTeam": "144757",
-      "strHomeTeam": "Dunbeholden",
-      "strAwayTeam": "Montego Bay United",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/kau9lb1624889070.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xmp5y51726276300.png",
-      "strLeague": "Jamaican Premier League",
-      "strTimestamp": "2026-12-30T20:00:00"
+    "2628699": {
+      "idEvent": "2628699",
+      "idHomeTeam": "157545",
+      "idAwayTeam": "153208",
+      "strHomeTeam": "Unisport du Haut-Nkam",
+      "strAwayTeam": "Colombe Sportive",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/g00t5a1793033949.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/l8ph1z1776727063.png",
+      "strLeague": "Cameroonian Elite One",
+      "strTimestamp": "2026-12-30T18:00:00"
     },
     "2942995": {
       "idEvent": "2942995",
@@ -1690,16 +1670,16 @@
       "strLeague": "Jamaican Premier League",
       "strTimestamp": "2026-12-30T20:00:00"
     },
-    "2628699": {
-      "idEvent": "2628699",
-      "idHomeTeam": "157545",
-      "idAwayTeam": "153208",
-      "strHomeTeam": "Unisport du Haut-Nkam",
-      "strAwayTeam": "Colombe Sportive",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/g00t5a1793033949.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/l8ph1z1776727063.png",
-      "strLeague": "Cameroonian Elite One",
-      "strTimestamp": "2026-12-30T18:00:00"
+    "2942996": {
+      "idEvent": "2942996",
+      "idHomeTeam": "141865",
+      "idAwayTeam": "144757",
+      "strHomeTeam": "Dunbeholden",
+      "strAwayTeam": "Montego Bay United",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/kau9lb1624889070.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xmp5y51726276300.png",
+      "strLeague": "Jamaican Premier League",
+      "strTimestamp": "2026-12-30T20:00:00"
     },
     "2653811": {
       "idEvent": "2653811",
