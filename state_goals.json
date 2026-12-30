@@ -297,11 +297,6 @@
       "deleted": true,
       "skipped": true
     },
-    "401878900": {
-      "post_id": "1468199799703948_122123181267541129",
-      "deleted": false,
-      "created_at": "2026-12-27T20:10:24.447306+00:00"
-    },
     "401899472": {
       "post_id": "1468199799703948_122123184093541129",
       "deleted": false,
@@ -1541,11 +1536,6 @@
       "expire_at": "2026-12-30T20:15:25.391199+00:00"
     },
     {
-      "post_id": "1468199799703948_122124028011541129",
-      "created_at": "2026-12-30T19:50:21.158624+00:00",
-      "expire_at": "2026-12-30T20:06:21.158624+00:00"
-    },
-    {
       "post_id": "1468199799703948_122124029145541129",
       "created_at": "2026-12-30T19:55:20.854951+00:00",
       "expire_at": "2026-12-30T20:20:20.854951+00:00"
@@ -1559,6 +1549,11 @@
       "post_id": "1468199799703948_122124031641541129",
       "created_at": "2026-12-30T20:05:23.990919+00:00",
       "expire_at": "2026-12-30T20:28:23.990919+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122124033129541129",
+      "created_at": "2026-12-30T20:10:23.622562+00:00",
+      "expire_at": "2026-12-30T20:30:23.622562+00:00"
     }
   ],
   "live_seen": [
@@ -1578,9 +1573,10 @@
     "tsdb2942992",
     "tsdb2942993",
     "tsdb2493653",
+    "tsdb2942995",
     "tsdb2656339",
-    "tsdb2653811",
     "tsdb2653812",
+    "tsdb2653811",
     "tsdb2503316",
     "tsdb2562344"
   ],
@@ -1590,6 +1586,17 @@
     "tsdb2513059": "2026-12-30T20:15:23.990794+00:00"
   },
   "tsdb_live": {
+    "2653812": {
+      "idEvent": "2653812",
+      "idHomeTeam": "137426",
+      "idAwayTeam": "136405",
+      "strHomeTeam": "Difaâ Hassani El Jadidi",
+      "strAwayTeam": "Maghreb Fez",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/v8y3qa1638560041.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ljxa1m1793156585.png",
+      "strLeague": "Moroccan Championship",
+      "strTimestamp": "2026-12-30T20:00:00"
+    },
     "2656339": {
       "idEvent": "2656339",
       "idHomeTeam": "145450",
@@ -1600,6 +1607,17 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ockak01589465000.png",
       "strLeague": "Mauritania Premier League",
       "strTimestamp": "2026-12-30T19:50:00"
+    },
+    "2942995": {
+      "idEvent": "2942995",
+      "idHomeTeam": "141866",
+      "idAwayTeam": "153076",
+      "strHomeTeam": "Humble Lions",
+      "strAwayTeam": "Treasure Beach",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/0buhly1789230532.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/txibpd1756831730.png",
+      "strLeague": "Jamaican Premier League",
+      "strTimestamp": "2026-12-30T20:00:00"
     },
     "2503316": {
       "idEvent": "2503316",
@@ -1631,17 +1649,6 @@
       "strAwayTeam": "FUS Rabat",
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/f296p91743053568.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/vxk3aj1551518378.png",
-      "strLeague": "Moroccan Championship",
-      "strTimestamp": "2026-12-30T20:00:00"
-    },
-    "2653812": {
-      "idEvent": "2653812",
-      "idHomeTeam": "137426",
-      "idAwayTeam": "136405",
-      "strHomeTeam": "Difaâ Hassani El Jadidi",
-      "strAwayTeam": "Maghreb Fez",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/v8y3qa1638560041.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ljxa1m1793156585.png",
       "strLeague": "Moroccan Championship",
       "strTimestamp": "2026-12-30T20:00:00"
     },
