@@ -4,9 +4,9 @@
     "401879193": 0,
     "401879191": 3,
     "401879188": 1,
-    "401879187": 3,
+    "401879187": 4,
     "401879194": 2,
-    "401879189": 0
+    "401879189": 1
   },
   "ht": {
     "401879190": [
@@ -257,6 +257,10 @@
       2,
       1
     ],
+    "tsdb2942996": [
+      2,
+      0
+    ],
     "tsdb2656339": [
       1,
       1
@@ -267,6 +271,10 @@
     ],
     "tsdb2653812": [
       0,
+      0
+    ],
+    "tsdb2653811": [
+      1,
       0
     ],
     "tsdb2503316": [
@@ -1592,11 +1600,6 @@
   },
   "live_posts": [
     {
-      "post_id": "1468199799703948_122124036819541129",
-      "created_at": "2026-12-30T20:25:24.972361+00:00",
-      "expire_at": "2026-12-30T20:54:24.972361+00:00"
-    },
-    {
       "post_id": "1468199799703948_122124039477541129",
       "created_at": "2026-12-30T20:35:28.341856+00:00",
       "expire_at": "2026-12-30T21:02:28.341856+00:00"
@@ -1615,6 +1618,11 @@
       "post_id": "1468199799703948_122124044811541129",
       "created_at": "2026-12-30T20:50:24.196059+00:00",
       "expire_at": "2026-12-30T21:20:24.196059+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122124046509541129",
+      "created_at": "2026-12-30T20:55:22.680153+00:00",
+      "expire_at": "2026-12-30T21:13:22.680153+00:00"
     }
   ],
   "live_seen": [
@@ -1635,28 +1643,17 @@
     "tsdb2558951",
     "tsdb2628699",
     "tsdb2942993",
-    "tsdb2942996",
     "tsdb2942995",
+    "tsdb2942996",
     "tsdb2656339",
-    "tsdb2653811",
     "tsdb2653812",
+    "tsdb2653811",
     "tsdb2503316",
     "tsdb2513066",
     "tsdb2562344"
   ],
   "ft_hold": {},
   "tsdb_live": {
-    "2513066": {
-      "idEvent": "2513066",
-      "idHomeTeam": "143711",
-      "idAwayTeam": "140355",
-      "strHomeTeam": "Lusitânia Lourosa",
-      "strAwayTeam": "União de Leiria",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/rrvwzm1724861650.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/bd9ohv1719887142.png",
-      "strLeague": "Portuguese LigaPro",
-      "strTimestamp": "2026-12-30T20:15:00"
-    },
     "2628699": {
       "idEvent": "2628699",
       "idHomeTeam": "157545",
@@ -1668,16 +1665,16 @@
       "strLeague": "Cameroonian Elite One",
       "strTimestamp": "2026-12-30T18:00:00"
     },
-    "2942996": {
-      "idEvent": "2942996",
-      "idHomeTeam": "141865",
-      "idAwayTeam": "144757",
-      "strHomeTeam": "Dunbeholden",
-      "strAwayTeam": "Montego Bay United",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/kau9lb1624889070.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xmp5y51726276300.png",
-      "strLeague": "Jamaican Premier League",
-      "strTimestamp": "2026-12-30T20:00:00"
+    "2513066": {
+      "idEvent": "2513066",
+      "idHomeTeam": "143711",
+      "idAwayTeam": "140355",
+      "strHomeTeam": "Lusitânia Lourosa",
+      "strAwayTeam": "União de Leiria",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/rrvwzm1724861650.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/bd9ohv1719887142.png",
+      "strLeague": "Portuguese LigaPro",
+      "strTimestamp": "2026-12-30T20:15:00"
     },
     "2942995": {
       "idEvent": "2942995",
@@ -1688,17 +1685,6 @@
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/0buhly1789230532.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/txibpd1756831730.png",
       "strLeague": "Jamaican Premier League",
-      "strTimestamp": "2026-12-30T20:00:00"
-    },
-    "2653811": {
-      "idEvent": "2653811",
-      "idHomeTeam": "137425",
-      "idAwayTeam": "136410",
-      "strHomeTeam": "RS Berkane",
-      "strAwayTeam": "FUS Rabat",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/f296p91743053568.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/vxk3aj1551518378.png",
-      "strLeague": "Moroccan Championship",
       "strTimestamp": "2026-12-30T20:00:00"
     },
     "2503316": {
@@ -1756,6 +1742,17 @@
       "strLeague": "Moroccan Championship",
       "strTimestamp": "2026-12-30T20:00:00"
     },
+    "2653811": {
+      "idEvent": "2653811",
+      "idHomeTeam": "137425",
+      "idAwayTeam": "136410",
+      "strHomeTeam": "RS Berkane",
+      "strAwayTeam": "FUS Rabat",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/f296p91743053568.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/vxk3aj1551518378.png",
+      "strLeague": "Moroccan Championship",
+      "strTimestamp": "2026-12-30T20:00:00"
+    },
     "2656339": {
       "idEvent": "2656339",
       "idHomeTeam": "145450",
@@ -1766,6 +1763,17 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ockak01589465000.png",
       "strLeague": "Mauritania Premier League",
       "strTimestamp": "2026-12-30T19:50:00"
+    },
+    "2942996": {
+      "idEvent": "2942996",
+      "idHomeTeam": "141865",
+      "idAwayTeam": "144757",
+      "strHomeTeam": "Dunbeholden",
+      "strAwayTeam": "Montego Bay United",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/kau9lb1624889070.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xmp5y51726276300.png",
+      "strLeague": "Jamaican Premier League",
+      "strTimestamp": "2026-12-30T20:00:00"
     }
   },
   "daily_schedule_date": "2026-12-30"
