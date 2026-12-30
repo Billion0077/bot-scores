@@ -189,10 +189,6 @@
       1,
       0
     ],
-    "tsdb2654315": [
-      0,
-      2
-    ],
     "tsdb2654304": [
       1,
       1
@@ -229,12 +225,8 @@
       0,
       0
     ],
-    "tsdb2611409": [
-      1,
-      1
-    ],
-    "tsdb2611410": [
-      1,
+    "tsdb2590969": [
+      0,
       0
     ],
     "tsdb2580464": [
@@ -281,16 +273,6 @@
       "post_id": null,
       "deleted": true,
       "skipped": true
-    },
-    "401878736": {
-      "post_id": "1468199799703948_122123127645541129",
-      "deleted": false,
-      "created_at": "2026-12-27T15:55:21.926426+00:00"
-    },
-    "401899479": {
-      "post_id": "1468199799703948_122123127723541129",
-      "deleted": false,
-      "created_at": "2026-12-27T15:55:21.926426+00:00"
     },
     "401899475": {
       "post_id": null,
@@ -1546,11 +1528,6 @@
   },
   "live_posts": [
     {
-      "post_id": "1468199799703948_122123962503541129",
-      "created_at": "2026-12-30T15:25:20.530638+00:00",
-      "expire_at": "2026-12-30T15:51:20.530638+00:00"
-    },
-    {
       "post_id": "1468199799703948_122123964591541129",
       "created_at": "2026-12-30T15:35:47.052728+00:00",
       "expire_at": "2026-12-30T16:04:47.052728+00:00"
@@ -1569,6 +1546,11 @@
       "post_id": "1468199799703948_122123967333541129",
       "created_at": "2026-12-30T15:50:27.542019+00:00",
       "expire_at": "2026-12-30T16:08:27.542019+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123968893541129",
+      "created_at": "2026-12-30T15:55:44.845473+00:00",
+      "expire_at": "2026-12-30T16:14:44.845473+00:00"
     }
   ],
   "live_seen": [
@@ -1581,17 +1563,6 @@
   ],
   "ft_hold": {},
   "tsdb_live": {
-    "2611411": {
-      "idEvent": "2611411",
-      "idHomeTeam": "137830",
-      "idAwayTeam": "137839",
-      "strHomeTeam": "Al Jazira",
-      "strAwayTeam": "Baniyas",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/uknsoq1642708421.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ps3a4d1578859691.png",
-      "strLeague": "UAE Pro League",
-      "strTimestamp": "2026-12-30T15:45:00"
-    },
     "2941851": {
       "idEvent": "2941851",
       "idHomeTeam": "141307",
@@ -1603,16 +1574,16 @@
       "strLeague": "Oman Professional League",
       "strTimestamp": "2026-12-30T15:15:00"
     },
-    "2590969": {
-      "idEvent": "2590969",
-      "idHomeTeam": "145552",
-      "idAwayTeam": "145556",
-      "strHomeTeam": "Entebbe UPPC",
-      "strAwayTeam": "SC Villa",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/sx92du1787593904.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/75vbkt1674458196.png",
-      "strLeague": "Ugandan Premier League",
-      "strTimestamp": "2026-12-30T15:00:00"
+    "2611411": {
+      "idEvent": "2611411",
+      "idHomeTeam": "137830",
+      "idAwayTeam": "137839",
+      "strHomeTeam": "Al Jazira",
+      "strAwayTeam": "Baniyas",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/uknsoq1642708421.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ps3a4d1578859691.png",
+      "strLeague": "UAE Pro League",
+      "strTimestamp": "2026-12-30T15:45:00"
     },
     "2548438": {
       "idEvent": "2548438",
@@ -1646,6 +1617,17 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/73x8wd1793031432.png",
       "strLeague": "Cameroonian Elite One",
       "strTimestamp": "2026-12-30T14:30:00"
+    },
+    "2590969": {
+      "idEvent": "2590969",
+      "idHomeTeam": "145552",
+      "idAwayTeam": "145556",
+      "strHomeTeam": "Entebbe UPPC",
+      "strAwayTeam": "SC Villa",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/sx92du1787593904.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/75vbkt1674458196.png",
+      "strLeague": "Ugandan Premier League",
+      "strTimestamp": "2026-12-30T15:00:00"
     }
   },
   "daily_schedule_date": "2026-12-30"
