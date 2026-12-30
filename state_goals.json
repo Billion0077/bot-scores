@@ -1480,6 +1480,11 @@
       "post_id": "1468199799703948_122123927583541129",
       "created_at": "2026-12-30T12:55:21.946997+00:00",
       "expire_at": "2026-12-30T13:24:21.946997+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123928189541129",
+      "created_at": "2026-12-30T13:00:27.770508+00:00",
+      "expire_at": "2026-12-30T13:16:27.770508+00:00"
     }
   ],
   "live_seen": [
@@ -1488,10 +1493,45 @@
     "tsdb2941849",
     "tsdb2548436",
     "tsdb2544243",
-    "tsdb2544260"
+    "tsdb2544260",
+    "tsdb2611409",
+    "tsdb2611410"
   ],
   "ft_hold": {},
   "tsdb_live": {
+    "2941849": {
+      "idEvent": "2941849",
+      "idHomeTeam": "145462",
+      "idAwayTeam": "149208",
+      "strHomeTeam": "Oman Club",
+      "strAwayTeam": "Ibri",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/gery6n1724606099.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/qlifms1723610017.png",
+      "strLeague": "Oman Professional League",
+      "strTimestamp": "2026-12-30T12:45:00"
+    },
+    "2611409": {
+      "idEvent": "2611409",
+      "idHomeTeam": "137828",
+      "idAwayTeam": "137837",
+      "strHomeTeam": "Shabab Al-Ahli Dubai",
+      "strAwayTeam": "Ittihad Kalba",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/k21gkm1617893374.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/lwjc661718210928.png",
+      "strLeague": "UAE Pro League",
+      "strTimestamp": "2026-12-30T12:55:00"
+    },
+    "2611410": {
+      "idEvent": "2611410",
+      "idHomeTeam": "137836",
+      "idAwayTeam": "137841",
+      "strHomeTeam": "Al Wahda",
+      "strAwayTeam": "Hatta",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/99xc7w1578858847.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/lyeqae1613546070.png",
+      "strLeague": "UAE Pro League",
+      "strTimestamp": "2026-12-30T12:55:00"
+    },
     "2548436": {
       "idEvent": "2548436",
       "idHomeTeam": "156329",
@@ -1514,28 +1554,6 @@
       "strLeague": "Malaysian Super League",
       "strTimestamp": "2026-12-30T12:15:00"
     },
-    "2941849": {
-      "idEvent": "2941849",
-      "idHomeTeam": "145462",
-      "idAwayTeam": "149208",
-      "strHomeTeam": "Oman Club",
-      "strAwayTeam": "Ibri",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/gery6n1724606099.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/qlifms1723610017.png",
-      "strLeague": "Oman Professional League",
-      "strTimestamp": "2026-12-30T12:45:00"
-    },
-    "2558191": {
-      "idEvent": "2558191",
-      "idHomeTeam": "139407",
-      "idAwayTeam": "139401",
-      "strHomeTeam": "Svay Rieng",
-      "strAwayTeam": "Phnom Penh Crown",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/lko9bw1583341546.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/gn6rcc1693035778.png",
-      "strLeague": "Cambodian Premier League",
-      "strTimestamp": "2026-12-30T11:00:00"
-    },
     "2544243": {
       "idEvent": "2544243",
       "idHomeTeam": "139019",
@@ -1556,6 +1574,17 @@
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/0z45791784587806.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/pyrvk31582396407.png",
       "strLeague": "Thai League 1",
+      "strTimestamp": "2026-12-30T11:00:00"
+    },
+    "2558191": {
+      "idEvent": "2558191",
+      "idHomeTeam": "139407",
+      "idAwayTeam": "139401",
+      "strHomeTeam": "Svay Rieng",
+      "strAwayTeam": "Phnom Penh Crown",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/lko9bw1583341546.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/gn6rcc1693035778.png",
+      "strLeague": "Cambodian Premier League",
       "strTimestamp": "2026-12-30T11:00:00"
     }
   },
