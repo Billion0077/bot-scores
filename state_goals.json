@@ -189,11 +189,19 @@
       1,
       0
     ],
+    "tsdb2654304": [
+      1,
+      1
+    ],
     "tsdb2654315": [
       0,
       2
     ],
     "tsdb2558191": [
+      0,
+      0
+    ],
+    "tsdb2627965": [
       0,
       0
     ],
@@ -232,6 +240,10 @@
     "tsdb2611410": [
       1,
       0
+    ],
+    "tsdb2580464": [
+      2,
+      0
     ]
   },
   "recap": {
@@ -263,11 +275,6 @@
       "post_id": null,
       "deleted": true,
       "skipped": true
-    },
-    "401878299": {
-      "post_id": "1468199799703948_122123102925541129",
-      "deleted": false,
-      "created_at": "2026-12-27T13:55:25.719720+00:00"
     },
     "401878901": {
       "post_id": "1468199799703948_122123112519541129",
@@ -1497,24 +1504,9 @@
   },
   "live_posts": [
     {
-      "post_id": "1468199799703948_122123934975541129",
-      "created_at": "2026-12-30T13:25:26.823372+00:00",
-      "expire_at": "2026-12-30T13:53:26.823372+00:00"
-    },
-    {
       "post_id": "1468199799703948_122123936037541129",
       "created_at": "2026-12-30T13:30:31.360624+00:00",
       "expire_at": "2026-12-30T13:57:31.360624+00:00"
-    },
-    {
-      "post_id": "1468199799703948_122123937237541129",
-      "created_at": "2026-12-30T13:35:23.682389+00:00",
-      "expire_at": "2026-12-30T13:54:23.682389+00:00"
-    },
-    {
-      "post_id": "1468199799703948_122123938269541129",
-      "created_at": "2026-12-30T13:40:29.187728+00:00",
-      "expire_at": "2026-12-30T13:55:29.187728+00:00"
     },
     {
       "post_id": "1468199799703948_122123939247541129",
@@ -1525,6 +1517,11 @@
       "post_id": "1468199799703948_122123940525541129",
       "created_at": "2026-12-30T13:50:23.043602+00:00",
       "expire_at": "2026-12-30T14:12:23.043602+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123941359541129",
+      "created_at": "2026-12-30T13:55:47.397136+00:00",
+      "expire_at": "2026-12-30T14:13:47.397136+00:00"
     }
   ],
   "live_seen": [
@@ -1566,38 +1563,16 @@
       "strLeague": "Iraqi Premier League",
       "strTimestamp": "2026-12-30T13:30:00"
     },
-    "2580464": {
-      "idEvent": "2580464",
-      "idHomeTeam": "147554",
-      "idAwayTeam": "143548",
-      "strHomeTeam": "Mufulira Wanderers",
-      "strAwayTeam": "Red Arrows",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/fuyy381721322990.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/uopu1o1721323610.png",
-      "strLeague": "Zambia Super League",
-      "strTimestamp": "2026-12-30T13:00:00"
-    },
-    "2627965": {
-      "idEvent": "2627965",
-      "idHomeTeam": "142129",
-      "idAwayTeam": "142136",
-      "strHomeTeam": "Al-Baqa'a",
-      "strAwayTeam": "Shabab Al-Ordon",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ng6x581625310975.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/knxyd41786985786.png",
-      "strLeague": "Jordanian Pro League",
-      "strTimestamp": "2026-12-30T13:00:00"
-    },
-    "2654304": {
-      "idEvent": "2654304",
-      "idHomeTeam": "157688",
-      "idAwayTeam": "157670",
-      "strHomeTeam": "MC Saïda",
-      "strAwayTeam": "ESM Koléa",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/gwq9221794329307.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/q81xbu1794263942.png",
-      "strLeague": "Algerian League 2",
-      "strTimestamp": "2026-12-30T13:00:00"
+    "2941849": {
+      "idEvent": "2941849",
+      "idHomeTeam": "145462",
+      "idAwayTeam": "149208",
+      "strHomeTeam": "Oman Club",
+      "strAwayTeam": "Ibri",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/gery6n1724606099.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/qlifms1723610017.png",
+      "strLeague": "Oman Professional League",
+      "strTimestamp": "2026-12-30T12:45:00"
     },
     "2548436": {
       "idEvent": "2548436",
@@ -1643,16 +1618,16 @@
       "strLeague": "UAE Pro League",
       "strTimestamp": "2026-12-30T12:55:00"
     },
-    "2941849": {
-      "idEvent": "2941849",
-      "idHomeTeam": "145462",
-      "idAwayTeam": "149208",
-      "strHomeTeam": "Oman Club",
-      "strAwayTeam": "Ibri",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/gery6n1724606099.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/qlifms1723610017.png",
-      "strLeague": "Oman Professional League",
-      "strTimestamp": "2026-12-30T12:45:00"
+    "2627965": {
+      "idEvent": "2627965",
+      "idHomeTeam": "142129",
+      "idAwayTeam": "142136",
+      "strHomeTeam": "Al-Baqa'a",
+      "strAwayTeam": "Shabab Al-Ordon",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ng6x581625310975.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/knxyd41786985786.png",
+      "strLeague": "Jordanian Pro League",
+      "strTimestamp": "2026-12-30T13:00:00"
     },
     "2941850": {
       "idEvent": "2941850",
@@ -1676,6 +1651,17 @@
       "strLeague": "Rwandan National Soccer League",
       "strTimestamp": "2026-12-30T13:00:00"
     },
+    "2654304": {
+      "idEvent": "2654304",
+      "idHomeTeam": "157688",
+      "idAwayTeam": "157670",
+      "strHomeTeam": "MC Saïda",
+      "strAwayTeam": "ESM Koléa",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/gwq9221794329307.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/q81xbu1794263942.png",
+      "strLeague": "Algerian League 2",
+      "strTimestamp": "2026-12-30T13:00:00"
+    },
     "2654315": {
       "idEvent": "2654315",
       "idHomeTeam": "157700",
@@ -1685,6 +1671,17 @@
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/tldwg01794415689.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/h7ha8z1794415323.png",
       "strLeague": "Algerian League 2",
+      "strTimestamp": "2026-12-30T13:00:00"
+    },
+    "2580464": {
+      "idEvent": "2580464",
+      "idHomeTeam": "147554",
+      "idAwayTeam": "143548",
+      "strHomeTeam": "Mufulira Wanderers",
+      "strAwayTeam": "Red Arrows",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/fuyy381721322990.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/uopu1o1721323610.png",
+      "strLeague": "Zambia Super League",
       "strTimestamp": "2026-12-30T13:00:00"
     }
   },
