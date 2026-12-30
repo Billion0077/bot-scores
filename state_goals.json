@@ -1,7 +1,6 @@
 {
   "goals": {
-    "401879194": 5,
-    "401879189": 4
+    "401879194": 7
   },
   "ht": {
     "401879190": [
@@ -1700,19 +1699,25 @@
       "deleted": true,
       "skipped": true,
       "created_at": "2026-12-30T22:05:27.179786+00:00"
+    },
+    "401879189": {
+      "post_id": "1468199799703948_122124063681541129",
+      "deleted": false,
+      "created_at": "2026-12-30T22:10:26.377500+00:00"
+    },
+    "401885356": {
+      "post_id": "1468199799703948_122124063729541129",
+      "deleted": false,
+      "created_at": "2026-12-30T22:10:26.377500+00:00"
+    },
+    "tsdb2942995": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2026-12-30T22:10:26.377500+00:00"
     }
   },
   "live_posts": [
-    {
-      "post_id": "1468199799703948_122124057825541129",
-      "created_at": "2026-12-30T21:40:26.654541+00:00",
-      "expire_at": "2026-12-30T22:09:26.654541+00:00"
-    },
-    {
-      "post_id": "1468199799703948_122124058869541129",
-      "created_at": "2026-12-30T21:45:26.747966+00:00",
-      "expire_at": "2026-12-30T22:06:26.747966+00:00"
-    },
     {
       "post_id": "1468199799703948_122124059889541129",
       "created_at": "2026-12-30T21:50:26.615515+00:00",
@@ -1732,21 +1737,27 @@
       "post_id": "1468199799703948_122124062607541129",
       "created_at": "2026-12-30T22:05:24.693325+00:00",
       "expire_at": "2026-12-30T22:29:24.693325+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122124063639541129",
+      "created_at": "2026-12-30T22:10:23.579458+00:00",
+      "expire_at": "2026-12-30T22:34:23.579458+00:00"
     }
   ],
   "live_seen": [
     "401879194",
-    "401879189",
-    "401885356",
     "tsdb2628699",
     "tsdb2942997",
-    "tsdb2942995",
+    "tsdb2942998",
     "tsdb2513066"
   ],
   "ft_hold": {
     "tsdb2653811": "2026-12-30T22:10:28.582331+00:00",
     "tsdb2942996": "2026-12-30T22:15:24.693244+00:00",
-    "tsdb2653812": "2026-12-30T22:15:24.693244+00:00"
+    "tsdb2653812": "2026-12-30T22:15:24.693244+00:00",
+    "401879189": "2026-12-30T22:20:23.579372+00:00",
+    "401885356": "2026-12-30T22:20:23.579372+00:00",
+    "tsdb2942995": "2026-12-30T22:20:23.579372+00:00"
   },
   "tsdb_live": {
     "2942997": {
@@ -1771,16 +1782,16 @@
       "strLeague": "Cameroonian Elite One",
       "strTimestamp": "2026-12-30T18:00:00"
     },
-    "2942995": {
-      "idEvent": "2942995",
-      "idHomeTeam": "141866",
-      "idAwayTeam": "153076",
-      "strHomeTeam": "Humble Lions",
-      "strAwayTeam": "Treasure Beach",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/0buhly1789230532.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/txibpd1756831730.png",
-      "strLeague": "Jamaican Premier League",
-      "strTimestamp": "2026-12-30T20:00:00"
+    "2942998": {
+      "idEvent": "2942998",
+      "idHomeTeam": "134747",
+      "idAwayTeam": "142256",
+      "strHomeTeam": "ABC",
+      "strAwayTeam": "Campinense",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/m1ampq1766507477.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/wo1fah1769036541.png",
+      "strLeague": "Club Friendlies",
+      "strTimestamp": "2026-12-30T22:00:00"
     },
     "2513066": {
       "idEvent": "2513066",
