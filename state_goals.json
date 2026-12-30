@@ -189,13 +189,13 @@
       1,
       0
     ],
-    "tsdb2578809": [
-      2,
-      1
-    ],
     "tsdb2578802": [
       1,
       0
+    ],
+    "tsdb2578809": [
+      2,
+      1
     ],
     "tsdb2627966": [
       0,
@@ -219,10 +219,6 @@
     ],
     "tsdb2611411": [
       2,
-      0
-    ],
-    "tsdb2590969": [
-      0,
       0
     ]
   },
@@ -280,11 +276,6 @@
       "post_id": null,
       "deleted": true,
       "skipped": true
-    },
-    "tsdb2585650": {
-      "post_id": "1468199799703948_122123153655541129",
-      "deleted": false,
-      "created_at": "2026-12-27T18:05:22.851535+00:00"
     },
     "tsdb2631113": {
       "post_id": null,
@@ -1503,14 +1494,26 @@
       "post_id": "1468199799703948_122124003375541129",
       "deleted": false,
       "created_at": "2026-12-30T17:50:29.575234+00:00"
+    },
+    "tsdb2578809": {
+      "post_id": "1468199799703948_122124005847541129",
+      "deleted": false,
+      "created_at": "2026-12-30T18:05:38.846620+00:00"
+    },
+    "tsdb2627966": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2026-12-30T18:05:38.846620+00:00"
+    },
+    "tsdb2653809": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2026-12-30T18:05:38.846620+00:00"
     }
   },
   "live_posts": [
-    {
-      "post_id": "1468199799703948_122124002337541129",
-      "created_at": "2026-12-30T17:45:21.169010+00:00",
-      "expire_at": "2026-12-30T18:01:21.169010+00:00"
-    },
     {
       "post_id": "1468199799703948_122124003327541129",
       "created_at": "2026-12-30T17:50:22.939409+00:00",
@@ -1525,19 +1528,27 @@
       "post_id": "1468199799703948_122124005007541129",
       "created_at": "2026-12-30T18:00:27.697140+00:00",
       "expire_at": "2026-12-30T18:15:27.697140+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122124005799541129",
+      "created_at": "2026-12-30T18:05:35.642606+00:00",
+      "expire_at": "2026-12-30T18:21:35.642606+00:00"
     }
   ],
   "live_seen": [
     "tsdb2653297",
-    "tsdb2578809",
     "tsdb2578802",
     "tsdb2493655",
-    "tsdb2627966",
+    "tsdb2493657",
     "tsdb2656338",
-    "tsdb2653809",
+    "tsdb2513059",
     "tsdb2565292"
   ],
-  "ft_hold": {},
+  "ft_hold": {
+    "tsdb2578809": "2026-12-30T18:15:35.642552+00:00",
+    "tsdb2627966": "2026-12-30T18:15:35.642552+00:00",
+    "tsdb2653809": "2026-12-30T18:15:35.642552+00:00"
+  },
   "tsdb_live": {
     "2493655": {
       "idEvent": "2493655",
@@ -1550,36 +1561,36 @@
       "strLeague": "Israeli Premier League",
       "strTimestamp": "2026-12-30T17:45:00"
     },
-    "2627966": {
-      "idEvent": "2627966",
-      "idHomeTeam": "139529",
-      "idAwayTeam": "141302",
-      "strHomeTeam": "Al-Faisaly Amman",
-      "strAwayTeam": "Al-Salt",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ja0udy1753205043.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/5808ya1618585977.png",
-      "strLeague": "Jordanian Pro League",
-      "strTimestamp": "2026-12-30T16:00:00"
+    "2493657": {
+      "idEvent": "2493657",
+      "idHomeTeam": "134796",
+      "idAwayTeam": "134124",
+      "strHomeTeam": "Hapoel Ramat Gan",
+      "strAwayTeam": "Hapoel Tel-Aviv",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/p7r2td1781805776.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/19siqf1781239772.png",
+      "strLeague": "Israeli Premier League",
+      "strTimestamp": "2026-12-30T18:00:00"
     },
-    "2653809": {
-      "idEvent": "2653809",
-      "idHomeTeam": "138846",
-      "idAwayTeam": "136404",
-      "strHomeTeam": "Widad Temara",
-      "strAwayTeam": "Raja Casablanca",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/5vkykt1609282577.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/1cg64m1551428003.png",
-      "strLeague": "Moroccan Championship",
-      "strTimestamp": "2026-12-30T16:00:00"
+    "2513059": {
+      "idEvent": "2513059",
+      "idHomeTeam": "135675",
+      "idAwayTeam": "135502",
+      "strHomeTeam": "Feirense",
+      "strAwayTeam": "Tondela",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/4b27rw1628851130.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/o7nqff1628856081.png",
+      "strLeague": "Portuguese LigaPro",
+      "strTimestamp": "2026-12-30T18:00:00"
     },
-    "2578809": {
-      "idEvent": "2578809",
-      "idHomeTeam": "143884",
-      "idAwayTeam": "141853",
-      "strHomeTeam": "Newroz",
-      "strAwayTeam": "Erbil",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/9liw3m1786942161.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/b41q2g1624721445.png",
+    "2578802": {
+      "idEvent": "2578802",
+      "idHomeTeam": "141296",
+      "idAwayTeam": "156678",
+      "strHomeTeam": "Al-Quwa Al-Jawiya",
+      "strAwayTeam": "Al-Jolan",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/oyq9801617889653.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/3m8aoq1786942038.png",
       "strLeague": "Iraqi Premier League",
       "strTimestamp": "2026-12-30T16:00:00"
     },
@@ -1592,17 +1603,6 @@
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/b7rq281768776699.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/c6syge1768777254.png",
       "strLeague": "Gambia GFA League",
-      "strTimestamp": "2026-12-30T16:00:00"
-    },
-    "2578802": {
-      "idEvent": "2578802",
-      "idHomeTeam": "141296",
-      "idAwayTeam": "156678",
-      "strHomeTeam": "Al-Quwa Al-Jawiya",
-      "strAwayTeam": "Al-Jolan",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/oyq9801617889653.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/3m8aoq1786942038.png",
-      "strLeague": "Iraqi Premier League",
       "strTimestamp": "2026-12-30T16:00:00"
     },
     "2565292": {
