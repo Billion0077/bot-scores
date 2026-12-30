@@ -1540,14 +1540,15 @@
       "post_id": "1468199799703948_122123964639541129",
       "deleted": false,
       "created_at": "2026-12-30T15:35:50.920265+00:00"
+    },
+    "tsdb2578805": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2026-12-30T15:40:29.370925+00:00"
     }
   },
   "live_posts": [
-    {
-      "post_id": "1468199799703948_122123960583541129",
-      "created_at": "2026-12-30T15:15:45.880322+00:00",
-      "expire_at": "2026-12-30T15:38:45.880322+00:00"
-    },
     {
       "post_id": "1468199799703948_122123962503541129",
       "created_at": "2026-12-30T15:25:20.530638+00:00",
@@ -1562,18 +1563,23 @@
       "post_id": "1468199799703948_122123964591541129",
       "created_at": "2026-12-30T15:35:47.052728+00:00",
       "expire_at": "2026-12-30T16:04:47.052728+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123965413541129",
+      "created_at": "2026-12-30T15:40:26.877374+00:00",
+      "expire_at": "2026-12-30T16:08:26.877374+00:00"
     }
   ],
   "live_seen": [
     "tsdb2628710",
     "tsdb2628707",
-    "tsdb2578805",
     "tsdb2941851",
     "tsdb2548438",
     "tsdb2590969"
   ],
   "ft_hold": {
-    "tsdb2578803": "2026-12-30T15:45:47.052691+00:00"
+    "tsdb2578803": "2026-12-30T15:45:47.052691+00:00",
+    "tsdb2578805": "2026-12-30T15:50:26.877332+00:00"
   },
   "tsdb_live": {
     "2941851": {
@@ -1597,17 +1603,6 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/75vbkt1674458196.png",
       "strLeague": "Ugandan Premier League",
       "strTimestamp": "2026-12-30T15:00:00"
-    },
-    "2578805": {
-      "idEvent": "2578805",
-      "idHomeTeam": "141846",
-      "idAwayTeam": "140375",
-      "strHomeTeam": "Al-Naft",
-      "strAwayTeam": "Al-Zawraa",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/0ztynp1727195446.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/1hkbtn1693029092.png",
-      "strLeague": "Iraqi Premier League",
-      "strTimestamp": "2026-12-30T13:30:00"
     },
     "2628710": {
       "idEvent": "2628710",
