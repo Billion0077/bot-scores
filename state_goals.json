@@ -1,7 +1,7 @@
 {
   "goals": {
     "401879194": 5,
-    "401879189": 3
+    "401879189": 4
   },
   "ht": {
     "401879190": [
@@ -260,12 +260,12 @@
       1,
       1
     ],
-    "tsdb2653811": [
-      1,
-      0
-    ],
     "tsdb2653812": [
       0,
+      0
+    ],
+    "tsdb2653811": [
+      1,
       0
     ],
     "tsdb2503316": [
@@ -1692,14 +1692,14 @@
       "deleted": true,
       "skipped": true,
       "created_at": "2026-12-30T21:55:25.290027+00:00"
+    },
+    "tsdb2653811": {
+      "post_id": "1468199799703948_122124061563541129",
+      "deleted": false,
+      "created_at": "2026-12-30T22:00:31.078241+00:00"
     }
   },
   "live_posts": [
-    {
-      "post_id": "1468199799703948_122124056751541129",
-      "created_at": "2026-12-30T21:35:28.364003+00:00",
-      "expire_at": "2026-12-30T21:55:28.364003+00:00"
-    },
     {
       "post_id": "1468199799703948_122124057825541129",
       "created_at": "2026-12-30T21:40:26.654541+00:00",
@@ -1719,6 +1719,11 @@
       "post_id": "1468199799703948_122124060663541129",
       "created_at": "2026-12-30T21:55:23.342839+00:00",
       "expire_at": "2026-12-30T22:15:23.342839+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122124061503541129",
+      "created_at": "2026-12-30T22:00:28.582411+00:00",
+      "expire_at": "2026-12-30T22:29:28.582411+00:00"
     }
   ],
   "live_seen": [
@@ -1729,13 +1734,12 @@
     "tsdb2942997",
     "tsdb2942995",
     "tsdb2942996",
-    "tsdb2653811",
     "tsdb2653812",
     "tsdb2513066"
   ],
   "ft_hold": {
-    "tsdb2503316": "2026-12-30T21:55:26.747872+00:00",
-    "tsdb2656339": "2026-12-30T22:05:23.342731+00:00"
+    "tsdb2656339": "2026-12-30T22:05:23.342731+00:00",
+    "tsdb2653811": "2026-12-30T22:10:28.582331+00:00"
   },
   "tsdb_live": {
     "2942997": {
@@ -1782,28 +1786,6 @@
       "strLeague": "Jamaican Premier League",
       "strTimestamp": "2026-12-30T20:00:00"
     },
-    "2942996": {
-      "idEvent": "2942996",
-      "idHomeTeam": "141865",
-      "idAwayTeam": "144757",
-      "strHomeTeam": "Dunbeholden",
-      "strAwayTeam": "Montego Bay United",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/kau9lb1624889070.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xmp5y51726276300.png",
-      "strLeague": "Jamaican Premier League",
-      "strTimestamp": "2026-12-30T20:00:00"
-    },
-    "2653811": {
-      "idEvent": "2653811",
-      "idHomeTeam": "137425",
-      "idAwayTeam": "136410",
-      "strHomeTeam": "RS Berkane",
-      "strAwayTeam": "FUS Rabat",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/f296p91743053568.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/vxk3aj1551518378.png",
-      "strLeague": "Moroccan Championship",
-      "strTimestamp": "2026-12-30T20:00:00"
-    },
     "2653812": {
       "idEvent": "2653812",
       "idHomeTeam": "137426",
@@ -1813,6 +1795,17 @@
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/v8y3qa1638560041.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ljxa1m1793156585.png",
       "strLeague": "Moroccan Championship",
+      "strTimestamp": "2026-12-30T20:00:00"
+    },
+    "2942996": {
+      "idEvent": "2942996",
+      "idHomeTeam": "141865",
+      "idAwayTeam": "144757",
+      "strHomeTeam": "Dunbeholden",
+      "strAwayTeam": "Montego Bay United",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/kau9lb1624889070.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xmp5y51726276300.png",
+      "strLeague": "Jamaican Premier League",
       "strTimestamp": "2026-12-30T20:00:00"
     }
   },
