@@ -277,11 +277,6 @@
       "deleted": true,
       "skipped": true
     },
-    "tsdb2553713": {
-      "post_id": "1468199799703948_122123119965541129",
-      "deleted": false,
-      "created_at": "2026-12-27T15:10:30.524730+00:00"
-    },
     "tsdb2553708": {
       "post_id": "1468199799703948_122123121033541129",
       "deleted": false,
@@ -1530,19 +1525,20 @@
       "deleted": true,
       "skipped": true,
       "created_at": "2026-12-30T15:05:27.392083+00:00"
+    },
+    "tsdb2941850": {
+      "post_id": "1468199799703948_122123958813541129",
+      "deleted": false,
+      "created_at": "2026-12-30T15:10:32.474849+00:00"
+    },
+    "tsdb2580464": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2026-12-30T15:10:32.474849+00:00"
     }
   },
   "live_posts": [
-    {
-      "post_id": "1468199799703948_122123950095541129",
-      "created_at": "2026-12-30T14:40:20.071433+00:00",
-      "expire_at": "2026-12-30T15:06:20.071433+00:00"
-    },
-    {
-      "post_id": "1468199799703948_122123951331541129",
-      "created_at": "2026-12-30T14:45:29.882460+00:00",
-      "expire_at": "2026-12-30T15:08:29.882460+00:00"
-    },
     {
       "post_id": "1468199799703948_122123952447541129",
       "created_at": "2026-12-30T14:50:28.222266+00:00",
@@ -1562,6 +1558,11 @@
       "post_id": "1468199799703948_122123957037541129",
       "created_at": "2026-12-30T15:05:25.473178+00:00",
       "expire_at": "2026-12-30T15:21:25.473178+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123958741541129",
+      "created_at": "2026-12-30T15:10:30.067890+00:00",
+      "expire_at": "2026-12-30T15:30:30.067890+00:00"
     }
   ],
   "live_seen": [
@@ -1569,30 +1570,28 @@
     "tsdb2628707",
     "tsdb2578805",
     "tsdb2578803",
-    "tsdb2941850",
     "tsdb2548438",
-    "tsdb2590969",
-    "tsdb2580464"
+    "tsdb2590969"
   ],
   "ft_hold": {
-    "tsdb2611409": "2026-12-30T15:05:51.726332+00:00",
-    "tsdb2611410": "2026-12-30T15:05:51.726332+00:00",
     "tsdb2627965": "2026-12-30T15:10:37.004846+00:00",
     "tsdb2654315": "2026-12-30T15:15:25.473119+00:00",
     "tsdb2654304": "2026-12-30T15:15:25.473119+00:00",
-    "tsdb2585598": "2026-12-30T15:15:25.473119+00:00"
+    "tsdb2585598": "2026-12-30T15:15:25.473119+00:00",
+    "tsdb2941850": "2026-12-30T15:20:30.067838+00:00",
+    "tsdb2580464": "2026-12-30T15:20:30.067838+00:00"
   },
   "tsdb_live": {
-    "2590969": {
-      "idEvent": "2590969",
-      "idHomeTeam": "145552",
-      "idAwayTeam": "145556",
-      "strHomeTeam": "Entebbe UPPC",
-      "strAwayTeam": "SC Villa",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/sx92du1787593904.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/75vbkt1674458196.png",
-      "strLeague": "Ugandan Premier League",
-      "strTimestamp": "2026-12-30T15:00:00"
+    "2548438": {
+      "idEvent": "2548438",
+      "idHomeTeam": "137854",
+      "idAwayTeam": "150643",
+      "strHomeTeam": "Al-Adalah",
+      "strAwayTeam": "Al-Zulfi",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ugjap61737684503.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/jc0zbl1795449403.png",
+      "strLeague": "Saudi First Division League",
+      "strTimestamp": "2026-12-30T14:40:00"
     },
     "2628710": {
       "idEvent": "2628710",
@@ -1605,17 +1604,6 @@
       "strLeague": "Cameroonian Elite One",
       "strTimestamp": "2026-12-30T14:30:00"
     },
-    "2548438": {
-      "idEvent": "2548438",
-      "idHomeTeam": "137854",
-      "idAwayTeam": "150643",
-      "strHomeTeam": "Al-Adalah",
-      "strAwayTeam": "Al-Zulfi",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ugjap61737684503.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/jc0zbl1795449403.png",
-      "strLeague": "Saudi First Division League",
-      "strTimestamp": "2026-12-30T14:40:00"
-    },
     "2628707": {
       "idEvent": "2628707",
       "idHomeTeam": "140648",
@@ -1626,6 +1614,17 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8tbxbo1793160693.png",
       "strLeague": "Cameroonian Elite One",
       "strTimestamp": "2026-12-30T14:30:00"
+    },
+    "2590969": {
+      "idEvent": "2590969",
+      "idHomeTeam": "145552",
+      "idAwayTeam": "145556",
+      "strHomeTeam": "Entebbe UPPC",
+      "strAwayTeam": "SC Villa",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/sx92du1787593904.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/75vbkt1674458196.png",
+      "strLeague": "Ugandan Premier League",
+      "strTimestamp": "2026-12-30T15:00:00"
     },
     "2578805": {
       "idEvent": "2578805",
@@ -1648,28 +1647,6 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/357uy81782794401.png",
       "strLeague": "Iraqi Premier League",
       "strTimestamp": "2026-12-30T13:30:00"
-    },
-    "2580464": {
-      "idEvent": "2580464",
-      "idHomeTeam": "147554",
-      "idAwayTeam": "143548",
-      "strHomeTeam": "Mufulira Wanderers",
-      "strAwayTeam": "Red Arrows",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/fuyy381721322990.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/uopu1o1721323610.png",
-      "strLeague": "Zambia Super League",
-      "strTimestamp": "2026-12-30T13:00:00"
-    },
-    "2941850": {
-      "idEvent": "2941850",
-      "idHomeTeam": "145457",
-      "idAwayTeam": "156922",
-      "strHomeTeam": "Al-Nahda",
-      "strAwayTeam": "Fanja",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/2bbb0l1724605751.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/acer9l1787785914.png",
-      "strLeague": "Oman Professional League",
-      "strTimestamp": "2026-12-30T12:55:00"
     }
   },
   "daily_schedule_date": "2026-12-30"
