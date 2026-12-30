@@ -4,8 +4,8 @@
     "401879193": 0,
     "401879191": 3,
     "401879188": 1,
-    "401879187": 2,
-    "401879194": 0,
+    "401879187": 3,
+    "401879194": 1,
     "401879189": 0
   },
   "ht": {
@@ -263,6 +263,10 @@
     ],
     "tsdb2493653": [
       2,
+      1
+    ],
+    "tsdb2656339": [
+      1,
       1
     ],
     "tsdb2653810": [
@@ -1615,6 +1619,11 @@
       "post_id": "1468199799703948_122124039477541129",
       "created_at": "2026-12-30T20:35:28.341856+00:00",
       "expire_at": "2026-12-30T21:02:28.341856+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122124041451541129",
+      "created_at": "2026-12-30T20:40:23.745941+00:00",
+      "expire_at": "2026-12-30T21:01:23.745941+00:00"
     }
   ],
   "live_seen": [
@@ -1635,8 +1644,8 @@
     "tsdb2558951",
     "tsdb2628699",
     "tsdb2942993",
-    "tsdb2942995",
     "tsdb2942996",
+    "tsdb2942995",
     "tsdb2656339",
     "tsdb2653811",
     "tsdb2653812",
@@ -1645,7 +1654,6 @@
     "tsdb2562344"
   ],
   "ft_hold": {
-    "tsdb2942992": "2026-12-30T20:40:23.632562+00:00",
     "tsdb2493653": "2026-12-30T20:45:28.341779+00:00"
   },
   "tsdb_live": {
@@ -1660,17 +1668,6 @@
       "strLeague": "Portuguese LigaPro",
       "strTimestamp": "2026-12-30T20:15:00"
     },
-    "2942995": {
-      "idEvent": "2942995",
-      "idHomeTeam": "141866",
-      "idAwayTeam": "153076",
-      "strHomeTeam": "Humble Lions",
-      "strAwayTeam": "Treasure Beach",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/0buhly1789230532.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/txibpd1756831730.png",
-      "strLeague": "Jamaican Premier League",
-      "strTimestamp": "2026-12-30T20:00:00"
-    },
     "2942996": {
       "idEvent": "2942996",
       "idHomeTeam": "141865",
@@ -1682,15 +1679,15 @@
       "strLeague": "Jamaican Premier League",
       "strTimestamp": "2026-12-30T20:00:00"
     },
-    "2653811": {
-      "idEvent": "2653811",
-      "idHomeTeam": "137425",
-      "idAwayTeam": "136410",
-      "strHomeTeam": "RS Berkane",
-      "strAwayTeam": "FUS Rabat",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/f296p91743053568.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/vxk3aj1551518378.png",
-      "strLeague": "Moroccan Championship",
+    "2942995": {
+      "idEvent": "2942995",
+      "idHomeTeam": "141866",
+      "idAwayTeam": "153076",
+      "strHomeTeam": "Humble Lions",
+      "strAwayTeam": "Treasure Beach",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/0buhly1789230532.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/txibpd1756831730.png",
+      "strLeague": "Jamaican Premier League",
       "strTimestamp": "2026-12-30T20:00:00"
     },
     "2628699": {
@@ -1704,6 +1701,17 @@
       "strLeague": "Cameroonian Elite One",
       "strTimestamp": "2026-12-30T18:00:00"
     },
+    "2653811": {
+      "idEvent": "2653811",
+      "idHomeTeam": "137425",
+      "idAwayTeam": "136410",
+      "strHomeTeam": "RS Berkane",
+      "strAwayTeam": "FUS Rabat",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/f296p91743053568.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/vxk3aj1551518378.png",
+      "strLeague": "Moroccan Championship",
+      "strTimestamp": "2026-12-30T20:00:00"
+    },
     "2653812": {
       "idEvent": "2653812",
       "idHomeTeam": "137426",
@@ -1714,17 +1722,6 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ljxa1m1793156585.png",
       "strLeague": "Moroccan Championship",
       "strTimestamp": "2026-12-30T20:00:00"
-    },
-    "2656339": {
-      "idEvent": "2656339",
-      "idHomeTeam": "145450",
-      "idAwayTeam": "139763",
-      "strHomeTeam": "ASC Police",
-      "strAwayTeam": "Nouadhibou",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/6sj9vf1645328701.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ockak01589465000.png",
-      "strLeague": "Mauritania Premier League",
-      "strTimestamp": "2026-12-30T19:50:00"
     },
     "2942993": {
       "idEvent": "2942993",
@@ -1769,6 +1766,17 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/wummso1513778239.png",
       "strLeague": "Northern Irish Premiership",
       "strTimestamp": "2026-12-30T19:45:00"
+    },
+    "2656339": {
+      "idEvent": "2656339",
+      "idHomeTeam": "145450",
+      "idAwayTeam": "139763",
+      "strHomeTeam": "ASC Police",
+      "strAwayTeam": "Nouadhibou",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/6sj9vf1645328701.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ockak01589465000.png",
+      "strLeague": "Mauritania Premier League",
+      "strTimestamp": "2026-12-30T19:50:00"
     }
   },
   "daily_schedule_date": "2026-12-30"
