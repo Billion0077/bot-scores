@@ -244,10 +244,6 @@
       1,
       0
     ],
-    "tsdb2558951": [
-      0,
-      0
-    ],
     "tsdb2942995": [
       1,
       1
@@ -260,12 +256,12 @@
       1,
       1
     ],
-    "tsdb2653812": [
-      0,
-      0
-    ],
     "tsdb2653811": [
       1,
+      0
+    ],
+    "tsdb2653812": [
+      0,
       0
     ],
     "tsdb2503316": [
@@ -273,10 +269,6 @@
       2
     ],
     "tsdb2513066": [
-      0,
-      1
-    ],
-    "tsdb2562344": [
       0,
       1
     ]
@@ -1697,6 +1689,17 @@
       "post_id": "1468199799703948_122124061563541129",
       "deleted": false,
       "created_at": "2026-12-30T22:00:31.078241+00:00"
+    },
+    "tsdb2942996": {
+      "post_id": "1468199799703948_122124062655541129",
+      "deleted": false,
+      "created_at": "2026-12-30T22:05:27.179786+00:00"
+    },
+    "tsdb2653812": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2026-12-30T22:05:27.179786+00:00"
     }
   },
   "live_posts": [
@@ -1724,6 +1727,11 @@
       "post_id": "1468199799703948_122124061503541129",
       "created_at": "2026-12-30T22:00:28.582411+00:00",
       "expire_at": "2026-12-30T22:29:28.582411+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122124062607541129",
+      "created_at": "2026-12-30T22:05:24.693325+00:00",
+      "expire_at": "2026-12-30T22:29:24.693325+00:00"
     }
   ],
   "live_seen": [
@@ -1733,13 +1741,12 @@
     "tsdb2628699",
     "tsdb2942997",
     "tsdb2942995",
-    "tsdb2942996",
-    "tsdb2653812",
     "tsdb2513066"
   ],
   "ft_hold": {
-    "tsdb2656339": "2026-12-30T22:05:23.342731+00:00",
-    "tsdb2653811": "2026-12-30T22:10:28.582331+00:00"
+    "tsdb2653811": "2026-12-30T22:10:28.582331+00:00",
+    "tsdb2942996": "2026-12-30T22:15:24.693244+00:00",
+    "tsdb2653812": "2026-12-30T22:15:24.693244+00:00"
   },
   "tsdb_live": {
     "2942997": {
@@ -1764,17 +1771,6 @@
       "strLeague": "Cameroonian Elite One",
       "strTimestamp": "2026-12-30T18:00:00"
     },
-    "2513066": {
-      "idEvent": "2513066",
-      "idHomeTeam": "143711",
-      "idAwayTeam": "140355",
-      "strHomeTeam": "Lusitânia Lourosa",
-      "strAwayTeam": "União de Leiria",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/rrvwzm1724861650.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/bd9ohv1719887142.png",
-      "strLeague": "Portuguese LigaPro",
-      "strTimestamp": "2026-12-30T20:15:00"
-    },
     "2942995": {
       "idEvent": "2942995",
       "idHomeTeam": "141866",
@@ -1786,27 +1782,16 @@
       "strLeague": "Jamaican Premier League",
       "strTimestamp": "2026-12-30T20:00:00"
     },
-    "2653812": {
-      "idEvent": "2653812",
-      "idHomeTeam": "137426",
-      "idAwayTeam": "136405",
-      "strHomeTeam": "Difaâ Hassani El Jadidi",
-      "strAwayTeam": "Maghreb Fez",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/v8y3qa1638560041.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ljxa1m1793156585.png",
-      "strLeague": "Moroccan Championship",
-      "strTimestamp": "2026-12-30T20:00:00"
-    },
-    "2942996": {
-      "idEvent": "2942996",
-      "idHomeTeam": "141865",
-      "idAwayTeam": "144757",
-      "strHomeTeam": "Dunbeholden",
-      "strAwayTeam": "Montego Bay United",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/kau9lb1624889070.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xmp5y51726276300.png",
-      "strLeague": "Jamaican Premier League",
-      "strTimestamp": "2026-12-30T20:00:00"
+    "2513066": {
+      "idEvent": "2513066",
+      "idHomeTeam": "143711",
+      "idAwayTeam": "140355",
+      "strHomeTeam": "Lusitânia Lourosa",
+      "strAwayTeam": "União de Leiria",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/rrvwzm1724861650.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/bd9ohv1719887142.png",
+      "strLeague": "Portuguese LigaPro",
+      "strTimestamp": "2026-12-30T20:15:00"
     }
   },
   "daily_schedule_date": "2026-12-30"
