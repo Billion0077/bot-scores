@@ -201,10 +201,6 @@
       1,
       1
     ],
-    "tsdb2578803": [
-      0,
-      1
-    ],
     "tsdb2941851": [
       0,
       0
@@ -1525,6 +1521,11 @@
       "post_id": "1468199799703948_122123975373541129",
       "created_at": "2026-12-30T16:20:30.132849+00:00",
       "expire_at": "2026-12-30T16:39:30.132849+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123976879541129",
+      "created_at": "2026-12-30T16:25:27.227038+00:00",
+      "expire_at": "2026-12-30T16:48:27.227038+00:00"
     }
   ],
   "live_seen": [
@@ -1543,6 +1544,17 @@
   ],
   "ft_hold": {},
   "tsdb_live": {
+    "2653297": {
+      "idEvent": "2653297",
+      "idHomeTeam": "145514",
+      "idAwayTeam": "145518",
+      "strHomeTeam": "Falcons",
+      "strAwayTeam": "Real de Banjul",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/b7rq281768776699.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/c6syge1768777254.png",
+      "strLeague": "Gambia GFA League",
+      "strTimestamp": "2026-12-30T16:00:00"
+    },
     "2565292": {
       "idEvent": "2565292",
       "idHomeTeam": "156516",
@@ -1609,16 +1621,16 @@
       "strLeague": "UAE Pro League",
       "strTimestamp": "2026-12-30T15:45:00"
     },
-    "2653297": {
-      "idEvent": "2653297",
-      "idHomeTeam": "145514",
-      "idAwayTeam": "145518",
-      "strHomeTeam": "Falcons",
-      "strAwayTeam": "Real de Banjul",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/b7rq281768776699.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/c6syge1768777254.png",
-      "strLeague": "Gambia GFA League",
-      "strTimestamp": "2026-12-30T16:00:00"
+    "2941851": {
+      "idEvent": "2941851",
+      "idHomeTeam": "141307",
+      "idAwayTeam": "149206",
+      "strHomeTeam": "Al-Seeb",
+      "strAwayTeam": "Al-Shabab Seeb",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xlskhy1693027251.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/l64quu1723610337.png",
+      "strLeague": "Oman Professional League",
+      "strTimestamp": "2026-12-30T15:15:00"
     },
     "2590969": {
       "idEvent": "2590969",
@@ -1663,17 +1675,6 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/73x8wd1793031432.png",
       "strLeague": "Cameroonian Elite One",
       "strTimestamp": "2026-12-30T14:30:00"
-    },
-    "2941851": {
-      "idEvent": "2941851",
-      "idHomeTeam": "141307",
-      "idAwayTeam": "149206",
-      "strHomeTeam": "Al-Seeb",
-      "strAwayTeam": "Al-Shabab Seeb",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xlskhy1693027251.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/l64quu1723610337.png",
-      "strLeague": "Oman Professional League",
-      "strTimestamp": "2026-12-30T15:15:00"
     }
   },
   "daily_schedule_date": "2026-12-30"
