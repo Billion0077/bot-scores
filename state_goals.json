@@ -1497,13 +1497,18 @@
       "post_id": "1468199799703948_122123930733541129",
       "created_at": "2026-12-30T13:10:24.871287+00:00",
       "expire_at": "2026-12-30T13:40:24.871287+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123932125541129",
+      "created_at": "2026-12-30T13:15:20.002465+00:00",
+      "expire_at": "2026-12-30T13:42:20.002465+00:00"
     }
   ],
   "live_seen": [
     "tsdb2627965",
     "tsdb2546213",
-    "tsdb2941849",
     "tsdb2941850",
+    "tsdb2941849",
     "tsdb2585598",
     "tsdb2548436",
     "tsdb2611409",
@@ -1516,39 +1521,6 @@
     "tsdb2558191": "2026-12-30T13:20:24.871232+00:00"
   },
   "tsdb_live": {
-    "2611409": {
-      "idEvent": "2611409",
-      "idHomeTeam": "137828",
-      "idAwayTeam": "137837",
-      "strHomeTeam": "Shabab Al-Ahli Dubai",
-      "strAwayTeam": "Ittihad Kalba",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/k21gkm1617893374.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/lwjc661718210928.png",
-      "strLeague": "UAE Pro League",
-      "strTimestamp": "2026-12-30T12:55:00"
-    },
-    "2611410": {
-      "idEvent": "2611410",
-      "idHomeTeam": "137836",
-      "idAwayTeam": "137841",
-      "strHomeTeam": "Al Wahda",
-      "strAwayTeam": "Hatta",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/99xc7w1578858847.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/lyeqae1613546070.png",
-      "strLeague": "UAE Pro League",
-      "strTimestamp": "2026-12-30T12:55:00"
-    },
-    "2941849": {
-      "idEvent": "2941849",
-      "idHomeTeam": "145462",
-      "idAwayTeam": "149208",
-      "strHomeTeam": "Oman Club",
-      "strAwayTeam": "Ibri",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/gery6n1724606099.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/qlifms1723610017.png",
-      "strLeague": "Oman Professional League",
-      "strTimestamp": "2026-12-30T12:45:00"
-    },
     "2580464": {
       "idEvent": "2580464",
       "idHomeTeam": "147554",
@@ -1559,17 +1531,6 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/uopu1o1721323610.png",
       "strLeague": "Zambia Super League",
       "strTimestamp": "2026-12-30T13:00:00"
-    },
-    "2548436": {
-      "idEvent": "2548436",
-      "idHomeTeam": "156329",
-      "idAwayTeam": "156330",
-      "strHomeTeam": "Al-Saqer",
-      "strAwayTeam": "Hajer",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/7b5ttd1795449464.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/in5ins1785175044.png",
-      "strLeague": "Saudi First Division League",
-      "strTimestamp": "2026-12-30T12:20:00"
     },
     "2627965": {
       "idEvent": "2627965",
@@ -1603,6 +1564,50 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/acer9l1787785914.png",
       "strLeague": "Oman Professional League",
       "strTimestamp": "2026-12-30T12:55:00"
+    },
+    "2611409": {
+      "idEvent": "2611409",
+      "idHomeTeam": "137828",
+      "idAwayTeam": "137837",
+      "strHomeTeam": "Shabab Al-Ahli Dubai",
+      "strAwayTeam": "Ittihad Kalba",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/k21gkm1617893374.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/lwjc661718210928.png",
+      "strLeague": "UAE Pro League",
+      "strTimestamp": "2026-12-30T12:55:00"
+    },
+    "2611410": {
+      "idEvent": "2611410",
+      "idHomeTeam": "137836",
+      "idAwayTeam": "137841",
+      "strHomeTeam": "Al Wahda",
+      "strAwayTeam": "Hatta",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/99xc7w1578858847.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/lyeqae1613546070.png",
+      "strLeague": "UAE Pro League",
+      "strTimestamp": "2026-12-30T12:55:00"
+    },
+    "2941849": {
+      "idEvent": "2941849",
+      "idHomeTeam": "145462",
+      "idAwayTeam": "149208",
+      "strHomeTeam": "Oman Club",
+      "strAwayTeam": "Ibri",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/gery6n1724606099.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/qlifms1723610017.png",
+      "strLeague": "Oman Professional League",
+      "strTimestamp": "2026-12-30T12:45:00"
+    },
+    "2548436": {
+      "idEvent": "2548436",
+      "idHomeTeam": "156329",
+      "idAwayTeam": "156330",
+      "strHomeTeam": "Al-Saqer",
+      "strAwayTeam": "Hajer",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/7b5ttd1795449464.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/in5ins1785175044.png",
+      "strLeague": "Saudi First Division League",
+      "strTimestamp": "2026-12-30T12:20:00"
     },
     "2546213": {
       "idEvent": "2546213",
