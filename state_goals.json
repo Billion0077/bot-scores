@@ -229,13 +229,13 @@
       1,
       1
     ],
-    "tsdb2611410": [
-      1,
-      0
-    ],
     "tsdb2611409": [
       1,
       1
+    ],
+    "tsdb2611410": [
+      1,
+      0
     ],
     "tsdb2580464": [
       2,
@@ -276,11 +276,6 @@
       "post_id": null,
       "deleted": true,
       "skipped": true
-    },
-    "tsdb2625378": {
-      "post_id": "1468199799703948_122123117463541129",
-      "deleted": false,
-      "created_at": "2026-12-27T14:55:28.183057+00:00"
     },
     "tsdb2580497": {
       "post_id": "1468199799703948_122123119209541129",
@@ -1507,23 +1502,24 @@
       "post_id": "1468199799703948_122123952489541129",
       "deleted": false,
       "created_at": "2026-12-30T14:50:30.854416+00:00"
+    },
+    "tsdb2611409": {
+      "post_id": "1468199799703948_122123954637541129",
+      "deleted": false,
+      "created_at": "2026-12-30T14:55:54.147294+00:00"
+    },
+    "tsdb2611410": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2026-12-30T14:55:54.147294+00:00"
     }
   },
   "live_posts": [
     {
-      "post_id": "1468199799703948_122123947149541129",
-      "created_at": "2026-12-30T14:25:30.836113+00:00",
-      "expire_at": "2026-12-30T14:53:30.836113+00:00"
-    },
-    {
       "post_id": "1468199799703948_122123948229541129",
       "created_at": "2026-12-30T14:30:30.744891+00:00",
       "expire_at": "2026-12-30T14:56:30.744891+00:00"
-    },
-    {
-      "post_id": "1468199799703948_122123949195541129",
-      "created_at": "2026-12-30T14:35:22.286595+00:00",
-      "expire_at": "2026-12-30T14:55:22.286595+00:00"
     },
     {
       "post_id": "1468199799703948_122123950095541129",
@@ -1539,35 +1535,40 @@
       "post_id": "1468199799703948_122123952447541129",
       "created_at": "2026-12-30T14:50:28.222266+00:00",
       "expire_at": "2026-12-30T15:18:28.222266+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123954541541129",
+      "created_at": "2026-12-30T14:55:51.726381+00:00",
+      "expire_at": "2026-12-30T15:13:51.726381+00:00"
     }
   ],
   "live_seen": [
     "tsdb2654304",
     "tsdb2654315",
-    "tsdb2628707",
     "tsdb2628710",
+    "tsdb2628707",
     "tsdb2578805",
     "tsdb2578803",
     "tsdb2627965",
     "tsdb2941850",
     "tsdb2585598",
     "tsdb2548438",
-    "tsdb2611410",
-    "tsdb2611409",
     "tsdb2580464"
   ],
   "ft_hold": {
-    "tsdb2941849": "2026-12-30T15:00:28.222222+00:00"
+    "tsdb2941849": "2026-12-30T15:00:28.222222+00:00",
+    "tsdb2611409": "2026-12-30T15:05:51.726332+00:00",
+    "tsdb2611410": "2026-12-30T15:05:51.726332+00:00"
   },
   "tsdb_live": {
-    "2628707": {
-      "idEvent": "2628707",
-      "idHomeTeam": "140648",
-      "idAwayTeam": "157550",
-      "strHomeTeam": "PWD Bamenda",
-      "strAwayTeam": "Victoria United",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/vibyhr1793033375.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8tbxbo1793160693.png",
+    "2628710": {
+      "idEvent": "2628710",
+      "idHomeTeam": "157544",
+      "idAwayTeam": "157540",
+      "strHomeTeam": "Stade Renard de Melong",
+      "strAwayTeam": "Aigle Royal du Moungo",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/faahj71793033630.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/73x8wd1793031432.png",
       "strLeague": "Cameroonian Elite One",
       "strTimestamp": "2026-12-30T14:30:00"
     },
@@ -1582,14 +1583,14 @@
       "strLeague": "Saudi First Division League",
       "strTimestamp": "2026-12-30T14:40:00"
     },
-    "2628710": {
-      "idEvent": "2628710",
-      "idHomeTeam": "157544",
-      "idAwayTeam": "157540",
-      "strHomeTeam": "Stade Renard de Melong",
-      "strAwayTeam": "Aigle Royal du Moungo",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/faahj71793033630.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/73x8wd1793031432.png",
+    "2628707": {
+      "idEvent": "2628707",
+      "idHomeTeam": "140648",
+      "idAwayTeam": "157550",
+      "strHomeTeam": "PWD Bamenda",
+      "strAwayTeam": "Victoria United",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/vibyhr1793033375.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8tbxbo1793160693.png",
       "strLeague": "Cameroonian Elite One",
       "strTimestamp": "2026-12-30T14:30:00"
     },
@@ -1659,28 +1660,6 @@
       "strLeague": "Algerian League 2",
       "strTimestamp": "2026-12-30T13:00:00"
     },
-    "2585598": {
-      "idEvent": "2585598",
-      "idHomeTeam": "139094",
-      "idAwayTeam": "149205",
-      "strHomeTeam": "Al-Hilal Omdurman",
-      "strAwayTeam": "Amagaju",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/b3sks31787610209.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/6by1kg1764193434.png",
-      "strLeague": "Rwandan National Soccer League",
-      "strTimestamp": "2026-12-30T13:00:00"
-    },
-    "2611410": {
-      "idEvent": "2611410",
-      "idHomeTeam": "137836",
-      "idAwayTeam": "137841",
-      "strHomeTeam": "Al Wahda",
-      "strAwayTeam": "Hatta",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/99xc7w1578858847.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/lyeqae1613546070.png",
-      "strLeague": "UAE Pro League",
-      "strTimestamp": "2026-12-30T12:55:00"
-    },
     "2627965": {
       "idEvent": "2627965",
       "idHomeTeam": "142129",
@@ -1692,16 +1671,16 @@
       "strLeague": "Jordanian Pro League",
       "strTimestamp": "2026-12-30T13:00:00"
     },
-    "2611409": {
-      "idEvent": "2611409",
-      "idHomeTeam": "137828",
-      "idAwayTeam": "137837",
-      "strHomeTeam": "Shabab Al-Ahli Dubai",
-      "strAwayTeam": "Ittihad Kalba",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/k21gkm1617893374.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/lwjc661718210928.png",
-      "strLeague": "UAE Pro League",
-      "strTimestamp": "2026-12-30T12:55:00"
+    "2585598": {
+      "idEvent": "2585598",
+      "idHomeTeam": "139094",
+      "idAwayTeam": "149205",
+      "strHomeTeam": "Al-Hilal Omdurman",
+      "strAwayTeam": "Amagaju",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/b3sks31787610209.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/6by1kg1764193434.png",
+      "strLeague": "Rwandan National Soccer League",
+      "strTimestamp": "2026-12-30T13:00:00"
     }
   },
   "daily_schedule_date": "2026-12-30"
