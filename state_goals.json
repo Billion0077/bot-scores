@@ -1498,14 +1498,14 @@
       "deleted": true,
       "skipped": true,
       "created_at": "2026-12-30T14:20:23.493646+00:00"
+    },
+    "tsdb2548436": {
+      "post_id": "1468199799703948_122123947191541129",
+      "deleted": false,
+      "created_at": "2026-12-30T14:25:33.009866+00:00"
     }
   },
   "live_posts": [
-    {
-      "post_id": "1468199799703948_122123942205541129",
-      "created_at": "2026-12-30T14:00:27.270646+00:00",
-      "expire_at": "2026-12-30T14:24:27.270646+00:00"
-    },
     {
       "post_id": "1468199799703948_122123943219541129",
       "created_at": "2026-12-30T14:05:21.023000+00:00",
@@ -1525,6 +1525,11 @@
       "post_id": "1468199799703948_122123946309541129",
       "created_at": "2026-12-30T14:20:21.573056+00:00",
       "expire_at": "2026-12-30T14:49:21.573056+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123947149541129",
+      "created_at": "2026-12-30T14:25:30.836113+00:00",
+      "expire_at": "2026-12-30T14:53:30.836113+00:00"
     }
   ],
   "live_seen": [
@@ -1536,13 +1541,13 @@
     "tsdb2941850",
     "tsdb2941849",
     "tsdb2585598",
-    "tsdb2548436",
     "tsdb2611409",
     "tsdb2611410",
     "tsdb2580464"
   ],
   "ft_hold": {
-    "tsdb2546213": "2026-12-30T14:30:21.573013+00:00"
+    "tsdb2546213": "2026-12-30T14:30:21.573013+00:00",
+    "tsdb2548436": "2026-12-30T14:35:30.836067+00:00"
   },
   "tsdb_live": {
     "2578805": {
@@ -1654,17 +1659,6 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/qlifms1723610017.png",
       "strLeague": "Oman Professional League",
       "strTimestamp": "2026-12-30T12:45:00"
-    },
-    "2548436": {
-      "idEvent": "2548436",
-      "idHomeTeam": "156329",
-      "idAwayTeam": "156330",
-      "strHomeTeam": "Al-Saqer",
-      "strAwayTeam": "Hajer",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/7b5ttd1795449464.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/in5ins1785175044.png",
-      "strLeague": "Saudi First Division League",
-      "strTimestamp": "2026-12-30T12:20:00"
     },
     "2578803": {
       "idEvent": "2578803",
