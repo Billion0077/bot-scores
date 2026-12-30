@@ -3,7 +3,7 @@
     "401878730": 3,
     "401879193": 0,
     "401879191": 3,
-    "401879188": 1,
+    "401879188": 2,
     "401879187": 4,
     "401879194": 2,
     "401879189": 1
@@ -354,11 +354,6 @@
       "post_id": null,
       "deleted": true,
       "skipped": true
-    },
-    "401878735": {
-      "post_id": "1468199799703948_122123187771541129",
-      "deleted": false,
-      "created_at": "2026-12-27T20:55:31.664075+00:00"
     },
     "tsdb2653808": {
       "post_id": "1468199799703948_122123198181541129",
@@ -1596,6 +1591,23 @@
       "deleted": true,
       "skipped": true,
       "created_at": "2026-12-30T20:35:31.833536+00:00"
+    },
+    "401943325": {
+      "post_id": "1468199799703948_122124047457541129",
+      "deleted": false,
+      "created_at": "2026-12-30T21:00:37.680117+00:00"
+    },
+    "tsdb2558951": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2026-12-30T21:00:37.680117+00:00"
+    },
+    "tsdb2562344": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2026-12-30T21:00:37.680117+00:00"
     }
   },
   "live_posts": [
@@ -1623,6 +1635,11 @@
       "post_id": "1468199799703948_122124046509541129",
       "created_at": "2026-12-30T20:55:22.680153+00:00",
       "expire_at": "2026-12-30T21:13:22.680153+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122124047409541129",
+      "created_at": "2026-12-30T21:00:34.839043+00:00",
+      "expire_at": "2026-12-30T21:25:34.839043+00:00"
     }
   ],
   "live_seen": [
@@ -1640,7 +1657,6 @@
     "401878292",
     "401878291",
     "401885356",
-    "tsdb2558951",
     "tsdb2628699",
     "tsdb2942993",
     "tsdb2942995",
@@ -1649,10 +1665,12 @@
     "tsdb2653812",
     "tsdb2653811",
     "tsdb2503316",
-    "tsdb2513066",
-    "tsdb2562344"
+    "tsdb2513066"
   ],
-  "ft_hold": {},
+  "ft_hold": {
+    "tsdb2558951": "2026-12-30T21:10:34.838942+00:00",
+    "tsdb2562344": "2026-12-30T21:10:34.838942+00:00"
+  },
   "tsdb_live": {
     "2628699": {
       "idEvent": "2628699",
@@ -1687,6 +1705,17 @@
       "strLeague": "Jamaican Premier League",
       "strTimestamp": "2026-12-30T20:00:00"
     },
+    "2656339": {
+      "idEvent": "2656339",
+      "idHomeTeam": "145450",
+      "idAwayTeam": "139763",
+      "strHomeTeam": "ASC Police",
+      "strAwayTeam": "Nouadhibou",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/6sj9vf1645328701.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ockak01589465000.png",
+      "strLeague": "Mauritania Premier League",
+      "strTimestamp": "2026-12-30T19:50:00"
+    },
     "2503316": {
       "idEvent": "2503316",
       "idHomeTeam": "138010",
@@ -1707,28 +1736,6 @@
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/2jjjlk1701366513.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/rkxo201679387874.png",
       "strLeague": "Club Friendlies",
-      "strTimestamp": "2026-12-30T19:00:00"
-    },
-    "2558951": {
-      "idEvent": "2558951",
-      "idHomeTeam": "139278",
-      "idAwayTeam": "139282",
-      "strHomeTeam": "CR Belouizdad",
-      "strAwayTeam": "CS Constantine",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/88vcd41695448814.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/2kve241695448896.png",
-      "strLeague": "Algerian Ligue 1",
-      "strTimestamp": "2026-12-30T19:00:00"
-    },
-    "2562344": {
-      "idEvent": "2562344",
-      "idHomeTeam": "150275",
-      "idAwayTeam": "150276",
-      "strHomeTeam": "Bezana",
-      "strAwayTeam": "Castro",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/sljupy1786078532.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/3vyk4n1734662323.png",
-      "strLeague": "Spanish Tercera Federación Group 3",
       "strTimestamp": "2026-12-30T19:00:00"
     },
     "2653812": {
@@ -1752,17 +1759,6 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/vxk3aj1551518378.png",
       "strLeague": "Moroccan Championship",
       "strTimestamp": "2026-12-30T20:00:00"
-    },
-    "2656339": {
-      "idEvent": "2656339",
-      "idHomeTeam": "145450",
-      "idAwayTeam": "139763",
-      "strHomeTeam": "ASC Police",
-      "strAwayTeam": "Nouadhibou",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/6sj9vf1645328701.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ockak01589465000.png",
-      "strLeague": "Mauritania Premier League",
-      "strTimestamp": "2026-12-30T19:50:00"
     },
     "2942996": {
       "idEvent": "2942996",
