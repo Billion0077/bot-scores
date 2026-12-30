@@ -1554,24 +1554,14 @@
       "post_id": "1468199799703948_122124036861541129",
       "deleted": false,
       "created_at": "2026-12-30T20:25:27.935238+00:00"
+    },
+    "tsdb2942992": {
+      "post_id": "1468199799703948_122124037845541129",
+      "deleted": false,
+      "created_at": "2026-12-30T20:30:25.567038+00:00"
     }
   },
   "live_posts": [
-    {
-      "post_id": "1468199799703948_122124030201541129",
-      "created_at": "2026-12-30T20:00:25.603253+00:00",
-      "expire_at": "2026-12-30T20:26:25.603253+00:00"
-    },
-    {
-      "post_id": "1468199799703948_122124031641541129",
-      "created_at": "2026-12-30T20:05:23.990919+00:00",
-      "expire_at": "2026-12-30T20:28:23.990919+00:00"
-    },
-    {
-      "post_id": "1468199799703948_122124033129541129",
-      "created_at": "2026-12-30T20:10:23.622562+00:00",
-      "expire_at": "2026-12-30T20:30:23.622562+00:00"
-    },
     {
       "post_id": "1468199799703948_122124034281541129",
       "created_at": "2026-12-30T20:15:48.628306+00:00",
@@ -1586,6 +1576,11 @@
       "post_id": "1468199799703948_122124036819541129",
       "created_at": "2026-12-30T20:25:24.972361+00:00",
       "expire_at": "2026-12-30T20:54:24.972361+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122124037803541129",
+      "created_at": "2026-12-30T20:30:23.632623+00:00",
+      "expire_at": "2026-12-30T20:45:23.632623+00:00"
     }
   ],
   "live_seen": [
@@ -1606,10 +1601,9 @@
     "tsdb2558951",
     "tsdb2628699",
     "tsdb2942993",
-    "tsdb2942992",
     "tsdb2493653",
-    "tsdb2942995",
     "tsdb2942996",
+    "tsdb2942995",
     "tsdb2656339",
     "tsdb2653811",
     "tsdb2653812",
@@ -1617,18 +1611,20 @@
     "tsdb2513066",
     "tsdb2562344"
   ],
-  "ft_hold": {},
+  "ft_hold": {
+    "tsdb2942992": "2026-12-30T20:40:23.632562+00:00"
+  },
   "tsdb_live": {
-    "2942995": {
-      "idEvent": "2942995",
-      "idHomeTeam": "141866",
-      "idAwayTeam": "153076",
-      "strHomeTeam": "Humble Lions",
-      "strAwayTeam": "Treasure Beach",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/0buhly1789230532.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/txibpd1756831730.png",
-      "strLeague": "Jamaican Premier League",
-      "strTimestamp": "2026-12-30T20:00:00"
+    "2513066": {
+      "idEvent": "2513066",
+      "idHomeTeam": "143711",
+      "idAwayTeam": "140355",
+      "strHomeTeam": "Lusitânia Lourosa",
+      "strAwayTeam": "União de Leiria",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/rrvwzm1724861650.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/bd9ohv1719887142.png",
+      "strLeague": "Portuguese LigaPro",
+      "strTimestamp": "2026-12-30T20:15:00"
     },
     "2942996": {
       "idEvent": "2942996",
@@ -1638,6 +1634,17 @@
       "strAwayTeam": "Montego Bay United",
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/kau9lb1624889070.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xmp5y51726276300.png",
+      "strLeague": "Jamaican Premier League",
+      "strTimestamp": "2026-12-30T20:00:00"
+    },
+    "2942995": {
+      "idEvent": "2942995",
+      "idHomeTeam": "141866",
+      "idAwayTeam": "153076",
+      "strHomeTeam": "Humble Lions",
+      "strAwayTeam": "Treasure Beach",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/0buhly1789230532.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/txibpd1756831730.png",
       "strLeague": "Jamaican Premier League",
       "strTimestamp": "2026-12-30T20:00:00"
     },
@@ -1663,17 +1670,6 @@
       "strLeague": "Moroccan Championship",
       "strTimestamp": "2026-12-30T20:00:00"
     },
-    "2656339": {
-      "idEvent": "2656339",
-      "idHomeTeam": "145450",
-      "idAwayTeam": "139763",
-      "strHomeTeam": "ASC Police",
-      "strAwayTeam": "Nouadhibou",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/6sj9vf1645328701.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ockak01589465000.png",
-      "strLeague": "Mauritania Premier League",
-      "strTimestamp": "2026-12-30T19:50:00"
-    },
     "2628699": {
       "idEvent": "2628699",
       "idHomeTeam": "157545",
@@ -1685,6 +1681,17 @@
       "strLeague": "Cameroonian Elite One",
       "strTimestamp": "2026-12-30T18:00:00"
     },
+    "2656339": {
+      "idEvent": "2656339",
+      "idHomeTeam": "145450",
+      "idAwayTeam": "139763",
+      "strHomeTeam": "ASC Police",
+      "strAwayTeam": "Nouadhibou",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/6sj9vf1645328701.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ockak01589465000.png",
+      "strLeague": "Mauritania Premier League",
+      "strTimestamp": "2026-12-30T19:50:00"
+    },
     "2503316": {
       "idEvent": "2503316",
       "idHomeTeam": "138010",
@@ -1695,17 +1702,6 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/wummso1513778239.png",
       "strLeague": "Northern Irish Premiership",
       "strTimestamp": "2026-12-30T19:45:00"
-    },
-    "2513066": {
-      "idEvent": "2513066",
-      "idHomeTeam": "143711",
-      "idAwayTeam": "140355",
-      "strHomeTeam": "Lusitânia Lourosa",
-      "strAwayTeam": "União de Leiria",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/rrvwzm1724861650.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/bd9ohv1719887142.png",
-      "strLeague": "Portuguese LigaPro",
-      "strTimestamp": "2026-12-30T20:15:00"
     },
     "2942993": {
       "idEvent": "2942993",
@@ -1750,17 +1746,6 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ar5zft1781239007.png",
       "strLeague": "Israeli Premier League",
       "strTimestamp": "2026-12-30T18:30:00"
-    },
-    "2942992": {
-      "idEvent": "2942992",
-      "idHomeTeam": "136187",
-      "idAwayTeam": "152676",
-      "strHomeTeam": "CSA",
-      "strAwayTeam": "América de Propriá",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ekzl671560365911.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/r7vork1754161834.png",
-      "strLeague": "Club Friendlies",
-      "strTimestamp": "2026-12-30T18:15:00"
     }
   },
   "daily_schedule_date": "2026-12-30"
