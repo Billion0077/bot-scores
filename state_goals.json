@@ -241,16 +241,12 @@
       1,
       0
     ],
-    "tsdb2942998": [
-      2,
-      0
-    ],
-    "tsdb2942997": [
-      0,
-      0
-    ],
     "tsdb2648589": [
       1,
+      0
+    ],
+    "tsdb2942998": [
+      2,
       0
     ]
   },
@@ -1713,14 +1709,26 @@
       "deleted": true,
       "skipped": true,
       "created_at": "2026-12-30T23:45:23.800182+00:00"
+    },
+    "401943401": {
+      "post_id": "1468199799703948_122124083769541129",
+      "deleted": false,
+      "created_at": "2026-12-30T23:55:24.291463+00:00"
+    },
+    "401943426": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2026-12-30T23:55:24.291463+00:00"
+    },
+    "401950296": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2026-12-30T23:55:24.291463+00:00"
     }
   },
   "live_posts": [
-    {
-      "post_id": "1468199799703948_122124079269541129",
-      "created_at": "2026-12-30T23:25:22.239427+00:00",
-      "expire_at": "2026-12-30T23:54:22.239427+00:00"
-    },
     {
       "post_id": "1468199799703948_122124079773541129",
       "created_at": "2026-12-30T23:30:23.808750+00:00",
@@ -1745,27 +1753,19 @@
       "post_id": "1468199799703948_122124081795541129",
       "created_at": "2026-12-30T23:50:35.873866+00:00",
       "expire_at": "2026-12-31T00:05:35.873866+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122124083721541129",
+      "created_at": "2026-12-30T23:55:21.289511+00:00",
+      "expire_at": "2026-12-31T00:12:21.289511+00:00"
     }
   ],
   "live_seen": [
-    "tsdb2942998",
-    "tsdb2648589"
+    "tsdb2648589",
+    "tsdb2942998"
   ],
-  "ft_hold": {
-    "tsdb2942997": "2026-12-30T23:55:21.064251+00:00"
-  },
+  "ft_hold": {},
   "tsdb_live": {
-    "2942998": {
-      "idEvent": "2942998",
-      "idHomeTeam": "134747",
-      "idAwayTeam": "142256",
-      "strHomeTeam": "ABC",
-      "strAwayTeam": "Campinense",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/m1ampq1766507477.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/wo1fah1769036541.png",
-      "strLeague": "Club Friendlies",
-      "strTimestamp": "2026-12-30T22:00:00"
-    },
     "2648589": {
       "idEvent": "2648589",
       "idHomeTeam": "142248",
@@ -1776,6 +1776,17 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/jxoxfr1754162062.png",
       "strLeague": "Club Friendlies",
       "strTimestamp": "2026-12-30T22:30:00"
+    },
+    "2942998": {
+      "idEvent": "2942998",
+      "idHomeTeam": "134747",
+      "idAwayTeam": "142256",
+      "strHomeTeam": "ABC",
+      "strAwayTeam": "Campinense",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/m1ampq1766507477.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/wo1fah1769036541.png",
+      "strLeague": "Club Friendlies",
+      "strTimestamp": "2026-12-30T22:00:00"
     }
   },
   "daily_schedule_date": "2026-12-30"
