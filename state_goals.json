@@ -197,6 +197,10 @@
       0,
       2
     ],
+    "tsdb2578803": [
+      0,
+      1
+    ],
     "tsdb2627965": [
       0,
       0
@@ -1488,6 +1492,12 @@
       "deleted": true,
       "skipped": true,
       "created_at": "2026-12-30T13:10:26.949849+00:00"
+    },
+    "tsdb2546213": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2026-12-30T14:20:23.493646+00:00"
     }
   },
   "live_posts": [
@@ -1510,15 +1520,19 @@
       "post_id": "1468199799703948_122123945577541129",
       "created_at": "2026-12-30T14:15:23.209962+00:00",
       "expire_at": "2026-12-30T14:37:23.209962+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123946309541129",
+      "created_at": "2026-12-30T14:20:21.573056+00:00",
+      "expire_at": "2026-12-30T14:49:21.573056+00:00"
     }
   ],
   "live_seen": [
     "tsdb2654304",
     "tsdb2654315",
-    "tsdb2578803",
     "tsdb2578805",
+    "tsdb2578803",
     "tsdb2627965",
-    "tsdb2546213",
     "tsdb2941850",
     "tsdb2941849",
     "tsdb2585598",
@@ -1527,19 +1541,10 @@
     "tsdb2611410",
     "tsdb2580464"
   ],
-  "ft_hold": {},
+  "ft_hold": {
+    "tsdb2546213": "2026-12-30T14:30:21.573013+00:00"
+  },
   "tsdb_live": {
-    "2578803": {
-      "idEvent": "2578803",
-      "idHomeTeam": "141845",
-      "idAwayTeam": "139016",
-      "strHomeTeam": "Al-Minaa",
-      "strAwayTeam": "Al-Shorta",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ih73d51792706401.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/357uy81782794401.png",
-      "strLeague": "Iraqi Premier League",
-      "strTimestamp": "2026-12-30T13:30:00"
-    },
     "2578805": {
       "idEvent": "2578805",
       "idHomeTeam": "141846",
@@ -1661,16 +1666,16 @@
       "strLeague": "Saudi First Division League",
       "strTimestamp": "2026-12-30T12:20:00"
     },
-    "2546213": {
-      "idEvent": "2546213",
-      "idHomeTeam": "139346",
-      "idAwayTeam": "139343",
-      "strHomeTeam": "Kuching City",
-      "strAwayTeam": "Penang",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/49xztr1614887710.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/q4arb31614888155.png",
-      "strLeague": "Malaysian Super League",
-      "strTimestamp": "2026-12-30T12:15:00"
+    "2578803": {
+      "idEvent": "2578803",
+      "idHomeTeam": "141845",
+      "idAwayTeam": "139016",
+      "strHomeTeam": "Al-Minaa",
+      "strAwayTeam": "Al-Shorta",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ih73d51792706401.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/357uy81782794401.png",
+      "strLeague": "Iraqi Premier League",
+      "strTimestamp": "2026-12-30T13:30:00"
     }
   },
   "daily_schedule_date": "2026-12-30"
