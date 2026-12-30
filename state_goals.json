@@ -189,11 +189,15 @@
       1,
       0
     ],
-    "tsdb2493655": [
-      0,
+    "tsdb2942992": [
+      1,
       0
     ],
     "tsdb2493657": [
+      0,
+      0
+    ],
+    "tsdb2493655": [
       0,
       0
     ],
@@ -1502,11 +1506,6 @@
   },
   "live_posts": [
     {
-      "post_id": "1468199799703948_122124013683541129",
-      "created_at": "2026-12-30T18:50:26.033733+00:00",
-      "expire_at": "2026-12-30T19:14:26.033733+00:00"
-    },
-    {
       "post_id": "1468199799703948_122124017463541129",
       "created_at": "2026-12-30T18:55:23.368993+00:00",
       "expire_at": "2026-12-30T19:25:23.368993+00:00"
@@ -1525,24 +1524,49 @@
       "post_id": "1468199799703948_122124020583541129",
       "created_at": "2026-12-30T19:10:20.558120+00:00",
       "expire_at": "2026-12-30T19:31:20.558120+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122124021417541129",
+      "created_at": "2026-12-30T19:15:22.966245+00:00",
+      "expire_at": "2026-12-30T19:44:22.966245+00:00"
     }
   ],
   "live_seen": [
     "tsdb2558951",
     "tsdb2628699",
-    "tsdb2942992",
     "tsdb2942993",
+    "tsdb2942992",
     "tsdb2493653",
-    "tsdb2493655",
     "tsdb2493657",
+    "tsdb2493655",
     "tsdb2653810",
     "tsdb2513059",
     "tsdb2562344"
   ],
-  "ft_hold": {
-    "tsdb2656338": "2026-12-30T19:15:21.034649+00:00"
-  },
+  "ft_hold": {},
   "tsdb_live": {
+    "2562344": {
+      "idEvent": "2562344",
+      "idHomeTeam": "150275",
+      "idAwayTeam": "150276",
+      "strHomeTeam": "Bezana",
+      "strAwayTeam": "Castro",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/sljupy1786078532.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/3vyk4n1734662323.png",
+      "strLeague": "Spanish Tercera Federación Group 3",
+      "strTimestamp": "2026-12-30T19:00:00"
+    },
+    "2942993": {
+      "idEvent": "2942993",
+      "idHomeTeam": "134745",
+      "idAwayTeam": "147314",
+      "strHomeTeam": "Sampaio Corrêa",
+      "strAwayTeam": "Maranhão",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/2jjjlk1701366513.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/rkxo201679387874.png",
+      "strLeague": "Club Friendlies",
+      "strTimestamp": "2026-12-30T19:00:00"
+    },
     "2558951": {
       "idEvent": "2558951",
       "idHomeTeam": "139278",
@@ -1576,38 +1600,27 @@
       "strLeague": "Israeli Premier League",
       "strTimestamp": "2026-12-30T18:30:00"
     },
-    "2942992": {
-      "idEvent": "2942992",
-      "idHomeTeam": "136187",
-      "idAwayTeam": "152676",
-      "strHomeTeam": "CSA",
-      "strAwayTeam": "América de Propriá",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ekzl671560365911.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/r7vork1754161834.png",
-      "strLeague": "Club Friendlies",
-      "strTimestamp": "2026-12-30T18:15:00"
+    "2493657": {
+      "idEvent": "2493657",
+      "idHomeTeam": "134796",
+      "idAwayTeam": "134124",
+      "strHomeTeam": "Hapoel Ramat Gan",
+      "strAwayTeam": "Hapoel Tel-Aviv",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/p7r2td1781805776.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/19siqf1781239772.png",
+      "strLeague": "Israeli Premier League",
+      "strTimestamp": "2026-12-30T18:00:00"
     },
-    "2562344": {
-      "idEvent": "2562344",
-      "idHomeTeam": "150275",
-      "idAwayTeam": "150276",
-      "strHomeTeam": "Bezana",
-      "strAwayTeam": "Castro",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/sljupy1786078532.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/3vyk4n1734662323.png",
-      "strLeague": "Spanish Tercera Federación Group 3",
-      "strTimestamp": "2026-12-30T19:00:00"
-    },
-    "2942993": {
-      "idEvent": "2942993",
-      "idHomeTeam": "134745",
-      "idAwayTeam": "147314",
-      "strHomeTeam": "Sampaio Corrêa",
-      "strAwayTeam": "Maranhão",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/2jjjlk1701366513.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/rkxo201679387874.png",
-      "strLeague": "Club Friendlies",
-      "strTimestamp": "2026-12-30T19:00:00"
+    "2653810": {
+      "idEvent": "2653810",
+      "idHomeTeam": "136402",
+      "idAwayTeam": "136403",
+      "strHomeTeam": "Wydad Casablanca",
+      "strAwayTeam": "FAR Rabat",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/vio4271750784379.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/jkjp961777421509.png",
+      "strLeague": "Moroccan Championship",
+      "strTimestamp": "2026-12-30T18:00:00"
     },
     "2513059": {
       "idEvent": "2513059",
@@ -1631,27 +1644,16 @@
       "strLeague": "Israeli Premier League",
       "strTimestamp": "2026-12-30T17:45:00"
     },
-    "2493657": {
-      "idEvent": "2493657",
-      "idHomeTeam": "134796",
-      "idAwayTeam": "134124",
-      "strHomeTeam": "Hapoel Ramat Gan",
-      "strAwayTeam": "Hapoel Tel-Aviv",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/p7r2td1781805776.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/19siqf1781239772.png",
-      "strLeague": "Israeli Premier League",
-      "strTimestamp": "2026-12-30T18:00:00"
-    },
-    "2653810": {
-      "idEvent": "2653810",
-      "idHomeTeam": "136402",
-      "idAwayTeam": "136403",
-      "strHomeTeam": "Wydad Casablanca",
-      "strAwayTeam": "FAR Rabat",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/vio4271750784379.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/jkjp961777421509.png",
-      "strLeague": "Moroccan Championship",
-      "strTimestamp": "2026-12-30T18:00:00"
+    "2942992": {
+      "idEvent": "2942992",
+      "idHomeTeam": "136187",
+      "idAwayTeam": "152676",
+      "strHomeTeam": "CSA",
+      "strAwayTeam": "América de Propriá",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ekzl671560365911.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/r7vork1754161834.png",
+      "strLeague": "Club Friendlies",
+      "strTimestamp": "2026-12-30T18:15:00"
     }
   },
   "daily_schedule_date": "2026-12-30"
