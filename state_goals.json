@@ -277,11 +277,6 @@
       "deleted": true,
       "skipped": true
     },
-    "tsdb2553708": {
-      "post_id": "1468199799703948_122123121033541129",
-      "deleted": false,
-      "created_at": "2026-12-27T15:15:23.790303+00:00"
-    },
     "401899471": {
       "post_id": null,
       "deleted": true,
@@ -1545,11 +1540,6 @@
       "expire_at": "2026-12-30T15:18:28.222266+00:00"
     },
     {
-      "post_id": "1468199799703948_122123954541541129",
-      "created_at": "2026-12-30T14:55:51.726381+00:00",
-      "expire_at": "2026-12-30T15:13:51.726381+00:00"
-    },
-    {
       "post_id": "1468199799703948_122123956011541129",
       "created_at": "2026-12-30T15:00:37.004910+00:00",
       "expire_at": "2026-12-30T15:27:37.004910+00:00"
@@ -1563,6 +1553,11 @@
       "post_id": "1468199799703948_122123958741541129",
       "created_at": "2026-12-30T15:10:30.067890+00:00",
       "expire_at": "2026-12-30T15:30:30.067890+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122123960583541129",
+      "created_at": "2026-12-30T15:15:45.880322+00:00",
+      "expire_at": "2026-12-30T15:38:45.880322+00:00"
     }
   ],
   "live_seen": [
@@ -1574,24 +1569,20 @@
     "tsdb2590969"
   ],
   "ft_hold": {
-    "tsdb2627965": "2026-12-30T15:10:37.004846+00:00",
-    "tsdb2654315": "2026-12-30T15:15:25.473119+00:00",
-    "tsdb2654304": "2026-12-30T15:15:25.473119+00:00",
-    "tsdb2585598": "2026-12-30T15:15:25.473119+00:00",
     "tsdb2941850": "2026-12-30T15:20:30.067838+00:00",
     "tsdb2580464": "2026-12-30T15:20:30.067838+00:00"
   },
   "tsdb_live": {
-    "2548438": {
-      "idEvent": "2548438",
-      "idHomeTeam": "137854",
-      "idAwayTeam": "150643",
-      "strHomeTeam": "Al-Adalah",
-      "strAwayTeam": "Al-Zulfi",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ugjap61737684503.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/jc0zbl1795449403.png",
-      "strLeague": "Saudi First Division League",
-      "strTimestamp": "2026-12-30T14:40:00"
+    "2590969": {
+      "idEvent": "2590969",
+      "idHomeTeam": "145552",
+      "idAwayTeam": "145556",
+      "strHomeTeam": "Entebbe UPPC",
+      "strAwayTeam": "SC Villa",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/sx92du1787593904.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/75vbkt1674458196.png",
+      "strLeague": "Ugandan Premier League",
+      "strTimestamp": "2026-12-30T15:00:00"
     },
     "2628710": {
       "idEvent": "2628710",
@@ -1604,6 +1595,17 @@
       "strLeague": "Cameroonian Elite One",
       "strTimestamp": "2026-12-30T14:30:00"
     },
+    "2548438": {
+      "idEvent": "2548438",
+      "idHomeTeam": "137854",
+      "idAwayTeam": "150643",
+      "strHomeTeam": "Al-Adalah",
+      "strAwayTeam": "Al-Zulfi",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ugjap61737684503.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/jc0zbl1795449403.png",
+      "strLeague": "Saudi First Division League",
+      "strTimestamp": "2026-12-30T14:40:00"
+    },
     "2628707": {
       "idEvent": "2628707",
       "idHomeTeam": "140648",
@@ -1614,17 +1616,6 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8tbxbo1793160693.png",
       "strLeague": "Cameroonian Elite One",
       "strTimestamp": "2026-12-30T14:30:00"
-    },
-    "2590969": {
-      "idEvent": "2590969",
-      "idHomeTeam": "145552",
-      "idAwayTeam": "145556",
-      "strHomeTeam": "Entebbe UPPC",
-      "strAwayTeam": "SC Villa",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/sx92du1787593904.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/75vbkt1674458196.png",
-      "strLeague": "Ugandan Premier League",
-      "strTimestamp": "2026-12-30T15:00:00"
     },
     "2578805": {
       "idEvent": "2578805",
