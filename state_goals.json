@@ -81,11 +81,11 @@
       0,
       0
     ],
-    "tsdb2578808": [
+    "tsdb2578807": [
       1,
       1
     ],
-    "tsdb2578807": [
+    "tsdb2578808": [
       1,
       1
     ],
@@ -1600,6 +1600,12 @@
       "post_id": "1468199799703948_122124193161541129",
       "deleted": false,
       "created_at": "2026-12-31T13:15:36.976555+00:00"
+    },
+    "tsdb2578808": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2026-12-31T13:20:25.786755+00:00"
     }
   },
   "live_posts": [
@@ -1627,11 +1633,15 @@
       "post_id": "1468199799703948_122124193107541129",
       "created_at": "2026-12-31T13:15:35.160320+00:00",
       "expire_at": "2026-12-31T13:43:35.160320+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122124194175541129",
+      "created_at": "2026-12-31T13:20:22.503838+00:00",
+      "expire_at": "2026-12-31T13:40:22.503838+00:00"
     }
   ],
   "live_seen": [
     "401900844",
-    "tsdb2578808",
     "tsdb2578807",
     "tsdb2627967",
     "tsdb2941852",
@@ -1642,7 +1652,8 @@
     "tsdb2513842"
   ],
   "ft_hold": {
-    "tsdb2618234": "2026-12-31T13:25:35.160277+00:00"
+    "tsdb2618234": "2026-12-31T13:25:35.160277+00:00",
+    "tsdb2578808": "2026-12-31T13:30:22.503797+00:00"
   },
   "tsdb_live": {
     "2585567": {
@@ -1721,17 +1732,6 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/kczgws1753204656.png",
       "strLeague": "Jordanian Pro League",
       "strTimestamp": "2026-12-31T12:00:00"
-    },
-    "2578808": {
-      "idEvent": "2578808",
-      "idHomeTeam": "147067",
-      "idAwayTeam": "141843",
-      "strHomeTeam": "Duhok",
-      "strAwayTeam": "Al-Kahrabaa",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/4j4o8h1727195057.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/rba8g11727195828.png",
-      "strLeague": "Iraqi Premier League",
-      "strTimestamp": "2026-12-31T11:15:00"
     },
     "2578807": {
       "idEvent": "2578807",
