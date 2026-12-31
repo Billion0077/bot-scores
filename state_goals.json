@@ -89,6 +89,10 @@
       0,
       0
     ],
+    "tsdb2578806": [
+      1,
+      1
+    ],
     "tsdb2941853": [
       0,
       0
@@ -162,29 +166,6 @@
       "post_id": null,
       "deleted": true,
       "skipped": true
-    },
-    "401889124": {
-      "post_id": "1468199799703948_122123425035541129",
-      "deleted": false,
-      "created_at": "2026-12-28T16:55:27.421408+00:00"
-    },
-    "401889118": {
-      "post_id": null,
-      "deleted": true,
-      "skipped": true,
-      "created_at": "2026-12-28T16:55:27.421408+00:00"
-    },
-    "401889115": {
-      "post_id": null,
-      "deleted": true,
-      "skipped": true,
-      "created_at": "2026-12-28T16:55:27.421408+00:00"
-    },
-    "tsdb2548432": {
-      "post_id": null,
-      "deleted": true,
-      "skipped": true,
-      "created_at": "2026-12-28T16:55:27.421408+00:00"
     },
     "401889410": {
       "post_id": "1468199799703948_122123426877541129",
@@ -1620,16 +1601,6 @@
   },
   "live_posts": [
     {
-      "post_id": "1468199799703948_122124238761541129",
-      "created_at": "2026-12-31T16:25:24.350623+00:00",
-      "expire_at": "2026-12-31T16:51:24.350623+00:00"
-    },
-    {
-      "post_id": "1468199799703948_122124239733541129",
-      "created_at": "2026-12-31T16:30:30.836131+00:00",
-      "expire_at": "2026-12-31T16:50:30.836131+00:00"
-    },
-    {
       "post_id": "1468199799703948_122124240933541129",
       "created_at": "2026-12-31T16:35:28.038985+00:00",
       "expire_at": "2026-12-31T16:56:28.038985+00:00"
@@ -1648,6 +1619,11 @@
       "post_id": "1468199799703948_122124244077541129",
       "created_at": "2026-12-31T16:50:18.758888+00:00",
       "expire_at": "2026-12-31T17:07:18.758888+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122124244947541129",
+      "created_at": "2026-12-31T16:55:30.368862+00:00",
+      "expire_at": "2026-12-31T17:13:30.368862+00:00"
     }
   ],
   "live_seen": [
@@ -1657,17 +1633,6 @@
   ],
   "ft_hold": {},
   "tsdb_live": {
-    "2578806": {
-      "idEvent": "2578806",
-      "idHomeTeam": "141856",
-      "idAwayTeam": "147068",
-      "strHomeTeam": "Naft Maysan",
-      "strAwayTeam": "Karbala",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8doxgo1624721459.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/zd1uip1727195261.png",
-      "strLeague": "Iraqi Premier League",
-      "strTimestamp": "2026-12-31T16:00:00"
-    },
     "2941853": {
       "idEvent": "2941853",
       "idHomeTeam": "145464",
@@ -1678,6 +1643,17 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/bouk9m1724605942.png",
       "strLeague": "Oman Professional League",
       "strTimestamp": "2026-12-31T15:20:00"
+    },
+    "2578806": {
+      "idEvent": "2578806",
+      "idHomeTeam": "141856",
+      "idAwayTeam": "147068",
+      "strHomeTeam": "Naft Maysan",
+      "strAwayTeam": "Karbala",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8doxgo1624721459.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/zd1uip1727195261.png",
+      "strLeague": "Iraqi Premier League",
+      "strTimestamp": "2026-12-31T16:00:00"
     }
   },
   "daily_schedule_date": "2026-12-31"
