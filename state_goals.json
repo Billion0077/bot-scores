@@ -61,6 +61,10 @@
       1,
       0
     ],
+    "401900842": [
+      0,
+      1
+    ],
     "401955589": [
       0,
       1
@@ -158,11 +162,6 @@
       "post_id": null,
       "deleted": true,
       "skipped": true
-    },
-    "tsdb2940799": {
-      "post_id": "1468199799703948_122123406993541129",
-      "deleted": false,
-      "created_at": "2026-12-28T16:05:27.140052+00:00"
     },
     "401889124": {
       "post_id": "1468199799703948_122123425035541129",
@@ -1634,15 +1633,32 @@
       "post_id": "1468199799703948_122124234105541129",
       "created_at": "2026-12-31T16:00:27.974464+00:00",
       "expire_at": "2026-12-31T16:20:27.974464+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122124234903541129",
+      "created_at": "2026-12-31T16:05:23.789207+00:00",
+      "expire_at": "2026-12-31T16:34:23.789207+00:00"
     }
   ],
   "live_seen": [
     "401900842",
+    "tsdb2578806",
     "tsdb2941853",
     "tsdb2513841"
   ],
   "ft_hold": {},
   "tsdb_live": {
+    "2578806": {
+      "idEvent": "2578806",
+      "idHomeTeam": "141856",
+      "idAwayTeam": "147068",
+      "strHomeTeam": "Naft Maysan",
+      "strAwayTeam": "Karbala",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8doxgo1624721459.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/zd1uip1727195261.png",
+      "strLeague": "Iraqi Premier League",
+      "strTimestamp": "2026-12-31T16:00:00"
+    },
     "2941853": {
       "idEvent": "2941853",
       "idHomeTeam": "145464",
