@@ -1560,11 +1560,6 @@
       "expire_at": "2026-12-31T00:12:21.064308+00:00"
     },
     {
-      "post_id": "1468199799703948_122124081795541129",
-      "created_at": "2026-12-30T23:50:35.873866+00:00",
-      "expire_at": "2026-12-31T00:05:35.873866+00:00"
-    },
-    {
       "post_id": "1468199799703948_122124083721541129",
       "created_at": "2026-12-30T23:55:21.289511+00:00",
       "expire_at": "2026-12-31T00:12:21.289511+00:00"
@@ -1578,13 +1573,30 @@
       "post_id": "1468199799703948_122124085155541129",
       "created_at": "2026-12-31T00:05:29.367227+00:00",
       "expire_at": "2026-12-31T00:34:29.367227+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122124085887541129",
+      "created_at": "2026-12-31T00:10:21.168597+00:00",
+      "expire_at": "2026-12-31T00:32:21.168597+00:00"
     }
   ],
   "live_seen": [
-    "tsdb2648589"
+    "tsdb2648589",
+    "tsdb2942999"
   ],
   "ft_hold": {},
   "tsdb_live": {
+    "2942999": {
+      "idEvent": "2942999",
+      "idHomeTeam": "139116",
+      "idAwayTeam": "147205",
+      "strHomeTeam": "Waterhouse",
+      "strAwayTeam": "Phoenix Chapelton Maroons",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/a3feu21582145219.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/31h9ak1789228337.png",
+      "strLeague": "Jamaican Premier League",
+      "strTimestamp": "2026-12-31T00:00:00"
+    },
     "2648589": {
       "idEvent": "2648589",
       "idHomeTeam": "142248",
