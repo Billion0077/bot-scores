@@ -57,6 +57,10 @@
       1,
       0
     ],
+    "401900844": [
+      1,
+      0
+    ],
     "401955589": [
       0,
       1
@@ -186,11 +190,6 @@
       "post_id": null,
       "deleted": true,
       "skipped": true
-    },
-    "tsdb2577340": {
-      "post_id": "1468199799703948_122123369289541129",
-      "deleted": false,
-      "created_at": "2026-12-28T14:00:31.830413+00:00"
     },
     "tsdb2608821": {
       "post_id": "1468199799703948_122123376177541129",
@@ -1636,6 +1635,11 @@
       "deleted": true,
       "skipped": true,
       "created_at": "2026-12-31T13:25:28.240529+00:00"
+    },
+    "tsdb2627967": {
+      "post_id": "1468199799703948_122124203097541129",
+      "deleted": false,
+      "created_at": "2026-12-31T14:00:36.212462+00:00"
     }
   },
   "live_posts": [
@@ -1658,12 +1662,16 @@
       "post_id": "1468199799703948_122124202143541129",
       "created_at": "2026-12-31T13:55:35.518113+00:00",
       "expire_at": "2026-12-31T14:10:35.518113+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122124203055541129",
+      "created_at": "2026-12-31T14:00:33.955879+00:00",
+      "expire_at": "2026-12-31T14:15:33.955879+00:00"
     }
   ],
   "live_seen": [
     "401900844",
     "tsdb2578810",
-    "tsdb2627967",
     "tsdb2941852",
     "tsdb2585567",
     "tsdb2548437",
@@ -1671,7 +1679,9 @@
     "tsdb2513845",
     "tsdb2513842"
   ],
-  "ft_hold": {},
+  "ft_hold": {
+    "tsdb2627967": "2026-12-31T14:10:33.955838+00:00"
+  },
   "tsdb_live": {
     "2578810": {
       "idEvent": "2578810",
@@ -1738,17 +1748,6 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xvziqc1747283834.png",
       "strLeague": "Welsh Cymru Premier",
       "strTimestamp": "2026-12-31T12:30:00"
-    },
-    "2627967": {
-      "idEvent": "2627967",
-      "idHomeTeam": "156693",
-      "idAwayTeam": "142132",
-      "strHomeTeam": "Dougra",
-      "strAwayTeam": "Al-Ramtha",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/oin4hz1786985757.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/kczgws1753204656.png",
-      "strLeague": "Jordanian Pro League",
-      "strTimestamp": "2026-12-31T12:00:00"
     },
     "2585567": {
       "idEvent": "2585567",
