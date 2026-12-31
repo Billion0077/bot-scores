@@ -105,6 +105,10 @@
       0,
       1
     ],
+    "tsdb2513845": [
+      0,
+      1
+    ],
     "tsdb2513842": [
       3,
       1
@@ -112,10 +116,6 @@
     "tsdb2513840": [
       2,
       0
-    ],
-    "tsdb2513845": [
-      0,
-      1
     ]
   },
   "recap": {
@@ -1632,14 +1632,21 @@
       "post_id": "1468199799703948_122124203097541129",
       "deleted": false,
       "created_at": "2026-12-31T14:00:36.212462+00:00"
+    },
+    "tsdb2513842": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2026-12-31T14:35:25.054526+00:00"
+    },
+    "tsdb2513840": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2026-12-31T14:35:25.054526+00:00"
     }
   },
   "live_posts": [
-    {
-      "post_id": "1468199799703948_122124206733541129",
-      "created_at": "2026-12-31T14:10:20.067696+00:00",
-      "expire_at": "2026-12-31T14:34:20.067696+00:00"
-    },
     {
       "post_id": "1468199799703948_122124208383541129",
       "created_at": "2026-12-31T14:15:28.705744+00:00",
@@ -1659,6 +1666,11 @@
       "post_id": "1468199799703948_122124214263541129",
       "created_at": "2026-12-31T14:30:25.552451+00:00",
       "expire_at": "2026-12-31T14:52:25.552451+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122124215733541129",
+      "created_at": "2026-12-31T14:35:22.760702+00:00",
+      "expire_at": "2026-12-31T15:05:22.760702+00:00"
     }
   ],
   "live_seen": [
@@ -1667,12 +1679,25 @@
     "tsdb2941852",
     "tsdb2585567",
     "tsdb2548437",
-    "tsdb2513842",
-    "tsdb2513840",
+    "tsdb2513841",
     "tsdb2513845"
   ],
-  "ft_hold": {},
+  "ft_hold": {
+    "tsdb2513842": "2026-12-31T14:45:22.760656+00:00",
+    "tsdb2513840": "2026-12-31T14:45:22.760656+00:00"
+  },
   "tsdb_live": {
+    "2513841": {
+      "idEvent": "2513841",
+      "idHomeTeam": "142529",
+      "idAwayTeam": "142403",
+      "strHomeTeam": "Ammanford",
+      "strAwayTeam": "Trefelin BGC",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/wycrqi1719252060.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/6rdy911625862673.png",
+      "strLeague": "Welsh Cymru Premier",
+      "strTimestamp": "2026-12-31T14:30:00"
+    },
     "2585567": {
       "idEvent": "2585567",
       "idHomeTeam": "145573",
@@ -1705,28 +1730,6 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/onv6m81733372509.png",
       "strLeague": "Saudi First Division League",
       "strTimestamp": "2026-12-31T12:40:00"
-    },
-    "2513842": {
-      "idEvent": "2513842",
-      "idHomeTeam": "134312",
-      "idAwayTeam": "142391",
-      "strHomeTeam": "The New Saints",
-      "strAwayTeam": "Holywell Town",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/rxbv2i1689313887.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xvziqc1747283834.png",
-      "strLeague": "Welsh Cymru Premier",
-      "strTimestamp": "2026-12-31T12:30:00"
-    },
-    "2513840": {
-      "idEvent": "2513840",
-      "idHomeTeam": "136784",
-      "idAwayTeam": "136782",
-      "strHomeTeam": "Cardiff Metropolitan University",
-      "strAwayTeam": "Barry Town United",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/w9owit1781847392.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/jeww2q1689314594.png",
-      "strLeague": "Welsh Cymru Premier",
-      "strTimestamp": "2026-12-31T12:30:00"
     },
     "2513845": {
       "idEvent": "2513845",
