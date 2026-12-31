@@ -155,17 +155,6 @@
       "deleted": true,
       "skipped": true
     },
-    "tsdb2561199": {
-      "post_id": "1468199799703948_122123468415541129",
-      "deleted": false,
-      "created_at": "2026-12-28T20:05:26.958192+00:00"
-    },
-    "tsdb2561197": {
-      "post_id": null,
-      "deleted": true,
-      "skipped": true,
-      "created_at": "2026-12-28T20:10:24.077446+00:00"
-    },
     "401885355": {
       "post_id": "1468199799703948_122123474355541129",
       "deleted": false,
@@ -1300,11 +1289,16 @@
       "post_id": "1468199799703948_122124279663541129",
       "created_at": "2026-12-31T20:05:23.590662+00:00",
       "expire_at": "2026-12-31T20:22:23.590662+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122124280617541129",
+      "created_at": "2026-12-31T20:10:21.965088+00:00",
+      "expire_at": "2026-12-31T20:33:21.965088+00:00"
     }
   ],
   "live_seen": [
-    "tsdb2943262",
     "tsdb2943263",
+    "tsdb2943262",
     "tsdb2943264",
     "tsdb2656342"
   ],
@@ -1321,17 +1315,6 @@
       "strLeague": "Mauritania Premier League",
       "strTimestamp": "2026-12-31T19:50:00"
     },
-    "2943262": {
-      "idEvent": "2943262",
-      "idHomeTeam": "139009",
-      "idAwayTeam": "141863",
-      "strHomeTeam": "Portmore United",
-      "strAwayTeam": "Arnett Gardens",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8rgg2z1580932547.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/3dnp6t1624889061.png",
-      "strLeague": "Jamaican Premier League",
-      "strTimestamp": "2026-12-31T20:00:00"
-    },
     "2943263": {
       "idEvent": "2943263",
       "idHomeTeam": "149293",
@@ -1340,6 +1323,17 @@
       "strAwayTeam": "Molynes United",
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/7t3pxc1726257381.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/bf6jsb1624889079.png",
+      "strLeague": "Jamaican Premier League",
+      "strTimestamp": "2026-12-31T20:00:00"
+    },
+    "2943262": {
+      "idEvent": "2943262",
+      "idHomeTeam": "139009",
+      "idAwayTeam": "141863",
+      "strHomeTeam": "Portmore United",
+      "strAwayTeam": "Arnett Gardens",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8rgg2z1580932547.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/3dnp6t1624889061.png",
       "strLeague": "Jamaican Premier League",
       "strTimestamp": "2026-12-31T20:00:00"
     },
