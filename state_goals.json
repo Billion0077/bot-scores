@@ -1617,6 +1617,11 @@
       "post_id": "1468199799703948_122124189837541129",
       "created_at": "2026-12-31T13:00:27.634728+00:00",
       "expire_at": "2026-12-31T13:29:27.634728+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122124191001541129",
+      "created_at": "2026-12-31T13:05:17.124653+00:00",
+      "expire_at": "2026-12-31T13:30:17.124653+00:00"
     }
   ],
   "live_seen": [
@@ -1624,6 +1629,7 @@
     "tsdb2578808",
     "tsdb2627967",
     "tsdb2941852",
+    "tsdb2585567",
     "tsdb2548437",
     "tsdb2618234",
     "tsdb2513840",
@@ -1689,6 +1695,28 @@
       "strLeague": "Welsh Cymru Premier",
       "strTimestamp": "2026-12-31T12:30:00"
     },
+    "2585567": {
+      "idEvent": "2585567",
+      "idHomeTeam": "145573",
+      "idAwayTeam": "140635",
+      "strHomeTeam": "Bugesera",
+      "strAwayTeam": "APR",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/gug97o1764193721.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/e746pu1764193505.png",
+      "strLeague": "Rwandan National Soccer League",
+      "strTimestamp": "2026-12-31T13:00:00"
+    },
+    "2627967": {
+      "idEvent": "2627967",
+      "idHomeTeam": "156693",
+      "idAwayTeam": "142132",
+      "strHomeTeam": "Dougra",
+      "strAwayTeam": "Al-Ramtha",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/oin4hz1786985757.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/kczgws1753204656.png",
+      "strLeague": "Jordanian Pro League",
+      "strTimestamp": "2026-12-31T12:00:00"
+    },
     "2578807": {
       "idEvent": "2578807",
       "idHomeTeam": "141844",
@@ -1721,17 +1749,6 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ezr4i11777225790.png",
       "strLeague": "Syrian Premier League",
       "strTimestamp": "2026-12-31T11:00:00"
-    },
-    "2627967": {
-      "idEvent": "2627967",
-      "idHomeTeam": "156693",
-      "idAwayTeam": "142132",
-      "strHomeTeam": "Dougra",
-      "strAwayTeam": "Al-Ramtha",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/oin4hz1786985757.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/kczgws1753204656.png",
-      "strLeague": "Jordanian Pro League",
-      "strTimestamp": "2026-12-31T12:00:00"
     }
   },
   "daily_schedule_date": "2026-12-31"
