@@ -1590,11 +1590,6 @@
   },
   "live_posts": [
     {
-      "post_id": "1468199799703948_122124181881541129",
-      "created_at": "2026-12-31T12:10:20.672148+00:00",
-      "expire_at": "2026-12-31T12:39:20.672148+00:00"
-    },
-    {
       "post_id": "1468199799703948_122124183531541129",
       "created_at": "2026-12-31T12:20:24.992136+00:00",
       "expire_at": "2026-12-31T12:47:24.992136+00:00"
@@ -1608,6 +1603,11 @@
       "post_id": "1468199799703948_122124185361541129",
       "created_at": "2026-12-31T12:35:24.894951+00:00",
       "expire_at": "2026-12-31T12:57:24.894951+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122124186153541129",
+      "created_at": "2026-12-31T12:40:22.804050+00:00",
+      "expire_at": "2026-12-31T13:06:22.804050+00:00"
     }
   ],
   "live_seen": [
@@ -1616,22 +1616,12 @@
     "tsdb2578808",
     "tsdb2627967",
     "tsdb2618234",
+    "tsdb2513840",
     "tsdb2513845",
     "tsdb2513842"
   ],
   "ft_hold": {},
   "tsdb_live": {
-    "2513845": {
-      "idEvent": "2513845",
-      "idHomeTeam": "135902",
-      "idAwayTeam": "136786",
-      "strHomeTeam": "Airbus UK Broughton",
-      "strAwayTeam": "Connah's Quay Nomads",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/u3ymno1505758019.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/w2zhrr1689313681.png",
-      "strLeague": "Welsh Cymru Premier",
-      "strTimestamp": "2026-12-31T12:30:00"
-    },
     "2627967": {
       "idEvent": "2627967",
       "idHomeTeam": "156693",
@@ -1642,6 +1632,28 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/kczgws1753204656.png",
       "strLeague": "Jordanian Pro League",
       "strTimestamp": "2026-12-31T12:00:00"
+    },
+    "2513840": {
+      "idEvent": "2513840",
+      "idHomeTeam": "136784",
+      "idAwayTeam": "136782",
+      "strHomeTeam": "Cardiff Metropolitan University",
+      "strAwayTeam": "Barry Town United",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/w9owit1781847392.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/jeww2q1689314594.png",
+      "strLeague": "Welsh Cymru Premier",
+      "strTimestamp": "2026-12-31T12:30:00"
+    },
+    "2513845": {
+      "idEvent": "2513845",
+      "idHomeTeam": "135902",
+      "idAwayTeam": "136786",
+      "strHomeTeam": "Airbus UK Broughton",
+      "strAwayTeam": "Connah's Quay Nomads",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/u3ymno1505758019.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/w2zhrr1689313681.png",
+      "strLeague": "Welsh Cymru Premier",
+      "strTimestamp": "2026-12-31T12:30:00"
     },
     "2513842": {
       "idEvent": "2513842",
