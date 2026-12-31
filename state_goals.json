@@ -89,6 +89,10 @@
       1,
       1
     ],
+    "tsdb2627967": [
+      0,
+      0
+    ],
     "tsdb2618234": [
       0,
       0
@@ -1590,11 +1594,6 @@
   },
   "live_posts": [
     {
-      "post_id": "1468199799703948_122124183531541129",
-      "created_at": "2026-12-31T12:20:24.992136+00:00",
-      "expire_at": "2026-12-31T12:47:24.992136+00:00"
-    },
-    {
       "post_id": "1468199799703948_122124184347541129",
       "created_at": "2026-12-31T12:25:18.104690+00:00",
       "expire_at": "2026-12-31T12:51:18.104690+00:00"
@@ -1613,6 +1612,11 @@
       "post_id": "1468199799703948_122124187041541129",
       "created_at": "2026-12-31T12:45:21.945590+00:00",
       "expire_at": "2026-12-31T13:00:21.945590+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122124188199541129",
+      "created_at": "2026-12-31T12:50:21.161100+00:00",
+      "expire_at": "2026-12-31T13:05:21.161100+00:00"
     }
   ],
   "live_seen": [
@@ -1620,6 +1624,7 @@
     "tsdb2578807",
     "tsdb2578808",
     "tsdb2627967",
+    "tsdb2941852",
     "tsdb2548437",
     "tsdb2618234",
     "tsdb2513840",
@@ -1661,6 +1666,17 @@
       "strLeague": "Welsh Cymru Premier",
       "strTimestamp": "2026-12-31T12:30:00"
     },
+    "2941852": {
+      "idEvent": "2941852",
+      "idHomeTeam": "139527",
+      "idAwayTeam": "139526",
+      "strHomeTeam": "Sur",
+      "strAwayTeam": "Dhofar",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ztq6i61724605588.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/y7qt4x1754026732.png",
+      "strLeague": "Oman Professional League",
+      "strTimestamp": "2026-12-31T12:45:00"
+    },
     "2548437": {
       "idEvent": "2548437",
       "idHomeTeam": "137852",
@@ -1671,17 +1687,6 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/onv6m81733372509.png",
       "strLeague": "Saudi First Division League",
       "strTimestamp": "2026-12-31T12:40:00"
-    },
-    "2627967": {
-      "idEvent": "2627967",
-      "idHomeTeam": "156693",
-      "idAwayTeam": "142132",
-      "strHomeTeam": "Dougra",
-      "strAwayTeam": "Al-Ramtha",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/oin4hz1786985757.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/kczgws1753204656.png",
-      "strLeague": "Jordanian Pro League",
-      "strTimestamp": "2026-12-31T12:00:00"
     },
     "2578807": {
       "idEvent": "2578807",
@@ -1715,6 +1720,17 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ezr4i11777225790.png",
       "strLeague": "Syrian Premier League",
       "strTimestamp": "2026-12-31T11:00:00"
+    },
+    "2627967": {
+      "idEvent": "2627967",
+      "idHomeTeam": "156693",
+      "idAwayTeam": "142132",
+      "strHomeTeam": "Dougra",
+      "strAwayTeam": "Al-Ramtha",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/oin4hz1786985757.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/kczgws1753204656.png",
+      "strLeague": "Jordanian Pro League",
+      "strTimestamp": "2026-12-31T12:00:00"
     }
   },
   "daily_schedule_date": "2026-12-31"
