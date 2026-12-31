@@ -85,6 +85,14 @@
       0,
       0
     ],
+    "tsdb2943265": [
+      0,
+      0
+    ],
+    "tsdb2943262": [
+      1,
+      0
+    ],
     "tsdb2943263": [
       1,
       0
@@ -92,14 +100,6 @@
     "tsdb2943264": [
       1,
       1
-    ],
-    "tsdb2943262": [
-      1,
-      0
-    ],
-    "tsdb2943265": [
-      0,
-      0
     ],
     "tsdb2656342": [
       0,
@@ -1287,16 +1287,6 @@
   },
   "live_posts": [
     {
-      "post_id": "1468199799703948_122124285939541129",
-      "created_at": "2026-12-31T20:50:29.533224+00:00",
-      "expire_at": "2026-12-31T21:12:29.533224+00:00"
-    },
-    {
-      "post_id": "1468199799703948_122124286683541129",
-      "created_at": "2026-12-31T20:55:20.031391+00:00",
-      "expire_at": "2026-12-31T21:14:20.031391+00:00"
-    },
-    {
       "post_id": "1468199799703948_122124287541541129",
       "created_at": "2026-12-31T21:00:30.419783+00:00",
       "expire_at": "2026-12-31T21:27:30.419783+00:00"
@@ -1310,17 +1300,44 @@
       "post_id": "1468199799703948_122124288801541129",
       "created_at": "2026-12-31T21:10:23.210743+00:00",
       "expire_at": "2026-12-31T21:32:23.210743+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122124289635541129",
+      "created_at": "2026-12-31T21:15:17.078461+00:00",
+      "expire_at": "2026-12-31T21:35:17.078461+00:00"
     }
   ],
   "live_seen": [
+    "tsdb2943265",
+    "tsdb2943262",
     "tsdb2943263",
     "tsdb2943264",
-    "tsdb2943262",
-    "tsdb2943265",
     "tsdb2656342"
   ],
   "ft_hold": {},
   "tsdb_live": {
+    "2943265": {
+      "idEvent": "2943265",
+      "idHomeTeam": "141864",
+      "idAwayTeam": "141868",
+      "strHomeTeam": "Cavalier",
+      "strAwayTeam": "Mount Pleasant",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ij6fwe1624889066.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/jdypva1624889083.png",
+      "strLeague": "Jamaican Premier League",
+      "strTimestamp": "2026-12-31T20:00:00"
+    },
+    "2943262": {
+      "idEvent": "2943262",
+      "idHomeTeam": "139009",
+      "idAwayTeam": "141863",
+      "strHomeTeam": "Portmore United",
+      "strAwayTeam": "Arnett Gardens",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8rgg2z1580932547.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/3dnp6t1624889061.png",
+      "strLeague": "Jamaican Premier League",
+      "strTimestamp": "2026-12-31T20:00:00"
+    },
     "2943263": {
       "idEvent": "2943263",
       "idHomeTeam": "149293",
@@ -1353,28 +1370,6 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/icyjqt1759165072.png",
       "strLeague": "Mauritania Premier League",
       "strTimestamp": "2026-12-31T19:50:00"
-    },
-    "2943262": {
-      "idEvent": "2943262",
-      "idHomeTeam": "139009",
-      "idAwayTeam": "141863",
-      "strHomeTeam": "Portmore United",
-      "strAwayTeam": "Arnett Gardens",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8rgg2z1580932547.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/3dnp6t1624889061.png",
-      "strLeague": "Jamaican Premier League",
-      "strTimestamp": "2026-12-31T20:00:00"
-    },
-    "2943265": {
-      "idEvent": "2943265",
-      "idHomeTeam": "141864",
-      "idAwayTeam": "141868",
-      "strHomeTeam": "Cavalier",
-      "strAwayTeam": "Mount Pleasant",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ij6fwe1624889066.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/jdypva1624889083.png",
-      "strLeague": "Jamaican Premier League",
-      "strTimestamp": "2026-12-31T20:00:00"
     }
   },
   "daily_schedule_date": "2026-12-31"
