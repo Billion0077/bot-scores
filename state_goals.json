@@ -64,10 +64,6 @@
     "401913211": [
       0,
       0
-    ],
-    "tsdb2648589": [
-      1,
-      0
     ]
   },
   "recap": {
@@ -1551,6 +1547,11 @@
       "post_id": "1468199799703948_122124084501541129",
       "deleted": false,
       "created_at": "2026-12-31T00:00:51.258446+00:00"
+    },
+    "401943424": {
+      "post_id": "1468199799703948_122124088995541129",
+      "deleted": false,
+      "created_at": "2026-12-31T00:40:36.547626+00:00"
     }
   },
   "live_posts": [
@@ -1558,11 +1559,6 @@
       "post_id": "1468199799703948_122124086373541129",
       "created_at": "2026-12-31T00:15:25.509531+00:00",
       "expire_at": "2026-12-31T00:43:25.509531+00:00"
-    },
-    {
-      "post_id": "1468199799703948_122124086877541129",
-      "created_at": "2026-12-31T00:20:22.895411+00:00",
-      "expire_at": "2026-12-31T00:40:22.895411+00:00"
     },
     {
       "post_id": "1468199799703948_122124087519541129",
@@ -1578,10 +1574,14 @@
       "post_id": "1468199799703948_122124088443541129",
       "created_at": "2026-12-31T00:35:46.013848+00:00",
       "expire_at": "2026-12-31T01:05:46.013848+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122124088935541129",
+      "created_at": "2026-12-31T00:40:33.761657+00:00",
+      "expire_at": "2026-12-31T00:56:33.761657+00:00"
     }
   ],
   "live_seen": [
-    "tsdb2648589",
     "tsdb2942999"
   ],
   "ft_hold": {},
@@ -1596,17 +1596,6 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/31h9ak1789228337.png",
       "strLeague": "Jamaican Premier League",
       "strTimestamp": "2026-12-31T00:00:00"
-    },
-    "2648589": {
-      "idEvent": "2648589",
-      "idHomeTeam": "142248",
-      "idAwayTeam": "152677",
-      "strHomeTeam": "ASA",
-      "strAwayTeam": "Guarany",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/gojj1r1625417178.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/jxoxfr1754162062.png",
-      "strLeague": "Club Friendlies",
-      "strTimestamp": "2026-12-30T22:30:00"
     }
   },
   "daily_schedule_date": "2026-12-30"
