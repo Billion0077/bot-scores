@@ -85,6 +85,10 @@
       0,
       0
     ],
+    "tsdb2943265": [
+      0,
+      0
+    ],
     "tsdb2943263": [
       1,
       0
@@ -1283,11 +1287,6 @@
   },
   "live_posts": [
     {
-      "post_id": "1468199799703948_122124284931541129",
-      "created_at": "2026-12-31T20:40:16.908002+00:00",
-      "expire_at": "2026-12-31T21:00:16.908002+00:00"
-    },
-    {
       "post_id": "1468199799703948_122124285387541129",
       "created_at": "2026-12-31T20:45:16.682879+00:00",
       "expire_at": "2026-12-31T21:10:16.682879+00:00"
@@ -1301,6 +1300,11 @@
       "post_id": "1468199799703948_122124286683541129",
       "created_at": "2026-12-31T20:55:20.031391+00:00",
       "expire_at": "2026-12-31T21:14:20.031391+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122124287541541129",
+      "created_at": "2026-12-31T21:00:30.419783+00:00",
+      "expire_at": "2026-12-31T21:27:30.419783+00:00"
     }
   ],
   "live_seen": [
@@ -1312,17 +1316,6 @@
   ],
   "ft_hold": {},
   "tsdb_live": {
-    "2943265": {
-      "idEvent": "2943265",
-      "idHomeTeam": "141864",
-      "idAwayTeam": "141868",
-      "strHomeTeam": "Cavalier",
-      "strAwayTeam": "Mount Pleasant",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ij6fwe1624889066.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/jdypva1624889083.png",
-      "strLeague": "Jamaican Premier League",
-      "strTimestamp": "2026-12-31T20:00:00"
-    },
     "2656342": {
       "idEvent": "2656342",
       "idHomeTeam": "147410",
@@ -1333,6 +1326,17 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/icyjqt1759165072.png",
       "strLeague": "Mauritania Premier League",
       "strTimestamp": "2026-12-31T19:50:00"
+    },
+    "2943265": {
+      "idEvent": "2943265",
+      "idHomeTeam": "141864",
+      "idAwayTeam": "141868",
+      "strHomeTeam": "Cavalier",
+      "strAwayTeam": "Mount Pleasant",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ij6fwe1624889066.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/jdypva1624889083.png",
+      "strLeague": "Jamaican Premier League",
+      "strTimestamp": "2026-12-31T20:00:00"
     },
     "2943263": {
       "idEvent": "2943263",
