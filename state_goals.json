@@ -1276,11 +1276,6 @@
   },
   "live_posts": [
     {
-      "post_id": "1468199799703948_122124278727541129",
-      "created_at": "2026-12-31T19:55:21.631882+00:00",
-      "expire_at": "2026-12-31T20:11:21.631882+00:00"
-    },
-    {
       "post_id": "1468199799703948_122124279225541129",
       "created_at": "2026-12-31T20:00:28.015681+00:00",
       "expire_at": "2026-12-31T20:24:28.015681+00:00"
@@ -1294,26 +1289,32 @@
       "post_id": "1468199799703948_122124280617541129",
       "created_at": "2026-12-31T20:10:21.965088+00:00",
       "expire_at": "2026-12-31T20:33:21.965088+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122124281559541129",
+      "created_at": "2026-12-31T20:15:20.431369+00:00",
+      "expire_at": "2026-12-31T20:43:20.431369+00:00"
     }
   ],
   "live_seen": [
-    "tsdb2943263",
     "tsdb2943262",
+    "tsdb2943263",
     "tsdb2943264",
+    "tsdb2943265",
     "tsdb2656342"
   ],
   "ft_hold": {},
   "tsdb_live": {
-    "2656342": {
-      "idEvent": "2656342",
-      "idHomeTeam": "147410",
-      "idAwayTeam": "145451",
-      "strHomeTeam": "Gendrim",
-      "strAwayTeam": "SNIM",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/tjl31q1791564097.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/icyjqt1759165072.png",
-      "strLeague": "Mauritania Premier League",
-      "strTimestamp": "2026-12-31T19:50:00"
+    "2943262": {
+      "idEvent": "2943262",
+      "idHomeTeam": "139009",
+      "idAwayTeam": "141863",
+      "strHomeTeam": "Portmore United",
+      "strAwayTeam": "Arnett Gardens",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8rgg2z1580932547.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/3dnp6t1624889061.png",
+      "strLeague": "Jamaican Premier League",
+      "strTimestamp": "2026-12-31T20:00:00"
     },
     "2943263": {
       "idEvent": "2943263",
@@ -1326,17 +1327,6 @@
       "strLeague": "Jamaican Premier League",
       "strTimestamp": "2026-12-31T20:00:00"
     },
-    "2943262": {
-      "idEvent": "2943262",
-      "idHomeTeam": "139009",
-      "idAwayTeam": "141863",
-      "strHomeTeam": "Portmore United",
-      "strAwayTeam": "Arnett Gardens",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8rgg2z1580932547.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/3dnp6t1624889061.png",
-      "strLeague": "Jamaican Premier League",
-      "strTimestamp": "2026-12-31T20:00:00"
-    },
     "2943264": {
       "idEvent": "2943264",
       "idHomeTeam": "141869",
@@ -1345,6 +1335,28 @@
       "strAwayTeam": "Tru-Juice",
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/q0hbb01624889189.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ayipaw1789230620.png",
+      "strLeague": "Jamaican Premier League",
+      "strTimestamp": "2026-12-31T20:00:00"
+    },
+    "2656342": {
+      "idEvent": "2656342",
+      "idHomeTeam": "147410",
+      "idAwayTeam": "145451",
+      "strHomeTeam": "Gendrim",
+      "strAwayTeam": "SNIM",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/tjl31q1791564097.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/icyjqt1759165072.png",
+      "strLeague": "Mauritania Premier League",
+      "strTimestamp": "2026-12-31T19:50:00"
+    },
+    "2943265": {
+      "idEvent": "2943265",
+      "idHomeTeam": "141864",
+      "idAwayTeam": "141868",
+      "strHomeTeam": "Cavalier",
+      "strAwayTeam": "Mount Pleasant",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ij6fwe1624889066.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/jdypva1624889083.png",
       "strLeague": "Jamaican Premier League",
       "strTimestamp": "2026-12-31T20:00:00"
     }
