@@ -85,8 +85,8 @@
       0,
       0
     ],
-    "tsdb2578807": [
-      1,
+    "tsdb2578810": [
+      0,
       1
     ],
     "tsdb2627967": [
@@ -1636,11 +1636,6 @@
   },
   "live_posts": [
     {
-      "post_id": "1468199799703948_122124204519541129",
-      "created_at": "2026-12-31T14:05:18.136204+00:00",
-      "expire_at": "2026-12-31T14:24:18.136204+00:00"
-    },
-    {
       "post_id": "1468199799703948_122124206733541129",
       "created_at": "2026-12-31T14:10:20.067696+00:00",
       "expire_at": "2026-12-31T14:34:20.067696+00:00"
@@ -1654,6 +1649,11 @@
       "post_id": "1468199799703948_122124211485541129",
       "created_at": "2026-12-31T14:20:23.908775+00:00",
       "expire_at": "2026-12-31T14:37:23.908775+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122124213093541129",
+      "created_at": "2026-12-31T14:25:22.193432+00:00",
+      "expire_at": "2026-12-31T14:53:22.193432+00:00"
     }
   ],
   "live_seen": [
@@ -1668,17 +1668,6 @@
   ],
   "ft_hold": {},
   "tsdb_live": {
-    "2578810": {
-      "idEvent": "2578810",
-      "idHomeTeam": "153177",
-      "idAwayTeam": "149361",
-      "strHomeTeam": "Al-Gharraf",
-      "strAwayTeam": "Al-Karma",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/yxrk491757871844.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ket79n1727194865.png",
-      "strLeague": "Iraqi Premier League",
-      "strTimestamp": "2026-12-31T13:30:00"
-    },
     "2585567": {
       "idEvent": "2585567",
       "idHomeTeam": "145573",
@@ -1744,6 +1733,17 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xvziqc1747283834.png",
       "strLeague": "Welsh Cymru Premier",
       "strTimestamp": "2026-12-31T12:30:00"
+    },
+    "2578810": {
+      "idEvent": "2578810",
+      "idHomeTeam": "153177",
+      "idAwayTeam": "149361",
+      "strHomeTeam": "Al-Gharraf",
+      "strAwayTeam": "Al-Karma",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/yxrk491757871844.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ket79n1727194865.png",
+      "strLeague": "Iraqi Premier League",
+      "strTimestamp": "2026-12-31T13:30:00"
     }
   },
   "daily_schedule_date": "2026-12-31"
