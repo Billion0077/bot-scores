@@ -139,11 +139,6 @@
       "deleted": true,
       "skipped": true
     },
-    "401913213": {
-      "post_id": "1468199799703948_122123292615541129",
-      "deleted": false,
-      "created_at": "2026-12-28T08:00:38.054490+00:00"
-    },
     "401931475": {
       "post_id": "1468199799703948_122123301687541129",
       "deleted": false,
@@ -1587,5 +1582,5 @@
   "live_seen": [],
   "ft_hold": {},
   "tsdb_live": {},
-  "daily_schedule_date": "2026-12-30"
+  "daily_schedule_date": "2026-12-31"
 }
