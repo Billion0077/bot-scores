@@ -88,10 +88,6 @@
     "401931826": [
       0,
       0
-    ],
-    "tsdb2656341": [
-      2,
-      1
     ]
   },
   "recap": {
@@ -1282,6 +1278,11 @@
       "deleted": true,
       "skipped": true,
       "created_at": "2026-12-31T19:50:23.415394+00:00"
+    },
+    "401956652": {
+      "post_id": "1468199799703948_122124279711541129",
+      "deleted": false,
+      "created_at": "2026-12-31T20:05:26.783278+00:00"
     }
   },
   "live_posts": [
@@ -1294,9 +1295,17 @@
       "post_id": "1468199799703948_122124279225541129",
       "created_at": "2026-12-31T20:00:28.015681+00:00",
       "expire_at": "2026-12-31T20:24:28.015681+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122124279663541129",
+      "created_at": "2026-12-31T20:05:23.590662+00:00",
+      "expire_at": "2026-12-31T20:22:23.590662+00:00"
     }
   ],
   "live_seen": [
+    "tsdb2943262",
+    "tsdb2943263",
+    "tsdb2943264",
     "tsdb2656342"
   ],
   "ft_hold": {},
@@ -1311,6 +1320,39 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/icyjqt1759165072.png",
       "strLeague": "Mauritania Premier League",
       "strTimestamp": "2026-12-31T19:50:00"
+    },
+    "2943262": {
+      "idEvent": "2943262",
+      "idHomeTeam": "139009",
+      "idAwayTeam": "141863",
+      "strHomeTeam": "Portmore United",
+      "strAwayTeam": "Arnett Gardens",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8rgg2z1580932547.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/3dnp6t1624889061.png",
+      "strLeague": "Jamaican Premier League",
+      "strTimestamp": "2026-12-31T20:00:00"
+    },
+    "2943263": {
+      "idEvent": "2943263",
+      "idHomeTeam": "149293",
+      "idAwayTeam": "141867",
+      "strHomeTeam": "Racing United",
+      "strAwayTeam": "Molynes United",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/7t3pxc1726257381.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/bf6jsb1624889079.png",
+      "strLeague": "Jamaican Premier League",
+      "strTimestamp": "2026-12-31T20:00:00"
+    },
+    "2943264": {
+      "idEvent": "2943264",
+      "idHomeTeam": "141869",
+      "idAwayTeam": "157214",
+      "strHomeTeam": "Tivoli Gardens",
+      "strAwayTeam": "Tru-Juice",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/q0hbb01624889189.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ayipaw1789230620.png",
+      "strLeague": "Jamaican Premier League",
+      "strTimestamp": "2026-12-31T20:00:00"
     }
   },
   "daily_schedule_date": "2026-12-31"
