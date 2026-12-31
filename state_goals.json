@@ -101,14 +101,6 @@
       0,
       1
     ],
-    "tsdb2513842": [
-      3,
-      1
-    ],
-    "tsdb2513840": [
-      2,
-      0
-    ],
     "tsdb2513845": [
       0,
       1
@@ -1631,6 +1623,11 @@
       "post_id": "1468199799703948_122124223425541129",
       "deleted": false,
       "created_at": "2026-12-31T15:10:23.024663+00:00"
+    },
+    "tsdb2578810": {
+      "post_id": "1468199799703948_122124229611541129",
+      "deleted": false,
+      "created_at": "2026-12-31T15:35:27.903319+00:00"
     }
   },
   "live_posts": [
@@ -1638,11 +1635,6 @@
       "post_id": "1468199799703948_122124222003541129",
       "created_at": "2026-12-31T15:05:28.657010+00:00",
       "expire_at": "2026-12-31T15:35:28.657010+00:00"
-    },
-    {
-      "post_id": "1468199799703948_122124223383541129",
-      "created_at": "2026-12-31T15:10:20.424939+00:00",
-      "expire_at": "2026-12-31T15:31:20.424939+00:00"
     },
     {
       "post_id": "1468199799703948_122124224691541129",
@@ -1663,15 +1655,21 @@
       "post_id": "1468199799703948_122124228081541129",
       "created_at": "2026-12-31T15:30:29.868887+00:00",
       "expire_at": "2026-12-31T15:51:29.868887+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122124229563541129",
+      "created_at": "2026-12-31T15:35:25.771252+00:00",
+      "expire_at": "2026-12-31T15:58:25.771252+00:00"
     }
   ],
   "live_seen": [
     "401900842",
-    "tsdb2578810",
     "tsdb2941853",
     "tsdb2513841"
   ],
-  "ft_hold": {},
+  "ft_hold": {
+    "tsdb2578810": "2026-12-31T15:45:25.771211+00:00"
+  },
   "tsdb_live": {
     "2941853": {
       "idEvent": "2941853",
@@ -1683,17 +1681,6 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/bouk9m1724605942.png",
       "strLeague": "Oman Professional League",
       "strTimestamp": "2026-12-31T15:20:00"
-    },
-    "2578810": {
-      "idEvent": "2578810",
-      "idHomeTeam": "153177",
-      "idAwayTeam": "149361",
-      "strHomeTeam": "Al-Gharraf",
-      "strAwayTeam": "Al-Karma",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/yxrk491757871844.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ket79n1727194865.png",
-      "strLeague": "Iraqi Premier League",
-      "strTimestamp": "2026-12-31T13:30:00"
     },
     "2513841": {
       "idEvent": "2513841",
