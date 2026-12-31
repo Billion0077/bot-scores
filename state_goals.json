@@ -93,6 +93,10 @@
       0,
       1
     ],
+    "tsdb2941853": [
+      0,
+      0
+    ],
     "tsdb2513841": [
       1,
       1
@@ -1633,6 +1637,11 @@
       "post_id": "1468199799703948_122124235857541129",
       "created_at": "2026-12-31T16:10:21.175615+00:00",
       "expire_at": "2026-12-31T16:25:21.175615+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122124236901541129",
+      "created_at": "2026-12-31T16:15:17.970754+00:00",
+      "expire_at": "2026-12-31T16:34:17.970754+00:00"
     }
   ],
   "live_seen": [
@@ -1643,17 +1652,6 @@
   ],
   "ft_hold": {},
   "tsdb_live": {
-    "2941853": {
-      "idEvent": "2941853",
-      "idHomeTeam": "145464",
-      "idAwayTeam": "145463",
-      "strHomeTeam": "Sohar",
-      "strAwayTeam": "Saham",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8y7fqi1724605661.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/bouk9m1724605942.png",
-      "strLeague": "Oman Professional League",
-      "strTimestamp": "2026-12-31T15:20:00"
-    },
     "2578806": {
       "idEvent": "2578806",
       "idHomeTeam": "141856",
@@ -1675,6 +1673,17 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/6rdy911625862673.png",
       "strLeague": "Welsh Cymru Premier",
       "strTimestamp": "2026-12-31T14:30:00"
+    },
+    "2941853": {
+      "idEvent": "2941853",
+      "idHomeTeam": "145464",
+      "idAwayTeam": "145463",
+      "strHomeTeam": "Sohar",
+      "strAwayTeam": "Saham",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8y7fqi1724605661.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/bouk9m1724605942.png",
+      "strLeague": "Oman Professional League",
+      "strTimestamp": "2026-12-31T15:20:00"
     }
   },
   "daily_schedule_date": "2026-12-31"
