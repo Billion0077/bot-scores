@@ -89,10 +89,6 @@
       0,
       0
     ],
-    "tsdb2578810": [
-      0,
-      1
-    ],
     "tsdb2941853": [
       0,
       0
@@ -1615,19 +1611,14 @@
       "post_id": "1468199799703948_122124229611541129",
       "deleted": false,
       "created_at": "2026-12-31T15:35:27.903319+00:00"
+    },
+    "tsdb2513841": {
+      "post_id": "1468199799703948_122124240981541129",
+      "deleted": false,
+      "created_at": "2026-12-31T16:35:30.924728+00:00"
     }
   },
   "live_posts": [
-    {
-      "post_id": "1468199799703948_122124234903541129",
-      "created_at": "2026-12-31T16:05:23.789207+00:00",
-      "expire_at": "2026-12-31T16:34:23.789207+00:00"
-    },
-    {
-      "post_id": "1468199799703948_122124236901541129",
-      "created_at": "2026-12-31T16:15:17.970754+00:00",
-      "expire_at": "2026-12-31T16:34:17.970754+00:00"
-    },
     {
       "post_id": "1468199799703948_122124237879541129",
       "created_at": "2026-12-31T16:20:25.321490+00:00",
@@ -1642,15 +1633,21 @@
       "post_id": "1468199799703948_122124239733541129",
       "created_at": "2026-12-31T16:30:30.836131+00:00",
       "expire_at": "2026-12-31T16:50:30.836131+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122124240933541129",
+      "created_at": "2026-12-31T16:35:28.038985+00:00",
+      "expire_at": "2026-12-31T16:56:28.038985+00:00"
     }
   ],
   "live_seen": [
     "401900842",
     "tsdb2578806",
-    "tsdb2941853",
-    "tsdb2513841"
+    "tsdb2941853"
   ],
-  "ft_hold": {},
+  "ft_hold": {
+    "tsdb2513841": "2026-12-31T16:45:28.038947+00:00"
+  },
   "tsdb_live": {
     "2578806": {
       "idEvent": "2578806",
@@ -1673,17 +1670,6 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/bouk9m1724605942.png",
       "strLeague": "Oman Professional League",
       "strTimestamp": "2026-12-31T15:20:00"
-    },
-    "2513841": {
-      "idEvent": "2513841",
-      "idHomeTeam": "142529",
-      "idAwayTeam": "142403",
-      "strHomeTeam": "Ammanford",
-      "strAwayTeam": "Trefelin BGC",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/wycrqi1719252060.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/6rdy911625862673.png",
-      "strLeague": "Welsh Cymru Premier",
-      "strTimestamp": "2026-12-31T14:30:00"
     }
   },
   "daily_schedule_date": "2026-12-31"
