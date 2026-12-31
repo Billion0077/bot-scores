@@ -1637,6 +1637,12 @@
       "post_id": "1468199799703948_122124217545541129",
       "deleted": false,
       "created_at": "2026-12-31T14:45:20.208254+00:00"
+    },
+    "tsdb2941852": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2026-12-31T14:50:25.895074+00:00"
     }
   },
   "live_posts": [
@@ -1664,20 +1670,23 @@
       "post_id": "1468199799703948_122124217503541129",
       "created_at": "2026-12-31T14:45:17.685284+00:00",
       "expire_at": "2026-12-31T15:15:17.685284+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122124219171541129",
+      "created_at": "2026-12-31T14:50:22.250188+00:00",
+      "expire_at": "2026-12-31T15:12:22.250188+00:00"
     }
   ],
   "live_seen": [
     "401900844",
     "tsdb2578810",
-    "tsdb2941852",
     "tsdb2585567",
     "tsdb2513841"
   ],
   "ft_hold": {
-    "tsdb2513842": "2026-12-31T14:45:22.760656+00:00",
-    "tsdb2513840": "2026-12-31T14:45:22.760656+00:00",
     "tsdb2513845": "2026-12-31T14:50:25.900282+00:00",
-    "tsdb2548437": "2026-12-31T14:55:17.685238+00:00"
+    "tsdb2548437": "2026-12-31T14:55:17.685238+00:00",
+    "tsdb2941852": "2026-12-31T15:00:22.250145+00:00"
   },
   "tsdb_live": {
     "2513841": {
@@ -1712,17 +1721,6 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/e746pu1764193505.png",
       "strLeague": "Rwandan National Soccer League",
       "strTimestamp": "2026-12-31T13:00:00"
-    },
-    "2941852": {
-      "idEvent": "2941852",
-      "idHomeTeam": "139527",
-      "idAwayTeam": "139526",
-      "strHomeTeam": "Sur",
-      "strAwayTeam": "Dhofar",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ztq6i61724605588.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/y7qt4x1754026732.png",
-      "strLeague": "Oman Professional League",
-      "strTimestamp": "2026-12-31T12:45:00"
     }
   },
   "daily_schedule_date": "2026-12-31"
