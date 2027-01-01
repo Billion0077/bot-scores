@@ -1218,6 +1218,11 @@
       "post_id": "1468199799703948_122124360789541129",
       "deleted": false,
       "created_at": "2027-01-01T05:55:17.070282+00:00"
+    },
+    "tsdb2941348": {
+      "post_id": "1468199799703948_122124375339541129",
+      "deleted": false,
+      "created_at": "2027-01-01T07:20:30.253037+00:00"
     }
   },
   "live_posts": [
@@ -1245,14 +1250,20 @@
       "post_id": "1468199799703948_122124374601541129",
       "created_at": "2027-01-01T07:15:22.053395+00:00",
       "expire_at": "2027-01-01T07:32:22.053395+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122124375297541129",
+      "created_at": "2027-01-01T07:20:27.883603+00:00",
+      "expire_at": "2027-01-01T07:35:27.883603+00:00"
     }
   ],
   "live_seen": [
     "401913209",
-    "tsdb2553792",
-    "tsdb2941348"
+    "tsdb2553792"
   ],
-  "ft_hold": {},
+  "ft_hold": {
+    "tsdb2941348": "2027-01-01T07:30:27.883566+00:00"
+  },
   "tsdb_live": {
     "2553792": {
       "idEvent": "2553792",
@@ -1264,17 +1275,6 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/y69f481791757234.png",
       "strLeague": "Hong-Kong Premier League",
       "strTimestamp": "2027-01-01T07:00:00"
-    },
-    "2941348": {
-      "idEvent": "2941348",
-      "idHomeTeam": "137707",
-      "idAwayTeam": "137705",
-      "strHomeTeam": "Kashima Antlers",
-      "strAwayTeam": "Gamba Osaka",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/2s8ady1578238881.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/tq9edk1638813311.png",
-      "strLeague": "Japan Emperors Cup",
-      "strTimestamp": "2027-01-01T04:45:00"
     }
   },
   "daily_schedule_date": "2026-12-31"
