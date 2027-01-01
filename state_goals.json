@@ -85,18 +85,6 @@
       1,
       1
     ],
-    "tsdb2618235": [
-      1,
-      0
-    ],
-    "tsdb2618236": [
-      0,
-      0
-    ],
-    "tsdb2618232": [
-      0,
-      0
-    ],
     "tsdb2618233": [
       0,
       1
@@ -166,36 +154,6 @@
       "post_id": null,
       "deleted": true,
       "skipped": true
-    },
-    "tsdb2654303": {
-      "post_id": null,
-      "deleted": true,
-      "skipped": true,
-      "created_at": "2026-12-29T15:05:24.769288+00:00"
-    },
-    "tsdb2654310": {
-      "post_id": null,
-      "deleted": true,
-      "skipped": true,
-      "created_at": "2026-12-29T15:05:24.769288+00:00"
-    },
-    "tsdb2654307": {
-      "post_id": null,
-      "deleted": true,
-      "skipped": true,
-      "created_at": "2026-12-29T15:05:24.769288+00:00"
-    },
-    "tsdb2627968": {
-      "post_id": null,
-      "deleted": true,
-      "skipped": true,
-      "created_at": "2026-12-29T15:05:24.769288+00:00"
-    },
-    "tsdb2590964": {
-      "post_id": null,
-      "deleted": true,
-      "skipped": true,
-      "created_at": "2026-12-29T15:05:24.769288+00:00"
     },
     "tsdb2654306": {
       "post_id": "1468199799703948_122123662011541129",
@@ -1385,19 +1343,9 @@
   },
   "live_posts": [
     {
-      "post_id": "1468199799703948_122124456717541129",
-      "created_at": "2027-01-01T14:40:37.481749+00:00",
-      "expire_at": "2027-01-01T15:09:37.481749+00:00"
-    },
-    {
       "post_id": "1468199799703948_122124457587541129",
       "created_at": "2027-01-01T14:45:19.907781+00:00",
       "expire_at": "2027-01-01T15:12:19.907781+00:00"
-    },
-    {
-      "post_id": "1468199799703948_122124459225541129",
-      "created_at": "2027-01-01T14:50:28.490933+00:00",
-      "expire_at": "2027-01-01T15:05:28.490933+00:00"
     },
     {
       "post_id": "1468199799703948_122124460665541129",
@@ -1413,6 +1361,11 @@
       "post_id": "1468199799703948_122124463659541129",
       "created_at": "2027-01-01T15:05:16.507330+00:00",
       "expire_at": "2027-01-01T15:22:16.507330+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122124465465541129",
+      "created_at": "2027-01-01T15:10:15.292401+00:00",
+      "expire_at": "2027-01-01T15:27:15.292401+00:00"
     }
   ],
   "live_seen": [
@@ -1429,7 +1382,6 @@
     "401900838",
     "401880025",
     "401880024",
-    "401880023",
     "401880022",
     "401880020",
     "401880018",
@@ -1445,6 +1397,7 @@
     "401880666",
     "401880665",
     "tsdb2655415",
+    "tsdb2500966",
     "tsdb2578811",
     "tsdb2513844",
     "tsdb2513847",
@@ -1491,6 +1444,17 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/pmfy0u1747281149.png",
       "strLeague": "Welsh Cymru Premier",
       "strTimestamp": "2027-01-01T14:30:00"
+    },
+    "2500966": {
+      "idEvent": "2500966",
+      "idHomeTeam": "133618",
+      "idAwayTeam": "133620",
+      "strHomeTeam": "Blackpool",
+      "strAwayTeam": "Doncaster Rovers",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/utywru1448754934.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ssvpvx1424033260.png",
+      "strLeague": "English League 1",
+      "strTimestamp": "2027-01-01T15:00:00"
     },
     "2578811": {
       "idEvent": "2578811",
