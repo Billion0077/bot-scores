@@ -1244,14 +1244,21 @@
       "deleted": true,
       "skipped": true,
       "created_at": "2027-01-01T10:30:21.838266+00:00"
+    },
+    "tsdb2610765": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2027-01-01T10:40:18.146124+00:00"
+    },
+    "tsdb2610763": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2027-01-01T10:40:18.146124+00:00"
     }
   },
   "live_posts": [
-    {
-      "post_id": "1468199799703948_122124403101541129",
-      "created_at": "2027-01-01T10:10:17.070459+00:00",
-      "expire_at": "2027-01-01T10:35:17.070459+00:00"
-    },
     {
       "post_id": "1468199799703948_122124403809541129",
       "created_at": "2027-01-01T10:15:16.963598+00:00",
@@ -1276,15 +1283,20 @@
       "post_id": "1468199799703948_122124409257541129",
       "created_at": "2027-01-01T10:35:15.895282+00:00",
       "expire_at": "2027-01-01T11:03:15.895282+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122124410457541129",
+      "created_at": "2027-01-01T10:40:15.025552+00:00",
+      "expire_at": "2027-01-01T11:02:15.025552+00:00"
     }
   ],
   "live_seen": [
-    "tsdb2610765",
-    "tsdb2610763",
     "tsdb2941115"
   ],
   "ft_hold": {
-    "tsdb2610762": "2027-01-01T10:40:19.048099+00:00"
+    "tsdb2610762": "2027-01-01T10:40:19.048099+00:00",
+    "tsdb2610765": "2027-01-01T10:50:15.025508+00:00",
+    "tsdb2610763": "2027-01-01T10:50:15.025508+00:00"
   },
   "tsdb_live": {
     "2941115": {
@@ -1297,28 +1309,6 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/4acusz1739764445.png",
       "strLeague": "Myanmar National League",
       "strTimestamp": "2027-01-01T09:00:00"
-    },
-    "2610765": {
-      "idEvent": "2610765",
-      "idHomeTeam": "142147",
-      "idAwayTeam": "142146",
-      "strHomeTeam": "Dhaka Mohammedan",
-      "strAwayTeam": "Brothers Union",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/1ms8h41732836529.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ej0nji1789661502.png",
-      "strLeague": "Bangladesh Premier League",
-      "strTimestamp": "2027-01-01T08:30:00"
-    },
-    "2610763": {
-      "idEvent": "2610763",
-      "idHomeTeam": "142154",
-      "idAwayTeam": "139528",
-      "strHomeTeam": "Bangladesh Police",
-      "strAwayTeam": "Bashundhara Kings",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/1au7ms1653072255.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/mmrj6b1693027114.png",
-      "strLeague": "Bangladesh Premier League",
-      "strTimestamp": "2027-01-01T08:30:00"
     }
   },
   "daily_schedule_date": "2027-01-01"
