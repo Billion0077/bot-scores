@@ -164,14 +164,6 @@
     "tsdb2656343": [
       3,
       0
-    ],
-    "tsdb2513847": [
-      1,
-      1
-    ],
-    "tsdb2513844": [
-      2,
-      1
     ]
   },
   "recap": {
@@ -238,12 +230,6 @@
       "post_id": null,
       "deleted": true,
       "skipped": true
-    },
-    "tsdb2548435": {
-      "post_id": null,
-      "deleted": true,
-      "skipped": true,
-      "created_at": "2026-12-29T17:30:29.040237+00:00"
     },
     "tsdb2941347": {
       "post_id": null,
@@ -1561,11 +1547,6 @@
   },
   "live_posts": [
     {
-      "post_id": "1468199799703948_122124502071541129",
-      "created_at": "2027-01-01T17:15:29.509274+00:00",
-      "expire_at": "2027-01-01T17:33:29.509274+00:00"
-    },
-    {
       "post_id": "1468199799703948_122124503235541129",
       "created_at": "2027-01-01T17:20:17.232548+00:00",
       "expire_at": "2027-01-01T17:44:17.232548+00:00"
@@ -1579,11 +1560,18 @@
       "post_id": "1468199799703948_122124505113541129",
       "created_at": "2027-01-01T17:30:18.989423+00:00",
       "expire_at": "2027-01-01T17:49:18.989423+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122124506181541129",
+      "created_at": "2027-01-01T17:35:25.805058+00:00",
+      "expire_at": "2027-01-01T18:04:25.805058+00:00"
     }
   ],
   "live_seen": [
+    "401879663",
     "401900840",
     "tsdb2655414",
+    "tsdb2656344",
     "tsdb2656343",
     "tsdb2513846"
   ],
@@ -1599,6 +1587,17 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/3k7gu21781246334.png",
       "strLeague": "Welsh Cymru Premier",
       "strTimestamp": "2027-01-01T17:15:00"
+    },
+    "2656344": {
+      "idEvent": "2656344",
+      "idHomeTeam": "145449",
+      "idAwayTeam": "142457",
+      "strHomeTeam": "Nouakchott Kings",
+      "strAwayTeam": "Tevragh-Zeina",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/26hw611759424337.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/d3s7be1791564047.png",
+      "strLeague": "Mauritania Premier League",
+      "strTimestamp": "2027-01-01T17:30:00"
     },
     "2655414": {
       "idEvent": "2655414",
