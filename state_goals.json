@@ -17,6 +17,10 @@
       0,
       2
     ],
+    "401892109": [
+      0,
+      1
+    ],
     "401913210": [
       0,
       0
@@ -90,11 +94,6 @@
       "post_id": null,
       "deleted": true,
       "skipped": true
-    },
-    "401942565": {
-      "post_id": "1468199799703948_122123539773541129",
-      "deleted": false,
-      "created_at": "2026-12-29T04:45:20.660000+00:00"
     },
     "401913212": {
       "post_id": "1468199799703948_122123543949541129",
@@ -1238,12 +1237,30 @@
       "post_id": "1468199799703948_122124347373541129",
       "created_at": "2027-01-01T04:45:17.051940+00:00",
       "expire_at": "2027-01-01T05:08:17.051940+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122124347799541129",
+      "created_at": "2027-01-01T04:50:20.171378+00:00",
+      "expire_at": "2027-01-01T05:07:20.171378+00:00"
     }
   ],
   "live_seen": [
-    "401892109"
+    "401892109",
+    "tsdb2941348"
   ],
   "ft_hold": {},
-  "tsdb_live": {},
+  "tsdb_live": {
+    "2941348": {
+      "idEvent": "2941348",
+      "idHomeTeam": "137707",
+      "idAwayTeam": "137705",
+      "strHomeTeam": "Kashima Antlers",
+      "strAwayTeam": "Gamba Osaka",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/2s8ady1578238881.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/tq9edk1638813311.png",
+      "strLeague": "Japan Emperors Cup",
+      "strTimestamp": "2027-01-01T04:45:00"
+    }
+  },
   "daily_schedule_date": "2026-12-31"
 }
