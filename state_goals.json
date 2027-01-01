@@ -53,12 +53,12 @@
       0,
       2
     ],
-    "tsdb2608833": [
-      1,
-      0
-    ],
     "tsdb2608827": [
       2,
+      0
+    ],
+    "tsdb2608833": [
+      1,
       0
     ],
     "tsdb2578811": [
@@ -73,11 +73,11 @@
       1,
       0
     ],
-    "tsdb2493873": [
+    "tsdb2493868": [
       0,
       0
     ],
-    "tsdb2493868": [
+    "tsdb2493873": [
       0,
       0
     ],
@@ -94,10 +94,6 @@
       0
     ],
     "tsdb2618232": [
-      0,
-      0
-    ],
-    "tsdb2618238": [
       0,
       0
     ],
@@ -170,11 +166,6 @@
       "post_id": null,
       "deleted": true,
       "skipped": true
-    },
-    "tsdb2611408": {
-      "post_id": "1468199799703948_122123658087541129",
-      "deleted": false,
-      "created_at": "2026-12-29T15:00:30.607065+00:00"
     },
     "tsdb2654303": {
       "post_id": null,
@@ -1367,6 +1358,29 @@
       "deleted": true,
       "skipped": true,
       "created_at": "2027-01-01T15:00:26.454577+00:00"
+    },
+    "tsdb2608833": {
+      "post_id": "1468199799703948_122124463701541129",
+      "deleted": false,
+      "created_at": "2027-01-01T15:05:18.822785+00:00"
+    },
+    "tsdb2493872": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2027-01-01T15:05:18.822785+00:00"
+    },
+    "tsdb2493871": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2027-01-01T15:05:18.822785+00:00"
+    },
+    "tsdb2493873": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2027-01-01T15:05:18.822785+00:00"
     }
   },
   "live_posts": [
@@ -1394,23 +1408,55 @@
       "post_id": "1468199799703948_122124461691541129",
       "created_at": "2027-01-01T15:00:23.979420+00:00",
       "expire_at": "2027-01-01T15:26:23.979420+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122124463659541129",
+      "created_at": "2027-01-01T15:05:16.507330+00:00",
+      "expire_at": "2027-01-01T15:22:16.507330+00:00"
     }
   ],
   "live_seen": [
+    "401879665",
+    "401879664",
+    "401879662",
+    "401879661",
+    "401879659",
+    "401879658",
+    "401879657",
+    "401880562",
+    "401880563",
+    "401880564",
     "401900838",
+    "401880025",
+    "401880024",
+    "401880023",
+    "401880022",
+    "401880020",
+    "401880018",
+    "401880017",
+    "401880015",
+    "401880014",
+    "401880676",
+    "401880674",
+    "401880672",
+    "401880671",
+    "401880669",
+    "401880668",
+    "401880666",
+    "401880665",
     "tsdb2655415",
-    "tsdb2608833",
     "tsdb2578811",
-    "tsdb2493872",
-    "tsdb2493871",
-    "tsdb2493873",
     "tsdb2513844",
     "tsdb2513847",
     "tsdb2513843"
   ],
   "ft_hold": {
     "tsdb2493868": "2027-01-01T15:10:23.979378+00:00",
-    "tsdb2493869": "2027-01-01T15:10:23.979378+00:00"
+    "tsdb2493869": "2027-01-01T15:10:23.979378+00:00",
+    "tsdb2608833": "2027-01-01T15:15:16.507277+00:00",
+    "tsdb2493872": "2027-01-01T15:15:16.507277+00:00",
+    "tsdb2493871": "2027-01-01T15:15:16.507277+00:00",
+    "tsdb2493873": "2027-01-01T15:15:16.507277+00:00"
   },
   "tsdb_live": {
     "2513844": {
@@ -1467,50 +1513,6 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/em2iwv1796078714.png",
       "strLeague": "Emir of Qatar Cup",
       "strTimestamp": "2027-01-01T13:15:00"
-    },
-    "2493872": {
-      "idEvent": "2493872",
-      "idHomeTeam": "135997",
-      "idAwayTeam": "141233",
-      "strHomeTeam": "Hapoel Ra'anana",
-      "strAwayTeam": "Hapoel Afula",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/h7annf1513886063.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/e8v3011664188566.png",
-      "strLeague": "Israeli Liga Leumit",
-      "strTimestamp": "2027-01-01T13:00:00"
-    },
-    "2493871": {
-      "idEvent": "2493871",
-      "idHomeTeam": "134009",
-      "idAwayTeam": "136025",
-      "strHomeTeam": "Bnei Yehuda",
-      "strAwayTeam": "Hapoel Akko",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/axtvuc1579019984.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ad7pk61781825935.png",
-      "strLeague": "Israeli Liga Leumit",
-      "strTimestamp": "2027-01-01T13:00:00"
-    },
-    "2493873": {
-      "idEvent": "2493873",
-      "idHomeTeam": "155950",
-      "idAwayTeam": "152495",
-      "strHomeTeam": "Maccabi Kiryat Gat",
-      "strAwayTeam": "Ironi Modi'in",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/3049yp1781827905.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8lsfra1751280876.png",
-      "strLeague": "Israeli Liga Leumit",
-      "strTimestamp": "2027-01-01T13:00:00"
-    },
-    "2608833": {
-      "idEvent": "2608833",
-      "idHomeTeam": "157333",
-      "idAwayTeam": "141025",
-      "strHomeTeam": "Halaba Ketema",
-      "strAwayTeam": "Hawassa Kenema",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ol9g9y1790265506.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/enkmti1615830044.png",
-      "strLeague": "Ethiopian Premier League",
-      "strTimestamp": "2027-01-01T13:00:00"
     }
   },
   "daily_schedule_date": "2027-01-01"
