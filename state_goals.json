@@ -21,6 +21,10 @@
       2,
       0
     ],
+    "401900838": [
+      1,
+      1
+    ],
     "401892110": [
       0,
       2
@@ -73,13 +77,13 @@
       0,
       0
     ],
-    "tsdb2493869": [
-      1,
-      1
-    ],
     "tsdb2493868": [
       0,
       0
+    ],
+    "tsdb2493869": [
+      1,
+      1
     ],
     "tsdb2618235": [
       1,
@@ -166,17 +170,6 @@
       "post_id": null,
       "deleted": true,
       "skipped": true
-    },
-    "tsdb2627899": {
-      "post_id": "1468199799703948_122123654907541129",
-      "deleted": false,
-      "created_at": "2026-12-29T14:45:23.536829+00:00"
-    },
-    "tsdb2548434": {
-      "post_id": null,
-      "deleted": true,
-      "skipped": true,
-      "created_at": "2026-12-29T14:45:23.536829+00:00"
     },
     "tsdb2611412": {
       "post_id": "1468199799703948_122123656905541129",
@@ -1365,11 +1358,6 @@
       "expire_at": "2027-01-01T14:52:47.545038+00:00"
     },
     {
-      "post_id": "1468199799703948_122124455313541129",
-      "created_at": "2027-01-01T14:35:24.997857+00:00",
-      "expire_at": "2027-01-01T14:50:24.997857+00:00"
-    },
-    {
       "post_id": "1468199799703948_122124456717541129",
       "created_at": "2027-01-01T14:40:37.481749+00:00",
       "expire_at": "2027-01-01T15:09:37.481749+00:00"
@@ -1378,6 +1366,11 @@
       "post_id": "1468199799703948_122124457587541129",
       "created_at": "2027-01-01T14:45:19.907781+00:00",
       "expire_at": "2027-01-01T15:12:19.907781+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122124459225541129",
+      "created_at": "2027-01-01T14:50:28.490933+00:00",
+      "expire_at": "2027-01-01T15:05:28.490933+00:00"
     }
   ],
   "live_seen": [
@@ -1388,14 +1381,13 @@
     "tsdb2493873",
     "tsdb2493871",
     "tsdb2493872",
-    "tsdb2493869",
     "tsdb2493868",
+    "tsdb2493869",
     "tsdb2513844",
     "tsdb2513847",
     "tsdb2513843"
   ],
   "ft_hold": {
-    "tsdb2608827": "2027-01-01T14:45:24.997815+00:00",
     "401900845": "2027-01-01T14:55:19.907742+00:00"
   },
   "tsdb_live": {
@@ -1465,17 +1457,6 @@
       "strLeague": "Israeli Liga Leumit",
       "strTimestamp": "2027-01-01T13:00:00"
     },
-    "2608833": {
-      "idEvent": "2608833",
-      "idHomeTeam": "157333",
-      "idAwayTeam": "141025",
-      "strHomeTeam": "Halaba Ketema",
-      "strAwayTeam": "Hawassa Kenema",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ol9g9y1790265506.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/enkmti1615830044.png",
-      "strLeague": "Ethiopian Premier League",
-      "strTimestamp": "2027-01-01T13:00:00"
-    },
     "2493871": {
       "idEvent": "2493871",
       "idHomeTeam": "134009",
@@ -1498,15 +1479,15 @@
       "strLeague": "Israeli Liga Leumit",
       "strTimestamp": "2027-01-01T13:00:00"
     },
-    "2493869": {
-      "idEvent": "2493869",
-      "idHomeTeam": "135996",
-      "idAwayTeam": "145953",
-      "strHomeTeam": "Hapoel Kfar Saba",
-      "strAwayTeam": "Maccabi Herzliya",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/emvu201513885986.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/1yaiqr1688622486.png",
-      "strLeague": "Israeli Liga Leumit",
+    "2608833": {
+      "idEvent": "2608833",
+      "idHomeTeam": "157333",
+      "idAwayTeam": "141025",
+      "strHomeTeam": "Halaba Ketema",
+      "strAwayTeam": "Hawassa Kenema",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ol9g9y1790265506.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/enkmti1615830044.png",
+      "strLeague": "Ethiopian Premier League",
       "strTimestamp": "2027-01-01T13:00:00"
     },
     "2493868": {
@@ -1517,6 +1498,17 @@
       "strAwayTeam": "Maccabi Kabilio Jaffa",
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/jwfaup1781827483.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/w9x8b41664188942.png",
+      "strLeague": "Israeli Liga Leumit",
+      "strTimestamp": "2027-01-01T13:00:00"
+    },
+    "2493869": {
+      "idEvent": "2493869",
+      "idHomeTeam": "135996",
+      "idAwayTeam": "145953",
+      "strHomeTeam": "Hapoel Kfar Saba",
+      "strAwayTeam": "Maccabi Herzliya",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/emvu201513885986.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/1yaiqr1688622486.png",
       "strLeague": "Israeli Liga Leumit",
       "strTimestamp": "2027-01-01T13:00:00"
     }
