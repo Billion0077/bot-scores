@@ -231,12 +231,6 @@
       "deleted": true,
       "skipped": true
     },
-    "tsdb2653296": {
-      "post_id": null,
-      "deleted": true,
-      "skipped": true,
-      "created_at": "2026-12-29T18:05:27.636195+00:00"
-    },
     "tsdb2653295": {
       "post_id": null,
       "deleted": true,
@@ -1531,14 +1525,15 @@
       "post_id": "1468199799703948_122124511533541129",
       "deleted": false,
       "created_at": "2027-01-01T18:05:19.288283+00:00"
+    },
+    "tsdb2655414": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2027-01-01T18:10:18.272939+00:00"
     }
   },
   "live_posts": [
-    {
-      "post_id": "1468199799703948_122124507171541129",
-      "created_at": "2027-01-01T17:40:30.293704+00:00",
-      "expire_at": "2027-01-01T18:06:30.293704+00:00"
-    },
     {
       "post_id": "1468199799703948_122124508077541129",
       "created_at": "2027-01-01T17:45:21.897182+00:00",
@@ -1563,17 +1558,22 @@
       "post_id": "1468199799703948_122124511491541129",
       "created_at": "2027-01-01T18:05:15.680667+00:00",
       "expire_at": "2027-01-01T18:34:15.680667+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122124512271541129",
+      "created_at": "2027-01-01T18:10:15.899882+00:00",
+      "expire_at": "2027-01-01T18:40:15.899882+00:00"
     }
   ],
   "live_seen": [
     "401879663",
     "401900840",
-    "tsdb2655414",
     "tsdb2656344",
     "tsdb2513846"
   ],
   "ft_hold": {
-    "tsdb2656343": "2027-01-01T18:15:15.680606+00:00"
+    "tsdb2656343": "2027-01-01T18:15:15.680606+00:00",
+    "tsdb2655414": "2027-01-01T18:20:15.899835+00:00"
   },
   "tsdb_live": {
     "2656344": {
@@ -1597,17 +1597,6 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/3k7gu21781246334.png",
       "strLeague": "Welsh Cymru Premier",
       "strTimestamp": "2027-01-01T17:15:00"
-    },
-    "2655414": {
-      "idEvent": "2655414",
-      "idHomeTeam": "140370",
-      "idAwayTeam": "155254",
-      "strHomeTeam": "Al Kharaitiyat",
-      "strAwayTeam": "Al-Waab",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ozw1m31796832580.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/5ycffi1796078901.png",
-      "strLeague": "Emir of Qatar Cup",
-      "strTimestamp": "2027-01-01T16:00:00"
     }
   },
   "daily_schedule_date": "2027-01-01"
