@@ -69,17 +69,13 @@
       0,
       0
     ],
-    "tsdb2493868": [
-      0,
-      0
-    ],
     "tsdb2493869": [
       1,
       1
     ],
-    "tsdb2618233": [
+    "tsdb2493868": [
       0,
-      1
+      0
     ],
     "tsdb2618235": [
       1,
@@ -96,6 +92,10 @@
     "tsdb2618238": [
       0,
       0
+    ],
+    "tsdb2618233": [
+      0,
+      1
     ]
   },
   "recap": {
@@ -1341,19 +1341,15 @@
       "deleted": true,
       "skipped": true,
       "created_at": "2027-01-01T14:10:24.123471+00:00"
+    },
+    "tsdb2618233": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2027-01-01T14:15:22.712131+00:00"
     }
   },
   "live_posts": [
-    {
-      "post_id": "1468199799703948_122124445491541129",
-      "created_at": "2027-01-01T13:50:26.885376+00:00",
-      "expire_at": "2027-01-01T14:11:26.885376+00:00"
-    },
-    {
-      "post_id": "1468199799703948_122124446457541129",
-      "created_at": "2027-01-01T13:55:16.834885+00:00",
-      "expire_at": "2027-01-01T14:11:16.834885+00:00"
-    },
     {
       "post_id": "1468199799703948_122124447531541129",
       "created_at": "2027-01-01T14:00:28.481430+00:00",
@@ -1368,6 +1364,11 @@
       "post_id": "1468199799703948_122124449721541129",
       "created_at": "2027-01-01T14:10:21.666846+00:00",
       "expire_at": "2027-01-01T14:25:21.666846+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122124450951541129",
+      "created_at": "2027-01-01T14:15:19.657082+00:00",
+      "expire_at": "2027-01-01T14:32:19.657082+00:00"
     }
   ],
   "live_seen": [
@@ -1381,15 +1382,14 @@
     "tsdb2493873",
     "tsdb2493871",
     "tsdb2493872",
-    "tsdb2493868",
     "tsdb2493869",
-    "tsdb2618233"
+    "tsdb2493868"
   ],
   "ft_hold": {
-    "tsdb2618238": "2027-01-01T14:15:18.144876+00:00",
     "tsdb2618235": "2027-01-01T14:20:21.666797+00:00",
     "tsdb2618236": "2027-01-01T14:20:21.666797+00:00",
-    "tsdb2618232": "2027-01-01T14:20:21.666797+00:00"
+    "tsdb2618232": "2027-01-01T14:20:21.666797+00:00",
+    "tsdb2618233": "2027-01-01T14:25:19.657042+00:00"
   },
   "tsdb_live": {
     "2578811": {
@@ -1447,17 +1447,6 @@
       "strLeague": "Israeli Liga Leumit",
       "strTimestamp": "2027-01-01T13:00:00"
     },
-    "2493868": {
-      "idEvent": "2493868",
-      "idHomeTeam": "141243",
-      "idAwayTeam": "146402",
-      "strHomeTeam": "Maccabi Akhi Nazareth",
-      "strAwayTeam": "Maccabi Kabilio Jaffa",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/jwfaup1781827483.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/w9x8b41664188942.png",
-      "strLeague": "Israeli Liga Leumit",
-      "strTimestamp": "2027-01-01T13:00:00"
-    },
     "2493869": {
       "idEvent": "2493869",
       "idHomeTeam": "135996",
@@ -1466,6 +1455,17 @@
       "strAwayTeam": "Maccabi Herzliya",
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/emvu201513885986.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/1yaiqr1688622486.png",
+      "strLeague": "Israeli Liga Leumit",
+      "strTimestamp": "2027-01-01T13:00:00"
+    },
+    "2493868": {
+      "idEvent": "2493868",
+      "idHomeTeam": "141243",
+      "idAwayTeam": "146402",
+      "strHomeTeam": "Maccabi Akhi Nazareth",
+      "strAwayTeam": "Maccabi Kabilio Jaffa",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/jwfaup1781827483.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/w9x8b41664188942.png",
       "strLeague": "Israeli Liga Leumit",
       "strTimestamp": "2027-01-01T13:00:00"
     },
@@ -1479,17 +1479,6 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/4yijrk1615830040.png",
       "strLeague": "Ethiopian Premier League",
       "strTimestamp": "2027-01-01T12:30:00"
-    },
-    "2618233": {
-      "idEvent": "2618233",
-      "idHomeTeam": "141312",
-      "idAwayTeam": "141311",
-      "strHomeTeam": "Tishreen",
-      "strAwayTeam": "Al-Wahda Damascus",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/545tu51766072782.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/w29msl1766073399.png",
-      "strLeague": "Syrian Premier League",
-      "strTimestamp": "2027-01-01T12:00:00"
     },
     "2655415": {
       "idEvent": "2655415",
