@@ -73,13 +73,13 @@
       0,
       0
     ],
-    "tsdb2493869": [
-      1,
-      1
-    ],
     "tsdb2493868": [
       0,
       0
+    ],
+    "tsdb2493869": [
+      1,
+      1
     ],
     "tsdb2618235": [
       1,
@@ -166,11 +166,6 @@
       "post_id": null,
       "deleted": true,
       "skipped": true
-    },
-    "tsdb2548433": {
-      "post_id": "1468199799703948_122123646633541129",
-      "deleted": false,
-      "created_at": "2026-12-29T14:25:39.003813+00:00"
     },
     "tsdb2627899": {
       "post_id": "1468199799703948_122123654907541129",
@@ -1354,16 +1349,6 @@
   },
   "live_posts": [
     {
-      "post_id": "1468199799703948_122124447531541129",
-      "created_at": "2027-01-01T14:00:28.481430+00:00",
-      "expire_at": "2027-01-01T14:30:28.481430+00:00"
-    },
-    {
-      "post_id": "1468199799703948_122124448737541129",
-      "created_at": "2027-01-01T14:05:18.144914+00:00",
-      "expire_at": "2027-01-01T14:28:18.144914+00:00"
-    },
-    {
       "post_id": "1468199799703948_122124450951541129",
       "created_at": "2027-01-01T14:15:19.657082+00:00",
       "expire_at": "2027-01-01T14:32:19.657082+00:00"
@@ -1377,6 +1362,11 @@
       "post_id": "1468199799703948_122124453177541129",
       "created_at": "2027-01-01T14:25:24.173378+00:00",
       "expire_at": "2027-01-01T14:43:24.173378+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122124454251541129",
+      "created_at": "2027-01-01T14:30:47.545038+00:00",
+      "expire_at": "2027-01-01T14:52:47.545038+00:00"
     }
   ],
   "live_seen": [
@@ -1389,8 +1379,8 @@
     "tsdb2493873",
     "tsdb2493871",
     "tsdb2493872",
-    "tsdb2493869",
-    "tsdb2493868"
+    "tsdb2493868",
+    "tsdb2493869"
   ],
   "ft_hold": {
     "401879660": "2027-01-01T14:35:24.173337+00:00"
@@ -1451,17 +1441,6 @@
       "strLeague": "Israeli Liga Leumit",
       "strTimestamp": "2027-01-01T13:00:00"
     },
-    "2493869": {
-      "idEvent": "2493869",
-      "idHomeTeam": "135996",
-      "idAwayTeam": "145953",
-      "strHomeTeam": "Hapoel Kfar Saba",
-      "strAwayTeam": "Maccabi Herzliya",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/emvu201513885986.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/1yaiqr1688622486.png",
-      "strLeague": "Israeli Liga Leumit",
-      "strTimestamp": "2027-01-01T13:00:00"
-    },
     "2493868": {
       "idEvent": "2493868",
       "idHomeTeam": "141243",
@@ -1470,6 +1449,17 @@
       "strAwayTeam": "Maccabi Kabilio Jaffa",
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/jwfaup1781827483.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/w9x8b41664188942.png",
+      "strLeague": "Israeli Liga Leumit",
+      "strTimestamp": "2027-01-01T13:00:00"
+    },
+    "2493869": {
+      "idEvent": "2493869",
+      "idHomeTeam": "135996",
+      "idAwayTeam": "145953",
+      "strHomeTeam": "Hapoel Kfar Saba",
+      "strAwayTeam": "Maccabi Herzliya",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/emvu201513885986.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/1yaiqr1688622486.png",
       "strLeague": "Israeli Liga Leumit",
       "strTimestamp": "2027-01-01T13:00:00"
     },
