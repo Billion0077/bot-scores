@@ -45,23 +45,19 @@
       0,
       0
     ],
-    "tsdb2608827": [
-      2,
-      0
+    "tsdb2655415": [
+      0,
+      2
     ],
     "tsdb2608833": [
       1,
       0
     ],
-    "tsdb2493872": [
-      0,
+    "tsdb2608827": [
+      2,
       0
     ],
-    "tsdb2493869": [
-      1,
-      1
-    ],
-    "tsdb2493868": [
+    "tsdb2493873": [
       0,
       0
     ],
@@ -69,8 +65,24 @@
       1,
       0
     ],
-    "tsdb2493873": [
+    "tsdb2493872": [
       0,
+      0
+    ],
+    "tsdb2493868": [
+      0,
+      0
+    ],
+    "tsdb2493869": [
+      1,
+      1
+    ],
+    "tsdb2618233": [
+      0,
+      1
+    ],
+    "tsdb2618235": [
+      1,
       0
     ],
     "tsdb2618236": [
@@ -79,14 +91,6 @@
     ],
     "tsdb2618232": [
       0,
-      0
-    ],
-    "tsdb2618233": [
-      0,
-      1
-    ],
-    "tsdb2618235": [
-      1,
       0
     ],
     "tsdb2618238": [
@@ -1319,19 +1323,27 @@
       "deleted": true,
       "skipped": true,
       "created_at": "2027-01-01T14:05:21.060228+00:00"
+    },
+    "tsdb2618235": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2027-01-01T14:10:24.123471+00:00"
+    },
+    "tsdb2618236": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2027-01-01T14:10:24.123471+00:00"
+    },
+    "tsdb2618232": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2027-01-01T14:10:24.123471+00:00"
     }
   },
   "live_posts": [
-    {
-      "post_id": "1468199799703948_122124443373541129",
-      "created_at": "2027-01-01T13:40:21.076705+00:00",
-      "expire_at": "2027-01-01T14:06:21.076705+00:00"
-    },
-    {
-      "post_id": "1468199799703948_122124444489541129",
-      "created_at": "2027-01-01T13:45:20.257535+00:00",
-      "expire_at": "2027-01-01T14:10:20.257535+00:00"
-    },
     {
       "post_id": "1468199799703948_122124445491541129",
       "created_at": "2027-01-01T13:50:26.885376+00:00",
@@ -1351,6 +1363,11 @@
       "post_id": "1468199799703948_122124448737541129",
       "created_at": "2027-01-01T14:05:18.144914+00:00",
       "expire_at": "2027-01-01T14:28:18.144914+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122124449721541129",
+      "created_at": "2027-01-01T14:10:21.666846+00:00",
+      "expire_at": "2027-01-01T14:25:21.666846+00:00"
     }
   ],
   "live_seen": [
@@ -1358,21 +1375,21 @@
     "401900845",
     "401900838",
     "tsdb2655415",
-    "tsdb2608827",
     "tsdb2608833",
+    "tsdb2608827",
     "tsdb2578811",
-    "tsdb2493872",
-    "tsdb2493869",
-    "tsdb2493868",
-    "tsdb2493871",
     "tsdb2493873",
-    "tsdb2618236",
-    "tsdb2618232",
-    "tsdb2618233",
-    "tsdb2618235"
+    "tsdb2493871",
+    "tsdb2493872",
+    "tsdb2493868",
+    "tsdb2493869",
+    "tsdb2618233"
   ],
   "ft_hold": {
-    "tsdb2618238": "2027-01-01T14:15:18.144876+00:00"
+    "tsdb2618238": "2027-01-01T14:15:18.144876+00:00",
+    "tsdb2618235": "2027-01-01T14:20:21.666797+00:00",
+    "tsdb2618236": "2027-01-01T14:20:21.666797+00:00",
+    "tsdb2618232": "2027-01-01T14:20:21.666797+00:00"
   },
   "tsdb_live": {
     "2578811": {
@@ -1386,104 +1403,16 @@
       "strLeague": "Iraqi Premier League",
       "strTimestamp": "2027-01-01T13:30:00"
     },
-    "2655415": {
-      "idEvent": "2655415",
-      "idHomeTeam": "141176",
-      "idAwayTeam": "144756",
-      "strHomeTeam": "Muaither SC",
-      "strAwayTeam": "Al Mesaimeer",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/uqfwdb1774579728.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/em2iwv1796078714.png",
-      "strLeague": "Emir of Qatar Cup",
-      "strTimestamp": "2027-01-01T13:15:00"
-    },
-    "2493872": {
-      "idEvent": "2493872",
-      "idHomeTeam": "135997",
-      "idAwayTeam": "141233",
-      "strHomeTeam": "Hapoel Ra'anana",
-      "strAwayTeam": "Hapoel Afula",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/h7annf1513886063.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/e8v3011664188566.png",
+    "2493873": {
+      "idEvent": "2493873",
+      "idHomeTeam": "155950",
+      "idAwayTeam": "152495",
+      "strHomeTeam": "Maccabi Kiryat Gat",
+      "strAwayTeam": "Ironi Modi'in",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/3049yp1781827905.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8lsfra1751280876.png",
       "strLeague": "Israeli Liga Leumit",
       "strTimestamp": "2027-01-01T13:00:00"
-    },
-    "2493869": {
-      "idEvent": "2493869",
-      "idHomeTeam": "135996",
-      "idAwayTeam": "145953",
-      "strHomeTeam": "Hapoel Kfar Saba",
-      "strAwayTeam": "Maccabi Herzliya",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/emvu201513885986.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/1yaiqr1688622486.png",
-      "strLeague": "Israeli Liga Leumit",
-      "strTimestamp": "2027-01-01T13:00:00"
-    },
-    "2493868": {
-      "idEvent": "2493868",
-      "idHomeTeam": "141243",
-      "idAwayTeam": "146402",
-      "strHomeTeam": "Maccabi Akhi Nazareth",
-      "strAwayTeam": "Maccabi Kabilio Jaffa",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/jwfaup1781827483.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/w9x8b41664188942.png",
-      "strLeague": "Israeli Liga Leumit",
-      "strTimestamp": "2027-01-01T13:00:00"
-    },
-    "2608827": {
-      "idEvent": "2608827",
-      "idHomeTeam": "143767",
-      "idAwayTeam": "141024",
-      "strHomeTeam": "Mechal",
-      "strAwayTeam": "Adama Kenema",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/o1ig4m1760893133.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/4yijrk1615830040.png",
-      "strLeague": "Ethiopian Premier League",
-      "strTimestamp": "2027-01-01T12:30:00"
-    },
-    "2618236": {
-      "idEvent": "2618236",
-      "idHomeTeam": "139530",
-      "idAwayTeam": "145423",
-      "strHomeTeam": "Homs Al-Fidaa",
-      "strAwayTeam": "Al-Karamah",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/s0kxgu1766012209.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/bweqcy1777225963.png",
-      "strLeague": "Syrian Premier League",
-      "strTimestamp": "2027-01-01T12:00:00"
-    },
-    "2618232": {
-      "idEvent": "2618232",
-      "idHomeTeam": "145424",
-      "idAwayTeam": "157426",
-      "strHomeTeam": "Nawair",
-      "strAwayTeam": "Qamishli",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/pski6z1791560134.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/x6pruj1791694218.png",
-      "strLeague": "Syrian Premier League",
-      "strTimestamp": "2027-01-01T12:00:00"
-    },
-    "2618233": {
-      "idEvent": "2618233",
-      "idHomeTeam": "141312",
-      "idAwayTeam": "141311",
-      "strHomeTeam": "Tishreen",
-      "strAwayTeam": "Al-Wahda Damascus",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/545tu51766072782.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/w29msl1766073399.png",
-      "strLeague": "Syrian Premier League",
-      "strTimestamp": "2027-01-01T12:00:00"
-    },
-    "2618235": {
-      "idEvent": "2618235",
-      "idHomeTeam": "145428",
-      "idAwayTeam": "145425",
-      "strHomeTeam": "Al-Fotuwa",
-      "strAwayTeam": "Taliya",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8m1n9s1693033602.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/zvjmrv1726379157.png",
-      "strLeague": "Syrian Premier League",
-      "strTimestamp": "2027-01-01T12:00:00"
     },
     "2608833": {
       "idEvent": "2608833",
@@ -1507,16 +1436,71 @@
       "strLeague": "Israeli Liga Leumit",
       "strTimestamp": "2027-01-01T13:00:00"
     },
-    "2493873": {
-      "idEvent": "2493873",
-      "idHomeTeam": "155950",
-      "idAwayTeam": "152495",
-      "strHomeTeam": "Maccabi Kiryat Gat",
-      "strAwayTeam": "Ironi Modi'in",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/3049yp1781827905.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8lsfra1751280876.png",
+    "2493872": {
+      "idEvent": "2493872",
+      "idHomeTeam": "135997",
+      "idAwayTeam": "141233",
+      "strHomeTeam": "Hapoel Ra'anana",
+      "strAwayTeam": "Hapoel Afula",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/h7annf1513886063.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/e8v3011664188566.png",
       "strLeague": "Israeli Liga Leumit",
       "strTimestamp": "2027-01-01T13:00:00"
+    },
+    "2493868": {
+      "idEvent": "2493868",
+      "idHomeTeam": "141243",
+      "idAwayTeam": "146402",
+      "strHomeTeam": "Maccabi Akhi Nazareth",
+      "strAwayTeam": "Maccabi Kabilio Jaffa",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/jwfaup1781827483.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/w9x8b41664188942.png",
+      "strLeague": "Israeli Liga Leumit",
+      "strTimestamp": "2027-01-01T13:00:00"
+    },
+    "2493869": {
+      "idEvent": "2493869",
+      "idHomeTeam": "135996",
+      "idAwayTeam": "145953",
+      "strHomeTeam": "Hapoel Kfar Saba",
+      "strAwayTeam": "Maccabi Herzliya",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/emvu201513885986.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/1yaiqr1688622486.png",
+      "strLeague": "Israeli Liga Leumit",
+      "strTimestamp": "2027-01-01T13:00:00"
+    },
+    "2608827": {
+      "idEvent": "2608827",
+      "idHomeTeam": "143767",
+      "idAwayTeam": "141024",
+      "strHomeTeam": "Mechal",
+      "strAwayTeam": "Adama Kenema",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/o1ig4m1760893133.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/4yijrk1615830040.png",
+      "strLeague": "Ethiopian Premier League",
+      "strTimestamp": "2027-01-01T12:30:00"
+    },
+    "2618233": {
+      "idEvent": "2618233",
+      "idHomeTeam": "141312",
+      "idAwayTeam": "141311",
+      "strHomeTeam": "Tishreen",
+      "strAwayTeam": "Al-Wahda Damascus",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/545tu51766072782.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/w29msl1766073399.png",
+      "strLeague": "Syrian Premier League",
+      "strTimestamp": "2027-01-01T12:00:00"
+    },
+    "2655415": {
+      "idEvent": "2655415",
+      "idHomeTeam": "141176",
+      "idAwayTeam": "144756",
+      "strHomeTeam": "Muaither SC",
+      "strAwayTeam": "Al Mesaimeer",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/uqfwdb1774579728.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/em2iwv1796078714.png",
+      "strLeague": "Emir of Qatar Cup",
+      "strTimestamp": "2027-01-01T13:15:00"
     }
   },
   "daily_schedule_date": "2027-01-01"
