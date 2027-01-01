@@ -1,6 +1,6 @@
 {
   "goals": {
-    "401879182": 3
+    "401879182": 4
   },
   "ht": {
     "401879182": [
@@ -228,232 +228,6 @@
       "post_id": null,
       "deleted": true,
       "skipped": true
-    },
-    "401879675": {
-      "post_id": "1468199799703948_122123775363541129",
-      "deleted": false,
-      "created_at": "2026-12-29T21:40:29.664964+00:00"
-    },
-    "401879674": {
-      "post_id": null,
-      "deleted": true,
-      "skipped": true,
-      "created_at": "2026-12-29T21:40:29.664964+00:00"
-    },
-    "401879673": {
-      "post_id": null,
-      "deleted": true,
-      "skipped": true,
-      "created_at": "2026-12-29T21:40:29.664964+00:00"
-    },
-    "401879671": {
-      "post_id": null,
-      "deleted": true,
-      "skipped": true,
-      "created_at": "2026-12-29T21:40:29.664964+00:00"
-    },
-    "401879668": {
-      "post_id": null,
-      "deleted": true,
-      "skipped": true,
-      "created_at": "2026-12-29T21:40:29.664964+00:00"
-    },
-    "401879667": {
-      "post_id": null,
-      "deleted": true,
-      "skipped": true,
-      "created_at": "2026-12-29T21:40:29.664964+00:00"
-    },
-    "401880037": {
-      "post_id": null,
-      "deleted": true,
-      "skipped": true,
-      "created_at": "2026-12-29T21:40:29.664964+00:00"
-    },
-    "401880035": {
-      "post_id": null,
-      "deleted": true,
-      "skipped": true,
-      "created_at": "2026-12-29T21:40:29.664964+00:00"
-    },
-    "401880033": {
-      "post_id": null,
-      "deleted": true,
-      "skipped": true,
-      "created_at": "2026-12-29T21:40:29.664964+00:00"
-    },
-    "401880031": {
-      "post_id": null,
-      "deleted": true,
-      "skipped": true,
-      "created_at": "2026-12-29T21:40:29.664964+00:00"
-    },
-    "401880028": {
-      "post_id": null,
-      "deleted": true,
-      "skipped": true,
-      "created_at": "2026-12-29T21:40:29.664964+00:00"
-    },
-    "401880027": {
-      "post_id": null,
-      "deleted": true,
-      "skipped": true,
-      "created_at": "2026-12-29T21:40:29.664964+00:00"
-    },
-    "401880687": {
-      "post_id": null,
-      "deleted": true,
-      "skipped": true,
-      "created_at": "2026-12-29T21:40:29.664964+00:00"
-    },
-    "401880686": {
-      "post_id": null,
-      "deleted": true,
-      "skipped": true,
-      "created_at": "2026-12-29T21:40:29.664964+00:00"
-    },
-    "401880685": {
-      "post_id": null,
-      "deleted": true,
-      "skipped": true,
-      "created_at": "2026-12-29T21:40:29.664964+00:00"
-    },
-    "401880683": {
-      "post_id": null,
-      "deleted": true,
-      "skipped": true,
-      "created_at": "2026-12-29T21:40:29.664964+00:00"
-    },
-    "401880682": {
-      "post_id": null,
-      "deleted": true,
-      "skipped": true,
-      "created_at": "2026-12-29T21:40:29.664964+00:00"
-    },
-    "401880680": {
-      "post_id": null,
-      "deleted": true,
-      "skipped": true,
-      "created_at": "2026-12-29T21:40:29.664964+00:00"
-    },
-    "401880679": {
-      "post_id": null,
-      "deleted": true,
-      "skipped": true,
-      "created_at": "2026-12-29T21:40:29.664964+00:00"
-    },
-    "401880677": {
-      "post_id": null,
-      "deleted": true,
-      "skipped": true,
-      "created_at": "2026-12-29T21:40:29.664964+00:00"
-    },
-    "401889122": {
-      "post_id": null,
-      "deleted": true,
-      "skipped": true,
-      "created_at": "2026-12-29T21:40:29.664964+00:00"
-    },
-    "401889116": {
-      "post_id": null,
-      "deleted": true,
-      "skipped": true,
-      "created_at": "2026-12-29T21:40:29.664964+00:00"
-    },
-    "401879676": {
-      "post_id": "1468199799703948_122123778231541129",
-      "deleted": false,
-      "created_at": "2026-12-29T21:45:26.974421+00:00"
-    },
-    "401879672": {
-      "post_id": null,
-      "deleted": true,
-      "skipped": true,
-      "created_at": "2026-12-29T21:45:26.974421+00:00"
-    },
-    "401879669": {
-      "post_id": null,
-      "deleted": true,
-      "skipped": true,
-      "created_at": "2026-12-29T21:45:26.974421+00:00"
-    },
-    "401880036": {
-      "post_id": null,
-      "deleted": true,
-      "skipped": true,
-      "created_at": "2026-12-29T21:45:26.974421+00:00"
-    },
-    "401880034": {
-      "post_id": null,
-      "deleted": true,
-      "skipped": true,
-      "created_at": "2026-12-29T21:45:26.974421+00:00"
-    },
-    "401880032": {
-      "post_id": null,
-      "deleted": true,
-      "skipped": true,
-      "created_at": "2026-12-29T21:45:26.974421+00:00"
-    },
-    "401880029": {
-      "post_id": null,
-      "deleted": true,
-      "skipped": true,
-      "created_at": "2026-12-29T21:45:26.974421+00:00"
-    },
-    "401880688": {
-      "post_id": null,
-      "deleted": true,
-      "skipped": true,
-      "created_at": "2026-12-29T21:45:26.974421+00:00"
-    },
-    "401880681": {
-      "post_id": null,
-      "deleted": true,
-      "skipped": true,
-      "created_at": "2026-12-29T21:45:26.974421+00:00"
-    },
-    "401880678": {
-      "post_id": null,
-      "deleted": true,
-      "skipped": true,
-      "created_at": "2026-12-29T21:45:26.974421+00:00"
-    },
-    "tsdb2530341": {
-      "post_id": null,
-      "deleted": true,
-      "skipped": true,
-      "created_at": "2026-12-29T21:45:26.974421+00:00"
-    },
-    "tsdb2543211": {
-      "post_id": null,
-      "deleted": true,
-      "skipped": true,
-      "created_at": "2026-12-29T21:45:26.974421+00:00"
-    },
-    "tsdb2503317": {
-      "post_id": null,
-      "deleted": true,
-      "skipped": true,
-      "created_at": "2026-12-29T21:45:26.974421+00:00"
-    },
-    "tsdb2503314": {
-      "post_id": null,
-      "deleted": true,
-      "skipped": true,
-      "created_at": "2026-12-29T21:45:26.974421+00:00"
-    },
-    "tsdb2503312": {
-      "post_id": null,
-      "deleted": true,
-      "skipped": true,
-      "created_at": "2026-12-29T21:45:26.974421+00:00"
-    },
-    "tsdb2503315": {
-      "post_id": null,
-      "deleted": true,
-      "skipped": true,
-      "created_at": "2026-12-29T21:45:26.974421+00:00"
     },
     "401880030": {
       "post_id": "1468199799703948_122123780367541129",
@@ -1479,6 +1253,11 @@
       "post_id": "1468199799703948_122124541113541129",
       "created_at": "2027-01-01T21:40:16.995996+00:00",
       "expire_at": "2027-01-01T22:01:16.995996+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122124541449541129",
+      "created_at": "2027-01-01T21:45:31.680187+00:00",
+      "expire_at": "2027-01-01T22:06:31.680187+00:00"
     }
   ],
   "live_seen": [
