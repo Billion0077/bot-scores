@@ -231,12 +231,6 @@
       "deleted": true,
       "skipped": true
     },
-    "tsdb2627964": {
-      "post_id": null,
-      "deleted": true,
-      "skipped": true,
-      "created_at": "2026-12-29T18:00:33.345882+00:00"
-    },
     "tsdb2653296": {
       "post_id": null,
       "deleted": true,
@@ -1532,14 +1526,14 @@
       "post_id": "1468199799703948_122124500757541129",
       "deleted": false,
       "created_at": "2027-01-01T17:10:22.452578+00:00"
+    },
+    "tsdb2656343": {
+      "post_id": "1468199799703948_122124511533541129",
+      "deleted": false,
+      "created_at": "2027-01-01T18:05:19.288283+00:00"
     }
   },
   "live_posts": [
-    {
-      "post_id": "1468199799703948_122124506181541129",
-      "created_at": "2027-01-01T17:35:25.805058+00:00",
-      "expire_at": "2027-01-01T18:04:25.805058+00:00"
-    },
     {
       "post_id": "1468199799703948_122124507171541129",
       "created_at": "2027-01-01T17:40:30.293704+00:00",
@@ -1564,6 +1558,11 @@
       "post_id": "1468199799703948_122124510291541129",
       "created_at": "2027-01-01T18:00:23.803537+00:00",
       "expire_at": "2027-01-01T18:28:23.803537+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122124511491541129",
+      "created_at": "2027-01-01T18:05:15.680667+00:00",
+      "expire_at": "2027-01-01T18:34:15.680667+00:00"
     }
   ],
   "live_seen": [
@@ -1571,10 +1570,11 @@
     "401900840",
     "tsdb2655414",
     "tsdb2656344",
-    "tsdb2656343",
     "tsdb2513846"
   ],
-  "ft_hold": {},
+  "ft_hold": {
+    "tsdb2656343": "2027-01-01T18:15:15.680606+00:00"
+  },
   "tsdb_live": {
     "2656344": {
       "idEvent": "2656344",
@@ -1597,17 +1597,6 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/3k7gu21781246334.png",
       "strLeague": "Welsh Cymru Premier",
       "strTimestamp": "2027-01-01T17:15:00"
-    },
-    "2656343": {
-      "idEvent": "2656343",
-      "idHomeTeam": "153439",
-      "idAwayTeam": "145447",
-      "strHomeTeam": "Pompier",
-      "strAwayTeam": "Kaédi",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8ogwc61791564062.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/uh36te1759424535.png",
-      "strLeague": "Mauritania Premier League",
-      "strTimestamp": "2027-01-01T16:00:00"
     },
     "2655414": {
       "idEvent": "2655414",
