@@ -235,12 +235,6 @@
       "deleted": true,
       "skipped": true
     },
-    "tsdb2493658": {
-      "post_id": null,
-      "deleted": true,
-      "skipped": true,
-      "created_at": "2026-12-29T19:35:27.822249+00:00"
-    },
     "tsdb2493656": {
       "post_id": "1468199799703948_122123736921541129",
       "deleted": false,
@@ -1533,6 +1527,11 @@
       "post_id": "1468199799703948_122124524205541129",
       "deleted": false,
       "created_at": "2027-01-01T19:25:17.767340+00:00"
+    },
+    "tsdb2656344": {
+      "post_id": "1468199799703948_122124525915541129",
+      "deleted": false,
+      "created_at": "2027-01-01T19:35:39.264092+00:00"
     }
   },
   "live_posts": [
@@ -1555,26 +1554,17 @@
       "post_id": "1468199799703948_122124524967541129",
       "created_at": "2027-01-01T19:30:58.920814+00:00",
       "expire_at": "2027-01-01T19:49:58.920814+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122124525867541129",
+      "created_at": "2027-01-01T19:35:36.778046+00:00",
+      "expire_at": "2027-01-01T19:53:36.778046+00:00"
     }
   ],
-  "live_seen": [
-    "tsdb2656344"
-  ],
+  "live_seen": [],
   "ft_hold": {
-    "401879663": "2027-01-01T19:35:14.427939+00:00"
+    "tsdb2656344": "2027-01-01T19:45:36.778000+00:00"
   },
-  "tsdb_live": {
-    "2656344": {
-      "idEvent": "2656344",
-      "idHomeTeam": "145449",
-      "idAwayTeam": "142457",
-      "strHomeTeam": "Nouakchott Kings",
-      "strAwayTeam": "Tevragh-Zeina",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/26hw611759424337.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/d3s7be1791564047.png",
-      "strLeague": "Mauritania Premier League",
-      "strTimestamp": "2027-01-01T17:30:00"
-    }
-  },
+  "tsdb_live": {},
   "daily_schedule_date": "2027-01-01"
 }
