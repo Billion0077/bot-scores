@@ -386,10 +386,6 @@
       1,
       1
     ],
-    "tsdb2530345": [
-      2,
-      0
-    ],
     "tsdb2530350": [
       1,
       1
@@ -430,14 +426,6 @@
       0,
       0
     ],
-    "tsdb2529787": [
-      2,
-      0
-    ],
-    "tsdb2529785": [
-      0,
-      1
-    ],
     "tsdb2529784": [
       1,
       2
@@ -458,14 +446,6 @@
       3,
       1
     ],
-    "tsdb2543289": [
-      0,
-      2
-    ],
-    "tsdb2543293": [
-      1,
-      0
-    ],
     "tsdb2543292": [
       0,
       0
@@ -482,35 +462,15 @@
       0,
       0
     ],
-    "tsdb2543286": [
-      0,
-      0
-    ],
     "tsdb2543941": [
       0,
-      1
-    ],
-    "tsdb2543936": [
-      0,
-      1
-    ],
-    "tsdb2543938": [
-      6,
       1
     ],
     "tsdb2543932": [
       0,
       0
     ],
-    "tsdb2543937": [
-      0,
-      2
-    ],
     "tsdb2543934": [
-      0,
-      0
-    ],
-    "tsdb2543935": [
       0,
       0
     ],
@@ -520,14 +480,6 @@
     ],
     "tsdb2542370": [
       1,
-      0
-    ],
-    "tsdb2542379": [
-      3,
-      1
-    ],
-    "tsdb2542377": [
-      0,
       0
     ],
     "tsdb2542375": [
@@ -574,12 +526,12 @@
       0,
       0
     ],
-    "tsdb2662006": [
+    "tsdb2657247": [
       0,
       0
     ],
-    "tsdb2503323": [
-      1,
+    "tsdb2662006": [
+      0,
       0
     ],
     "tsdb2503318": [
@@ -598,10 +550,6 @@
       2,
       0
     ],
-    "tsdb2494709": [
-      3,
-      1
-    ],
     "tsdb2494711": [
       2,
       0
@@ -613,10 +561,6 @@
     "tsdb2494710": [
       2,
       3
-    ],
-    "tsdb2495325": [
-      1,
-      1
     ],
     "tsdb2495327": [
       0,
@@ -727,11 +671,6 @@
       "post_id": null,
       "deleted": true,
       "skipped": true
-    },
-    "401944163": {
-      "post_id": "1468199799703948_122124003375541129",
-      "deleted": false,
-      "created_at": "2026-12-30T17:50:29.575234+00:00"
     },
     "tsdb2578809": {
       "post_id": "1468199799703948_122124005847541129",
@@ -2635,24 +2574,14 @@
       "deleted": true,
       "skipped": true,
       "created_at": "2027-01-02T17:40:23.041610+00:00"
+    },
+    "tsdb2611453": {
+      "post_id": "1468199799703948_122124795381541129",
+      "deleted": false,
+      "created_at": "2027-01-02T17:55:25.333804+00:00"
     }
   },
   "live_posts": [
-    {
-      "post_id": "1468199799703948_122124788973541129",
-      "created_at": "2027-01-02T17:25:14.954515+00:00",
-      "expire_at": "2027-01-02T17:54:14.954515+00:00"
-    },
-    {
-      "post_id": "1468199799703948_122124790869541129",
-      "created_at": "2027-01-02T17:35:21.015170+00:00",
-      "expire_at": "2027-01-02T17:55:21.015170+00:00"
-    },
-    {
-      "post_id": "1468199799703948_122124792063541129",
-      "created_at": "2027-01-02T17:40:21.017684+00:00",
-      "expire_at": "2027-01-02T17:55:21.017684+00:00"
-    },
     {
       "post_id": "1468199799703948_122124793293541129",
       "created_at": "2027-01-02T17:45:17.316211+00:00",
@@ -2662,6 +2591,11 @@
       "post_id": "1468199799703948_122124794379541129",
       "created_at": "2027-01-02T17:50:23.597353+00:00",
       "expire_at": "2027-01-02T18:17:23.597353+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122124795339541129",
+      "created_at": "2027-01-02T17:55:23.200045+00:00",
+      "expire_at": "2027-01-02T18:11:23.200045+00:00"
     }
   ],
   "live_seen": [
@@ -2684,12 +2618,25 @@
     "tsdb3000920",
     "tsdb3000922",
     "tsdb2999421",
+    "tsdb2582047",
     "tsdb2582044",
-    "tsdb2582949",
-    "tsdb2611453"
+    "tsdb2582949"
   ],
-  "ft_hold": {},
+  "ft_hold": {
+    "tsdb2611453": "2027-01-02T18:05:23.199993+00:00"
+  },
   "tsdb_live": {
+    "2582047": {
+      "idEvent": "2582047",
+      "idHomeTeam": "147597",
+      "idAwayTeam": "137822",
+      "strHomeTeam": "Deportivo Fabril",
+      "strAwayTeam": "Pontevedra",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/js3j841783013173.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/sndafh1578852533.png",
+      "strLeague": "Spanish Primera Federación Group 1",
+      "strTimestamp": "2027-01-02T17:45:00"
+    },
     "2582044": {
       "idEvent": "2582044",
       "idHomeTeam": "137758",
@@ -2700,17 +2647,6 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/pj3z291751177699.png",
       "strLeague": "Spanish Primera Federación Group 1",
       "strTimestamp": "2027-01-02T17:45:00"
-    },
-    "2657247": {
-      "idEvent": "2657247",
-      "idHomeTeam": "138845",
-      "idAwayTeam": "138843",
-      "strHomeTeam": "Ittihad Khemisset",
-      "strAwayTeam": "JS Massira",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/imop7n1609282614.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xvb50y1674614677.png",
-      "strLeague": "Moroccan Botola 2",
-      "strTimestamp": "2027-01-02T17:00:00"
     },
     "2582949": {
       "idEvent": "2582949",
@@ -2833,17 +2769,6 @@
       "strLeague": "Senegal Ligue 1",
       "strTimestamp": "2027-01-02T16:00:00"
     },
-    "2655416": {
-      "idEvent": "2655416",
-      "idHomeTeam": "141175",
-      "idAwayTeam": "138036",
-      "strHomeTeam": "Al-Markhiya",
-      "strAwayTeam": "Al-Khor SC",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ckaurc1774579467.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xldz0n1653090125.png",
-      "strLeague": "Emir of Qatar Cup",
-      "strTimestamp": "2027-01-02T16:00:00"
-    },
     "2662006": {
       "idEvent": "2662006",
       "idHomeTeam": "136409",
@@ -2855,15 +2780,15 @@
       "strLeague": "Moroccan Championship",
       "strTimestamp": "2027-01-02T16:00:00"
     },
-    "2611453": {
-      "idEvent": "2611453",
-      "idHomeTeam": "137835",
-      "idAwayTeam": "137831",
-      "strHomeTeam": "Al Wasl",
-      "strAwayTeam": "Al Nasr",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/s3o3ew1578859398.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/oy1zwv1753982526.png",
-      "strLeague": "UAE Pro League",
+    "2655416": {
+      "idEvent": "2655416",
+      "idHomeTeam": "141175",
+      "idAwayTeam": "138036",
+      "strHomeTeam": "Al-Markhiya",
+      "strAwayTeam": "Al-Khor SC",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ckaurc1774579467.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xldz0n1653090125.png",
+      "strLeague": "Emir of Qatar Cup",
       "strTimestamp": "2027-01-02T16:00:00"
     },
     "2548774": {
@@ -2875,6 +2800,17 @@
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/vup1i81656016654.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/kijo451579035930.png",
       "strLeague": "Cypriot First Division",
+      "strTimestamp": "2027-01-02T17:00:00"
+    },
+    "2657247": {
+      "idEvent": "2657247",
+      "idHomeTeam": "138845",
+      "idAwayTeam": "138843",
+      "strHomeTeam": "Ittihad Khemisset",
+      "strAwayTeam": "JS Massira",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/imop7n1609282614.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xvb50y1674614677.png",
+      "strLeague": "Moroccan Botola 2",
       "strTimestamp": "2027-01-02T17:00:00"
     }
   },
