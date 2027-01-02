@@ -9,6 +9,10 @@
       3,
       0
     ],
+    "401878728": [
+      1,
+      0
+    ],
     "401875057": [
       1,
       1
@@ -60,6 +64,10 @@
     "401879663": [
       0,
       2
+    ],
+    "401878290": [
+      1,
+      1
     ],
     "401900845": [
       2,
@@ -176,6 +184,10 @@
     "tsdb2558214": [
       0,
       1
+    ],
+    "tsdb2494185": [
+      1,
+      0
     ],
     "tsdb2546215": [
       0,
@@ -1302,11 +1314,6 @@
       "expire_at": "2027-01-02T13:23:22.109509+00:00"
     },
     {
-      "post_id": "1468199799703948_122124710967541129",
-      "created_at": "2027-01-02T13:00:24.258204+00:00",
-      "expire_at": "2027-01-02T13:18:24.258204+00:00"
-    },
-    {
       "post_id": "1468199799703948_122124712083541129",
       "created_at": "2027-01-02T13:05:17.048669+00:00",
       "expire_at": "2027-01-02T13:23:17.048669+00:00"
@@ -1320,6 +1327,11 @@
       "post_id": "1468199799703948_122124714435541129",
       "created_at": "2027-01-02T13:15:19.479149+00:00",
       "expire_at": "2027-01-02T13:42:19.479149+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122124715611541129",
+      "created_at": "2027-01-02T13:20:46.033916+00:00",
+      "expire_at": "2027-01-02T13:49:46.033916+00:00"
     }
   ],
   "live_seen": [
@@ -1336,6 +1348,7 @@
     "tsdb2555501",
     "tsdb2555496",
     "tsdb2555499",
+    "tsdb2655417",
     "tsdb2494185",
     "tsdb2608828",
     "tsdb2608826",
@@ -1597,16 +1610,16 @@
       "strLeague": "UAE First Division League",
       "strTimestamp": "2027-01-02T12:50:00"
     },
-    "2580506": {
-      "idEvent": "2580506",
-      "idHomeTeam": "142434",
-      "idAwayTeam": "144733",
-      "strHomeTeam": "NAPSA Stars",
-      "strAwayTeam": "Kansanshi Dynamos",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/2vsdst1721323124.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/34e2f31753985380.png",
-      "strLeague": "Zambia Super League",
-      "strTimestamp": "2027-01-02T13:00:00"
+    "2655417": {
+      "idEvent": "2655417",
+      "idHomeTeam": "155255",
+      "idAwayTeam": "155253",
+      "strHomeTeam": "Lusail",
+      "strAwayTeam": "Al Bidda",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/3w9syb1787934376.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8o5whf1774576272.png",
+      "strLeague": "Emir of Qatar Cup",
+      "strTimestamp": "2027-01-02T13:15:00"
     },
     "2555494": {
       "idEvent": "2555494",
@@ -1663,16 +1676,16 @@
       "strLeague": "Ethiopian Premier League",
       "strTimestamp": "2027-01-02T12:30:00"
     },
-    "2494185": {
-      "idEvent": "2494185",
-      "idHomeTeam": "133619",
-      "idAwayTeam": "133612",
-      "strHomeTeam": "Brighton and Hove Albion",
-      "strAwayTeam": "Manchester United",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ywypts1448810904.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xzqdr11517660252.png",
-      "strLeague": "English Premier League",
-      "strTimestamp": "2027-01-02T12:30:00"
+    "2580506": {
+      "idEvent": "2580506",
+      "idHomeTeam": "142434",
+      "idAwayTeam": "144733",
+      "strHomeTeam": "NAPSA Stars",
+      "strAwayTeam": "Kansanshi Dynamos",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/2vsdst1721323124.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/34e2f31753985380.png",
+      "strLeague": "Zambia Super League",
+      "strTimestamp": "2027-01-02T13:00:00"
     },
     "2617248": {
       "idEvent": "2617248",
@@ -1695,6 +1708,17 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/yk28a51677472494.png",
       "strLeague": "Spanish Primera Federación Group 1",
       "strTimestamp": "2027-01-02T12:00:00"
+    },
+    "2494185": {
+      "idEvent": "2494185",
+      "idHomeTeam": "133619",
+      "idAwayTeam": "133612",
+      "strHomeTeam": "Brighton and Hove Albion",
+      "strAwayTeam": "Manchester United",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ywypts1448810904.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xzqdr11517660252.png",
+      "strLeague": "English Premier League",
+      "strTimestamp": "2027-01-02T12:30:00"
     },
     "2546215": {
       "idEvent": "2546215",
