@@ -173,13 +173,13 @@
       0,
       1
     ],
-    "tsdb2941117": [
-      1,
-      1
-    ],
     "tsdb2941116": [
       0,
       0
+    ],
+    "tsdb2941117": [
+      1,
+      1
     ]
   },
   "recap": {
@@ -1250,14 +1250,15 @@
       "post_id": "1468199799703948_122124673605541129",
       "deleted": false,
       "created_at": "2027-01-02T10:40:23.588993+00:00"
+    },
+    "tsdb2941117": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2027-01-02T11:05:19.212944+00:00"
     }
   },
   "live_posts": [
-    {
-      "post_id": "1468199799703948_122124673551541129",
-      "created_at": "2027-01-02T10:40:21.375151+00:00",
-      "expire_at": "2027-01-02T11:03:21.375151+00:00"
-    },
     {
       "post_id": "1468199799703948_122124674799541129",
       "created_at": "2027-01-02T10:45:24.353878+00:00",
@@ -1277,24 +1278,67 @@
       "post_id": "1468199799703948_122124677853541129",
       "created_at": "2027-01-02T11:00:23.795666+00:00",
       "expire_at": "2027-01-02T11:16:23.795666+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122124680307541129",
+      "created_at": "2027-01-02T11:05:16.616971+00:00",
+      "expire_at": "2027-01-02T11:20:16.616971+00:00"
     }
   ],
   "live_seen": [
+    "tsdb2558214",
+    "tsdb2558213",
     "tsdb2553794",
-    "tsdb2941117"
+    "tsdb2974776",
+    "tsdb2974775"
   ],
-  "ft_hold": {},
+  "ft_hold": {
+    "tsdb2941117": "2027-01-02T11:15:16.616898+00:00"
+  },
   "tsdb_live": {
-    "2941117": {
-      "idEvent": "2941117",
-      "idHomeTeam": "151090",
-      "idAwayTeam": "151091",
-      "strHomeTeam": "Hantharwady United",
-      "strAwayTeam": "Dagon Star United",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/pgz28u1739764734.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/p31y6a1739764963.png",
-      "strLeague": "Myanmar National League",
-      "strTimestamp": "2027-01-02T09:00:00"
+    "2558214": {
+      "idEvent": "2558214",
+      "idHomeTeam": "149110",
+      "idAwayTeam": "152838",
+      "strHomeTeam": "Life Sihanoukville",
+      "strAwayTeam": "MOI Kompong Dewa",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/pntgr11721742045.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/5a7nsh1754588145.png",
+      "strLeague": "Cambodian Premier League",
+      "strTimestamp": "2027-01-02T11:00:00"
+    },
+    "2558213": {
+      "idEvent": "2558213",
+      "idHomeTeam": "139410",
+      "idAwayTeam": "139405",
+      "strHomeTeam": "NagaWorld",
+      "strAwayTeam": "National Defense",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/7hdu231583341491.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/qg6cbf1583341501.png",
+      "strLeague": "Cambodian Premier League",
+      "strTimestamp": "2027-01-02T11:00:00"
+    },
+    "2974776": {
+      "idEvent": "2974776",
+      "idHomeTeam": "153180",
+      "idAwayTeam": "153179",
+      "strHomeTeam": "Bắc Ninh",
+      "strAwayTeam": "Văn Hiến University",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/zwlyve1757913196.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/escvtf1757913578.png",
+      "strLeague": "Vietnamese Cup",
+      "strTimestamp": "2027-01-02T11:00:00"
+    },
+    "2974775": {
+      "idEvent": "2974775",
+      "idHomeTeam": "139492",
+      "idAwayTeam": "142839",
+      "strHomeTeam": "Sông Lam Nghệ An",
+      "strAwayTeam": "PVF-CAND",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/y93jh41642709143.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/wepxxa1755752429.png",
+      "strLeague": "Vietnamese Cup",
+      "strTimestamp": "2027-01-02T11:00:00"
     },
     "2553794": {
       "idEvent": "2553794",
