@@ -236,21 +236,21 @@
       1,
       0
     ],
-    "tsdb2608828": [
-      0,
-      0
-    ],
-    "tsdb2608829": [
-      0,
-      0
-    ],
     "tsdb2608826": [
       1,
+      0
+    ],
+    "tsdb2608828": [
+      0,
       0
     ],
     "tsdb2608830": [
       1,
       1
+    ],
+    "tsdb2608829": [
+      0,
+      0
     ],
     "tsdb2556985": [
       1,
@@ -308,17 +308,17 @@
       0,
       1
     ],
-    "tsdb2625382": [
-      0,
-      3
+    "tsdb2625379": [
+      1,
+      0
     ],
     "tsdb2625381": [
       0,
       1
     ],
-    "tsdb2625379": [
-      1,
-      0
+    "tsdb2625382": [
+      0,
+      3
     ],
     "tsdb2625380": [
       0,
@@ -473,17 +473,6 @@
       "post_id": null,
       "deleted": true,
       "skipped": true
-    },
-    "tsdb2611409": {
-      "post_id": "1468199799703948_122123954637541129",
-      "deleted": false,
-      "created_at": "2026-12-30T14:55:54.147294+00:00"
-    },
-    "tsdb2611410": {
-      "post_id": null,
-      "deleted": true,
-      "skipped": true,
-      "created_at": "2026-12-30T14:55:54.147294+00:00"
     },
     "tsdb2627965": {
       "post_id": "1468199799703948_122123956059541129",
@@ -1580,6 +1569,77 @@
       "deleted": true,
       "skipped": true,
       "created_at": "2027-01-02T14:55:24.073033+00:00"
+    },
+    "401931515": {
+      "post_id": "1468199799703948_122124743619541129",
+      "deleted": false,
+      "created_at": "2027-01-02T15:00:29.907998+00:00"
+    },
+    "401889105": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2027-01-02T15:00:29.907998+00:00"
+    },
+    "401889409": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2027-01-02T15:00:29.907998+00:00"
+    },
+    "401889108": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2027-01-02T15:00:29.907998+00:00"
+    },
+    "401878496": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2027-01-02T15:00:29.907998+00:00"
+    },
+    "401878494": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2027-01-02T15:00:29.907998+00:00"
+    },
+    "tsdb2608829": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2027-01-02T15:00:29.907998+00:00"
+    },
+    "tsdb2505918": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2027-01-02T15:00:29.907998+00:00"
+    },
+    "tsdb2625381": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2027-01-02T15:00:29.907998+00:00"
+    },
+    "tsdb2625382": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2027-01-02T15:00:29.907998+00:00"
+    },
+    "tsdb2611452": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2027-01-02T15:00:29.907998+00:00"
+    },
+    "tsdb2590877": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2027-01-02T15:00:29.907998+00:00"
     }
   },
   "live_posts": [
@@ -1602,6 +1662,11 @@
       "post_id": "1468199799703948_122124741849541129",
       "created_at": "2027-01-02T14:55:21.396824+00:00",
       "expire_at": "2027-01-02T15:19:21.396824+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122124743535541129",
+      "created_at": "2027-01-02T15:00:27.605280+00:00",
+      "expire_at": "2027-01-02T15:26:27.605280+00:00"
     }
   ],
   "live_seen": [
@@ -1609,13 +1674,11 @@
     "401875042",
     "401900841",
     "401930664",
-    "401889105",
     "tsdb2558982",
     "tsdb2558977",
     "tsdb2655417",
-    "tsdb2608828",
-    "tsdb2608829",
     "tsdb2608826",
+    "tsdb2608828",
     "tsdb2556985",
     "tsdb2556572",
     "tsdb2556567",
@@ -1626,17 +1689,12 @@
     "tsdb2657245",
     "tsdb2657244",
     "tsdb2657246",
-    "tsdb2505918",
     "tsdb2553715",
     "tsdb2553721",
     "tsdb2553717",
     "tsdb2553720",
-    "tsdb2625382",
-    "tsdb2625381",
     "tsdb2611451",
-    "tsdb2611452",
     "tsdb2649301",
-    "tsdb2590877",
     "tsdb2617251",
     "tsdb2617247",
     "tsdb2617252",
@@ -1658,7 +1716,14 @@
     "401882750": "2027-01-02T15:05:21.396749+00:00",
     "401883077": "2027-01-02T15:05:21.396749+00:00",
     "tsdb2625379": "2027-01-02T15:05:21.396749+00:00",
-    "tsdb2625380": "2027-01-02T15:05:21.396749+00:00"
+    "tsdb2625380": "2027-01-02T15:05:21.396749+00:00",
+    "401889105": "2027-01-02T15:10:27.605202+00:00",
+    "tsdb2608829": "2027-01-02T15:10:27.605202+00:00",
+    "tsdb2505918": "2027-01-02T15:10:27.605202+00:00",
+    "tsdb2625381": "2027-01-02T15:10:27.605202+00:00",
+    "tsdb2625382": "2027-01-02T15:10:27.605202+00:00",
+    "tsdb2611452": "2027-01-02T15:10:27.605202+00:00",
+    "tsdb2590877": "2027-01-02T15:10:27.605202+00:00"
   },
   "tsdb_live": {
     "2657245": {
@@ -1804,17 +1869,6 @@
       "strLeague": "Tunisian Ligue 1",
       "strTimestamp": "2027-01-02T13:00:00"
     },
-    "2580509": {
-      "idEvent": "2580509",
-      "idHomeTeam": "143537",
-      "idAwayTeam": "147556",
-      "strHomeTeam": "Zanaco",
-      "strAwayTeam": "Trident",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/5vn9kl1721323840.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/t09hdq1787271391.png",
-      "strLeague": "Zambia Super League",
-      "strTimestamp": "2027-01-02T13:00:00"
-    },
     "2649301": {
       "idEvent": "2649301",
       "idHomeTeam": "149934",
@@ -1826,26 +1880,26 @@
       "strLeague": "Ugandan Premier League",
       "strTimestamp": "2027-01-02T13:00:00"
     },
-    "2558982": {
-      "idEvent": "2558982",
-      "idHomeTeam": "152714",
-      "idAwayTeam": "139279",
-      "strHomeTeam": "MB Rouissat",
-      "strAwayTeam": "MC Oran",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/gyyiic1754241657.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/p8j1gx1582571268.png",
-      "strLeague": "Algerian Ligue 1",
+    "2580509": {
+      "idEvent": "2580509",
+      "idHomeTeam": "143537",
+      "idAwayTeam": "147556",
+      "strHomeTeam": "Zanaco",
+      "strAwayTeam": "Trident",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/5vn9kl1721323840.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/t09hdq1787271391.png",
+      "strLeague": "Zambia Super League",
       "strTimestamp": "2027-01-02T13:00:00"
     },
-    "2505918": {
-      "idEvent": "2505918",
-      "idHomeTeam": "134626",
-      "idAwayTeam": "138160",
-      "strHomeTeam": "Eibar",
-      "strAwayTeam": "Real Sociedad B",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/hccive1680933599.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/hliq4n1579632023.png",
-      "strLeague": "Spanish La Liga 2",
+    "2608826": {
+      "idEvent": "2608826",
+      "idHomeTeam": "141029",
+      "idAwayTeam": "146920",
+      "strHomeTeam": "Fasil Kenema",
+      "strAwayTeam": "Ethio Electric",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xivgrb1790265423.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/nywmq91790265280.png",
+      "strLeague": "Ethiopian Premier League",
       "strTimestamp": "2027-01-02T13:00:00"
     },
     "2546216": {
@@ -1857,6 +1911,17 @@
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/uhcda31583335092.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xf7fjq1784826024.png",
       "strLeague": "Malaysian Super League",
+      "strTimestamp": "2027-01-02T13:00:00"
+    },
+    "2558982": {
+      "idEvent": "2558982",
+      "idHomeTeam": "152714",
+      "idAwayTeam": "139279",
+      "strHomeTeam": "MB Rouissat",
+      "strAwayTeam": "MC Oran",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/gyyiic1754241657.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/p8j1gx1582571268.png",
+      "strLeague": "Algerian Ligue 1",
       "strTimestamp": "2027-01-02T13:00:00"
     },
     "2553717": {
@@ -1903,28 +1968,6 @@
       "strLeague": "Tunisian Ligue 1",
       "strTimestamp": "2027-01-02T13:00:00"
     },
-    "2558977": {
-      "idEvent": "2558977",
-      "idHomeTeam": "139272",
-      "idAwayTeam": "149025",
-      "strHomeTeam": "US Biskra",
-      "strAwayTeam": "Olympique Akbou",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/de1uaw1729785654.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/hl8efx1729785429.png",
-      "strLeague": "Algerian Ligue 1",
-      "strTimestamp": "2027-01-02T13:00:00"
-    },
-    "2590877": {
-      "idEvent": "2590877",
-      "idHomeTeam": "139758",
-      "idAwayTeam": "145558",
-      "strHomeTeam": "Kampala Capital City Authority",
-      "strAwayTeam": "UPDF",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/5gr0b21787593963.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/tbx7uj1674458258.png",
-      "strLeague": "Ugandan Premier League",
-      "strTimestamp": "2027-01-02T13:00:00"
-    },
     "2608828": {
       "idEvent": "2608828",
       "idHomeTeam": "141032",
@@ -1936,60 +1979,16 @@
       "strLeague": "Ethiopian Premier League",
       "strTimestamp": "2027-01-02T13:00:00"
     },
-    "2625382": {
-      "idEvent": "2625382",
-      "idHomeTeam": "157560",
-      "idAwayTeam": "146537",
-      "strHomeTeam": "Al-Ittifaq Dubai",
-      "strAwayTeam": "Al Bataeh",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/fg9oz31793386633.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/7zftaj1718211067.png",
-      "strLeague": "UAE First Division League",
-      "strTimestamp": "2027-01-02T12:55:00"
-    },
-    "2625381": {
-      "idEvent": "2625381",
-      "idHomeTeam": "157555",
-      "idAwayTeam": "142320",
-      "strHomeTeam": "Al Dhaid",
-      "strAwayTeam": "Al Urooba",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/k1ii641796008897.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/023gkb1625755739.png",
-      "strLeague": "UAE First Division League",
-      "strTimestamp": "2027-01-02T12:50:00"
-    },
-    "2608829": {
-      "idEvent": "2608829",
-      "idHomeTeam": "149378",
-      "idAwayTeam": "141028",
-      "strHomeTeam": "Welwalo Adigrat University",
-      "strAwayTeam": "Ethiopian Bunna",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/x1aihm1727368029.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/welkj51790265316.png",
-      "strLeague": "Ethiopian Premier League",
+    "2558977": {
+      "idEvent": "2558977",
+      "idHomeTeam": "139272",
+      "idAwayTeam": "149025",
+      "strHomeTeam": "US Biskra",
+      "strAwayTeam": "Olympique Akbou",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/de1uaw1729785654.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/hl8efx1729785429.png",
+      "strLeague": "Algerian Ligue 1",
       "strTimestamp": "2027-01-02T13:00:00"
-    },
-    "2608826": {
-      "idEvent": "2608826",
-      "idHomeTeam": "141029",
-      "idAwayTeam": "146920",
-      "strHomeTeam": "Fasil Kenema",
-      "strAwayTeam": "Ethio Electric",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xivgrb1790265423.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/nywmq91790265280.png",
-      "strLeague": "Ethiopian Premier League",
-      "strTimestamp": "2027-01-02T13:00:00"
-    },
-    "2611452": {
-      "idEvent": "2611452",
-      "idHomeTeam": "156157",
-      "idAwayTeam": "137832",
-      "strHomeTeam": "United FC Dubai",
-      "strAwayTeam": "Al Ain",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ko3xtx1783529180.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/0w2bk51747334688.png",
-      "strLeague": "UAE Pro League",
-      "strTimestamp": "2027-01-02T12:55:00"
     },
     "2617251": {
       "idEvent": "2617251",
