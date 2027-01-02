@@ -2,7 +2,7 @@
   "goals": {
     "401878729": 1,
     "401882748": 1,
-    "401875076": 2
+    "401875076": 3
   },
   "ht": {
     "401879182": [
@@ -325,26 +325,6 @@
       0,
       0
     ],
-    "tsdb2542819": [
-      1,
-      1
-    ],
-    "tsdb2542811": [
-      2,
-      2
-    ],
-    "tsdb2529790": [
-      0,
-      0
-    ],
-    "tsdb2543940": [
-      1,
-      0
-    ],
-    "tsdb2542370": [
-      1,
-      0
-    ],
     "tsdb2556573": [
       2,
       0
@@ -371,10 +351,6 @@
     ],
     "tsdb2662006": [
       0,
-      0
-    ],
-    "tsdb2494708": [
-      2,
       0
     ],
     "tsdb3001001": [
@@ -474,18 +450,6 @@
       "post_id": null,
       "deleted": true,
       "skipped": true
-    },
-    "tsdb2578802": {
-      "post_id": null,
-      "deleted": true,
-      "skipped": true,
-      "created_at": "2026-12-30T18:10:26.619455+00:00"
-    },
-    "tsdb2565292": {
-      "post_id": null,
-      "deleted": true,
-      "skipped": true,
-      "created_at": "2026-12-30T18:10:26.619455+00:00"
     },
     "tsdb2653297": {
       "post_id": null,
@@ -2395,11 +2359,6 @@
       "expire_at": "2027-01-02T18:17:23.597353+00:00"
     },
     {
-      "post_id": "1468199799703948_122124795339541129",
-      "created_at": "2027-01-02T17:55:23.200045+00:00",
-      "expire_at": "2027-01-02T18:11:23.200045+00:00"
-    },
-    {
       "post_id": "1468199799703948_122124796689541129",
       "created_at": "2027-01-02T18:00:21.643922+00:00",
       "expire_at": "2027-01-02T18:29:21.643922+00:00"
@@ -2413,6 +2372,11 @@
       "post_id": "1468199799703948_122124799425541129",
       "created_at": "2027-01-02T18:10:22.632836+00:00",
       "expire_at": "2027-01-02T18:34:22.632836+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122124800379541129",
+      "created_at": "2027-01-02T18:15:36.060215+00:00",
+      "expire_at": "2027-01-02T18:36:36.060215+00:00"
     }
   ],
   "live_seen": [
@@ -2445,44 +2409,8 @@
     "tsdb2582044",
     "tsdb2582949"
   ],
-  "ft_hold": {
-    "tsdb2655416": "2027-01-02T18:15:19.282324+00:00",
-    "tsdb2999421": "2027-01-02T18:15:19.282324+00:00"
-  },
+  "ft_hold": {},
   "tsdb_live": {
-    "2503321": {
-      "idEvent": "2503321",
-      "idHomeTeam": "134340",
-      "idAwayTeam": "134063",
-      "strHomeTeam": "Glentoran",
-      "strAwayTeam": "Cliftonville",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/wummso1513778239.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/f376e11615586063.png",
-      "strLeague": "Northern Irish Premiership",
-      "strTimestamp": "2027-01-02T18:00:00"
-    },
-    "2582047": {
-      "idEvent": "2582047",
-      "idHomeTeam": "147597",
-      "idAwayTeam": "137822",
-      "strHomeTeam": "Deportivo Fabril",
-      "strAwayTeam": "Pontevedra",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/js3j841783013173.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/sndafh1578852533.png",
-      "strLeague": "Spanish Primera Federación Group 1",
-      "strTimestamp": "2027-01-02T17:45:00"
-    },
-    "2582044": {
-      "idEvent": "2582044",
-      "idHomeTeam": "137758",
-      "idAwayTeam": "137591",
-      "strHomeTeam": "Unionistas de Salamanca",
-      "strAwayTeam": "UD Logroñés",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/gq2sls1578745068.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/pj3z291751177699.png",
-      "strLeague": "Spanish Primera Federación Group 1",
-      "strTimestamp": "2027-01-02T17:45:00"
-    },
     "2662010": {
       "idEvent": "2662010",
       "idHomeTeam": "137428",
@@ -2515,6 +2443,39 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/faahj71793033630.png",
       "strLeague": "Cameroonian Elite One",
       "strTimestamp": "2027-01-02T18:00:00"
+    },
+    "2503321": {
+      "idEvent": "2503321",
+      "idHomeTeam": "134340",
+      "idAwayTeam": "134063",
+      "strHomeTeam": "Glentoran",
+      "strAwayTeam": "Cliftonville",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/wummso1513778239.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/f376e11615586063.png",
+      "strLeague": "Northern Irish Premiership",
+      "strTimestamp": "2027-01-02T18:00:00"
+    },
+    "2582047": {
+      "idEvent": "2582047",
+      "idHomeTeam": "147597",
+      "idAwayTeam": "137822",
+      "strHomeTeam": "Deportivo Fabril",
+      "strAwayTeam": "Pontevedra",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/js3j841783013173.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/sndafh1578852533.png",
+      "strLeague": "Spanish Primera Federación Group 1",
+      "strTimestamp": "2027-01-02T17:45:00"
+    },
+    "2582044": {
+      "idEvent": "2582044",
+      "idHomeTeam": "137758",
+      "idAwayTeam": "137591",
+      "strHomeTeam": "Unionistas de Salamanca",
+      "strAwayTeam": "UD Logroñés",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/gq2sls1578745068.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/pj3z291751177699.png",
+      "strLeague": "Spanish Primera Federación Group 1",
+      "strTimestamp": "2027-01-02T17:45:00"
     },
     "2548775": {
       "idEvent": "2548775",
