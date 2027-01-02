@@ -180,6 +180,10 @@
       0,
       1
     ],
+    "tsdb2582041": [
+      1,
+      0
+    ],
     "tsdb2618237": [
       1,
       0
@@ -191,6 +195,10 @@
     "tsdb2974775": [
       1,
       1
+    ],
+    "tsdb2617248": [
+      0,
+      0
     ]
   },
   "recap": {
@@ -1277,11 +1285,6 @@
   },
   "live_posts": [
     {
-      "post_id": "1468199799703948_122124702897541129",
-      "created_at": "2027-01-02T12:25:20.276024+00:00",
-      "expire_at": "2027-01-02T12:52:20.276024+00:00"
-    },
-    {
       "post_id": "1468199799703948_122124703809541129",
       "created_at": "2027-01-02T12:30:20.385370+00:00",
       "expire_at": "2027-01-02T12:58:20.385370+00:00"
@@ -1305,6 +1308,11 @@
       "post_id": "1468199799703948_122124708015541129",
       "created_at": "2027-01-02T12:50:16.220330+00:00",
       "expire_at": "2027-01-02T13:09:16.220330+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122124709557541129",
+      "created_at": "2027-01-02T12:55:22.109509+00:00",
+      "expire_at": "2027-01-02T13:23:22.109509+00:00"
     }
   ],
   "live_seen": [
@@ -1322,6 +1330,9 @@
     "tsdb2546215",
     "tsdb2582041",
     "tsdb2618237",
+    "tsdb2625380",
+    "tsdb2625379",
+    "tsdb2625381",
     "tsdb2974776",
     "tsdb2974775",
     "tsdb2617248"
@@ -1394,6 +1405,17 @@
       "strLeague": "English Premier League",
       "strTimestamp": "2027-01-02T12:30:00"
     },
+    "2625380": {
+      "idEvent": "2625380",
+      "idHomeTeam": "142319",
+      "idAwayTeam": "157553",
+      "strHomeTeam": "Emirates Club",
+      "strAwayTeam": "Forte Virtus",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/t7k92p1625755733.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ee9st71796009128.png",
+      "strLeague": "UAE First Division League",
+      "strTimestamp": "2027-01-02T12:50:00"
+    },
     "2546215": {
       "idEvent": "2546215",
       "idHomeTeam": "150506",
@@ -1405,27 +1427,27 @@
       "strLeague": "Malaysian Super League",
       "strTimestamp": "2027-01-02T12:15:00"
     },
-    "2617248": {
-      "idEvent": "2617248",
-      "idHomeTeam": "142389",
-      "idAwayTeam": "136788",
-      "strHomeTeam": "Guilsfield",
-      "strAwayTeam": "Newtown",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/4r00yo1747284344.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/g6op341725171278.png",
-      "strLeague": "Welsh Cymru North-South",
-      "strTimestamp": "2027-01-02T12:00:00"
+    "2625379": {
+      "idEvent": "2625379",
+      "idHomeTeam": "146536",
+      "idAwayTeam": "157559",
+      "strHomeTeam": "Dibba Al-Fujairah",
+      "strAwayTeam": "Dubai City",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/5a1f5u1753982384.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/gytj4v1796009051.png",
+      "strLeague": "UAE First Division League",
+      "strTimestamp": "2027-01-02T12:50:00"
     },
-    "2582041": {
-      "idEvent": "2582041",
-      "idHomeTeam": "134698",
-      "idAwayTeam": "135888",
-      "strHomeTeam": "Mirandés",
-      "strAwayTeam": "Cultural Leonesa",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xjeaa21625677345.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/yk28a51677472494.png",
-      "strLeague": "Spanish Primera Federación Group 1",
-      "strTimestamp": "2027-01-02T12:00:00"
+    "2625381": {
+      "idEvent": "2625381",
+      "idHomeTeam": "157555",
+      "idAwayTeam": "142320",
+      "strHomeTeam": "Al Dhaid",
+      "strAwayTeam": "Al Urooba",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/k1ii641796008897.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/023gkb1625755739.png",
+      "strLeague": "UAE First Division League",
+      "strTimestamp": "2027-01-02T12:50:00"
     },
     "2618237": {
       "idEvent": "2618237",
@@ -1481,6 +1503,28 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/5a7nsh1754588145.png",
       "strLeague": "Cambodian Premier League",
       "strTimestamp": "2027-01-02T11:00:00"
+    },
+    "2617248": {
+      "idEvent": "2617248",
+      "idHomeTeam": "142389",
+      "idAwayTeam": "136788",
+      "strHomeTeam": "Guilsfield",
+      "strAwayTeam": "Newtown",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/4r00yo1747284344.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/g6op341725171278.png",
+      "strLeague": "Welsh Cymru North-South",
+      "strTimestamp": "2027-01-02T12:00:00"
+    },
+    "2582041": {
+      "idEvent": "2582041",
+      "idHomeTeam": "134698",
+      "idAwayTeam": "135888",
+      "strHomeTeam": "Mirandés",
+      "strAwayTeam": "Cultural Leonesa",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xjeaa21625677345.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/yk28a51677472494.png",
+      "strLeague": "Spanish Primera Federación Group 1",
+      "strTimestamp": "2027-01-02T12:00:00"
     }
   },
   "daily_schedule_date": "2027-01-02"
