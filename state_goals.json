@@ -2,7 +2,7 @@
   "goals": {
     "401878729": 1,
     "401882748": 1,
-    "401875076": 1
+    "401875076": 2
   },
   "ht": {
     "401879182": [
@@ -325,10 +325,6 @@
       0,
       0
     ],
-    "tsdb2655416": [
-      1,
-      1
-    ],
     "tsdb2542819": [
       1,
       1
@@ -478,23 +474,6 @@
       "post_id": null,
       "deleted": true,
       "skipped": true
-    },
-    "tsdb2578809": {
-      "post_id": "1468199799703948_122124005847541129",
-      "deleted": false,
-      "created_at": "2026-12-30T18:05:38.846620+00:00"
-    },
-    "tsdb2627966": {
-      "post_id": null,
-      "deleted": true,
-      "skipped": true,
-      "created_at": "2026-12-30T18:05:38.846620+00:00"
-    },
-    "tsdb2653809": {
-      "post_id": null,
-      "deleted": true,
-      "skipped": true,
-      "created_at": "2026-12-30T18:05:38.846620+00:00"
     },
     "tsdb2578802": {
       "post_id": null,
@@ -2429,6 +2408,11 @@
       "post_id": "1468199799703948_122124798477541129",
       "created_at": "2027-01-02T18:05:19.282390+00:00",
       "expire_at": "2027-01-02T18:22:19.282390+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122124799425541129",
+      "created_at": "2027-01-02T18:10:22.632836+00:00",
+      "expire_at": "2027-01-02T18:34:22.632836+00:00"
     }
   ],
   "live_seen": [
@@ -2462,13 +2446,21 @@
     "tsdb2582949"
   ],
   "ft_hold": {
-    "tsdb2611453": "2027-01-02T18:05:23.199993+00:00",
-    "401876367": "2027-01-02T18:10:21.643854+00:00",
-    "tsdb2662006": "2027-01-02T18:10:21.643854+00:00",
     "tsdb2655416": "2027-01-02T18:15:19.282324+00:00",
     "tsdb2999421": "2027-01-02T18:15:19.282324+00:00"
   },
   "tsdb_live": {
+    "2503321": {
+      "idEvent": "2503321",
+      "idHomeTeam": "134340",
+      "idAwayTeam": "134063",
+      "strHomeTeam": "Glentoran",
+      "strAwayTeam": "Cliftonville",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/wummso1513778239.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/f376e11615586063.png",
+      "strLeague": "Northern Irish Premiership",
+      "strTimestamp": "2027-01-02T18:00:00"
+    },
     "2582047": {
       "idEvent": "2582047",
       "idHomeTeam": "147597",
@@ -2524,17 +2516,6 @@
       "strLeague": "Cameroonian Elite One",
       "strTimestamp": "2027-01-02T18:00:00"
     },
-    "2503321": {
-      "idEvent": "2503321",
-      "idHomeTeam": "134340",
-      "idAwayTeam": "134063",
-      "strHomeTeam": "Glentoran",
-      "strAwayTeam": "Cliftonville",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/wummso1513778239.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/f376e11615586063.png",
-      "strLeague": "Northern Irish Premiership",
-      "strTimestamp": "2027-01-02T18:00:00"
-    },
     "2548775": {
       "idEvent": "2548775",
       "idHomeTeam": "137928",
@@ -2545,6 +2526,28 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/150a2b1544814418.png",
       "strLeague": "Cypriot First Division",
       "strTimestamp": "2027-01-02T16:00:00"
+    },
+    "2548774": {
+      "idEvent": "2548774",
+      "idHomeTeam": "137926",
+      "idAwayTeam": "137922",
+      "strHomeTeam": "Nea Salamis Famagusta",
+      "strAwayTeam": "AEL Limassol",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/vup1i81656016654.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/kijo451579035930.png",
+      "strLeague": "Cypriot First Division",
+      "strTimestamp": "2027-01-02T17:00:00"
+    },
+    "2657247": {
+      "idEvent": "2657247",
+      "idHomeTeam": "138845",
+      "idAwayTeam": "138843",
+      "strHomeTeam": "Ittihad Khemisset",
+      "strAwayTeam": "JS Massira",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/imop7n1609282614.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xvb50y1674614677.png",
+      "strLeague": "Moroccan Botola 2",
+      "strTimestamp": "2027-01-02T17:00:00"
     },
     "2582949": {
       "idEvent": "2582949",
@@ -2644,28 +2647,6 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/6jrusg1788217677.png",
       "strLeague": "Senegal Ligue 1",
       "strTimestamp": "2027-01-02T16:30:00"
-    },
-    "2548774": {
-      "idEvent": "2548774",
-      "idHomeTeam": "137926",
-      "idAwayTeam": "137922",
-      "strHomeTeam": "Nea Salamis Famagusta",
-      "strAwayTeam": "AEL Limassol",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/vup1i81656016654.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/kijo451579035930.png",
-      "strLeague": "Cypriot First Division",
-      "strTimestamp": "2027-01-02T17:00:00"
-    },
-    "2657247": {
-      "idEvent": "2657247",
-      "idHomeTeam": "138845",
-      "idAwayTeam": "138843",
-      "strHomeTeam": "Ittihad Khemisset",
-      "strAwayTeam": "JS Massira",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/imop7n1609282614.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xvb50y1674614677.png",
-      "strLeague": "Moroccan Botola 2",
-      "strTimestamp": "2027-01-02T17:00:00"
     }
   },
   "daily_schedule_date": "2027-01-02"
