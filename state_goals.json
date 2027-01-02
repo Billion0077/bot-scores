@@ -4,7 +4,7 @@
     "401879184": 3,
     "401879181": 1,
     "401879179": 0,
-    "401879178": 0,
+    "401879178": 1,
     "401882753": 0,
     "401876367": 0
   },
@@ -325,18 +325,6 @@
       0,
       0
     ],
-    "tsdb2542813": [
-      0,
-      0
-    ],
-    "tsdb2542815": [
-      0,
-      0
-    ],
-    "tsdb2542817": [
-      1,
-      1
-    ],
     "tsdb2542820": [
       1,
       0
@@ -348,6 +336,18 @@
     "tsdb2542810": [
       0,
       0
+    ],
+    "tsdb2542813": [
+      0,
+      0
+    ],
+    "tsdb2542815": [
+      0,
+      0
+    ],
+    "tsdb2542817": [
+      1,
+      1
     ],
     "tsdb2542812": [
       0,
@@ -369,21 +369,9 @@
       1,
       1
     ],
-    "tsdb2530351": [
-      1,
-      2
-    ],
-    "tsdb2530350": [
-      1,
-      1
-    ],
     "tsdb2530345": [
       2,
       0
-    ],
-    "tsdb2530352": [
-      0,
-      2
     ],
     "tsdb2530348": [
       1,
@@ -393,6 +381,18 @@
       2,
       1
     ],
+    "tsdb2530350": [
+      1,
+      1
+    ],
+    "tsdb2530352": [
+      0,
+      2
+    ],
+    "tsdb2530351": [
+      1,
+      2
+    ],
     "tsdb2530343": [
       0,
       1
@@ -401,25 +401,21 @@
       4,
       0
     ],
-    "tsdb2529781": [
-      0,
-      0
-    ],
-    "tsdb2529784": [
-      1,
-      2
-    ],
-    "tsdb2529791": [
-      1,
-      1
-    ],
-    "tsdb2529790": [
-      0,
+    "tsdb2529786": [
+      2,
       0
     ],
     "tsdb2529783": [
       0,
       1
+    ],
+    "tsdb2529791": [
+      1,
+      1
+    ],
+    "tsdb2529787": [
+      2,
+      0
     ],
     "tsdb2529785": [
       0,
@@ -433,16 +429,32 @@
       1,
       1
     ],
-    "tsdb2529786": [
-      2,
+    "tsdb2529784": [
+      1,
+      2
+    ],
+    "tsdb2529781": [
+      0,
+      0
+    ],
+    "tsdb2529790": [
+      0,
       0
     ],
     "tsdb2529792": [
       3,
       1
     ],
-    "tsdb2529787": [
-      2,
+    "tsdb2543289": [
+      0,
+      2
+    ],
+    "tsdb2543293": [
+      1,
+      0
+    ],
+    "tsdb2543283": [
+      0,
       0
     ],
     "tsdb2543292": [
@@ -450,14 +462,6 @@
       0
     ],
     "tsdb2543286": [
-      0,
-      0
-    ],
-    "tsdb2543289": [
-      0,
-      2
-    ],
-    "tsdb2543283": [
       0,
       0
     ],
@@ -469,13 +473,17 @@
       1,
       0
     ],
-    "tsdb2543293": [
-      1,
-      0
-    ],
-    "tsdb2543932": [
+    "tsdb2543936": [
       0,
-      0
+      1
+    ],
+    "tsdb2543938": [
+      6,
+      1
+    ],
+    "tsdb2543937": [
+      0,
+      2
     ],
     "tsdb2543941": [
       0,
@@ -485,41 +493,25 @@
       0,
       0
     ],
-    "tsdb2543937": [
+    "tsdb2543932": [
       0,
-      2
+      0
     ],
     "tsdb2543934": [
       0,
       0
     ],
-    "tsdb2543936": [
-      0,
-      1
-    ],
     "tsdb2543940": [
       1,
-      0
-    ],
-    "tsdb2543938": [
-      6,
-      1
-    ],
-    "tsdb2542378": [
-      0,
-      0
-    ],
-    "tsdb2542371": [
-      2,
       0
     ],
     "tsdb2542380": [
       1,
       0
     ],
-    "tsdb2542379": [
-      3,
-      1
+    "tsdb2542375": [
+      0,
+      2
     ],
     "tsdb2542373": [
       2,
@@ -529,13 +521,21 @@
       0,
       0
     ],
-    "tsdb2542377": [
+    "tsdb2542378": [
       0,
       0
     ],
-    "tsdb2542375": [
+    "tsdb2542371": [
+      2,
+      0
+    ],
+    "tsdb2542379": [
+      3,
+      1
+    ],
+    "tsdb2542377": [
       0,
-      2
+      0
     ],
     "tsdb2542370": [
       1,
@@ -597,6 +597,14 @@
       1,
       1
     ],
+    "tsdb2494710": [
+      2,
+      3
+    ],
+    "tsdb2494711": [
+      2,
+      0
+    ],
     "tsdb2494709": [
       3,
       1
@@ -605,32 +613,24 @@
       1,
       2
     ],
-    "tsdb2494711": [
-      2,
-      0
-    ],
-    "tsdb2494710": [
-      2,
-      3
-    ],
     "tsdb2494708": [
       2,
       0
+    ],
+    "tsdb2495327": [
+      0,
+      1
     ],
     "tsdb2495329": [
       0,
       2
     ],
-    "tsdb2495325": [
-      1,
-      1
-    ],
     "tsdb2495328": [
       1,
       0
     ],
-    "tsdb2495327": [
-      0,
+    "tsdb2495325": [
+      1,
       1
     ],
     "tsdb2562348": [
@@ -696,10 +696,6 @@
     "tsdb2617252": [
       0,
       0
-    ],
-    "tsdb2580509": [
-      1,
-      1
     ],
     "tsdb2580506": [
       1,
@@ -770,11 +766,6 @@
       "post_id": null,
       "deleted": true,
       "skipped": true
-    },
-    "401953992": {
-      "post_id": "1468199799703948_122123971275541129",
-      "deleted": false,
-      "created_at": "2026-12-30T16:05:31.116477+00:00"
     },
     "tsdb2628710": {
       "post_id": "1468199799703948_122123978391541129",
@@ -2140,6 +2131,11 @@
       "post_id": "1468199799703948_122124760221541129",
       "created_at": "2027-01-02T16:05:22.397311+00:00",
       "expire_at": "2027-01-02T16:34:22.397311+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122124761097541129",
+      "created_at": "2027-01-02T16:10:27.693813+00:00",
+      "expire_at": "2027-01-02T16:29:27.693813+00:00"
     }
   ],
   "live_seen": [
@@ -2174,59 +2170,59 @@
     "tsdb2548775",
     "tsdb2548773",
     "tsdb2655416",
-    "tsdb2542813",
-    "tsdb2542815",
-    "tsdb2542817",
     "tsdb2542820",
     "tsdb2542818",
     "tsdb2542810",
+    "tsdb2542813",
+    "tsdb2542815",
+    "tsdb2542817",
     "tsdb2542812",
     "tsdb2542816",
     "tsdb2542814",
     "tsdb2542811",
     "tsdb2542819",
-    "tsdb2530351",
-    "tsdb2530350",
     "tsdb2530345",
-    "tsdb2530352",
     "tsdb2530348",
     "tsdb2530347",
+    "tsdb2530350",
+    "tsdb2530352",
+    "tsdb2530351",
     "tsdb2530343",
     "tsdb2530342",
-    "tsdb2529781",
-    "tsdb2529784",
-    "tsdb2529791",
-    "tsdb2529790",
+    "tsdb2529786",
     "tsdb2529783",
+    "tsdb2529791",
+    "tsdb2529787",
     "tsdb2529785",
     "tsdb2529788",
     "tsdb2529782",
-    "tsdb2529786",
+    "tsdb2529784",
+    "tsdb2529781",
+    "tsdb2529790",
     "tsdb2529792",
-    "tsdb2529787",
+    "tsdb2543289",
+    "tsdb2543293",
+    "tsdb2543283",
     "tsdb2543292",
     "tsdb2543286",
-    "tsdb2543289",
-    "tsdb2543283",
     "tsdb2543291",
     "tsdb2543287",
-    "tsdb2543293",
-    "tsdb2543932",
+    "tsdb2543936",
+    "tsdb2543938",
+    "tsdb2543937",
     "tsdb2543941",
     "tsdb2543935",
-    "tsdb2543937",
+    "tsdb2543932",
     "tsdb2543934",
-    "tsdb2543936",
     "tsdb2543940",
-    "tsdb2543938",
-    "tsdb2542378",
-    "tsdb2542371",
     "tsdb2542380",
-    "tsdb2542379",
+    "tsdb2542375",
     "tsdb2542373",
     "tsdb2542376",
+    "tsdb2542378",
+    "tsdb2542371",
+    "tsdb2542379",
     "tsdb2542377",
-    "tsdb2542375",
     "tsdb2542370",
     "tsdb2974626",
     "tsdb2657244",
@@ -2238,29 +2234,21 @@
     "tsdb2503323",
     "tsdb2503319",
     "tsdb2503320",
+    "tsdb2494710",
+    "tsdb2494711",
     "tsdb2494709",
     "tsdb2494712",
-    "tsdb2494711",
-    "tsdb2494710",
     "tsdb2494708",
-    "tsdb2495329",
-    "tsdb2495325",
-    "tsdb2495328",
     "tsdb2495327",
+    "tsdb2495329",
+    "tsdb2495328",
+    "tsdb2495325",
     "tsdb2999421",
     "tsdb2582955",
     "tsdb2562348",
     "tsdb2611453"
   ],
   "ft_hold": {
-    "401875014": "2027-01-02T16:10:21.102779+00:00",
-    "401875042": "2027-01-02T16:10:21.102779+00:00",
-    "tsdb2617258": "2027-01-02T16:10:21.102779+00:00",
-    "tsdb2617253": "2027-01-02T16:10:21.102779+00:00",
-    "tsdb2617245": "2027-01-02T16:10:21.102779+00:00",
-    "tsdb2617257": "2027-01-02T16:10:21.102779+00:00",
-    "tsdb2617254": "2027-01-02T16:10:21.102779+00:00",
-    "tsdb2617251": "2027-01-02T16:10:21.102779+00:00",
     "tsdb2617247": "2027-01-02T16:15:22.397229+00:00",
     "tsdb2617259": "2027-01-02T16:15:22.397229+00:00",
     "tsdb2617250": "2027-01-02T16:15:22.397229+00:00",
@@ -2291,6 +2279,17 @@
       "strLeague": "Ivory Coast Ligue 1",
       "strTimestamp": "2027-01-02T15:30:00"
     },
+    "2582955": {
+      "idEvent": "2582955",
+      "idHomeTeam": "134485",
+      "idAwayTeam": "144229",
+      "strHomeTeam": "Real Madrid Castilla",
+      "strAwayTeam": "CE Europa",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/djtemm1639480207.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xdfie41784675774.png",
+      "strLeague": "Spanish Primera Federación Group 2",
+      "strTimestamp": "2027-01-02T15:30:00"
+    },
     "2548775": {
       "idEvent": "2548775",
       "idHomeTeam": "137928",
@@ -2313,17 +2312,6 @@
       "strLeague": "Moroccan Championship",
       "strTimestamp": "2027-01-02T16:00:00"
     },
-    "2582955": {
-      "idEvent": "2582955",
-      "idHomeTeam": "134485",
-      "idAwayTeam": "144229",
-      "strHomeTeam": "Real Madrid Castilla",
-      "strAwayTeam": "CE Europa",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/djtemm1639480207.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xdfie41784675774.png",
-      "strLeague": "Spanish Primera Federación Group 2",
-      "strTimestamp": "2027-01-02T15:30:00"
-    },
     "2655416": {
       "idEvent": "2655416",
       "idHomeTeam": "141175",
@@ -2345,6 +2333,369 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ftl6rv1720156868.png",
       "strLeague": "Senegal Ligue 1",
       "strTimestamp": "2027-01-02T16:00:00"
+    },
+    "2543936": {
+      "idEvent": "2543936",
+      "idHomeTeam": "134418",
+      "idAwayTeam": "147582",
+      "strHomeTeam": "Banbury United",
+      "strAwayTeam": "Anstey Nomads",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/rgxyvb1714840248.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/puonjt1690018486.png",
+      "strLeague": "English Southern Football League Division Central",
+      "strTimestamp": "2027-01-02T15:00:00"
+    },
+    "2543938": {
+      "idEvent": "2543938",
+      "idHomeTeam": "145224",
+      "idAwayTeam": "145176",
+      "strHomeTeam": "Leiston",
+      "strAwayTeam": "Bury Town",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/4be4lc1682316566.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/5u05qz1691045107.png",
+      "strLeague": "English Southern Football League Division Central",
+      "strTimestamp": "2027-01-02T15:00:00"
+    },
+    "2542380": {
+      "idEvent": "2542380",
+      "idHomeTeam": "138018",
+      "idAwayTeam": "145130",
+      "strHomeTeam": "Bath City",
+      "strAwayTeam": "Frome Town",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/qase2d1690308440.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/d89ust1685642043.png",
+      "strLeague": "English Southern Football League Division South",
+      "strTimestamp": "2027-01-02T15:00:00"
+    },
+    "2529786": {
+      "idEvent": "2529786",
+      "idHomeTeam": "136148",
+      "idAwayTeam": "137949",
+      "strHomeTeam": "Billericay Town",
+      "strAwayTeam": "Folkestone Invicta",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/3ehipd1729184531.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/h38vfd1762244415.png",
+      "strLeague": "English National League South",
+      "strTimestamp": "2027-01-02T15:00:00"
+    },
+    "2542375": {
+      "idEvent": "2542375",
+      "idHomeTeam": "145188",
+      "idAwayTeam": "145121",
+      "strHomeTeam": "Hanwell Town",
+      "strAwayTeam": "Berkhamsted",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/fgvyp91682317696.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/wjnrfu1783311988.png",
+      "strLeague": "English Southern Football League Division South",
+      "strTimestamp": "2027-01-02T15:00:00"
+    },
+    "2494710": {
+      "idEvent": "2494710",
+      "idHomeTeam": "137821",
+      "idAwayTeam": "141804",
+      "strHomeTeam": "Airdrieonians",
+      "strAwayTeam": "East Kilbride",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/cyx2rk1589996271.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ff1msk1624645322.png",
+      "strLeague": "Scottish League 1",
+      "strTimestamp": "2027-01-02T15:00:00"
+    },
+    "2529783": {
+      "idEvent": "2529783",
+      "idHomeTeam": "134774",
+      "idAwayTeam": "135971",
+      "strHomeTeam": "Dover Athletic",
+      "strAwayTeam": "Maidstone United",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/3k2poo1505666781.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/14nf411690307824.png",
+      "strLeague": "English National League South",
+      "strTimestamp": "2027-01-02T15:00:00"
+    },
+    "2529791": {
+      "idEvent": "2529791",
+      "idHomeTeam": "137951",
+      "idAwayTeam": "136261",
+      "strHomeTeam": "Horsham",
+      "strAwayTeam": "Hemel Hempstead Town",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ohe8sf1696353452.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/627t721690308224.png",
+      "strLeague": "English National League South",
+      "strTimestamp": "2027-01-02T15:00:00"
+    },
+    "2542820": {
+      "idEvent": "2542820",
+      "idHomeTeam": "146593",
+      "idAwayTeam": "135943",
+      "strHomeTeam": "Chatham Town",
+      "strAwayTeam": "Dartford",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/or5vzk1703219410.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/hruplo1512572564.png",
+      "strLeague": "English Isthmian League Premier Division",
+      "strTimestamp": "2027-01-02T15:00:00"
+    },
+    "2542818": {
+      "idEvent": "2542818",
+      "idHomeTeam": "138021",
+      "idAwayTeam": "136146",
+      "strHomeTeam": "Dulwich Hamlet",
+      "strAwayTeam": "Leatherhead",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/jt4evu1682546086.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/89gsoh1685168269.png",
+      "strLeague": "English Isthmian League Premier Division",
+      "strTimestamp": "2027-01-02T15:00:00"
+    },
+    "2543289": {
+      "idEvent": "2543289",
+      "idHomeTeam": "137880",
+      "idAwayTeam": "140306",
+      "strHomeTeam": "Bamber Bridge",
+      "strAwayTeam": "Warrington Rylands",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/nxcam81682220815.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/2h9t571692466306.png",
+      "strLeague": "English Northern Premier League Premier Division",
+      "strTimestamp": "2027-01-02T15:00:00"
+    },
+    "2543293": {
+      "idEvent": "2543293",
+      "idHomeTeam": "148930",
+      "idAwayTeam": "145242",
+      "strHomeTeam": "Redcar Athletic",
+      "strAwayTeam": "Stockton Town",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8ur1vn1755994593.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/o08qx01703655921.png",
+      "strLeague": "English Northern Premier League Premier Division",
+      "strTimestamp": "2027-01-02T15:00:00"
+    },
+    "2543937": {
+      "idEvent": "2543937",
+      "idHomeTeam": "145222",
+      "idAwayTeam": "134764",
+      "strHomeTeam": "Bromsgrove Sporting",
+      "strAwayTeam": "Worcester City",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/dan3141783311473.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/lv883n1626192658.png",
+      "strLeague": "English Southern Football League Division Central",
+      "strTimestamp": "2027-01-02T15:00:00"
+    },
+    "2530345": {
+      "idEvent": "2530345",
+      "idHomeTeam": "136153",
+      "idAwayTeam": "140385",
+      "strHomeTeam": "AFC Telford United",
+      "strAwayTeam": "Marine",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/c0vs7g1797136484.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/3gdt7q1603574867.png",
+      "strLeague": "English National League North",
+      "strTimestamp": "2027-01-02T15:00:00"
+    },
+    "2530348": {
+      "idEvent": "2530348",
+      "idHomeTeam": "145207",
+      "idAwayTeam": "136144",
+      "strHomeTeam": "Spalding United",
+      "strAwayTeam": "Hereford",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/5wbo6m1685306395.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/bmsuxp1685771256.png",
+      "strLeague": "English National League North",
+      "strTimestamp": "2027-01-02T15:00:00"
+    },
+    "2543941": {
+      "idEvent": "2543941",
+      "idHomeTeam": "138016",
+      "idAwayTeam": "135962",
+      "strHomeTeam": "Leamington",
+      "strAwayTeam": "Stourbridge",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/741szs1675966374.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/0mvqq91721325047.png",
+      "strLeague": "English Southern Football League Division Central",
+      "strTimestamp": "2027-01-02T15:00:00"
+    },
+    "2542373": {
+      "idEvent": "2542373",
+      "idHomeTeam": "145179",
+      "idAwayTeam": "146589",
+      "strHomeTeam": "Chertsey Town",
+      "strAwayTeam": "Hanworth Villa",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/jepo8z1685653667.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/mc8bde1691045492.png",
+      "strLeague": "English Southern Football League Division South",
+      "strTimestamp": "2027-01-02T15:00:00"
+    },
+    "2542376": {
+      "idEvent": "2542376",
+      "idHomeTeam": "138235",
+      "idAwayTeam": "145205",
+      "strHomeTeam": "Gosport Borough",
+      "strAwayTeam": "Sholing",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ir1is21682317621.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/fu98zx1729184939.png",
+      "strLeague": "English Southern Football League Division South",
+      "strTimestamp": "2027-01-02T15:00:00"
+    },
+    "2529787": {
+      "idEvent": "2529787",
+      "idHomeTeam": "136672",
+      "idAwayTeam": "138024",
+      "strHomeTeam": "Hampton and Richmond Borough",
+      "strAwayTeam": "Tonbridge Angels",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ekfm851797227309.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/s9d95v1797227644.png",
+      "strLeague": "English National League South",
+      "strTimestamp": "2027-01-02T15:00:00"
+    },
+    "2529785": {
+      "idEvent": "2529785",
+      "idHomeTeam": "135965",
+      "idAwayTeam": "138025",
+      "strHomeTeam": "Maidenhead United",
+      "strAwayTeam": "Salisbury",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/vyrnbu1675956746.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/93wjuz1721324565.png",
+      "strLeague": "English National League South",
+      "strTimestamp": "2027-01-02T15:00:00"
+    },
+    "2529788": {
+      "idEvent": "2529788",
+      "idHomeTeam": "136258",
+      "idAwayTeam": "136145",
+      "strHomeTeam": "Weston-super-Mare",
+      "strAwayTeam": "Slough Town",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/9et4jz1546024703.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/g580bs1783313206.png",
+      "strLeague": "English National League South",
+      "strTimestamp": "2027-01-02T15:00:00"
+    },
+    "2542810": {
+      "idEvent": "2542810",
+      "idHomeTeam": "136008",
+      "idAwayTeam": "137953",
+      "strHomeTeam": "Eastbourne Borough",
+      "strAwayTeam": "Lewes",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/bb5j121689076508.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/4qrhhr1579100798.png",
+      "strLeague": "English Isthmian League Premier Division",
+      "strTimestamp": "2027-01-02T15:00:00"
+    },
+    "2530347": {
+      "idEvent": "2530347",
+      "idHomeTeam": "145171",
+      "idAwayTeam": "135966",
+      "strHomeTeam": "Bedford Town",
+      "strAwayTeam": "Brackley Town",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/46sw9l1682314240.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/cn36nc1797137514.png",
+      "strLeague": "English National League North",
+      "strTimestamp": "2027-01-02T15:00:00"
+    },
+    "2494711": {
+      "idEvent": "2494711",
+      "idHomeTeam": "134466",
+      "idAwayTeam": "133812",
+      "strHomeTeam": "East Fife",
+      "strAwayTeam": "Hamilton Academical",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/omadk81512573133.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xqrvrx1447597873.png",
+      "strLeague": "Scottish League 1",
+      "strTimestamp": "2027-01-02T15:00:00"
+    },
+    "2495327": {
+      "idEvent": "2495327",
+      "idHomeTeam": "138099",
+      "idAwayTeam": "142339",
+      "strHomeTeam": "Annan Athletic",
+      "strAwayTeam": "The Spartans",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/9bzg4w1579463778.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/f5bz911625766849.png",
+      "strLeague": "Scottish League 2",
+      "strTimestamp": "2027-01-02T15:00:00"
+    },
+    "2530350": {
+      "idEvent": "2530350",
+      "idHomeTeam": "140378",
+      "idAwayTeam": "146305",
+      "strHomeTeam": "Hednesford Town",
+      "strAwayTeam": "Macclesfield",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/mb5g6m1797222405.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/alt6oa1654546313.png",
+      "strLeague": "English National League North",
+      "strTimestamp": "2027-01-02T15:00:00"
+    },
+    "2530352": {
+      "idEvent": "2530352",
+      "idHomeTeam": "137887",
+      "idAwayTeam": "134706",
+      "strHomeTeam": "Scarborough Athletic",
+      "strAwayTeam": "Chester",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ufxi5l1690351408.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ohres51684736347.png",
+      "strLeague": "English National League North",
+      "strTimestamp": "2027-01-02T15:00:00"
+    },
+    "2529782": {
+      "idEvent": "2529782",
+      "idHomeTeam": "134380",
+      "idAwayTeam": "138028",
+      "strHomeTeam": "Torquay United",
+      "strAwayTeam": "Farnborough",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/r60f421761791203.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/zcoh9a1690308121.png",
+      "strLeague": "English National League South",
+      "strTimestamp": "2027-01-02T15:00:00"
+    },
+    "2543935": {
+      "idEvent": "2543935",
+      "idHomeTeam": "145220",
+      "idAwayTeam": "145228",
+      "strHomeTeam": "Alvechurch",
+      "strAwayTeam": "Rushall Olympic",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8lsefb1682314056.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/gsjysh1644528048.png",
+      "strLeague": "English Southern Football League Division Central",
+      "strTimestamp": "2027-01-02T15:00:00"
+    },
+    "2529784": {
+      "idEvent": "2529784",
+      "idHomeTeam": "135967",
+      "idAwayTeam": "136152",
+      "strHomeTeam": "Braintree Town",
+      "strAwayTeam": "Ebbsfleet United",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8rk4bg1797139473.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/odsdni1797226553.png",
+      "strLeague": "English National League South",
+      "strTimestamp": "2027-01-02T15:00:00"
+    },
+    "2543283": {
+      "idEvent": "2543283",
+      "idHomeTeam": "134359",
+      "idAwayTeam": "136157",
+      "strHomeTeam": "Bury",
+      "strAwayTeam": "Hyde United",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xvvprq1447530980.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/eir43x1682313161.png",
+      "strLeague": "English Northern Premier League Premier Division",
+      "strTimestamp": "2027-01-02T15:00:00"
+    },
+    "2542378": {
+      "idEvent": "2542378",
+      "idHomeTeam": "138241",
+      "idAwayTeam": "145157",
+      "strHomeTeam": "Wimborne Town",
+      "strAwayTeam": "Uxbridge",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/h8km3y1709444783.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/96wkle1693526205.png",
+      "strLeague": "English Southern Football League Division South",
+      "strTimestamp": "2027-01-02T15:00:00"
+    },
+    "2542371": {
+      "idEvent": "2542371",
+      "idHomeTeam": "136004",
+      "idAwayTeam": "138164",
+      "strHomeTeam": "Taunton Town",
+      "strAwayTeam": "Yate Town",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/q31gtu1690306999.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/zjp1f21682318924.png",
+      "strLeague": "English Southern Football League Division South",
+      "strTimestamp": "2027-01-02T15:00:00"
     },
     "2495329": {
       "idEvent": "2495329",
@@ -2467,6 +2818,17 @@
       "strLeague": "Scottish League 1",
       "strTimestamp": "2027-01-02T15:00:00"
     },
+    "2495328": {
+      "idEvent": "2495328",
+      "idHomeTeam": "134137",
+      "idAwayTeam": "134220",
+      "strHomeTeam": "Clyde",
+      "strAwayTeam": "Stranraer",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/uqo01o1512571087.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/3s5xcb1627845187.png",
+      "strLeague": "Scottish League 2",
+      "strTimestamp": "2027-01-02T15:00:00"
+    },
     "2495325": {
       "idEvent": "2495325",
       "idHomeTeam": "134468",
@@ -2509,17 +2871,6 @@
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/qmld3x1717396833.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ltysm01595013702.png",
       "strLeague": "Northern Irish Premiership",
-      "strTimestamp": "2027-01-02T15:00:00"
-    },
-    "2495328": {
-      "idEvent": "2495328",
-      "idHomeTeam": "134137",
-      "idAwayTeam": "134220",
-      "strHomeTeam": "Clyde",
-      "strAwayTeam": "Stranraer",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/uqo01o1512571087.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/3s5xcb1627845187.png",
-      "strLeague": "Scottish League 2",
       "strTimestamp": "2027-01-02T15:00:00"
     },
     "2657244": {
@@ -2566,83 +2917,6 @@
       "strLeague": "Northern Irish Premiership",
       "strTimestamp": "2027-01-02T15:00:00"
     },
-    "2542378": {
-      "idEvent": "2542378",
-      "idHomeTeam": "138241",
-      "idAwayTeam": "145157",
-      "strHomeTeam": "Wimborne Town",
-      "strAwayTeam": "Uxbridge",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/h8km3y1709444783.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/96wkle1693526205.png",
-      "strLeague": "English Southern Football League Division South",
-      "strTimestamp": "2027-01-02T15:00:00"
-    },
-    "2542371": {
-      "idEvent": "2542371",
-      "idHomeTeam": "136004",
-      "idAwayTeam": "138164",
-      "strHomeTeam": "Taunton Town",
-      "strAwayTeam": "Yate Town",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/q31gtu1690306999.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/zjp1f21682318924.png",
-      "strLeague": "English Southern Football League Division South",
-      "strTimestamp": "2027-01-02T15:00:00"
-    },
-    "2495327": {
-      "idEvent": "2495327",
-      "idHomeTeam": "138099",
-      "idAwayTeam": "142339",
-      "strHomeTeam": "Annan Athletic",
-      "strAwayTeam": "The Spartans",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/9bzg4w1579463778.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/f5bz911625766849.png",
-      "strLeague": "Scottish League 2",
-      "strTimestamp": "2027-01-02T15:00:00"
-    },
-    "2530350": {
-      "idEvent": "2530350",
-      "idHomeTeam": "140378",
-      "idAwayTeam": "146305",
-      "strHomeTeam": "Hednesford Town",
-      "strAwayTeam": "Macclesfield",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/mb5g6m1797222405.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/alt6oa1654546313.png",
-      "strLeague": "English National League North",
-      "strTimestamp": "2027-01-02T15:00:00"
-    },
-    "2542380": {
-      "idEvent": "2542380",
-      "idHomeTeam": "138018",
-      "idAwayTeam": "145130",
-      "strHomeTeam": "Bath City",
-      "strAwayTeam": "Frome Town",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/qase2d1690308440.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/d89ust1685642043.png",
-      "strLeague": "English Southern Football League Division South",
-      "strTimestamp": "2027-01-02T15:00:00"
-    },
-    "2529784": {
-      "idEvent": "2529784",
-      "idHomeTeam": "135967",
-      "idAwayTeam": "136152",
-      "strHomeTeam": "Braintree Town",
-      "strAwayTeam": "Ebbsfleet United",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8rk4bg1797139473.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/odsdni1797226553.png",
-      "strLeague": "English National League South",
-      "strTimestamp": "2027-01-02T15:00:00"
-    },
-    "2529791": {
-      "idEvent": "2529791",
-      "idHomeTeam": "137951",
-      "idAwayTeam": "136261",
-      "strHomeTeam": "Horsham",
-      "strAwayTeam": "Hemel Hempstead Town",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ohe8sf1696353452.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/627t721690308224.png",
-      "strLeague": "English National League South",
-      "strTimestamp": "2027-01-02T15:00:00"
-    },
     "2542815": {
       "idEvent": "2542815",
       "idHomeTeam": "137702",
@@ -2676,39 +2950,6 @@
       "strLeague": "English Southern Football League Division South",
       "strTimestamp": "2027-01-02T15:00:00"
     },
-    "2494711": {
-      "idEvent": "2494711",
-      "idHomeTeam": "134466",
-      "idAwayTeam": "133812",
-      "strHomeTeam": "East Fife",
-      "strAwayTeam": "Hamilton Academical",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/omadk81512573133.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xqrvrx1447597873.png",
-      "strLeague": "Scottish League 1",
-      "strTimestamp": "2027-01-02T15:00:00"
-    },
-    "2530345": {
-      "idEvent": "2530345",
-      "idHomeTeam": "136153",
-      "idAwayTeam": "140385",
-      "strHomeTeam": "AFC Telford United",
-      "strAwayTeam": "Marine",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/c0vs7g1797136484.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/3gdt7q1603574867.png",
-      "strLeague": "English National League North",
-      "strTimestamp": "2027-01-02T15:00:00"
-    },
-    "2530352": {
-      "idEvent": "2530352",
-      "idHomeTeam": "137887",
-      "idAwayTeam": "134706",
-      "strHomeTeam": "Scarborough Athletic",
-      "strAwayTeam": "Chester",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ufxi5l1690351408.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ohres51684736347.png",
-      "strLeague": "English National League North",
-      "strTimestamp": "2027-01-02T15:00:00"
-    },
     "2542817": {
       "idEvent": "2542817",
       "idHomeTeam": "137948",
@@ -2718,116 +2959,6 @@
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/y0gefp1682312877.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/p6fxyd1767207444.png",
       "strLeague": "English Isthmian League Premier Division",
-      "strTimestamp": "2027-01-02T15:00:00"
-    },
-    "2543941": {
-      "idEvent": "2543941",
-      "idHomeTeam": "138016",
-      "idAwayTeam": "135962",
-      "strHomeTeam": "Leamington",
-      "strAwayTeam": "Stourbridge",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/741szs1675966374.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/0mvqq91721325047.png",
-      "strLeague": "English Southern Football League Division Central",
-      "strTimestamp": "2027-01-02T15:00:00"
-    },
-    "2542373": {
-      "idEvent": "2542373",
-      "idHomeTeam": "145179",
-      "idAwayTeam": "146589",
-      "strHomeTeam": "Chertsey Town",
-      "strAwayTeam": "Hanworth Villa",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/jepo8z1685653667.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/mc8bde1691045492.png",
-      "strLeague": "English Southern Football League Division South",
-      "strTimestamp": "2027-01-02T15:00:00"
-    },
-    "2529783": {
-      "idEvent": "2529783",
-      "idHomeTeam": "134774",
-      "idAwayTeam": "135971",
-      "strHomeTeam": "Dover Athletic",
-      "strAwayTeam": "Maidstone United",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/3k2poo1505666781.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/14nf411690307824.png",
-      "strLeague": "English National League South",
-      "strTimestamp": "2027-01-02T15:00:00"
-    },
-    "2529785": {
-      "idEvent": "2529785",
-      "idHomeTeam": "135965",
-      "idAwayTeam": "138025",
-      "strHomeTeam": "Maidenhead United",
-      "strAwayTeam": "Salisbury",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/vyrnbu1675956746.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/93wjuz1721324565.png",
-      "strLeague": "English National League South",
-      "strTimestamp": "2027-01-02T15:00:00"
-    },
-    "2529788": {
-      "idEvent": "2529788",
-      "idHomeTeam": "136258",
-      "idAwayTeam": "136145",
-      "strHomeTeam": "Weston-super-Mare",
-      "strAwayTeam": "Slough Town",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/9et4jz1546024703.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/g580bs1783313206.png",
-      "strLeague": "English National League South",
-      "strTimestamp": "2027-01-02T15:00:00"
-    },
-    "2542820": {
-      "idEvent": "2542820",
-      "idHomeTeam": "146593",
-      "idAwayTeam": "135943",
-      "strHomeTeam": "Chatham Town",
-      "strAwayTeam": "Dartford",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/or5vzk1703219410.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/hruplo1512572564.png",
-      "strLeague": "English Isthmian League Premier Division",
-      "strTimestamp": "2027-01-02T15:00:00"
-    },
-    "2542818": {
-      "idEvent": "2542818",
-      "idHomeTeam": "138021",
-      "idAwayTeam": "136146",
-      "strHomeTeam": "Dulwich Hamlet",
-      "strAwayTeam": "Leatherhead",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/jt4evu1682546086.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/89gsoh1685168269.png",
-      "strLeague": "English Isthmian League Premier Division",
-      "strTimestamp": "2027-01-02T15:00:00"
-    },
-    "2542810": {
-      "idEvent": "2542810",
-      "idHomeTeam": "136008",
-      "idAwayTeam": "137953",
-      "strHomeTeam": "Eastbourne Borough",
-      "strAwayTeam": "Lewes",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/bb5j121689076508.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/4qrhhr1579100798.png",
-      "strLeague": "English Isthmian League Premier Division",
-      "strTimestamp": "2027-01-02T15:00:00"
-    },
-    "2543289": {
-      "idEvent": "2543289",
-      "idHomeTeam": "137880",
-      "idAwayTeam": "140306",
-      "strHomeTeam": "Bamber Bridge",
-      "strAwayTeam": "Warrington Rylands",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/nxcam81682220815.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/2h9t571692466306.png",
-      "strLeague": "English Northern Premier League Premier Division",
-      "strTimestamp": "2027-01-02T15:00:00"
-    },
-    "2543283": {
-      "idEvent": "2543283",
-      "idHomeTeam": "134359",
-      "idAwayTeam": "136157",
-      "strHomeTeam": "Bury",
-      "strAwayTeam": "Hyde United",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xvvprq1447530980.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/eir43x1682313161.png",
-      "strLeague": "English Northern Premier League Premier Division",
       "strTimestamp": "2027-01-02T15:00:00"
     },
     "2543291": {
@@ -2841,72 +2972,6 @@
       "strLeague": "English Northern Premier League Premier Division",
       "strTimestamp": "2027-01-02T15:00:00"
     },
-    "2530348": {
-      "idEvent": "2530348",
-      "idHomeTeam": "145207",
-      "idAwayTeam": "136144",
-      "strHomeTeam": "Spalding United",
-      "strAwayTeam": "Hereford",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/5wbo6m1685306395.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/bmsuxp1685771256.png",
-      "strLeague": "English National League North",
-      "strTimestamp": "2027-01-02T15:00:00"
-    },
-    "2529782": {
-      "idEvent": "2529782",
-      "idHomeTeam": "134380",
-      "idAwayTeam": "138028",
-      "strHomeTeam": "Torquay United",
-      "strAwayTeam": "Farnborough",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/r60f421761791203.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/zcoh9a1690308121.png",
-      "strLeague": "English National League South",
-      "strTimestamp": "2027-01-02T15:00:00"
-    },
-    "2543935": {
-      "idEvent": "2543935",
-      "idHomeTeam": "145220",
-      "idAwayTeam": "145228",
-      "strHomeTeam": "Alvechurch",
-      "strAwayTeam": "Rushall Olympic",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8lsefb1682314056.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/gsjysh1644528048.png",
-      "strLeague": "English Southern Football League Division Central",
-      "strTimestamp": "2027-01-02T15:00:00"
-    },
-    "2542376": {
-      "idEvent": "2542376",
-      "idHomeTeam": "138235",
-      "idAwayTeam": "145205",
-      "strHomeTeam": "Gosport Borough",
-      "strAwayTeam": "Sholing",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ir1is21682317621.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/fu98zx1729184939.png",
-      "strLeague": "English Southern Football League Division South",
-      "strTimestamp": "2027-01-02T15:00:00"
-    },
-    "2494710": {
-      "idEvent": "2494710",
-      "idHomeTeam": "137821",
-      "idAwayTeam": "141804",
-      "strHomeTeam": "Airdrieonians",
-      "strAwayTeam": "East Kilbride",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/cyx2rk1589996271.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ff1msk1624645322.png",
-      "strLeague": "Scottish League 1",
-      "strTimestamp": "2027-01-02T15:00:00"
-    },
-    "2529786": {
-      "idEvent": "2529786",
-      "idHomeTeam": "136148",
-      "idAwayTeam": "137949",
-      "strHomeTeam": "Billericay Town",
-      "strAwayTeam": "Folkestone Invicta",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/3ehipd1729184531.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/h38vfd1762244415.png",
-      "strLeague": "English National League South",
-      "strTimestamp": "2027-01-02T15:00:00"
-    },
     "2529792": {
       "idEvent": "2529792",
       "idHomeTeam": "148816",
@@ -2915,17 +2980,6 @@
       "strAwayTeam": "Walton and Hersham",
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/7yvol61720714474.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/1rigw91658749446.png",
-      "strLeague": "English National League South",
-      "strTimestamp": "2027-01-02T15:00:00"
-    },
-    "2529787": {
-      "idEvent": "2529787",
-      "idHomeTeam": "136672",
-      "idAwayTeam": "138024",
-      "strHomeTeam": "Hampton and Richmond Borough",
-      "strAwayTeam": "Tonbridge Angels",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ekfm851797227309.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/s9d95v1797227644.png",
       "strLeague": "English National League South",
       "strTimestamp": "2027-01-02T15:00:00"
     },
@@ -2984,17 +3038,6 @@
       "strLeague": "English Isthmian League Premier Division",
       "strTimestamp": "2027-01-02T15:00:00"
     },
-    "2543937": {
-      "idEvent": "2543937",
-      "idHomeTeam": "145222",
-      "idAwayTeam": "134764",
-      "strHomeTeam": "Bromsgrove Sporting",
-      "strAwayTeam": "Worcester City",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/dan3141783311473.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/lv883n1626192658.png",
-      "strLeague": "English Southern Football League Division Central",
-      "strTimestamp": "2027-01-02T15:00:00"
-    },
     "2543934": {
       "idEvent": "2543934",
       "idHomeTeam": "145187",
@@ -3004,17 +3047,6 @@
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/0gp06h1685771454.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ksnq151635866255.png",
       "strLeague": "English Southern Football League Division Central",
-      "strTimestamp": "2027-01-02T15:00:00"
-    },
-    "2530347": {
-      "idEvent": "2530347",
-      "idHomeTeam": "145171",
-      "idAwayTeam": "135966",
-      "strHomeTeam": "Bedford Town",
-      "strAwayTeam": "Brackley Town",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/46sw9l1682314240.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/cn36nc1797137514.png",
-      "strLeague": "English National League North",
       "strTimestamp": "2027-01-02T15:00:00"
     },
     "2494708": {
@@ -3061,39 +3093,6 @@
       "strLeague": "English Isthmian League Premier Division",
       "strTimestamp": "2027-01-02T15:00:00"
     },
-    "2543293": {
-      "idEvent": "2543293",
-      "idHomeTeam": "148930",
-      "idAwayTeam": "145242",
-      "strHomeTeam": "Redcar Athletic",
-      "strAwayTeam": "Stockton Town",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8ur1vn1755994593.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/o08qx01703655921.png",
-      "strLeague": "English Northern Premier League Premier Division",
-      "strTimestamp": "2027-01-02T15:00:00"
-    },
-    "2542375": {
-      "idEvent": "2542375",
-      "idHomeTeam": "145188",
-      "idAwayTeam": "145121",
-      "strHomeTeam": "Hanwell Town",
-      "strAwayTeam": "Berkhamsted",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/fgvyp91682317696.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/wjnrfu1783311988.png",
-      "strLeague": "English Southern Football League Division South",
-      "strTimestamp": "2027-01-02T15:00:00"
-    },
-    "2543936": {
-      "idEvent": "2543936",
-      "idHomeTeam": "134418",
-      "idAwayTeam": "147582",
-      "strHomeTeam": "Banbury United",
-      "strAwayTeam": "Anstey Nomads",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/rgxyvb1714840248.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/puonjt1690018486.png",
-      "strLeague": "English Southern Football League Division Central",
-      "strTimestamp": "2027-01-02T15:00:00"
-    },
     "2530342": {
       "idEvent": "2530342",
       "idHomeTeam": "134369",
@@ -3136,17 +3135,6 @@
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/j5m0pu1779579095.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/gwf24l1627657894.png",
       "strLeague": "Cypriot First Division",
-      "strTimestamp": "2027-01-02T15:00:00"
-    },
-    "2543938": {
-      "idEvent": "2543938",
-      "idHomeTeam": "145224",
-      "idAwayTeam": "145176",
-      "strHomeTeam": "Leiston",
-      "strAwayTeam": "Bury Town",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/4be4lc1682316566.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/5u05qz1691045107.png",
-      "strLeague": "English Southern Football League Division Central",
       "strTimestamp": "2027-01-02T15:00:00"
     }
   },
