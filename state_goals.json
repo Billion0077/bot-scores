@@ -1,8 +1,7 @@
 {
   "goals": {
     "401878729": 2,
-    "401882748": 1,
-    "401875076": 3
+    "401882748": 2
   },
   "ht": {
     "401879182": [
@@ -126,6 +125,14 @@
       0
     ],
     "401882284": [
+      1,
+      1
+    ],
+    "401876663": [
+      0,
+      1
+    ],
+    "401876662": [
       1,
       1
     ],
@@ -381,6 +388,14 @@
       0,
       0
     ],
+    "tsdb2662010": [
+      2,
+      0
+    ],
+    "tsdb2662012": [
+      0,
+      0
+    ],
     "tsdb2503321": [
       2,
       1
@@ -416,10 +431,6 @@
     "tsdb2582949": [
       0,
       0
-    ],
-    "tsdb2611453": [
-      2,
-      1
     ]
   },
   "recap": {
@@ -2434,6 +2445,11 @@
       "deleted": true,
       "skipped": true,
       "created_at": "2027-01-02T18:35:18.815123+00:00"
+    },
+    "401875076": {
+      "post_id": "1468199799703948_122124809319541129",
+      "deleted": false,
+      "created_at": "2027-01-02T18:55:18.968183+00:00"
     }
   },
   "live_posts": [
@@ -2446,11 +2462,6 @@
       "post_id": "1468199799703948_122124803673541129",
       "created_at": "2027-01-02T18:30:41.418111+00:00",
       "expire_at": "2027-01-02T18:58:41.418111+00:00"
-    },
-    {
-      "post_id": "1468199799703948_122124804693541129",
-      "created_at": "2027-01-02T18:35:15.726772+00:00",
-      "expire_at": "2027-01-02T18:51:15.726772+00:00"
     },
     {
       "post_id": "1468199799703948_122124805923541129",
@@ -2466,12 +2477,16 @@
       "post_id": "1468199799703948_122124807897541129",
       "created_at": "2027-01-02T18:50:24.993223+00:00",
       "expire_at": "2027-01-02T19:16:24.993223+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122124809193541129",
+      "created_at": "2027-01-02T18:55:15.757560+00:00",
+      "expire_at": "2027-01-02T19:20:15.757560+00:00"
     }
   ],
   "live_seen": [
     "401878729",
     "401882748",
-    "401875076",
     "401882284",
     "401876663",
     "401876662",
@@ -2488,29 +2503,20 @@
     "tsdb2582044",
     "tsdb2582047"
   ],
-  "ft_hold": {},
+  "ft_hold": {
+    "401875076": "2027-01-02T19:05:15.757487+00:00"
+  },
   "tsdb_live": {
-    "2662010": {
-      "idEvent": "2662010",
-      "idHomeTeam": "137428",
-      "idAwayTeam": "136408",
-      "strHomeTeam": "RCA Zemamra",
-      "strAwayTeam": "Moghreb Tétouan",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/kuboz21791791093.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/rv29gp1653311570.png",
-      "strLeague": "Moroccan Championship",
-      "strTimestamp": "2027-01-02T18:00:00"
-    },
-    "2662012": {
-      "idEvent": "2662012",
-      "idHomeTeam": "138846",
-      "idAwayTeam": "137426",
-      "strHomeTeam": "Widad Temara",
-      "strAwayTeam": "Difaâ Hassani El Jadidi",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/5vkykt1609282577.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/v8y3qa1638560041.png",
-      "strLeague": "Moroccan Championship",
-      "strTimestamp": "2027-01-02T18:00:00"
+    "2582044": {
+      "idEvent": "2582044",
+      "idHomeTeam": "137758",
+      "idAwayTeam": "137591",
+      "strHomeTeam": "Unionistas de Salamanca",
+      "strAwayTeam": "UD Logroñés",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/gq2sls1578745068.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/pj3z291751177699.png",
+      "strLeague": "Spanish Primera Federación Group 1",
+      "strTimestamp": "2027-01-02T17:45:00"
     },
     "2548774": {
       "idEvent": "2548774",
@@ -2545,6 +2551,28 @@
       "strLeague": "Northern Irish Premiership",
       "strTimestamp": "2027-01-02T18:00:00"
     },
+    "2662010": {
+      "idEvent": "2662010",
+      "idHomeTeam": "137428",
+      "idAwayTeam": "136408",
+      "strHomeTeam": "RCA Zemamra",
+      "strAwayTeam": "Moghreb Tétouan",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/kuboz21791791093.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/rv29gp1653311570.png",
+      "strLeague": "Moroccan Championship",
+      "strTimestamp": "2027-01-02T18:00:00"
+    },
+    "2662012": {
+      "idEvent": "2662012",
+      "idHomeTeam": "138846",
+      "idAwayTeam": "137426",
+      "strHomeTeam": "Widad Temara",
+      "strAwayTeam": "Difaâ Hassani El Jadidi",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/5vkykt1609282577.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/v8y3qa1638560041.png",
+      "strLeague": "Moroccan Championship",
+      "strTimestamp": "2027-01-02T18:00:00"
+    },
     "2628714": {
       "idEvent": "2628714",
       "idHomeTeam": "157545",
@@ -2555,17 +2583,6 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/faahj71793033630.png",
       "strLeague": "Cameroonian Elite One",
       "strTimestamp": "2027-01-02T18:00:00"
-    },
-    "2582044": {
-      "idEvent": "2582044",
-      "idHomeTeam": "137758",
-      "idAwayTeam": "137591",
-      "strHomeTeam": "Unionistas de Salamanca",
-      "strAwayTeam": "UD Logroñés",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/gq2sls1578745068.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/pj3z291751177699.png",
-      "strLeague": "Spanish Primera Federación Group 1",
-      "strTimestamp": "2027-01-02T17:45:00"
     },
     "2582047": {
       "idEvent": "2582047",
