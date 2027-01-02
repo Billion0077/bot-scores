@@ -267,12 +267,6 @@
       "deleted": true,
       "skipped": true
     },
-    "tsdb2558191": {
-      "post_id": null,
-      "deleted": true,
-      "skipped": true,
-      "created_at": "2026-12-30T13:10:26.949849+00:00"
-    },
     "tsdb2546213": {
       "post_id": null,
       "deleted": true,
@@ -1293,6 +1287,12 @@
       "post_id": "1468199799703948_122124712137541129",
       "deleted": false,
       "created_at": "2027-01-02T13:05:19.278821+00:00"
+    },
+    "tsdb2618237": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2027-01-02T13:15:21.321040+00:00"
     }
   },
   "live_posts": [
@@ -1315,6 +1315,11 @@
       "post_id": "1468199799703948_122124713067541129",
       "created_at": "2027-01-02T13:10:21.298517+00:00",
       "expire_at": "2027-01-02T13:25:21.298517+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122124714435541129",
+      "created_at": "2027-01-02T13:15:19.479149+00:00",
+      "expire_at": "2027-01-02T13:42:19.479149+00:00"
     }
   ],
   "live_seen": [
@@ -1332,15 +1337,14 @@
     "tsdb2555496",
     "tsdb2555499",
     "tsdb2494185",
-    "tsdb2608829",
-    "tsdb2608830",
     "tsdb2608828",
     "tsdb2608826",
+    "tsdb2608829",
+    "tsdb2608830",
     "tsdb2546216",
     "tsdb2546215",
     "tsdb2505918",
     "tsdb2582041",
-    "tsdb2618237",
     "tsdb2553721",
     "tsdb2553720",
     "tsdb2553717",
@@ -1349,153 +1353,19 @@
     "tsdb2625379",
     "tsdb2625380",
     "tsdb2625381",
-    "tsdb2611452",
     "tsdb2611451",
+    "tsdb2611452",
     "tsdb2590877",
     "tsdb2649301",
     "tsdb2617248",
     "tsdb2580509",
-    "tsdb2580507"
+    "tsdb2580507",
+    "tsdb2580506"
   ],
   "ft_hold": {
-    "tsdb2558213": "2027-01-02T13:10:24.258142+00:00",
-    "tsdb2974776": "2027-01-02T13:10:24.258142+00:00",
-    "tsdb2974775": "2027-01-02T13:10:24.258142+00:00",
-    "tsdb2558214": "2027-01-02T13:15:17.048609+00:00"
+    "tsdb2618237": "2027-01-02T13:25:19.479087+00:00"
   },
   "tsdb_live": {
-    "2611452": {
-      "idEvent": "2611452",
-      "idHomeTeam": "156157",
-      "idAwayTeam": "137832",
-      "strHomeTeam": "United FC Dubai",
-      "strAwayTeam": "Al Ain",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ko3xtx1783529180.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/0w2bk51747334688.png",
-      "strLeague": "UAE Pro League",
-      "strTimestamp": "2027-01-02T12:55:00"
-    },
-    "2608829": {
-      "idEvent": "2608829",
-      "idHomeTeam": "149378",
-      "idAwayTeam": "141028",
-      "strHomeTeam": "Welwalo Adigrat University",
-      "strAwayTeam": "Ethiopian Bunna",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/x1aihm1727368029.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/welkj51790265316.png",
-      "strLeague": "Ethiopian Premier League",
-      "strTimestamp": "2027-01-02T13:00:00"
-    },
-    "2625382": {
-      "idEvent": "2625382",
-      "idHomeTeam": "157560",
-      "idAwayTeam": "146537",
-      "strHomeTeam": "Al-Ittifaq Dubai",
-      "strAwayTeam": "Al Bataeh",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/fg9oz31793386633.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/7zftaj1718211067.png",
-      "strLeague": "UAE First Division League",
-      "strTimestamp": "2027-01-02T12:55:00"
-    },
-    "2625379": {
-      "idEvent": "2625379",
-      "idHomeTeam": "146536",
-      "idAwayTeam": "157559",
-      "strHomeTeam": "Dibba Al-Fujairah",
-      "strAwayTeam": "Dubai City",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/5a1f5u1753982384.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/gytj4v1796009051.png",
-      "strLeague": "UAE First Division League",
-      "strTimestamp": "2027-01-02T12:50:00"
-    },
-    "2625380": {
-      "idEvent": "2625380",
-      "idHomeTeam": "142319",
-      "idAwayTeam": "157553",
-      "strHomeTeam": "Emirates Club",
-      "strAwayTeam": "Forte Virtus",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/t7k92p1625755733.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ee9st71796009128.png",
-      "strLeague": "UAE First Division League",
-      "strTimestamp": "2027-01-02T12:50:00"
-    },
-    "2625381": {
-      "idEvent": "2625381",
-      "idHomeTeam": "157555",
-      "idAwayTeam": "142320",
-      "strHomeTeam": "Al Dhaid",
-      "strAwayTeam": "Al Urooba",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/k1ii641796008897.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/023gkb1625755739.png",
-      "strLeague": "UAE First Division League",
-      "strTimestamp": "2027-01-02T12:50:00"
-    },
-    "2555494": {
-      "idEvent": "2555494",
-      "idHomeTeam": "137923",
-      "idAwayTeam": "141105",
-      "strHomeTeam": "Doxa Katokopias",
-      "strAwayTeam": "PAEEK",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/m0d47c1579035968.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8tvnh11615835259.png",
-      "strLeague": "Cypriot Second Division",
-      "strTimestamp": "2027-01-02T12:30:00"
-    },
-    "2555501": {
-      "idEvent": "2555501",
-      "idHomeTeam": "149618",
-      "idAwayTeam": "137925",
-      "strHomeTeam": "Spartakos Kitiou",
-      "strAwayTeam": "Ethnikos Achna",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/3gyxfx1731012889.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/m0vhst1787590473.png",
-      "strLeague": "Cypriot Second Division",
-      "strTimestamp": "2027-01-02T12:30:00"
-    },
-    "2555496": {
-      "idEvent": "2555496",
-      "idHomeTeam": "141095",
-      "idAwayTeam": "153197",
-      "strHomeTeam": "ASIL Lysi",
-      "strAwayTeam": "APEA Akrotiri",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xcv1vk1692426694.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ukrscw1758040873.png",
-      "strLeague": "Cypriot Second Division",
-      "strTimestamp": "2027-01-02T12:30:00"
-    },
-    "2555499": {
-      "idEvent": "2555499",
-      "idHomeTeam": "149617",
-      "idAwayTeam": "141091",
-      "strHomeTeam": "Chalkanoras Idaliou",
-      "strAwayTeam": "Akritas Chlorakas",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/2y4kzp1731012686.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/4ycs8n1615835199.png",
-      "strLeague": "Cypriot Second Division",
-      "strTimestamp": "2027-01-02T12:30:00"
-    },
-    "2608830": {
-      "idEvent": "2608830",
-      "idHomeTeam": "149377",
-      "idAwayTeam": "153586",
-      "strHomeTeam": "CBE SA",
-      "strAwayTeam": "Shaggar City",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/fn7am21727368578.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/q76xme1790265947.png",
-      "strLeague": "Ethiopian Premier League",
-      "strTimestamp": "2027-01-02T12:30:00"
-    },
-    "2494185": {
-      "idEvent": "2494185",
-      "idHomeTeam": "133619",
-      "idAwayTeam": "133612",
-      "strHomeTeam": "Brighton and Hove Albion",
-      "strAwayTeam": "Manchester United",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ywypts1448810904.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xzqdr11517660252.png",
-      "strLeague": "English Premier League",
-      "strTimestamp": "2027-01-02T12:30:00"
-    },
     "2553721": {
       "idEvent": "2553721",
       "idHomeTeam": "140430",
@@ -1661,27 +1531,148 @@
       "strLeague": "Ethiopian Premier League",
       "strTimestamp": "2027-01-02T13:00:00"
     },
-    "2582041": {
-      "idEvent": "2582041",
-      "idHomeTeam": "134698",
-      "idAwayTeam": "135888",
-      "strHomeTeam": "Mirandés",
-      "strAwayTeam": "Cultural Leonesa",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xjeaa21625677345.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/yk28a51677472494.png",
-      "strLeague": "Spanish Primera Federación Group 1",
-      "strTimestamp": "2027-01-02T12:00:00"
+    "2611452": {
+      "idEvent": "2611452",
+      "idHomeTeam": "156157",
+      "idAwayTeam": "137832",
+      "strHomeTeam": "United FC Dubai",
+      "strAwayTeam": "Al Ain",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ko3xtx1783529180.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/0w2bk51747334688.png",
+      "strLeague": "UAE Pro League",
+      "strTimestamp": "2027-01-02T12:55:00"
     },
-    "2618237": {
-      "idEvent": "2618237",
-      "idHomeTeam": "145431",
-      "idAwayTeam": "145422",
-      "strHomeTeam": "Al-Shorta Damascus",
-      "strAwayTeam": "Al-Ittihad Aleppo",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/f0c6cs1766073372.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/3oh2371791694271.png",
-      "strLeague": "Syrian Premier League",
-      "strTimestamp": "2027-01-02T11:00:00"
+    "2608829": {
+      "idEvent": "2608829",
+      "idHomeTeam": "149378",
+      "idAwayTeam": "141028",
+      "strHomeTeam": "Welwalo Adigrat University",
+      "strAwayTeam": "Ethiopian Bunna",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/x1aihm1727368029.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/welkj51790265316.png",
+      "strLeague": "Ethiopian Premier League",
+      "strTimestamp": "2027-01-02T13:00:00"
+    },
+    "2625382": {
+      "idEvent": "2625382",
+      "idHomeTeam": "157560",
+      "idAwayTeam": "146537",
+      "strHomeTeam": "Al-Ittifaq Dubai",
+      "strAwayTeam": "Al Bataeh",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/fg9oz31793386633.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/7zftaj1718211067.png",
+      "strLeague": "UAE First Division League",
+      "strTimestamp": "2027-01-02T12:55:00"
+    },
+    "2625379": {
+      "idEvent": "2625379",
+      "idHomeTeam": "146536",
+      "idAwayTeam": "157559",
+      "strHomeTeam": "Dibba Al-Fujairah",
+      "strAwayTeam": "Dubai City",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/5a1f5u1753982384.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/gytj4v1796009051.png",
+      "strLeague": "UAE First Division League",
+      "strTimestamp": "2027-01-02T12:50:00"
+    },
+    "2625380": {
+      "idEvent": "2625380",
+      "idHomeTeam": "142319",
+      "idAwayTeam": "157553",
+      "strHomeTeam": "Emirates Club",
+      "strAwayTeam": "Forte Virtus",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/t7k92p1625755733.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ee9st71796009128.png",
+      "strLeague": "UAE First Division League",
+      "strTimestamp": "2027-01-02T12:50:00"
+    },
+    "2625381": {
+      "idEvent": "2625381",
+      "idHomeTeam": "157555",
+      "idAwayTeam": "142320",
+      "strHomeTeam": "Al Dhaid",
+      "strAwayTeam": "Al Urooba",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/k1ii641796008897.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/023gkb1625755739.png",
+      "strLeague": "UAE First Division League",
+      "strTimestamp": "2027-01-02T12:50:00"
+    },
+    "2580506": {
+      "idEvent": "2580506",
+      "idHomeTeam": "142434",
+      "idAwayTeam": "144733",
+      "strHomeTeam": "NAPSA Stars",
+      "strAwayTeam": "Kansanshi Dynamos",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/2vsdst1721323124.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/34e2f31753985380.png",
+      "strLeague": "Zambia Super League",
+      "strTimestamp": "2027-01-02T13:00:00"
+    },
+    "2555494": {
+      "idEvent": "2555494",
+      "idHomeTeam": "137923",
+      "idAwayTeam": "141105",
+      "strHomeTeam": "Doxa Katokopias",
+      "strAwayTeam": "PAEEK",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/m0d47c1579035968.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8tvnh11615835259.png",
+      "strLeague": "Cypriot Second Division",
+      "strTimestamp": "2027-01-02T12:30:00"
+    },
+    "2555501": {
+      "idEvent": "2555501",
+      "idHomeTeam": "149618",
+      "idAwayTeam": "137925",
+      "strHomeTeam": "Spartakos Kitiou",
+      "strAwayTeam": "Ethnikos Achna",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/3gyxfx1731012889.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/m0vhst1787590473.png",
+      "strLeague": "Cypriot Second Division",
+      "strTimestamp": "2027-01-02T12:30:00"
+    },
+    "2555496": {
+      "idEvent": "2555496",
+      "idHomeTeam": "141095",
+      "idAwayTeam": "153197",
+      "strHomeTeam": "ASIL Lysi",
+      "strAwayTeam": "APEA Akrotiri",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xcv1vk1692426694.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ukrscw1758040873.png",
+      "strLeague": "Cypriot Second Division",
+      "strTimestamp": "2027-01-02T12:30:00"
+    },
+    "2555499": {
+      "idEvent": "2555499",
+      "idHomeTeam": "149617",
+      "idAwayTeam": "141091",
+      "strHomeTeam": "Chalkanoras Idaliou",
+      "strAwayTeam": "Akritas Chlorakas",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/2y4kzp1731012686.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/4ycs8n1615835199.png",
+      "strLeague": "Cypriot Second Division",
+      "strTimestamp": "2027-01-02T12:30:00"
+    },
+    "2608830": {
+      "idEvent": "2608830",
+      "idHomeTeam": "149377",
+      "idAwayTeam": "153586",
+      "strHomeTeam": "CBE SA",
+      "strAwayTeam": "Shaggar City",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/fn7am21727368578.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/q76xme1790265947.png",
+      "strLeague": "Ethiopian Premier League",
+      "strTimestamp": "2027-01-02T12:30:00"
+    },
+    "2494185": {
+      "idEvent": "2494185",
+      "idHomeTeam": "133619",
+      "idAwayTeam": "133612",
+      "strHomeTeam": "Brighton and Hove Albion",
+      "strAwayTeam": "Manchester United",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ywypts1448810904.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xzqdr11517660252.png",
+      "strLeague": "English Premier League",
+      "strTimestamp": "2027-01-02T12:30:00"
     },
     "2617248": {
       "idEvent": "2617248",
@@ -1692,6 +1683,17 @@
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/4r00yo1747284344.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/g6op341725171278.png",
       "strLeague": "Welsh Cymru North-South",
+      "strTimestamp": "2027-01-02T12:00:00"
+    },
+    "2582041": {
+      "idEvent": "2582041",
+      "idHomeTeam": "134698",
+      "idAwayTeam": "135888",
+      "strHomeTeam": "Mirandés",
+      "strAwayTeam": "Cultural Leonesa",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xjeaa21625677345.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/yk28a51677472494.png",
+      "strLeague": "Spanish Primera Federación Group 1",
       "strTimestamp": "2027-01-02T12:00:00"
     },
     "2546215": {
