@@ -1,6 +1,5 @@
 {
   "goals": {
-    "401878728": 6,
     "401882750": 2,
     "401875014": 2,
     "401875042": 1
@@ -89,6 +88,10 @@
     "401900840": [
       0,
       1
+    ],
+    "401900841": [
+      1,
+      0
     ],
     "401892108": [
       2,
@@ -202,6 +205,10 @@
       0,
       2
     ],
+    "tsdb2555496": [
+      1,
+      0
+    ],
     "tsdb2555499": [
       1,
       0
@@ -212,10 +219,6 @@
     ],
     "tsdb2555494": [
       0,
-      0
-    ],
-    "tsdb2555496": [
-      1,
       0
     ],
     "tsdb2655417": [
@@ -242,9 +245,29 @@
       1,
       1
     ],
+    "tsdb2556985": [
+      1,
+      1
+    ],
     "tsdb2556575": [
       1,
       0
+    ],
+    "tsdb2556569": [
+      0,
+      0
+    ],
+    "tsdb2556572": [
+      0,
+      0
+    ],
+    "tsdb2556567": [
+      3,
+      0
+    ],
+    "tsdb2555177": [
+      0,
+      1
     ],
     "tsdb2546216": [
       3,
@@ -391,12 +414,6 @@
       "post_id": null,
       "deleted": true,
       "skipped": true
-    },
-    "tsdb2546213": {
-      "post_id": null,
-      "deleted": true,
-      "skipped": true,
-      "created_at": "2026-12-30T14:20:23.493646+00:00"
     },
     "tsdb2548436": {
       "post_id": "1468199799703948_122123947191541129",
@@ -1434,19 +1451,25 @@
       "deleted": true,
       "skipped": true,
       "created_at": "2027-01-02T14:05:23.741399+00:00"
+    },
+    "401878728": {
+      "post_id": "1468199799703948_122124731685541129",
+      "deleted": false,
+      "created_at": "2027-01-02T14:25:20.727009+00:00"
+    },
+    "401878290": {
+      "post_id": "1468199799703948_122124731757541129",
+      "deleted": false,
+      "created_at": "2027-01-02T14:25:20.727009+00:00"
+    },
+    "tsdb2546215": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2027-01-02T14:25:20.727009+00:00"
     }
   },
   "live_posts": [
-    {
-      "post_id": "1468199799703948_122124724875541129",
-      "created_at": "2027-01-02T13:55:17.036827+00:00",
-      "expire_at": "2027-01-02T14:21:17.036827+00:00"
-    },
-    {
-      "post_id": "1468199799703948_122124726327541129",
-      "created_at": "2027-01-02T14:00:25.410376+00:00",
-      "expire_at": "2027-01-02T14:24:25.410376+00:00"
-    },
     {
       "post_id": "1468199799703948_122124727167541129",
       "created_at": "2027-01-02T14:05:21.596000+00:00",
@@ -1466,24 +1489,27 @@
       "post_id": "1468199799703948_122124730485541129",
       "created_at": "2027-01-02T14:20:19.192379+00:00",
       "expire_at": "2027-01-02T14:45:19.192379+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122124731643541129",
+      "created_at": "2027-01-02T14:25:18.248590+00:00",
+      "expire_at": "2027-01-02T14:47:18.248590+00:00"
     }
   ],
   "live_seen": [
-    "401878728",
     "401882750",
     "401875014",
     "401875042",
     "401883077",
-    "401878290",
     "401900841",
     "401930664",
     "401889105",
     "tsdb2558982",
     "tsdb2558977",
+    "tsdb2555496",
     "tsdb2555499",
     "tsdb2555501",
     "tsdb2555494",
-    "tsdb2555496",
     "tsdb2655417",
     "tsdb2494185",
     "tsdb2608828",
@@ -1491,13 +1517,12 @@
     "tsdb2608829",
     "tsdb2608830",
     "tsdb2556985",
+    "tsdb2556575",
     "tsdb2556569",
     "tsdb2556572",
     "tsdb2556567",
-    "tsdb2556575",
     "tsdb2555177",
     "tsdb2546216",
-    "tsdb2546215",
     "tsdb2505918",
     "tsdb2553715",
     "tsdb2553721",
@@ -1528,7 +1553,11 @@
     "tsdb2580509",
     "tsdb2580507"
   ],
-  "ft_hold": {},
+  "ft_hold": {
+    "401878728": "2027-01-02T14:35:18.248515+00:00",
+    "401878290": "2027-01-02T14:35:18.248515+00:00",
+    "tsdb2546215": "2027-01-02T14:35:18.248515+00:00"
+  },
   "tsdb_live": {
     "2617254": {
       "idEvent": "2617254",
@@ -1673,60 +1702,16 @@
       "strLeague": "Welsh Cymru North-South",
       "strTimestamp": "2027-01-02T14:00:00"
     },
-    "2556569": {
-      "idEvent": "2556569",
-      "idHomeTeam": "134671",
-      "idAwayTeam": "135736",
-      "strHomeTeam": "Forlì",
-      "strAwayTeam": "Sambenedettese",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ejzu3d1657633345.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/y85q8w1783226735.png",
-      "strLeague": "Italian Serie C Girone B",
-      "strTimestamp": "2027-01-02T13:30:00"
-    },
-    "2556572": {
-      "idEvent": "2556572",
-      "idHomeTeam": "137117",
-      "idAwayTeam": "143005",
-      "strHomeTeam": "Pianese",
-      "strAwayTeam": "Campobasso",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/almlzy1703136970.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/2ngp4u1782519456.png",
-      "strLeague": "Italian Serie C Girone B",
-      "strTimestamp": "2027-01-02T13:30:00"
-    },
-    "2556985": {
-      "idEvent": "2556985",
-      "idHomeTeam": "133673",
-      "idAwayTeam": "137120",
-      "strHomeTeam": "Novara",
-      "strAwayTeam": "Juventus Next Gen",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/urbkrr1675352937.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/qzsrgd1742983741.png",
-      "strLeague": "Italian Serie C Girone A",
-      "strTimestamp": "2027-01-02T13:30:00"
-    },
-    "2556567": {
-      "idEvent": "2556567",
-      "idHomeTeam": "133879",
-      "idAwayTeam": "138167",
-      "strHomeTeam": "Spezia",
-      "strAwayTeam": "Grosseto",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/3wgebp1749146364.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/6noqc91651780976.png",
-      "strLeague": "Italian Serie C Girone B",
-      "strTimestamp": "2027-01-02T13:30:00"
-    },
-    "2555177": {
-      "idEvent": "2555177",
-      "idHomeTeam": "143030",
-      "idAwayTeam": "133846",
-      "strHomeTeam": "Sorrento",
-      "strAwayTeam": "Salernitana",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/bp9c7d1754609308.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/nmi7mk1603170517.png",
-      "strLeague": "Italian Serie C Girone C",
-      "strTimestamp": "2027-01-02T13:30:00"
+    "2655417": {
+      "idEvent": "2655417",
+      "idHomeTeam": "155255",
+      "idAwayTeam": "155253",
+      "strHomeTeam": "Lusail",
+      "strAwayTeam": "Al Bidda",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/3w9syb1787934376.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8o5whf1774576272.png",
+      "strLeague": "Emir of Qatar Cup",
+      "strTimestamp": "2027-01-02T13:15:00"
     },
     "2580506": {
       "idEvent": "2580506",
@@ -1794,17 +1779,6 @@
       "strLeague": "Algerian Ligue 1",
       "strTimestamp": "2027-01-02T13:00:00"
     },
-    "2580507": {
-      "idEvent": "2580507",
-      "idHomeTeam": "140647",
-      "idAwayTeam": "144730",
-      "strHomeTeam": "Nkana",
-      "strAwayTeam": "Power Dynamos",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/aotxhf1721323381.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/1pp88q1721323532.png",
-      "strLeague": "Zambia Super League",
-      "strTimestamp": "2027-01-02T13:00:00"
-    },
     "2546216": {
       "idEvent": "2546216",
       "idHomeTeam": "139334",
@@ -1825,6 +1799,17 @@
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/tpfo8k1753933830.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/r0o21i1791695547.png",
       "strLeague": "Tunisian Ligue 1",
+      "strTimestamp": "2027-01-02T13:00:00"
+    },
+    "2580507": {
+      "idEvent": "2580507",
+      "idHomeTeam": "140647",
+      "idAwayTeam": "144730",
+      "strHomeTeam": "Nkana",
+      "strAwayTeam": "Power Dynamos",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/aotxhf1721323381.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/1pp88q1721323532.png",
+      "strLeague": "Zambia Super League",
       "strTimestamp": "2027-01-02T13:00:00"
     },
     "2611451": {
@@ -1981,6 +1966,17 @@
       "strLeague": "Ethiopian Premier League",
       "strTimestamp": "2027-01-02T12:30:00"
     },
+    "2555496": {
+      "idEvent": "2555496",
+      "idHomeTeam": "141095",
+      "idAwayTeam": "153197",
+      "strHomeTeam": "ASIL Lysi",
+      "strAwayTeam": "APEA Akrotiri",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xcv1vk1692426694.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ukrscw1758040873.png",
+      "strLeague": "Cypriot Second Division",
+      "strTimestamp": "2027-01-02T12:30:00"
+    },
     "2555499": {
       "idEvent": "2555499",
       "idHomeTeam": "149617",
@@ -2014,17 +2010,6 @@
       "strLeague": "Cypriot Second Division",
       "strTimestamp": "2027-01-02T12:30:00"
     },
-    "2555496": {
-      "idEvent": "2555496",
-      "idHomeTeam": "141095",
-      "idAwayTeam": "153197",
-      "strHomeTeam": "ASIL Lysi",
-      "strAwayTeam": "APEA Akrotiri",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xcv1vk1692426694.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ukrscw1758040873.png",
-      "strLeague": "Cypriot Second Division",
-      "strTimestamp": "2027-01-02T12:30:00"
-    },
     "2494185": {
       "idEvent": "2494185",
       "idHomeTeam": "133619",
@@ -2035,17 +2020,6 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xzqdr11517660252.png",
       "strLeague": "English Premier League",
       "strTimestamp": "2027-01-02T12:30:00"
-    },
-    "2546215": {
-      "idEvent": "2546215",
-      "idHomeTeam": "150506",
-      "idAwayTeam": "139325",
-      "strHomeTeam": "Melaka",
-      "strAwayTeam": "Terengganu",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ozqigw1735665211.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/80tirj1583335099.png",
-      "strLeague": "Malaysian Super League",
-      "strTimestamp": "2027-01-02T12:15:00"
     },
     "2556575": {
       "idEvent": "2556575",
@@ -2058,16 +2032,60 @@
       "strLeague": "Italian Serie C Girone B",
       "strTimestamp": "2027-01-02T13:30:00"
     },
-    "2655417": {
-      "idEvent": "2655417",
-      "idHomeTeam": "155255",
-      "idAwayTeam": "155253",
-      "strHomeTeam": "Lusail",
-      "strAwayTeam": "Al Bidda",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/3w9syb1787934376.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8o5whf1774576272.png",
-      "strLeague": "Emir of Qatar Cup",
-      "strTimestamp": "2027-01-02T13:15:00"
+    "2556569": {
+      "idEvent": "2556569",
+      "idHomeTeam": "134671",
+      "idAwayTeam": "135736",
+      "strHomeTeam": "Forlì",
+      "strAwayTeam": "Sambenedettese",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ejzu3d1657633345.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/y85q8w1783226735.png",
+      "strLeague": "Italian Serie C Girone B",
+      "strTimestamp": "2027-01-02T13:30:00"
+    },
+    "2556985": {
+      "idEvent": "2556985",
+      "idHomeTeam": "133673",
+      "idAwayTeam": "137120",
+      "strHomeTeam": "Novara",
+      "strAwayTeam": "Juventus Next Gen",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/urbkrr1675352937.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/qzsrgd1742983741.png",
+      "strLeague": "Italian Serie C Girone A",
+      "strTimestamp": "2027-01-02T13:30:00"
+    },
+    "2556572": {
+      "idEvent": "2556572",
+      "idHomeTeam": "137117",
+      "idAwayTeam": "143005",
+      "strHomeTeam": "Pianese",
+      "strAwayTeam": "Campobasso",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/almlzy1703136970.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/2ngp4u1782519456.png",
+      "strLeague": "Italian Serie C Girone B",
+      "strTimestamp": "2027-01-02T13:30:00"
+    },
+    "2556567": {
+      "idEvent": "2556567",
+      "idHomeTeam": "133879",
+      "idAwayTeam": "138167",
+      "strHomeTeam": "Spezia",
+      "strAwayTeam": "Grosseto",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/3wgebp1749146364.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/6noqc91651780976.png",
+      "strLeague": "Italian Serie C Girone B",
+      "strTimestamp": "2027-01-02T13:30:00"
+    },
+    "2555177": {
+      "idEvent": "2555177",
+      "idHomeTeam": "143030",
+      "idAwayTeam": "133846",
+      "strHomeTeam": "Sorrento",
+      "strAwayTeam": "Salernitana",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/bp9c7d1754609308.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/nmi7mk1603170517.png",
+      "strLeague": "Italian Serie C Girone C",
+      "strTimestamp": "2027-01-02T13:30:00"
     }
   },
   "daily_schedule_date": "2027-01-02"
