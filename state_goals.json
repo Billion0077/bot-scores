@@ -21,6 +21,14 @@
       1,
       1
     ],
+    "401875014": [
+      2,
+      1
+    ],
+    "401875042": [
+      1,
+      1
+    ],
     "401879660": [
       2,
       0
@@ -336,6 +344,26 @@
     "tsdb2617248": [
       0,
       0
+    ],
+    "tsdb2617251": [
+      1,
+      0
+    ],
+    "tsdb2617247": [
+      0,
+      0
+    ],
+    "tsdb2617252": [
+      0,
+      0
+    ],
+    "tsdb2617246": [
+      0,
+      0
+    ],
+    "tsdb2617257": [
+      1,
+      1
     ],
     "tsdb2580506": [
       1,
@@ -1502,11 +1530,6 @@
   },
   "live_posts": [
     {
-      "post_id": "1468199799703948_122124731643541129",
-      "created_at": "2027-01-02T14:25:18.248590+00:00",
-      "expire_at": "2027-01-02T14:47:18.248590+00:00"
-    },
-    {
       "post_id": "1468199799703948_122124733707541129",
       "created_at": "2027-01-02T14:30:49.139169+00:00",
       "expire_at": "2027-01-02T15:00:49.139169+00:00"
@@ -1525,6 +1548,11 @@
       "post_id": "1468199799703948_122124738087541129",
       "created_at": "2027-01-02T14:45:46.618589+00:00",
       "expire_at": "2027-01-02T15:06:46.618589+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122124739125541129",
+      "created_at": "2027-01-02T14:50:24.103650+00:00",
+      "expire_at": "2027-01-02T15:12:24.103650+00:00"
     }
   ],
   "live_seen": [
@@ -1566,24 +1594,22 @@
     "tsdb2590877",
     "tsdb2617254",
     "tsdb2617256",
+    "tsdb2617253",
     "tsdb2617255",
+    "tsdb2617250",
+    "tsdb2617259",
+    "tsdb2617258",
+    "tsdb2617245",
     "tsdb2617251",
     "tsdb2617247",
     "tsdb2617252",
-    "tsdb2617259",
     "tsdb2617246",
-    "tsdb2617258",
-    "tsdb2617253",
-    "tsdb2617250",
-    "tsdb2617245",
     "tsdb2617257",
     "tsdb2580506",
     "tsdb2580509",
     "tsdb2580507"
   ],
-  "ft_hold": {
-    "tsdb2608830": "2027-01-02T14:50:19.691897+00:00"
-  },
+  "ft_hold": {},
   "tsdb_live": {
     "2657245": {
       "idEvent": "2657245",
@@ -1605,7 +1631,7 @@
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/sr09hr1609260910.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/i3zm8q1631198941.png",
       "strLeague": "Moroccan Botola 2",
-      "strTimestamp": "2027-01-02T13:30:00"
+      "strTimestamp": "2027-01-02T14:30:00"
     },
     "2657246": {
       "idEvent": "2657246",
@@ -1640,83 +1666,6 @@
       "strLeague": "Welsh Cymru North-South",
       "strTimestamp": "2027-01-02T14:00:00"
     },
-    "2617255": {
-      "idEvent": "2617255",
-      "idHomeTeam": "153317",
-      "idAwayTeam": "157431",
-      "strHomeTeam": "Cardiff Draconians",
-      "strAwayTeam": "Caerphilly Athletic",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/lmc3rz1758509929.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/0o6t2h1791736832.png",
-      "strLeague": "Welsh Cymru North-South",
-      "strTimestamp": "2027-01-02T14:00:00"
-    },
-    "2617251": {
-      "idEvent": "2617251",
-      "idHomeTeam": "146439",
-      "idAwayTeam": "142396",
-      "strHomeTeam": "Caersws",
-      "strAwayTeam": "Penrhyncoch",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/5jjtmp1719252687.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/k23eed1625862647.png",
-      "strLeague": "Welsh Cymru North-South",
-      "strTimestamp": "2027-01-02T14:00:00"
-    },
-    "2617247": {
-      "idEvent": "2617247",
-      "idHomeTeam": "142388",
-      "idAwayTeam": "157430",
-      "strHomeTeam": "Gresford Athletic",
-      "strAwayTeam": "Llanuwchllyn",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/yxjqef1762268606.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/la3nas1791735992.png",
-      "strLeague": "Welsh Cymru North-South",
-      "strTimestamp": "2027-01-02T14:00:00"
-    },
-    "2617252": {
-      "idEvent": "2617252",
-      "idHomeTeam": "142390",
-      "idAwayTeam": "153319",
-      "strHomeTeam": "Holyhead Hotspur",
-      "strAwayTeam": "Y Rhyl 1879",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/lkuotl1791736359.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/wnreyw1758510755.png",
-      "strLeague": "Welsh Cymru North-South",
-      "strTimestamp": "2027-01-02T14:00:00"
-    },
-    "2617259": {
-      "idEvent": "2617259",
-      "idHomeTeam": "147418",
-      "idAwayTeam": "142395",
-      "strHomeTeam": "Baglan Dragons",
-      "strAwayTeam": "Llantwit Major",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ozydp61791736714.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/fyzcu21625862640.png",
-      "strLeague": "Welsh Cymru North-South",
-      "strTimestamp": "2027-01-02T14:00:00"
-    },
-    "2617246": {
-      "idEvent": "2617246",
-      "idHomeTeam": "142397",
-      "idAwayTeam": "153316",
-      "strHomeTeam": "Pontypridd Town",
-      "strAwayTeam": "Treowen Stars",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/6s80jm1691820603.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/k2xhel1791737097.png",
-      "strLeague": "Welsh Cymru North-South",
-      "strTimestamp": "2027-01-02T14:00:00"
-    },
-    "2617258": {
-      "idEvent": "2617258",
-      "idHomeTeam": "148507",
-      "idAwayTeam": "148509",
-      "strHomeTeam": "Trethomas Bluebirds",
-      "strAwayTeam": "Newport City",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/qt1fw11719236316.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/kr7c2o1719236322.png",
-      "strLeague": "Welsh Cymru North-South",
-      "strTimestamp": "2027-01-02T14:00:00"
-    },
     "2617253": {
       "idEvent": "2617253",
       "idHomeTeam": "146440",
@@ -1725,6 +1674,17 @@
       "strAwayTeam": "Brickfield Rangers",
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/42edhf1747283471.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ip8xoq1758510452.png",
+      "strLeague": "Welsh Cymru North-South",
+      "strTimestamp": "2027-01-02T14:00:00"
+    },
+    "2617255": {
+      "idEvent": "2617255",
+      "idHomeTeam": "153317",
+      "idAwayTeam": "157431",
+      "strHomeTeam": "Cardiff Draconians",
+      "strAwayTeam": "Caerphilly Athletic",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/lmc3rz1758509929.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/0o6t2h1791736832.png",
       "strLeague": "Welsh Cymru North-South",
       "strTimestamp": "2027-01-02T14:00:00"
     },
@@ -1739,6 +1699,28 @@
       "strLeague": "Welsh Cymru North-South",
       "strTimestamp": "2027-01-02T14:00:00"
     },
+    "2617259": {
+      "idEvent": "2617259",
+      "idHomeTeam": "147418",
+      "idAwayTeam": "142395",
+      "strHomeTeam": "Baglan Dragons",
+      "strAwayTeam": "Llantwit Major",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ozydp61791736714.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/fyzcu21625862640.png",
+      "strLeague": "Welsh Cymru North-South",
+      "strTimestamp": "2027-01-02T14:00:00"
+    },
+    "2617258": {
+      "idEvent": "2617258",
+      "idHomeTeam": "148507",
+      "idAwayTeam": "148509",
+      "strHomeTeam": "Trethomas Bluebirds",
+      "strAwayTeam": "Newport City",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/qt1fw11719236316.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/kr7c2o1719236322.png",
+      "strLeague": "Welsh Cymru North-South",
+      "strTimestamp": "2027-01-02T14:00:00"
+    },
     "2617245": {
       "idEvent": "2617245",
       "idHomeTeam": "135903",
@@ -1747,17 +1729,6 @@
       "strAwayTeam": "Porthmadog",
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/z0lys31719251363.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/0ielsw1791736553.png",
-      "strLeague": "Welsh Cymru North-South",
-      "strTimestamp": "2027-01-02T14:00:00"
-    },
-    "2617257": {
-      "idEvent": "2617257",
-      "idHomeTeam": "146443",
-      "idAwayTeam": "147455",
-      "strHomeTeam": "Ynyshir Albions",
-      "strAwayTeam": "Caerau Ely",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/tex0261791738663.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/nucqrw1719252573.png",
       "strLeague": "Welsh Cymru North-South",
       "strTimestamp": "2027-01-02T14:00:00"
     },
@@ -1783,17 +1754,6 @@
       "strLeague": "Italian Serie C Girone C",
       "strTimestamp": "2027-01-02T13:30:00"
     },
-    "2556985": {
-      "idEvent": "2556985",
-      "idHomeTeam": "133673",
-      "idAwayTeam": "137120",
-      "strHomeTeam": "Novara",
-      "strAwayTeam": "Juventus Next Gen",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/urbkrr1675352937.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/qzsrgd1742983741.png",
-      "strLeague": "Italian Serie C Girone A",
-      "strTimestamp": "2027-01-02T13:30:00"
-    },
     "2556567": {
       "idEvent": "2556567",
       "idHomeTeam": "133879",
@@ -1814,6 +1774,17 @@
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ejzu3d1657633345.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/y85q8w1783226735.png",
       "strLeague": "Italian Serie C Girone B",
+      "strTimestamp": "2027-01-02T13:30:00"
+    },
+    "2556985": {
+      "idEvent": "2556985",
+      "idHomeTeam": "133673",
+      "idAwayTeam": "137120",
+      "strHomeTeam": "Novara",
+      "strAwayTeam": "Juventus Next Gen",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/urbkrr1675352937.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/qzsrgd1742983741.png",
+      "strLeague": "Italian Serie C Girone A",
       "strTimestamp": "2027-01-02T13:30:00"
     },
     "2556575": {
@@ -1849,17 +1820,6 @@
       "strLeague": "Tunisian Ligue 1",
       "strTimestamp": "2027-01-02T13:00:00"
     },
-    "2553721": {
-      "idEvent": "2553721",
-      "idHomeTeam": "140430",
-      "idAwayTeam": "139862",
-      "strHomeTeam": "Olympique Béja",
-      "strAwayTeam": "Club Africain",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/zhofzo1607356608.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/2gijg71753933998.png",
-      "strLeague": "Tunisian Ligue 1",
-      "strTimestamp": "2027-01-02T13:00:00"
-    },
     "2580506": {
       "idEvent": "2580506",
       "idHomeTeam": "142434",
@@ -1869,6 +1829,17 @@
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/2vsdst1721323124.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/34e2f31753985380.png",
       "strLeague": "Zambia Super League",
+      "strTimestamp": "2027-01-02T13:00:00"
+    },
+    "2553721": {
+      "idEvent": "2553721",
+      "idHomeTeam": "140430",
+      "idAwayTeam": "139862",
+      "strHomeTeam": "Olympique Béja",
+      "strAwayTeam": "Club Africain",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/zhofzo1607356608.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/2gijg71753933998.png",
+      "strLeague": "Tunisian Ligue 1",
       "strTimestamp": "2027-01-02T13:00:00"
     },
     "2580509": {
@@ -1904,6 +1875,17 @@
       "strLeague": "Algerian Ligue 1",
       "strTimestamp": "2027-01-02T13:00:00"
     },
+    "2580507": {
+      "idEvent": "2580507",
+      "idHomeTeam": "140647",
+      "idAwayTeam": "144730",
+      "strHomeTeam": "Nkana",
+      "strAwayTeam": "Power Dynamos",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/aotxhf1721323381.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/1pp88q1721323532.png",
+      "strLeague": "Zambia Super League",
+      "strTimestamp": "2027-01-02T13:00:00"
+    },
     "2546216": {
       "idEvent": "2546216",
       "idHomeTeam": "139334",
@@ -1924,17 +1906,6 @@
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/tpfo8k1753933830.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/r0o21i1791695547.png",
       "strLeague": "Tunisian Ligue 1",
-      "strTimestamp": "2027-01-02T13:00:00"
-    },
-    "2580507": {
-      "idEvent": "2580507",
-      "idHomeTeam": "140647",
-      "idAwayTeam": "144730",
-      "strHomeTeam": "Nkana",
-      "strAwayTeam": "Power Dynamos",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/aotxhf1721323381.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/1pp88q1721323532.png",
-      "strLeague": "Zambia Super League",
       "strTimestamp": "2027-01-02T13:00:00"
     },
     "2611451": {
@@ -2079,6 +2050,61 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ee9st71796009128.png",
       "strLeague": "UAE First Division League",
       "strTimestamp": "2027-01-02T12:50:00"
+    },
+    "2617251": {
+      "idEvent": "2617251",
+      "idHomeTeam": "146439",
+      "idAwayTeam": "142396",
+      "strHomeTeam": "Caersws",
+      "strAwayTeam": "Penrhyncoch",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/5jjtmp1719252687.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/k23eed1625862647.png",
+      "strLeague": "Welsh Cymru North-South",
+      "strTimestamp": "2027-01-02T14:00:00"
+    },
+    "2617247": {
+      "idEvent": "2617247",
+      "idHomeTeam": "142388",
+      "idAwayTeam": "157430",
+      "strHomeTeam": "Gresford Athletic",
+      "strAwayTeam": "Llanuwchllyn",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/yxjqef1762268606.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/la3nas1791735992.png",
+      "strLeague": "Welsh Cymru North-South",
+      "strTimestamp": "2027-01-02T14:00:00"
+    },
+    "2617252": {
+      "idEvent": "2617252",
+      "idHomeTeam": "142390",
+      "idAwayTeam": "153319",
+      "strHomeTeam": "Holyhead Hotspur",
+      "strAwayTeam": "Y Rhyl 1879",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/lkuotl1791736359.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/wnreyw1758510755.png",
+      "strLeague": "Welsh Cymru North-South",
+      "strTimestamp": "2027-01-02T14:00:00"
+    },
+    "2617246": {
+      "idEvent": "2617246",
+      "idHomeTeam": "142397",
+      "idAwayTeam": "153316",
+      "strHomeTeam": "Pontypridd Town",
+      "strAwayTeam": "Treowen Stars",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/6s80jm1691820603.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/k2xhel1791737097.png",
+      "strLeague": "Welsh Cymru North-South",
+      "strTimestamp": "2027-01-02T14:00:00"
+    },
+    "2617257": {
+      "idEvent": "2617257",
+      "idHomeTeam": "146443",
+      "idAwayTeam": "147455",
+      "strHomeTeam": "Ynyshir Albions",
+      "strAwayTeam": "Caerau Ely",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/tex0261791738663.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/nucqrw1719252573.png",
+      "strLeague": "Welsh Cymru North-South",
+      "strTimestamp": "2027-01-02T14:00:00"
     }
   },
   "daily_schedule_date": "2027-01-02"
