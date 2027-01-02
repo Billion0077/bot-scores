@@ -161,13 +161,13 @@
       1,
       0
     ],
-    "tsdb2610766": [
-      0,
-      0
-    ],
     "tsdb2610767": [
       0,
       1
+    ],
+    "tsdb2610766": [
+      0,
+      0
     ],
     "tsdb2941117": [
       1,
@@ -1235,14 +1235,20 @@
       "deleted": true,
       "skipped": true,
       "created_at": "2027-01-02T10:30:23.804071+00:00"
+    },
+    "tsdb2610766": {
+      "post_id": "1468199799703948_122124672225541129",
+      "deleted": false,
+      "created_at": "2027-01-02T10:35:19.301353+00:00"
+    },
+    "tsdb2941116": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2027-01-02T10:35:19.301353+00:00"
     }
   },
   "live_posts": [
-    {
-      "post_id": "1468199799703948_122124665205541129",
-      "created_at": "2027-01-02T10:10:15.954227+00:00",
-      "expire_at": "2027-01-02T10:35:15.954227+00:00"
-    },
     {
       "post_id": "1468199799703948_122124666105541129",
       "created_at": "2027-01-02T10:15:16.134464+00:00",
@@ -1262,17 +1268,22 @@
       "post_id": "1468199799703948_122124670977541129",
       "created_at": "2027-01-02T10:30:21.426214+00:00",
       "expire_at": "2027-01-02T10:55:21.426214+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122124672171541129",
+      "created_at": "2027-01-02T10:35:16.875190+00:00",
+      "expire_at": "2027-01-02T10:57:16.875190+00:00"
     }
   ],
   "live_seen": [
     "401892106",
-    "tsdb2610766",
     "tsdb2553794",
-    "tsdb2941117",
-    "tsdb2941116"
+    "tsdb2941117"
   ],
   "ft_hold": {
-    "tsdb2610767": "2027-01-02T10:40:21.426173+00:00"
+    "tsdb2610767": "2027-01-02T10:40:21.426173+00:00",
+    "tsdb2610766": "2027-01-02T10:45:16.875144+00:00",
+    "tsdb2941116": "2027-01-02T10:45:16.875144+00:00"
   },
   "tsdb_live": {
     "2553794": {
@@ -1296,28 +1307,6 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/p31y6a1739764963.png",
       "strLeague": "Myanmar National League",
       "strTimestamp": "2027-01-02T09:00:00"
-    },
-    "2610766": {
-      "idEvent": "2610766",
-      "idHomeTeam": "139506",
-      "idAwayTeam": "150041",
-      "strHomeTeam": "Abahani Ltd Dhaka",
-      "strAwayTeam": "Fortis",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/q4llqf1693028473.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/d12jir1732836221.png",
-      "strLeague": "Bangladesh Premier League",
-      "strTimestamp": "2027-01-02T08:30:00"
-    },
-    "2941116": {
-      "idEvent": "2941116",
-      "idHomeTeam": "139513",
-      "idAwayTeam": "156914",
-      "strHomeTeam": "Shan United",
-      "strAwayTeam": "Yangon City",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/a09bqb1693031840.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/v9m5iq1787717537.png",
-      "strLeague": "Myanmar National League",
-      "strTimestamp": "2027-01-02T08:30:00"
     }
   },
   "daily_schedule_date": "2027-01-02"
