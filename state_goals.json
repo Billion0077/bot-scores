@@ -1207,6 +1207,12 @@
       "post_id": "1468199799703948_122124650589541129",
       "deleted": false,
       "created_at": "2027-01-02T08:55:18.727456+00:00"
+    },
+    "tsdb2553793": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2027-01-02T09:05:19.018519+00:00"
     }
   },
   "live_posts": [
@@ -1234,17 +1240,22 @@
       "post_id": "1468199799703948_122124652083541129",
       "created_at": "2027-01-02T09:00:21.747543+00:00",
       "expire_at": "2027-01-02T09:28:21.747543+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122124653061541129",
+      "created_at": "2027-01-02T09:05:16.480645+00:00",
+      "expire_at": "2027-01-02T09:34:16.480645+00:00"
     }
   ],
   "live_seen": [
     "401892106",
     "tsdb2610767",
     "tsdb2610766",
-    "tsdb2553793",
-    "tsdb2941116"
+    "tsdb2941116",
+    "tsdb2941117"
   ],
   "ft_hold": {
-    "401913206": "2027-01-02T09:05:15.971739+00:00"
+    "tsdb2553793": "2027-01-02T09:15:16.480603+00:00"
   },
   "tsdb_live": {
     "2610767": {
@@ -1280,16 +1291,16 @@
       "strLeague": "Myanmar National League",
       "strTimestamp": "2027-01-02T08:30:00"
     },
-    "2553793": {
-      "idEvent": "2553793",
-      "idHomeTeam": "152989",
-      "idAwayTeam": "139858",
-      "strHomeTeam": "Eastern District",
-      "strAwayTeam": "Lee Man",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/hdaaum1756402956.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/za2qp11589891610.png",
-      "strLeague": "Hong-Kong Premier League",
-      "strTimestamp": "2027-01-02T07:00:00"
+    "2941117": {
+      "idEvent": "2941117",
+      "idHomeTeam": "151090",
+      "idAwayTeam": "151091",
+      "strHomeTeam": "Hantharwady United",
+      "strAwayTeam": "Dagon Star United",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/pgz28u1739764734.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/p31y6a1739764963.png",
+      "strLeague": "Myanmar National League",
+      "strTimestamp": "2027-01-02T09:00:00"
     }
   },
   "daily_schedule_date": "2027-01-02"
