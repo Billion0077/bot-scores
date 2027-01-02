@@ -385,6 +385,10 @@
       0,
       0
     ],
+    "tsdb2582047": [
+      1,
+      0
+    ],
     "tsdb2582949": [
       0,
       0
@@ -458,11 +462,6 @@
       "post_id": null,
       "deleted": true,
       "skipped": true
-    },
-    "401952082": {
-      "post_id": "1468199799703948_122124011895541129",
-      "deleted": false,
-      "created_at": "2026-12-30T18:40:30.676726+00:00"
     },
     "tsdb2656338": {
       "post_id": null,
@@ -2415,11 +2414,6 @@
   },
   "live_posts": [
     {
-      "post_id": "1468199799703948_122124801417541129",
-      "created_at": "2027-01-02T18:20:17.201178+00:00",
-      "expire_at": "2027-01-02T18:41:17.201178+00:00"
-    },
-    {
       "post_id": "1468199799703948_122124802803541129",
       "created_at": "2027-01-02T18:25:34.671135+00:00",
       "expire_at": "2027-01-02T18:55:34.671135+00:00"
@@ -2438,6 +2432,11 @@
       "post_id": "1468199799703948_122124805923541129",
       "created_at": "2027-01-02T18:40:23.107896+00:00",
       "expire_at": "2027-01-02T19:04:23.107896+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122124807009541129",
+      "created_at": "2027-01-02T18:45:19.772053+00:00",
+      "expire_at": "2027-01-02T19:03:19.772053+00:00"
     }
   ],
   "live_seen": [
@@ -2457,21 +2456,10 @@
     "tsdb2662010",
     "tsdb2662012",
     "tsdb2503321",
-    "tsdb2582047",
-    "tsdb2582044"
+    "tsdb2582044",
+    "tsdb2582047"
   ],
-  "ft_hold": {
-    "tsdb2548775": "2027-01-02T18:40:41.418044+00:00",
-    "tsdb3000922": "2027-01-02T18:40:41.418044+00:00",
-    "tsdb2556573": "2027-01-02T18:45:15.726701+00:00",
-    "tsdb2555180": "2027-01-02T18:45:15.726701+00:00",
-    "tsdb2555181": "2027-01-02T18:45:15.726701+00:00",
-    "tsdb2555179": "2027-01-02T18:45:15.726701+00:00",
-    "tsdb3000920": "2027-01-02T18:45:15.726701+00:00",
-    "tsdb3000921": "2027-01-02T18:45:15.726701+00:00",
-    "tsdb3001001": "2027-01-02T18:45:15.726701+00:00",
-    "tsdb2582949": "2027-01-02T18:45:15.726701+00:00"
-  },
+  "ft_hold": {},
   "tsdb_live": {
     "2662010": {
       "idEvent": "2662010",
@@ -2517,17 +2505,6 @@
       "strLeague": "Northern Irish Premiership",
       "strTimestamp": "2027-01-02T18:00:00"
     },
-    "2582047": {
-      "idEvent": "2582047",
-      "idHomeTeam": "147597",
-      "idAwayTeam": "137822",
-      "strHomeTeam": "Deportivo Fabril",
-      "strAwayTeam": "Pontevedra",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/js3j841783013173.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/sndafh1578852533.png",
-      "strLeague": "Spanish Primera Federación Group 1",
-      "strTimestamp": "2027-01-02T17:45:00"
-    },
     "2548774": {
       "idEvent": "2548774",
       "idHomeTeam": "137926",
@@ -2558,6 +2535,17 @@
       "strAwayTeam": "UD Logroñés",
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/gq2sls1578745068.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/pj3z291751177699.png",
+      "strLeague": "Spanish Primera Federación Group 1",
+      "strTimestamp": "2027-01-02T17:45:00"
+    },
+    "2582047": {
+      "idEvent": "2582047",
+      "idHomeTeam": "147597",
+      "idAwayTeam": "137822",
+      "strHomeTeam": "Deportivo Fabril",
+      "strAwayTeam": "Pontevedra",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/js3j841783013173.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/sndafh1578852533.png",
       "strLeague": "Spanish Primera Federación Group 1",
       "strTimestamp": "2027-01-02T17:45:00"
     }
