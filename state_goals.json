@@ -373,13 +373,13 @@
       0,
       0
     ],
-    "tsdb3000920": [
-      0,
-      1
-    ],
     "tsdb3000922": [
       0,
       0
+    ],
+    "tsdb3000920": [
+      0,
+      1
     ],
     "tsdb2999421": [
       0,
@@ -462,12 +462,6 @@
       "post_id": null,
       "deleted": true,
       "skipped": true
-    },
-    "tsdb2653297": {
-      "post_id": null,
-      "deleted": true,
-      "skipped": true,
-      "created_at": "2026-12-30T18:20:47.811723+00:00"
     },
     "401952082": {
       "post_id": "1468199799703948_122124011895541129",
@@ -2371,11 +2365,6 @@
       "expire_at": "2027-01-02T18:29:21.643922+00:00"
     },
     {
-      "post_id": "1468199799703948_122124798477541129",
-      "created_at": "2027-01-02T18:05:19.282390+00:00",
-      "expire_at": "2027-01-02T18:22:19.282390+00:00"
-    },
-    {
       "post_id": "1468199799703948_122124799425541129",
       "created_at": "2027-01-02T18:10:22.632836+00:00",
       "expire_at": "2027-01-02T18:34:22.632836+00:00"
@@ -2389,6 +2378,11 @@
       "post_id": "1468199799703948_122124801417541129",
       "created_at": "2027-01-02T18:20:17.201178+00:00",
       "expire_at": "2027-01-02T18:41:17.201178+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122124802803541129",
+      "created_at": "2027-01-02T18:25:34.671135+00:00",
+      "expire_at": "2027-01-02T18:55:34.671135+00:00"
     }
   ],
   "live_seen": [
@@ -2415,8 +2409,8 @@
     "tsdb2503321",
     "tsdb3001001",
     "tsdb3000921",
-    "tsdb3000920",
     "tsdb3000922",
+    "tsdb3000920",
     "tsdb2582047",
     "tsdb2582044",
     "tsdb2582949"
@@ -2588,6 +2582,17 @@
       "strLeague": "Senegal Ligue 1",
       "strTimestamp": "2027-01-02T16:30:00"
     },
+    "3000922": {
+      "idEvent": "3000922",
+      "idHomeTeam": "139292",
+      "idAwayTeam": "139291",
+      "strHomeTeam": "Pikine",
+      "strAwayTeam": "Diambars",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xgrkyp1720157272.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/6jrusg1788217677.png",
+      "strLeague": "Senegal Ligue 1",
+      "strTimestamp": "2027-01-02T16:30:00"
+    },
     "3000920": {
       "idEvent": "3000920",
       "idHomeTeam": "140124",
@@ -2608,17 +2613,6 @@
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8kcxl01657734517.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/c0lrz41720198189.png",
       "strLeague": "Italian Serie C Girone C",
-      "strTimestamp": "2027-01-02T16:30:00"
-    },
-    "3000922": {
-      "idEvent": "3000922",
-      "idHomeTeam": "139292",
-      "idAwayTeam": "139291",
-      "strHomeTeam": "Pikine",
-      "strAwayTeam": "Diambars",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xgrkyp1720157272.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/6jrusg1788217677.png",
-      "strLeague": "Senegal Ligue 1",
       "strTimestamp": "2027-01-02T16:30:00"
     }
   },
