@@ -321,10 +321,6 @@
       1,
       0
     ],
-    "tsdb2548773": [
-      0,
-      1
-    ],
     "tsdb2548774": [
       0,
       0
@@ -333,87 +329,15 @@
       1,
       1
     ],
-    "tsdb2542814": [
-      1,
-      0
-    ],
-    "tsdb2542817": [
-      1,
-      1
-    ],
-    "tsdb2542812": [
-      0,
-      0
-    ],
-    "tsdb2542816": [
-      3,
-      3
-    ],
-    "tsdb2542815": [
-      0,
-      0
-    ],
-    "tsdb2542818": [
-      1,
-      0
-    ],
-    "tsdb2542810": [
-      0,
-      0
-    ],
     "tsdb2542819": [
       1,
       1
-    ],
-    "tsdb2542813": [
-      0,
-      0
-    ],
-    "tsdb2542820": [
-      1,
-      0
     ],
     "tsdb2542811": [
       2,
       2
     ],
-    "tsdb2530342": [
-      4,
-      0
-    ],
-    "tsdb2530343": [
-      0,
-      1
-    ],
-    "tsdb2529788": [
-      1,
-      1
-    ],
     "tsdb2529790": [
-      0,
-      0
-    ],
-    "tsdb2529786": [
-      2,
-      0
-    ],
-    "tsdb2529783": [
-      0,
-      1
-    ],
-    "tsdb2529792": [
-      3,
-      1
-    ],
-    "tsdb2543291": [
-      1,
-      1
-    ],
-    "tsdb2543287": [
-      1,
-      0
-    ],
-    "tsdb2543934": [
       0,
       0
     ],
@@ -422,14 +346,6 @@
       0
     ],
     "tsdb2542370": [
-      1,
-      0
-    ],
-    "tsdb2542376": [
-      0,
-      0
-    ],
-    "tsdb2542380": [
       1,
       0
     ],
@@ -464,10 +380,6 @@
     "tsdb2494708": [
       2,
       0
-    ],
-    "tsdb2494710": [
-      2,
-      3
     ],
     "tsdb3001001": [
       0,
@@ -2484,14 +2396,20 @@
       "post_id": "1468199799703948_122124796869541129",
       "deleted": false,
       "created_at": "2027-01-02T18:00:23.735557+00:00"
+    },
+    "tsdb2655416": {
+      "post_id": "1468199799703948_122124798519541129",
+      "deleted": false,
+      "created_at": "2027-01-02T18:05:21.468488+00:00"
+    },
+    "tsdb2999421": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2027-01-02T18:05:21.468488+00:00"
     }
   },
   "live_posts": [
-    {
-      "post_id": "1468199799703948_122124793293541129",
-      "created_at": "2027-01-02T17:45:17.316211+00:00",
-      "expire_at": "2027-01-02T18:05:17.316211+00:00"
-    },
     {
       "post_id": "1468199799703948_122124794379541129",
       "created_at": "2027-01-02T17:50:23.597353+00:00",
@@ -2506,6 +2424,11 @@
       "post_id": "1468199799703948_122124796689541129",
       "created_at": "2027-01-02T18:00:21.643922+00:00",
       "expire_at": "2027-01-02T18:29:21.643922+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122124798477541129",
+      "created_at": "2027-01-02T18:05:19.282390+00:00",
+      "expire_at": "2027-01-02T18:22:19.282390+00:00"
     }
   ],
   "live_seen": [
@@ -2513,19 +2436,27 @@
     "401882748",
     "401875076",
     "401882284",
+    "401876663",
+    "401876662",
+    "401876661",
+    "401876660",
+    "401876658",
+    "401876656",
+    "tsdb2628714",
     "tsdb2548775",
     "tsdb2548774",
-    "tsdb2655416",
     "tsdb2556573",
     "tsdb2555180",
     "tsdb2555179",
     "tsdb2555181",
     "tsdb2657247",
+    "tsdb2662010",
+    "tsdb2662012",
+    "tsdb2503321",
     "tsdb3001001",
     "tsdb3000921",
     "tsdb3000920",
     "tsdb3000922",
-    "tsdb2999421",
     "tsdb2582047",
     "tsdb2582044",
     "tsdb2582949"
@@ -2533,7 +2464,9 @@
   "ft_hold": {
     "tsdb2611453": "2027-01-02T18:05:23.199993+00:00",
     "401876367": "2027-01-02T18:10:21.643854+00:00",
-    "tsdb2662006": "2027-01-02T18:10:21.643854+00:00"
+    "tsdb2662006": "2027-01-02T18:10:21.643854+00:00",
+    "tsdb2655416": "2027-01-02T18:15:19.282324+00:00",
+    "tsdb2999421": "2027-01-02T18:15:19.282324+00:00"
   },
   "tsdb_live": {
     "2582047": {
@@ -2557,6 +2490,61 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/pj3z291751177699.png",
       "strLeague": "Spanish Primera Federación Group 1",
       "strTimestamp": "2027-01-02T17:45:00"
+    },
+    "2662010": {
+      "idEvent": "2662010",
+      "idHomeTeam": "137428",
+      "idAwayTeam": "136408",
+      "strHomeTeam": "RCA Zemamra",
+      "strAwayTeam": "Moghreb Tétouan",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/kuboz21791791093.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/rv29gp1653311570.png",
+      "strLeague": "Moroccan Championship",
+      "strTimestamp": "2027-01-02T18:00:00"
+    },
+    "2662012": {
+      "idEvent": "2662012",
+      "idHomeTeam": "138846",
+      "idAwayTeam": "137426",
+      "strHomeTeam": "Widad Temara",
+      "strAwayTeam": "Difaâ Hassani El Jadidi",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/5vkykt1609282577.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/v8y3qa1638560041.png",
+      "strLeague": "Moroccan Championship",
+      "strTimestamp": "2027-01-02T18:00:00"
+    },
+    "2628714": {
+      "idEvent": "2628714",
+      "idHomeTeam": "157545",
+      "idAwayTeam": "157544",
+      "strHomeTeam": "Unisport du Haut-Nkam",
+      "strAwayTeam": "Stade Renard de Melong",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/g00t5a1793033949.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/faahj71793033630.png",
+      "strLeague": "Cameroonian Elite One",
+      "strTimestamp": "2027-01-02T18:00:00"
+    },
+    "2503321": {
+      "idEvent": "2503321",
+      "idHomeTeam": "134340",
+      "idAwayTeam": "134063",
+      "strHomeTeam": "Glentoran",
+      "strAwayTeam": "Cliftonville",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/wummso1513778239.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/f376e11615586063.png",
+      "strLeague": "Northern Irish Premiership",
+      "strTimestamp": "2027-01-02T18:00:00"
+    },
+    "2548775": {
+      "idEvent": "2548775",
+      "idHomeTeam": "137928",
+      "idAwayTeam": "136251",
+      "strHomeTeam": "Pafos",
+      "strAwayTeam": "AEK Larnaca",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xom9xf1579036010.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/150a2b1544814418.png",
+      "strLeague": "Cypriot First Division",
+      "strTimestamp": "2027-01-02T16:00:00"
     },
     "2582949": {
       "idEvent": "2582949",
@@ -2656,39 +2644,6 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/6jrusg1788217677.png",
       "strLeague": "Senegal Ligue 1",
       "strTimestamp": "2027-01-02T16:30:00"
-    },
-    "2548775": {
-      "idEvent": "2548775",
-      "idHomeTeam": "137928",
-      "idAwayTeam": "136251",
-      "strHomeTeam": "Pafos",
-      "strAwayTeam": "AEK Larnaca",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xom9xf1579036010.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/150a2b1544814418.png",
-      "strLeague": "Cypriot First Division",
-      "strTimestamp": "2027-01-02T16:00:00"
-    },
-    "2999421": {
-      "idEvent": "2999421",
-      "idHomeTeam": "139286",
-      "idAwayTeam": "139295",
-      "strHomeTeam": "Génération Foot",
-      "strAwayTeam": "Gorée",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/3wt4y51788217757.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ftl6rv1720156868.png",
-      "strLeague": "Senegal Ligue 1",
-      "strTimestamp": "2027-01-02T16:00:00"
-    },
-    "2655416": {
-      "idEvent": "2655416",
-      "idHomeTeam": "141175",
-      "idAwayTeam": "138036",
-      "strHomeTeam": "Al-Markhiya",
-      "strAwayTeam": "Al-Khor SC",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ckaurc1774579467.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xldz0n1653090125.png",
-      "strLeague": "Emir of Qatar Cup",
-      "strTimestamp": "2027-01-02T16:00:00"
     },
     "2548774": {
       "idEvent": "2548774",
