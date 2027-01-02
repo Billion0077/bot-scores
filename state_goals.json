@@ -1,6 +1,5 @@
 {
   "goals": {
-    "401882753": 0,
     "401875076": 0,
     "401876367": 0
   },
@@ -329,10 +328,6 @@
       1,
       1
     ],
-    "tsdb2542819": [
-      1,
-      1
-    ],
     "tsdb2542811": [
       2,
       2
@@ -364,6 +359,10 @@
     "tsdb2542810": [
       0,
       0
+    ],
+    "tsdb2542819": [
+      1,
+      1
     ],
     "tsdb2542813": [
       0,
@@ -405,10 +404,6 @@
       0,
       1
     ],
-    "tsdb2529790": [
-      0,
-      0
-    ],
     "tsdb2529788": [
       1,
       1
@@ -436,6 +431,10 @@
     "tsdb2529784": [
       1,
       2
+    ],
+    "tsdb2529790": [
+      0,
+      0
     ],
     "tsdb2529786": [
       2,
@@ -702,11 +701,6 @@
       "post_id": null,
       "deleted": true,
       "skipped": true
-    },
-    "tsdb2590969": {
-      "post_id": "1468199799703948_122123990091541129",
-      "deleted": false,
-      "created_at": "2026-12-30T17:05:28.770015+00:00"
     },
     "tsdb2941851": {
       "post_id": "1468199799703948_122123996247541129",
@@ -2558,28 +2552,30 @@
       "deleted": true,
       "skipped": true,
       "created_at": "2027-01-02T17:05:21.057754+00:00"
+    },
+    "401882753": {
+      "post_id": "1468199799703948_122124784071541129",
+      "deleted": false,
+      "created_at": "2027-01-02T17:10:47.319828+00:00"
+    },
+    "tsdb2542819": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2027-01-02T17:10:47.319828+00:00"
+    },
+    "tsdb2529790": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2027-01-02T17:10:47.319828+00:00"
     }
   },
   "live_posts": [
     {
-      "post_id": "1468199799703948_122124770673541129",
-      "created_at": "2027-01-02T16:40:16.225772+00:00",
-      "expire_at": "2027-01-02T17:09:16.225772+00:00"
-    },
-    {
       "post_id": "1468199799703948_122124771531541129",
       "created_at": "2027-01-02T16:45:38.388484+00:00",
       "expire_at": "2027-01-02T17:11:38.388484+00:00"
-    },
-    {
-      "post_id": "1468199799703948_122124773859541129",
-      "created_at": "2027-01-02T16:50:18.406101+00:00",
-      "expire_at": "2027-01-02T17:09:18.406101+00:00"
-    },
-    {
-      "post_id": "1468199799703948_122124775713541129",
-      "created_at": "2027-01-02T16:55:17.301868+00:00",
-      "expire_at": "2027-01-02T17:10:17.301868+00:00"
     },
     {
       "post_id": "1468199799703948_122124779331541129",
@@ -2590,19 +2586,21 @@
       "post_id": "1468199799703948_122124781809541129",
       "created_at": "2027-01-02T17:05:17.849403+00:00",
       "expire_at": "2027-01-02T17:24:17.849403+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122124784029541129",
+      "created_at": "2027-01-02T17:10:44.260680+00:00",
+      "expire_at": "2027-01-02T17:25:44.260680+00:00"
     }
   ],
   "live_seen": [
-    "401882753",
     "401875076",
     "401876367",
     "401883075",
     "tsdb2548774",
     "tsdb2548775",
     "tsdb2655416",
-    "tsdb2542819",
     "tsdb2542811",
-    "tsdb2529790",
     "tsdb2543940",
     "tsdb2542370",
     "tsdb2556573",
@@ -2625,39 +2623,6 @@
     "tsdb2611453"
   ],
   "ft_hold": {
-    "401879184": "2027-01-02T17:10:29.713867+00:00",
-    "401879179": "2027-01-02T17:10:29.713867+00:00",
-    "401880670": "2027-01-02T17:10:29.713867+00:00",
-    "401889113": "2027-01-02T17:10:29.713867+00:00",
-    "401889112": "2027-01-02T17:10:29.713867+00:00",
-    "401889110": "2027-01-02T17:10:29.713867+00:00",
-    "401889106": "2027-01-02T17:10:29.713867+00:00",
-    "401878492": "2027-01-02T17:10:29.713867+00:00",
-    "tsdb2530348": "2027-01-02T17:10:29.713867+00:00",
-    "tsdb2530350": "2027-01-02T17:10:29.713867+00:00",
-    "tsdb2530351": "2027-01-02T17:10:29.713867+00:00",
-    "tsdb2530352": "2027-01-02T17:10:29.713867+00:00",
-    "tsdb2530347": "2027-01-02T17:10:29.713867+00:00",
-    "tsdb2529791": "2027-01-02T17:10:29.713867+00:00",
-    "tsdb2529782": "2027-01-02T17:10:29.713867+00:00",
-    "tsdb2529781": "2027-01-02T17:10:29.713867+00:00",
-    "tsdb2529784": "2027-01-02T17:10:29.713867+00:00",
-    "tsdb2543292": "2027-01-02T17:10:29.713867+00:00",
-    "tsdb2543283": "2027-01-02T17:10:29.713867+00:00",
-    "tsdb2543941": "2027-01-02T17:10:29.713867+00:00",
-    "tsdb2543932": "2027-01-02T17:10:29.713867+00:00",
-    "tsdb2542375": "2027-01-02T17:10:29.713867+00:00",
-    "tsdb2542373": "2027-01-02T17:10:29.713867+00:00",
-    "tsdb2542378": "2027-01-02T17:10:29.713867+00:00",
-    "tsdb2542371": "2027-01-02T17:10:29.713867+00:00",
-    "tsdb2503318": "2027-01-02T17:10:29.713867+00:00",
-    "tsdb2503320": "2027-01-02T17:10:29.713867+00:00",
-    "tsdb2503322": "2027-01-02T17:10:29.713867+00:00",
-    "tsdb2494711": "2027-01-02T17:10:29.713867+00:00",
-    "tsdb2494712": "2027-01-02T17:10:29.713867+00:00",
-    "tsdb2495327": "2027-01-02T17:10:29.713867+00:00",
-    "tsdb2495329": "2027-01-02T17:10:29.713867+00:00",
-    "tsdb2562348": "2027-01-02T17:10:29.713867+00:00",
     "tsdb2548773": "2027-01-02T17:15:17.849032+00:00",
     "tsdb2542814": "2027-01-02T17:15:17.849032+00:00",
     "tsdb2542817": "2027-01-02T17:15:17.849032+00:00",
@@ -2691,31 +2656,12 @@
     "tsdb2542377": "2027-01-02T17:15:17.849032+00:00",
     "tsdb2542376": "2027-01-02T17:15:17.849032+00:00",
     "tsdb2542380": "2027-01-02T17:15:17.849032+00:00",
-    "tsdb2494710": "2027-01-02T17:15:17.849032+00:00"
+    "tsdb2494710": "2027-01-02T17:15:17.849032+00:00",
+    "401882753": "2027-01-02T17:20:44.260600+00:00",
+    "tsdb2542819": "2027-01-02T17:20:44.260600+00:00",
+    "tsdb2529790": "2027-01-02T17:20:44.260600+00:00"
   },
   "tsdb_live": {
-    "2548774": {
-      "idEvent": "2548774",
-      "idHomeTeam": "137926",
-      "idAwayTeam": "137922",
-      "strHomeTeam": "Nea Salamis Famagusta",
-      "strAwayTeam": "AEL Limassol",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/vup1i81656016654.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/kijo451579035930.png",
-      "strLeague": "Cypriot First Division",
-      "strTimestamp": "2027-01-02T17:00:00"
-    },
-    "2657247": {
-      "idEvent": "2657247",
-      "idHomeTeam": "138845",
-      "idAwayTeam": "138843",
-      "strHomeTeam": "Ittihad Khemisset",
-      "strAwayTeam": "JS Massira",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/imop7n1609282614.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xvb50y1674614677.png",
-      "strLeague": "Moroccan Botola 2",
-      "strTimestamp": "2027-01-02T17:00:00"
-    },
     "2582949": {
       "idEvent": "2582949",
       "idHomeTeam": "134211",
@@ -2815,6 +2761,61 @@
       "strLeague": "Senegal Ligue 1",
       "strTimestamp": "2027-01-02T16:30:00"
     },
+    "2548774": {
+      "idEvent": "2548774",
+      "idHomeTeam": "137926",
+      "idAwayTeam": "137922",
+      "strHomeTeam": "Nea Salamis Famagusta",
+      "strAwayTeam": "AEL Limassol",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/vup1i81656016654.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/kijo451579035930.png",
+      "strLeague": "Cypriot First Division",
+      "strTimestamp": "2027-01-02T17:00:00"
+    },
+    "2657247": {
+      "idEvent": "2657247",
+      "idHomeTeam": "138845",
+      "idAwayTeam": "138843",
+      "strHomeTeam": "Ittihad Khemisset",
+      "strAwayTeam": "JS Massira",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/imop7n1609282614.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xvb50y1674614677.png",
+      "strLeague": "Moroccan Botola 2",
+      "strTimestamp": "2027-01-02T17:00:00"
+    },
+    "2999421": {
+      "idEvent": "2999421",
+      "idHomeTeam": "139286",
+      "idAwayTeam": "139295",
+      "strHomeTeam": "Génération Foot",
+      "strAwayTeam": "Gorée",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/3wt4y51788217757.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ftl6rv1720156868.png",
+      "strLeague": "Senegal Ligue 1",
+      "strTimestamp": "2027-01-02T16:00:00"
+    },
+    "2655416": {
+      "idEvent": "2655416",
+      "idHomeTeam": "141175",
+      "idAwayTeam": "138036",
+      "strHomeTeam": "Al-Markhiya",
+      "strAwayTeam": "Al-Khor SC",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ckaurc1774579467.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xldz0n1653090125.png",
+      "strLeague": "Emir of Qatar Cup",
+      "strTimestamp": "2027-01-02T16:00:00"
+    },
+    "2662006": {
+      "idEvent": "2662006",
+      "idHomeTeam": "136409",
+      "idAwayTeam": "153100",
+      "strHomeTeam": "Hassania Agadir",
+      "strAwayTeam": "Amal Tiznit",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/0ps0811573417879.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/yrui4p1788072068.png",
+      "strLeague": "Moroccan Championship",
+      "strTimestamp": "2027-01-02T16:00:00"
+    },
     "2548775": {
       "idEvent": "2548775",
       "idHomeTeam": "137928",
@@ -2903,28 +2904,6 @@
       "strLeague": "English Southern Football League Division South",
       "strTimestamp": "2027-01-02T15:00:00"
     },
-    "2529790": {
-      "idEvent": "2529790",
-      "idHomeTeam": "145168",
-      "idAwayTeam": "136150",
-      "strHomeTeam": "AFC Totton",
-      "strAwayTeam": "Truro City",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/7upd2v1797138997.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/5ucbxf1718211366.png",
-      "strLeague": "English National League South",
-      "strTimestamp": "2027-01-02T15:00:00"
-    },
-    "2542819": {
-      "idEvent": "2542819",
-      "idHomeTeam": "135960",
-      "idAwayTeam": "137946",
-      "strHomeTeam": "Welling United",
-      "strAwayTeam": "Cray Wanderers",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ej8nx51783311746.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/1wutjn1635866370.png",
-      "strLeague": "English Isthmian League Premier Division",
-      "strTimestamp": "2027-01-02T15:00:00"
-    },
     "2543940": {
       "idEvent": "2543940",
       "idHomeTeam": "144691",
@@ -2946,39 +2925,6 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/qdsdi31675970995.png",
       "strLeague": "English Isthmian League Premier Division",
       "strTimestamp": "2027-01-02T15:00:00"
-    },
-    "2662006": {
-      "idEvent": "2662006",
-      "idHomeTeam": "136409",
-      "idAwayTeam": "153100",
-      "strHomeTeam": "Hassania Agadir",
-      "strAwayTeam": "Amal Tiznit",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/0ps0811573417879.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/yrui4p1788072068.png",
-      "strLeague": "Moroccan Championship",
-      "strTimestamp": "2027-01-02T16:00:00"
-    },
-    "2999421": {
-      "idEvent": "2999421",
-      "idHomeTeam": "139286",
-      "idAwayTeam": "139295",
-      "strHomeTeam": "Génération Foot",
-      "strAwayTeam": "Gorée",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/3wt4y51788217757.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ftl6rv1720156868.png",
-      "strLeague": "Senegal Ligue 1",
-      "strTimestamp": "2027-01-02T16:00:00"
-    },
-    "2655416": {
-      "idEvent": "2655416",
-      "idHomeTeam": "141175",
-      "idAwayTeam": "138036",
-      "strHomeTeam": "Al-Markhiya",
-      "strAwayTeam": "Al-Khor SC",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ckaurc1774579467.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xldz0n1653090125.png",
-      "strLeague": "Emir of Qatar Cup",
-      "strTimestamp": "2027-01-02T16:00:00"
     }
   },
   "daily_schedule_date": "2027-01-02"
