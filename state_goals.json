@@ -175,10 +175,6 @@
       0,
       1
     ],
-    "tsdb2941117": [
-      1,
-      1
-    ],
     "tsdb2618237": [
       1,
       0
@@ -1266,6 +1262,12 @@
       "deleted": true,
       "skipped": true,
       "created_at": "2027-01-02T11:05:19.212944+00:00"
+    },
+    "tsdb2553794": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2027-01-02T12:05:39.907915+00:00"
     }
   },
   "live_posts": [
@@ -1273,11 +1275,6 @@
       "post_id": "1468199799703948_122124688551541129",
       "created_at": "2027-01-02T11:40:16.510853+00:00",
       "expire_at": "2027-01-02T12:06:16.510853+00:00"
-    },
-    {
-      "post_id": "1468199799703948_122124689403541129",
-      "created_at": "2027-01-02T11:45:19.972291+00:00",
-      "expire_at": "2027-01-02T12:02:19.972291+00:00"
     },
     {
       "post_id": "1468199799703948_122124690375541129",
@@ -1293,40 +1290,36 @@
       "post_id": "1468199799703948_122124693501541129",
       "created_at": "2027-01-02T12:00:22.618962+00:00",
       "expire_at": "2027-01-02T12:29:22.618962+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122124695637541129",
+      "created_at": "2027-01-02T12:05:37.156502+00:00",
+      "expire_at": "2027-01-02T12:33:37.156502+00:00"
     }
   ],
   "live_seen": [
     "401875057",
     "tsdb2558214",
     "tsdb2558213",
-    "tsdb2553794",
+    "tsdb2582041",
     "tsdb2618237",
     "tsdb2974775",
     "tsdb2974776"
   ],
-  "ft_hold": {},
+  "ft_hold": {
+    "tsdb2553794": "2027-01-02T12:15:37.156457+00:00"
+  },
   "tsdb_live": {
-    "2553794": {
-      "idEvent": "2553794",
-      "idHomeTeam": "149229",
-      "idAwayTeam": "156380",
-      "strHomeTeam": "Kowloon City",
-      "strAwayTeam": "Shatin",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/yxdnit1724646316.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/si7x571791757241.png",
-      "strLeague": "Hong-Kong Premier League",
-      "strTimestamp": "2027-01-02T10:00:00"
-    },
-    "2618237": {
-      "idEvent": "2618237",
-      "idHomeTeam": "145431",
-      "idAwayTeam": "145422",
-      "strHomeTeam": "Al-Shorta Damascus",
-      "strAwayTeam": "Al-Ittihad Aleppo",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/f0c6cs1766073372.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/3oh2371791694271.png",
-      "strLeague": "Syrian Premier League",
-      "strTimestamp": "2027-01-02T11:00:00"
+    "2582041": {
+      "idEvent": "2582041",
+      "idHomeTeam": "134698",
+      "idAwayTeam": "135888",
+      "strHomeTeam": "Mirandés",
+      "strAwayTeam": "Cultural Leonesa",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xjeaa21625677345.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/yk28a51677472494.png",
+      "strLeague": "Spanish Primera Federación Group 1",
+      "strTimestamp": "2027-01-02T12:00:00"
     },
     "2558214": {
       "idEvent": "2558214",
@@ -1337,6 +1330,17 @@
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/pntgr11721742045.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/5a7nsh1754588145.png",
       "strLeague": "Cambodian Premier League",
+      "strTimestamp": "2027-01-02T11:00:00"
+    },
+    "2618237": {
+      "idEvent": "2618237",
+      "idHomeTeam": "145431",
+      "idAwayTeam": "145422",
+      "strHomeTeam": "Al-Shorta Damascus",
+      "strAwayTeam": "Al-Ittihad Aleppo",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/f0c6cs1766073372.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/3oh2371791694271.png",
+      "strLeague": "Syrian Premier League",
       "strTimestamp": "2027-01-02T11:00:00"
     },
     "2974775": {
