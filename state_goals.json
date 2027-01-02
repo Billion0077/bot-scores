@@ -345,12 +345,12 @@
       1,
       1
     ],
-    "tsdb2555179": [
-      1,
-      0
-    ],
     "tsdb2555181": [
       0,
+      0
+    ],
+    "tsdb2555179": [
+      1,
       0
     ],
     "tsdb2974626": [
@@ -362,6 +362,14 @@
       0
     ],
     "tsdb2662006": [
+      0,
+      0
+    ],
+    "tsdb2999421": [
+      0,
+      0
+    ],
+    "tsdb3000922": [
       0,
       0
     ],
@@ -377,11 +385,7 @@
       0,
       0
     ],
-    "tsdb2999421": [
-      0,
-      0
-    ],
-    "tsdb3000922": [
+    "tsdb2582044": [
       0,
       0
     ],
@@ -2363,14 +2367,57 @@
       "deleted": true,
       "skipped": true,
       "created_at": "2027-01-02T18:30:44.733715+00:00"
+    },
+    "tsdb2556573": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2027-01-02T18:35:18.815123+00:00"
+    },
+    "tsdb2555180": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2027-01-02T18:35:18.815123+00:00"
+    },
+    "tsdb2555181": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2027-01-02T18:35:18.815123+00:00"
+    },
+    "tsdb2555179": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2027-01-02T18:35:18.815123+00:00"
+    },
+    "tsdb3000920": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2027-01-02T18:35:18.815123+00:00"
+    },
+    "tsdb3000921": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2027-01-02T18:35:18.815123+00:00"
+    },
+    "tsdb3001001": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2027-01-02T18:35:18.815123+00:00"
+    },
+    "tsdb2582949": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2027-01-02T18:35:18.815123+00:00"
     }
   },
   "live_posts": [
-    {
-      "post_id": "1468199799703948_122124799425541129",
-      "created_at": "2027-01-02T18:10:22.632836+00:00",
-      "expire_at": "2027-01-02T18:34:22.632836+00:00"
-    },
     {
       "post_id": "1468199799703948_122124800379541129",
       "created_at": "2027-01-02T18:15:36.060215+00:00",
@@ -2390,6 +2437,11 @@
       "post_id": "1468199799703948_122124803673541129",
       "created_at": "2027-01-02T18:30:41.418111+00:00",
       "expire_at": "2027-01-02T18:58:41.418111+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122124804693541129",
+      "created_at": "2027-01-02T18:35:15.726772+00:00",
+      "expire_at": "2027-01-02T18:51:15.726772+00:00"
     }
   ],
   "live_seen": [
@@ -2405,24 +2457,24 @@
     "401876656",
     "tsdb2628714",
     "tsdb2548774",
-    "tsdb2556573",
-    "tsdb2555180",
-    "tsdb2555179",
-    "tsdb2555181",
     "tsdb2657247",
     "tsdb2662010",
     "tsdb2662012",
     "tsdb2503321",
-    "tsdb3000920",
-    "tsdb3000921",
-    "tsdb3001001",
     "tsdb2582047",
-    "tsdb2582044",
-    "tsdb2582949"
+    "tsdb2582044"
   ],
   "ft_hold": {
     "tsdb2548775": "2027-01-02T18:40:41.418044+00:00",
-    "tsdb3000922": "2027-01-02T18:40:41.418044+00:00"
+    "tsdb3000922": "2027-01-02T18:40:41.418044+00:00",
+    "tsdb2556573": "2027-01-02T18:45:15.726701+00:00",
+    "tsdb2555180": "2027-01-02T18:45:15.726701+00:00",
+    "tsdb2555181": "2027-01-02T18:45:15.726701+00:00",
+    "tsdb2555179": "2027-01-02T18:45:15.726701+00:00",
+    "tsdb3000920": "2027-01-02T18:45:15.726701+00:00",
+    "tsdb3000921": "2027-01-02T18:45:15.726701+00:00",
+    "tsdb3001001": "2027-01-02T18:45:15.726701+00:00",
+    "tsdb2582949": "2027-01-02T18:45:15.726701+00:00"
   },
   "tsdb_live": {
     "2662010": {
@@ -2480,17 +2532,6 @@
       "strLeague": "Spanish Primera Federación Group 1",
       "strTimestamp": "2027-01-02T17:45:00"
     },
-    "2582044": {
-      "idEvent": "2582044",
-      "idHomeTeam": "137758",
-      "idAwayTeam": "137591",
-      "strHomeTeam": "Unionistas de Salamanca",
-      "strAwayTeam": "UD Logroñés",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/gq2sls1578745068.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/pj3z291751177699.png",
-      "strLeague": "Spanish Primera Federación Group 1",
-      "strTimestamp": "2027-01-02T17:45:00"
-    },
     "2548774": {
       "idEvent": "2548774",
       "idHomeTeam": "137926",
@@ -2513,93 +2554,16 @@
       "strLeague": "Moroccan Botola 2",
       "strTimestamp": "2027-01-02T17:00:00"
     },
-    "3000920": {
-      "idEvent": "3000920",
-      "idHomeTeam": "140124",
-      "idAwayTeam": "139288",
-      "strHomeTeam": "Dakar Sacré-Cœur",
-      "strAwayTeam": "Stade de Mbour",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/0m1jwg1762015240.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8q16pj1788217780.png",
-      "strLeague": "Senegal Ligue 1",
-      "strTimestamp": "2027-01-02T16:30:00"
-    },
-    "2555180": {
-      "idEvent": "2555180",
-      "idHomeTeam": "134253",
-      "idAwayTeam": "143032",
-      "strHomeTeam": "Cosenza",
-      "strAwayTeam": "Audace Cerignola",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/u6z5yu1656094382.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/uue7a91675356456.png",
-      "strLeague": "Italian Serie C Girone C",
-      "strTimestamp": "2027-01-02T16:30:00"
-    },
-    "2555179": {
-      "idEvent": "2555179",
-      "idHomeTeam": "134687",
-      "idAwayTeam": "137451",
-      "strHomeTeam": "Savoia",
-      "strAwayTeam": "Picerno",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ce25mk1724132443.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ijkz9q1720198244.png",
-      "strLeague": "Italian Serie C Girone C",
-      "strTimestamp": "2027-01-02T16:30:00"
-    },
-    "2555181": {
-      "idEvent": "2555181",
-      "idHomeTeam": "135956",
-      "idAwayTeam": "143039",
-      "strHomeTeam": "Monopoli",
-      "strAwayTeam": "Team Altamura",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8kcxl01657734517.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/c0lrz41720198189.png",
-      "strLeague": "Italian Serie C Girone C",
-      "strTimestamp": "2027-01-02T16:30:00"
-    },
-    "3000921": {
-      "idEvent": "3000921",
-      "idHomeTeam": "157027",
-      "idAwayTeam": "139287",
-      "strHomeTeam": "Essamaye",
-      "strAwayTeam": "Jaraaf",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/29obtf1788217740.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/p25tdp1720157205.png",
-      "strLeague": "Senegal Ligue 1",
-      "strTimestamp": "2027-01-02T16:30:00"
-    },
-    "2582949": {
-      "idEvent": "2582949",
-      "idHomeTeam": "134211",
-      "idAwayTeam": "136249",
-      "strHomeTeam": "Gimnàstic",
-      "strAwayTeam": "Rayo Majadahonda",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/tpytry1447591259.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/86pqf21788195081.png",
-      "strLeague": "Spanish Primera Federación Group 2",
-      "strTimestamp": "2027-01-02T16:30:00"
-    },
-    "2556573": {
-      "idEvent": "2556573",
-      "idHomeTeam": "140303",
-      "idAwayTeam": "134404",
-      "strHomeTeam": "Pineto",
-      "strAwayTeam": "Latina",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/gb6ibo1754609638.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/apwubb1719511647.png",
-      "strLeague": "Italian Serie C Girone B",
-      "strTimestamp": "2027-01-02T16:30:00"
-    },
-    "3001001": {
-      "idEvent": "3001001",
-      "idHomeTeam": "139285",
-      "idAwayTeam": "139294",
-      "strHomeTeam": "Teungueth",
-      "strAwayTeam": "Casa Sport",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/i6s10n1720157496.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/0cqkoc1673938919.png",
-      "strLeague": "Senegal Ligue 1",
-      "strTimestamp": "2027-01-02T16:30:00"
+    "2582044": {
+      "idEvent": "2582044",
+      "idHomeTeam": "137758",
+      "idAwayTeam": "137591",
+      "strHomeTeam": "Unionistas de Salamanca",
+      "strAwayTeam": "UD Logroñés",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/gq2sls1578745068.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/pj3z291751177699.png",
+      "strLeague": "Spanish Primera Federación Group 1",
+      "strTimestamp": "2027-01-02T17:45:00"
     }
   },
   "daily_schedule_date": "2027-01-02"
