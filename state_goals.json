@@ -1,10 +1,9 @@
 {
   "goals": {
     "401882754": 4,
-    "401874986": 4,
     "401876363": 1,
     "401876364": 2,
-    "401876361": 3,
+    "401876361": 4,
     "401876360": 1
   },
   "ht": {
@@ -465,17 +464,6 @@
       "post_id": null,
       "deleted": true,
       "skipped": true
-    },
-    "401943427": {
-      "post_id": "1468199799703948_122124056799541129",
-      "deleted": false,
-      "created_at": "2026-12-30T21:35:31.083334+00:00"
-    },
-    "401950493": {
-      "post_id": null,
-      "deleted": true,
-      "skipped": true,
-      "created_at": "2026-12-30T21:35:31.083334+00:00"
     },
     "401878296": {
       "post_id": "1468199799703948_122124057873541129",
@@ -2412,14 +2400,19 @@
       "deleted": true,
       "skipped": true,
       "created_at": "2027-01-02T20:05:24.538046+00:00"
+    },
+    "401874986": {
+      "post_id": "1468199799703948_122124848943541129",
+      "deleted": false,
+      "created_at": "2027-01-02T21:40:25.630032+00:00"
+    },
+    "tsdb2654222": {
+      "post_id": "1468199799703948_122124848997541129",
+      "deleted": false,
+      "created_at": "2027-01-02T21:40:25.630032+00:00"
     }
   },
   "live_posts": [
-    {
-      "post_id": "1468199799703948_122124842889541129",
-      "created_at": "2027-01-02T21:20:22.742263+00:00",
-      "expire_at": "2027-01-02T21:35:22.742263+00:00"
-    },
     {
       "post_id": "1468199799703948_122124843783541129",
       "created_at": "2027-01-02T21:25:32.499654+00:00",
@@ -2434,23 +2427,29 @@
       "post_id": "1468199799703948_122124848025541129",
       "created_at": "2027-01-02T21:35:16.341171+00:00",
       "expire_at": "2027-01-02T21:59:16.341171+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122124848901541129",
+      "created_at": "2027-01-02T21:40:22.274234+00:00",
+      "expire_at": "2027-01-02T22:05:22.274234+00:00"
     }
   ],
   "live_seen": [
     "401882754",
-    "401874986",
     "401876363",
     "401876364",
     "401876361",
     "401876360",
     "401883074",
     "401885340",
-    "tsdb2654222",
     "tsdb2489593",
     "tsdb2662007",
     "tsdb2582950"
   ],
-  "ft_hold": {},
+  "ft_hold": {
+    "401874986": "2027-01-02T21:50:22.274091+00:00",
+    "tsdb2654222": "2027-01-02T21:50:22.274091+00:00"
+  },
   "tsdb_live": {
     "2582950": {
       "idEvent": "2582950",
@@ -2484,17 +2483,6 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ypturx1473504818.png",
       "strLeague": "French Ligue 1",
       "strTimestamp": "2027-01-02T20:00:00"
-    },
-    "2654222": {
-      "idEvent": "2654222",
-      "idHomeTeam": "136250",
-      "idAwayTeam": "152657",
-      "strHomeTeam": "Sport Recife",
-      "strAwayTeam": "Decisão Goiana",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/tyrbls1545421563.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/n8xaw51790806053.png",
-      "strLeague": "Brazilian Campeonato Pernambucano",
-      "strTimestamp": "2027-01-02T19:30:00"
     }
   },
   "daily_schedule_date": "2027-01-02"
