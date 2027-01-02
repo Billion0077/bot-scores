@@ -242,6 +242,10 @@
       1,
       1
     ],
+    "tsdb2556575": [
+      1,
+      0
+    ],
     "tsdb2546216": [
       3,
       0
@@ -258,6 +262,14 @@
       1,
       0
     ],
+    "tsdb2553715": [
+      0,
+      0
+    ],
+    "tsdb2553721": [
+      0,
+      0
+    ],
     "tsdb2553717": [
       1,
       0
@@ -265,14 +277,6 @@
     "tsdb2553720": [
       0,
       1
-    ],
-    "tsdb2553721": [
-      0,
-      0
-    ],
-    "tsdb2553715": [
-      0,
-      0
     ],
     "tsdb2625382": [
       0,
@@ -310,6 +314,10 @@
       0,
       0
     ],
+    "tsdb2580506": [
+      1,
+      2
+    ],
     "tsdb2580509": [
       1,
       1
@@ -317,10 +325,6 @@
     "tsdb2580507": [
       0,
       0
-    ],
-    "tsdb2580506": [
-      1,
-      2
     ]
   },
   "recap": {
@@ -1457,6 +1461,11 @@
       "post_id": "1468199799703948_122124729693541129",
       "created_at": "2027-01-02T14:15:22.247228+00:00",
       "expire_at": "2027-01-02T14:30:22.247228+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122124730485541129",
+      "created_at": "2027-01-02T14:20:19.192379+00:00",
+      "expire_at": "2027-01-02T14:45:19.192379+00:00"
     }
   ],
   "live_seen": [
@@ -1484,16 +1493,16 @@
     "tsdb2556985",
     "tsdb2556569",
     "tsdb2556572",
-    "tsdb2556575",
     "tsdb2556567",
+    "tsdb2556575",
     "tsdb2555177",
     "tsdb2546216",
     "tsdb2546215",
     "tsdb2505918",
+    "tsdb2553715",
+    "tsdb2553721",
     "tsdb2553717",
     "tsdb2553720",
-    "tsdb2553721",
-    "tsdb2553715",
     "tsdb2625382",
     "tsdb2625381",
     "tsdb2625379",
@@ -1515,9 +1524,9 @@
     "tsdb2617253",
     "tsdb2617245",
     "tsdb2617257",
+    "tsdb2580506",
     "tsdb2580509",
-    "tsdb2580507",
-    "tsdb2580506"
+    "tsdb2580507"
   ],
   "ft_hold": {},
   "tsdb_live": {
@@ -1686,17 +1695,6 @@
       "strLeague": "Italian Serie C Girone B",
       "strTimestamp": "2027-01-02T13:30:00"
     },
-    "2556575": {
-      "idEvent": "2556575",
-      "idHomeTeam": "134656",
-      "idAwayTeam": "133694",
-      "strHomeTeam": "Torres",
-      "strAwayTeam": "Livorno",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/bg7hpg1675354965.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/2t0q851754609465.png",
-      "strLeague": "Italian Serie C Girone B",
-      "strTimestamp": "2027-01-02T13:30:00"
-    },
     "2556985": {
       "idEvent": "2556985",
       "idHomeTeam": "133673",
@@ -1729,6 +1727,39 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/nmi7mk1603170517.png",
       "strLeague": "Italian Serie C Girone C",
       "strTimestamp": "2027-01-02T13:30:00"
+    },
+    "2580506": {
+      "idEvent": "2580506",
+      "idHomeTeam": "142434",
+      "idAwayTeam": "144733",
+      "strHomeTeam": "NAPSA Stars",
+      "strAwayTeam": "Kansanshi Dynamos",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/2vsdst1721323124.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/34e2f31753985380.png",
+      "strLeague": "Zambia Super League",
+      "strTimestamp": "2027-01-02T13:00:00"
+    },
+    "2553715": {
+      "idEvent": "2553715",
+      "idHomeTeam": "137650",
+      "idAwayTeam": "139863",
+      "strHomeTeam": "Espérance de Tunis",
+      "strAwayTeam": "CA Bizertin",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/csvbqw1753934121.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/wlof3v1589897978.png",
+      "strLeague": "Tunisian Ligue 1",
+      "strTimestamp": "2027-01-02T13:00:00"
+    },
+    "2553721": {
+      "idEvent": "2553721",
+      "idHomeTeam": "140430",
+      "idAwayTeam": "139862",
+      "strHomeTeam": "Olympique Béja",
+      "strAwayTeam": "Club Africain",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/zhofzo1607356608.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/2gijg71753933998.png",
+      "strLeague": "Tunisian Ligue 1",
+      "strTimestamp": "2027-01-02T13:00:00"
     },
     "2580509": {
       "idEvent": "2580509",
@@ -2016,6 +2047,17 @@
       "strLeague": "Malaysian Super League",
       "strTimestamp": "2027-01-02T12:15:00"
     },
+    "2556575": {
+      "idEvent": "2556575",
+      "idHomeTeam": "134656",
+      "idAwayTeam": "133694",
+      "strHomeTeam": "Torres",
+      "strAwayTeam": "Livorno",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/bg7hpg1675354965.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/2t0q851754609465.png",
+      "strLeague": "Italian Serie C Girone B",
+      "strTimestamp": "2027-01-02T13:30:00"
+    },
     "2655417": {
       "idEvent": "2655417",
       "idHomeTeam": "155255",
@@ -2026,39 +2068,6 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8o5whf1774576272.png",
       "strLeague": "Emir of Qatar Cup",
       "strTimestamp": "2027-01-02T13:15:00"
-    },
-    "2580506": {
-      "idEvent": "2580506",
-      "idHomeTeam": "142434",
-      "idAwayTeam": "144733",
-      "strHomeTeam": "NAPSA Stars",
-      "strAwayTeam": "Kansanshi Dynamos",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/2vsdst1721323124.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/34e2f31753985380.png",
-      "strLeague": "Zambia Super League",
-      "strTimestamp": "2027-01-02T13:00:00"
-    },
-    "2553721": {
-      "idEvent": "2553721",
-      "idHomeTeam": "140430",
-      "idAwayTeam": "139862",
-      "strHomeTeam": "Olympique Béja",
-      "strAwayTeam": "Club Africain",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/zhofzo1607356608.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/2gijg71753933998.png",
-      "strLeague": "Tunisian Ligue 1",
-      "strTimestamp": "2027-01-02T13:00:00"
-    },
-    "2553715": {
-      "idEvent": "2553715",
-      "idHomeTeam": "137650",
-      "idAwayTeam": "139863",
-      "strHomeTeam": "Espérance de Tunis",
-      "strAwayTeam": "CA Bizertin",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/csvbqw1753934121.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/wlof3v1589897978.png",
-      "strLeague": "Tunisian Ligue 1",
-      "strTimestamp": "2027-01-02T13:00:00"
     }
   },
   "daily_schedule_date": "2027-01-02"
