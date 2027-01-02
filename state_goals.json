@@ -183,10 +183,6 @@
       1,
       0
     ],
-    "401892108": [
-      2,
-      1
-    ],
     "401892107": [
       1,
       1
@@ -2446,6 +2442,29 @@
       "deleted": true,
       "skipped": true,
       "created_at": "2027-01-02T19:55:21.274983+00:00"
+    },
+    "401876663": {
+      "post_id": "1468199799703948_122124825171541129",
+      "deleted": false,
+      "created_at": "2027-01-02T20:00:25.679809+00:00"
+    },
+    "401876656": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2027-01-02T20:00:25.679809+00:00"
+    },
+    "tsdb2628714": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2027-01-02T20:00:25.679809+00:00"
+    },
+    "tsdb2503321": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2027-01-02T20:00:25.679809+00:00"
     }
   },
   "live_posts": [
@@ -2473,25 +2492,29 @@
       "post_id": "1468199799703948_122124823893541129",
       "created_at": "2027-01-02T19:55:18.415194+00:00",
       "expire_at": "2027-01-02T20:21:18.415194+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122124825129541129",
+      "created_at": "2027-01-02T20:00:23.238471+00:00",
+      "expire_at": "2027-01-02T20:21:23.238471+00:00"
     }
   ],
   "live_seen": [
     "401874986",
-    "401876663",
     "401876662",
-    "401876656",
     "tsdb2654222",
-    "tsdb2628714",
     "tsdb2662010",
-    "tsdb2662012",
-    "tsdb2503321"
+    "tsdb2662012"
   ],
   "ft_hold": {
-    "tsdb2582044": "2027-01-02T20:00:19.921993+00:00",
     "401876661": "2027-01-02T20:05:18.415114+00:00",
     "401876660": "2027-01-02T20:05:18.415114+00:00",
     "401876658": "2027-01-02T20:05:18.415114+00:00",
-    "tsdb2582047": "2027-01-02T20:05:18.415114+00:00"
+    "tsdb2582047": "2027-01-02T20:05:18.415114+00:00",
+    "401876663": "2027-01-02T20:10:23.238388+00:00",
+    "401876656": "2027-01-02T20:10:23.238388+00:00",
+    "tsdb2628714": "2027-01-02T20:10:23.238388+00:00",
+    "tsdb2503321": "2027-01-02T20:10:23.238388+00:00"
   },
   "tsdb_live": {
     "2654222": {
@@ -2504,17 +2527,6 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/n8xaw51790806053.png",
       "strLeague": "Brazilian Campeonato Pernambucano",
       "strTimestamp": "2027-01-02T19:30:00"
-    },
-    "2503321": {
-      "idEvent": "2503321",
-      "idHomeTeam": "134340",
-      "idAwayTeam": "134063",
-      "strHomeTeam": "Glentoran",
-      "strAwayTeam": "Cliftonville",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/wummso1513778239.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/f376e11615586063.png",
-      "strLeague": "Northern Irish Premiership",
-      "strTimestamp": "2027-01-02T18:00:00"
     },
     "2662010": {
       "idEvent": "2662010",
@@ -2536,17 +2548,6 @@
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/5vkykt1609282577.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/v8y3qa1638560041.png",
       "strLeague": "Moroccan Championship",
-      "strTimestamp": "2027-01-02T18:00:00"
-    },
-    "2628714": {
-      "idEvent": "2628714",
-      "idHomeTeam": "157545",
-      "idAwayTeam": "157544",
-      "strHomeTeam": "Unisport du Haut-Nkam",
-      "strAwayTeam": "Stade Renard de Melong",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/g00t5a1793033949.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/faahj71793033630.png",
-      "strLeague": "Cameroonian Elite One",
       "strTimestamp": "2027-01-02T18:00:00"
     }
   },
