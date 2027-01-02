@@ -1,7 +1,7 @@
 {
   "goals": {
-    "401882750": 2,
-    "401875014": 2,
+    "401882750": 3,
+    "401875014": 3,
     "401875042": 1
   },
   "ht": {
@@ -205,20 +205,20 @@
       0,
       2
     ],
-    "tsdb2555496": [
-      1,
-      0
-    ],
-    "tsdb2555499": [
-      1,
-      0
-    ],
     "tsdb2555501": [
       0,
       0
     ],
     "tsdb2555494": [
       0,
+      0
+    ],
+    "tsdb2555499": [
+      1,
+      0
+    ],
+    "tsdb2555496": [
+      1,
       0
     ],
     "tsdb2655417": [
@@ -414,11 +414,6 @@
       "post_id": null,
       "deleted": true,
       "skipped": true
-    },
-    "tsdb2548436": {
-      "post_id": "1468199799703948_122123947191541129",
-      "deleted": false,
-      "created_at": "2026-12-30T14:25:33.009866+00:00"
     },
     "tsdb2941849": {
       "post_id": "1468199799703948_122123952489541129",
@@ -1467,6 +1462,12 @@
       "deleted": true,
       "skipped": true,
       "created_at": "2027-01-02T14:25:20.727009+00:00"
+    },
+    "tsdb2555496": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2027-01-02T14:30:51.706493+00:00"
     }
   },
   "live_posts": [
@@ -1481,11 +1482,6 @@
       "expire_at": "2027-01-02T14:40:16.905825+00:00"
     },
     {
-      "post_id": "1468199799703948_122124729693541129",
-      "created_at": "2027-01-02T14:15:22.247228+00:00",
-      "expire_at": "2027-01-02T14:30:22.247228+00:00"
-    },
-    {
       "post_id": "1468199799703948_122124730485541129",
       "created_at": "2027-01-02T14:20:19.192379+00:00",
       "expire_at": "2027-01-02T14:45:19.192379+00:00"
@@ -1494,6 +1490,11 @@
       "post_id": "1468199799703948_122124731643541129",
       "created_at": "2027-01-02T14:25:18.248590+00:00",
       "expire_at": "2027-01-02T14:47:18.248590+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122124733707541129",
+      "created_at": "2027-01-02T14:30:49.139169+00:00",
+      "expire_at": "2027-01-02T15:00:49.139169+00:00"
     }
   ],
   "live_seen": [
@@ -1506,10 +1507,9 @@
     "401889105",
     "tsdb2558982",
     "tsdb2558977",
-    "tsdb2555496",
-    "tsdb2555499",
     "tsdb2555501",
     "tsdb2555494",
+    "tsdb2555499",
     "tsdb2655417",
     "tsdb2494185",
     "tsdb2608828",
@@ -1556,7 +1556,8 @@
   "ft_hold": {
     "401878728": "2027-01-02T14:35:18.248515+00:00",
     "401878290": "2027-01-02T14:35:18.248515+00:00",
-    "tsdb2546215": "2027-01-02T14:35:18.248515+00:00"
+    "tsdb2546215": "2027-01-02T14:35:18.248515+00:00",
+    "tsdb2555496": "2027-01-02T14:40:49.139069+00:00"
   },
   "tsdb_live": {
     "2617254": {
@@ -1779,6 +1780,17 @@
       "strLeague": "Algerian Ligue 1",
       "strTimestamp": "2027-01-02T13:00:00"
     },
+    "2580507": {
+      "idEvent": "2580507",
+      "idHomeTeam": "140647",
+      "idAwayTeam": "144730",
+      "strHomeTeam": "Nkana",
+      "strAwayTeam": "Power Dynamos",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/aotxhf1721323381.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/1pp88q1721323532.png",
+      "strLeague": "Zambia Super League",
+      "strTimestamp": "2027-01-02T13:00:00"
+    },
     "2546216": {
       "idEvent": "2546216",
       "idHomeTeam": "139334",
@@ -1799,17 +1811,6 @@
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/tpfo8k1753933830.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/r0o21i1791695547.png",
       "strLeague": "Tunisian Ligue 1",
-      "strTimestamp": "2027-01-02T13:00:00"
-    },
-    "2580507": {
-      "idEvent": "2580507",
-      "idHomeTeam": "140647",
-      "idAwayTeam": "144730",
-      "strHomeTeam": "Nkana",
-      "strAwayTeam": "Power Dynamos",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/aotxhf1721323381.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/1pp88q1721323532.png",
-      "strLeague": "Zambia Super League",
       "strTimestamp": "2027-01-02T13:00:00"
     },
     "2611451": {
@@ -1966,28 +1967,6 @@
       "strLeague": "Ethiopian Premier League",
       "strTimestamp": "2027-01-02T12:30:00"
     },
-    "2555496": {
-      "idEvent": "2555496",
-      "idHomeTeam": "141095",
-      "idAwayTeam": "153197",
-      "strHomeTeam": "ASIL Lysi",
-      "strAwayTeam": "APEA Akrotiri",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xcv1vk1692426694.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ukrscw1758040873.png",
-      "strLeague": "Cypriot Second Division",
-      "strTimestamp": "2027-01-02T12:30:00"
-    },
-    "2555499": {
-      "idEvent": "2555499",
-      "idHomeTeam": "149617",
-      "idAwayTeam": "141091",
-      "strHomeTeam": "Chalkanoras Idaliou",
-      "strAwayTeam": "Akritas Chlorakas",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/2y4kzp1731012686.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/4ycs8n1615835199.png",
-      "strLeague": "Cypriot Second Division",
-      "strTimestamp": "2027-01-02T12:30:00"
-    },
     "2555501": {
       "idEvent": "2555501",
       "idHomeTeam": "149618",
@@ -2019,6 +1998,17 @@
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ywypts1448810904.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xzqdr11517660252.png",
       "strLeague": "English Premier League",
+      "strTimestamp": "2027-01-02T12:30:00"
+    },
+    "2555499": {
+      "idEvent": "2555499",
+      "idHomeTeam": "149617",
+      "idAwayTeam": "141091",
+      "strHomeTeam": "Chalkanoras Idaliou",
+      "strAwayTeam": "Akritas Chlorakas",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/2y4kzp1731012686.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/4ycs8n1615835199.png",
+      "strLeague": "Cypriot Second Division",
       "strTimestamp": "2027-01-02T12:30:00"
     },
     "2556575": {
