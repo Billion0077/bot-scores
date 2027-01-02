@@ -1,6 +1,6 @@
 {
   "goals": {
-    "401878729": 0,
+    "401878729": 1,
     "401882748": 1,
     "401875076": 1,
     "401876367": 3
@@ -52,6 +52,10 @@
     ],
     "401875042": [
       1,
+      1
+    ],
+    "401875076": [
+      0,
       1
     ],
     "401876367": [
@@ -325,6 +329,10 @@
     "tsdb2548773": [
       0,
       1
+    ],
+    "tsdb2548774": [
+      0,
+      0
     ],
     "tsdb2655416": [
       1,
@@ -719,12 +727,6 @@
       "post_id": null,
       "deleted": true,
       "skipped": true
-    },
-    "tsdb2611411": {
-      "post_id": null,
-      "deleted": true,
-      "skipped": true,
-      "created_at": "2026-12-30T17:45:24.079196+00:00"
     },
     "401944163": {
       "post_id": "1468199799703948_122124003375541129",
@@ -2637,19 +2639,9 @@
   },
   "live_posts": [
     {
-      "post_id": "1468199799703948_122124787845541129",
-      "created_at": "2027-01-02T17:20:20.609903+00:00",
-      "expire_at": "2027-01-02T17:49:20.609903+00:00"
-    },
-    {
       "post_id": "1468199799703948_122124788973541129",
       "created_at": "2027-01-02T17:25:14.954515+00:00",
       "expire_at": "2027-01-02T17:54:14.954515+00:00"
-    },
-    {
-      "post_id": "1468199799703948_122124789747541129",
-      "created_at": "2027-01-02T17:30:23.629255+00:00",
-      "expire_at": "2027-01-02T17:46:23.629255+00:00"
     },
     {
       "post_id": "1468199799703948_122124790869541129",
@@ -2665,6 +2657,11 @@
       "post_id": "1468199799703948_122124793293541129",
       "created_at": "2027-01-02T17:45:17.316211+00:00",
       "expire_at": "2027-01-02T18:05:17.316211+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122124794379541129",
+      "created_at": "2027-01-02T17:50:23.597353+00:00",
+      "expire_at": "2027-01-02T18:17:23.597353+00:00"
     }
   ],
   "live_seen": [
@@ -2673,8 +2670,8 @@
     "401875076",
     "401876367",
     "401882284",
-    "tsdb2548774",
     "tsdb2548775",
+    "tsdb2548774",
     "tsdb2655416",
     "tsdb2556573",
     "tsdb2555180",
@@ -2687,24 +2684,22 @@
     "tsdb3000920",
     "tsdb3000922",
     "tsdb2999421",
+    "tsdb2582044",
     "tsdb2582949",
     "tsdb2611453"
   ],
-  "ft_hold": {
-    "tsdb2582955": "2027-01-02T17:45:21.015114+00:00",
-    "tsdb2974626": "2027-01-02T17:50:21.017588+00:00"
-  },
+  "ft_hold": {},
   "tsdb_live": {
-    "2548774": {
-      "idEvent": "2548774",
-      "idHomeTeam": "137926",
-      "idAwayTeam": "137922",
-      "strHomeTeam": "Nea Salamis Famagusta",
-      "strAwayTeam": "AEL Limassol",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/vup1i81656016654.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/kijo451579035930.png",
-      "strLeague": "Cypriot First Division",
-      "strTimestamp": "2027-01-02T17:00:00"
+    "2582044": {
+      "idEvent": "2582044",
+      "idHomeTeam": "137758",
+      "idAwayTeam": "137591",
+      "strHomeTeam": "Unionistas de Salamanca",
+      "strAwayTeam": "UD Logroñés",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/gq2sls1578745068.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/pj3z291751177699.png",
+      "strLeague": "Spanish Primera Federación Group 1",
+      "strTimestamp": "2027-01-02T17:45:00"
     },
     "2657247": {
       "idEvent": "2657247",
@@ -2816,6 +2811,17 @@
       "strLeague": "Senegal Ligue 1",
       "strTimestamp": "2027-01-02T16:30:00"
     },
+    "2548775": {
+      "idEvent": "2548775",
+      "idHomeTeam": "137928",
+      "idAwayTeam": "136251",
+      "strHomeTeam": "Pafos",
+      "strAwayTeam": "AEK Larnaca",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xom9xf1579036010.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/150a2b1544814418.png",
+      "strLeague": "Cypriot First Division",
+      "strTimestamp": "2027-01-02T16:00:00"
+    },
     "2999421": {
       "idEvent": "2999421",
       "idHomeTeam": "139286",
@@ -2836,17 +2842,6 @@
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ckaurc1774579467.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xldz0n1653090125.png",
       "strLeague": "Emir of Qatar Cup",
-      "strTimestamp": "2027-01-02T16:00:00"
-    },
-    "2548775": {
-      "idEvent": "2548775",
-      "idHomeTeam": "137928",
-      "idAwayTeam": "136251",
-      "strHomeTeam": "Pafos",
-      "strAwayTeam": "AEK Larnaca",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xom9xf1579036010.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/150a2b1544814418.png",
-      "strLeague": "Cypriot First Division",
       "strTimestamp": "2027-01-02T16:00:00"
     },
     "2662006": {
@@ -2870,6 +2865,17 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/oy1zwv1753982526.png",
       "strLeague": "UAE Pro League",
       "strTimestamp": "2027-01-02T16:00:00"
+    },
+    "2548774": {
+      "idEvent": "2548774",
+      "idHomeTeam": "137926",
+      "idAwayTeam": "137922",
+      "strHomeTeam": "Nea Salamis Famagusta",
+      "strAwayTeam": "AEL Limassol",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/vup1i81656016654.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/kijo451579035930.png",
+      "strLeague": "Cypriot First Division",
+      "strTimestamp": "2027-01-02T17:00:00"
     }
   },
   "daily_schedule_date": "2027-01-02"
