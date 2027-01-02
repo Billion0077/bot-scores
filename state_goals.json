@@ -375,12 +375,12 @@
       2,
       1
     ],
-    "tsdb2582047": [
-      1,
-      0
-    ],
     "tsdb2582044": [
       0,
+      0
+    ],
+    "tsdb2582047": [
+      1,
       0
     ]
   },
@@ -2423,6 +2423,29 @@
       "deleted": true,
       "skipped": true,
       "created_at": "2027-01-02T19:50:22.588780+00:00"
+    },
+    "401876661": {
+      "post_id": "1468199799703948_122124823941541129",
+      "deleted": false,
+      "created_at": "2027-01-02T19:55:21.274983+00:00"
+    },
+    "401876660": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2027-01-02T19:55:21.274983+00:00"
+    },
+    "401876658": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2027-01-02T19:55:21.274983+00:00"
+    },
+    "tsdb2582047": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2027-01-02T19:55:21.274983+00:00"
     }
   },
   "live_posts": [
@@ -2445,25 +2468,30 @@
       "post_id": "1468199799703948_122124823053541129",
       "created_at": "2027-01-02T19:50:19.922054+00:00",
       "expire_at": "2027-01-02T20:20:19.922054+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122124823893541129",
+      "created_at": "2027-01-02T19:55:18.415194+00:00",
+      "expire_at": "2027-01-02T20:21:18.415194+00:00"
     }
   ],
   "live_seen": [
     "401874986",
     "401876663",
     "401876662",
-    "401876661",
-    "401876660",
-    "401876658",
     "401876656",
     "tsdb2654222",
     "tsdb2628714",
     "tsdb2662010",
     "tsdb2662012",
-    "tsdb2503321",
-    "tsdb2582047"
+    "tsdb2503321"
   ],
   "ft_hold": {
-    "tsdb2582044": "2027-01-02T20:00:19.921993+00:00"
+    "tsdb2582044": "2027-01-02T20:00:19.921993+00:00",
+    "401876661": "2027-01-02T20:05:18.415114+00:00",
+    "401876660": "2027-01-02T20:05:18.415114+00:00",
+    "401876658": "2027-01-02T20:05:18.415114+00:00",
+    "tsdb2582047": "2027-01-02T20:05:18.415114+00:00"
   },
   "tsdb_live": {
     "2654222": {
@@ -2476,6 +2504,17 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/n8xaw51790806053.png",
       "strLeague": "Brazilian Campeonato Pernambucano",
       "strTimestamp": "2027-01-02T19:30:00"
+    },
+    "2503321": {
+      "idEvent": "2503321",
+      "idHomeTeam": "134340",
+      "idAwayTeam": "134063",
+      "strHomeTeam": "Glentoran",
+      "strAwayTeam": "Cliftonville",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/wummso1513778239.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/f376e11615586063.png",
+      "strLeague": "Northern Irish Premiership",
+      "strTimestamp": "2027-01-02T18:00:00"
     },
     "2662010": {
       "idEvent": "2662010",
@@ -2499,17 +2538,6 @@
       "strLeague": "Moroccan Championship",
       "strTimestamp": "2027-01-02T18:00:00"
     },
-    "2503321": {
-      "idEvent": "2503321",
-      "idHomeTeam": "134340",
-      "idAwayTeam": "134063",
-      "strHomeTeam": "Glentoran",
-      "strAwayTeam": "Cliftonville",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/wummso1513778239.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/f376e11615586063.png",
-      "strLeague": "Northern Irish Premiership",
-      "strTimestamp": "2027-01-02T18:00:00"
-    },
     "2628714": {
       "idEvent": "2628714",
       "idHomeTeam": "157545",
@@ -2520,17 +2548,6 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/faahj71793033630.png",
       "strLeague": "Cameroonian Elite One",
       "strTimestamp": "2027-01-02T18:00:00"
-    },
-    "2582047": {
-      "idEvent": "2582047",
-      "idHomeTeam": "147597",
-      "idAwayTeam": "137822",
-      "strHomeTeam": "Deportivo Fabril",
-      "strAwayTeam": "Pontevedra",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/js3j841783013173.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/sndafh1578852533.png",
-      "strLeague": "Spanish Primera Federación Group 1",
-      "strTimestamp": "2027-01-02T17:45:00"
     }
   },
   "daily_schedule_date": "2027-01-02"
