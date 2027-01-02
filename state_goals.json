@@ -1,6 +1,6 @@
 {
   "goals": {
-    "401875076": 0,
+    "401875076": 1,
     "401876367": 1
   },
   "ht": {
@@ -645,6 +645,10 @@
       1
     ],
     "tsdb3000921": [
+      0,
+      0
+    ],
+    "tsdb3000922": [
       0,
       0
     ],
@@ -2625,14 +2629,20 @@
       "deleted": true,
       "skipped": true,
       "created_at": "2027-01-02T17:15:25.583417+00:00"
+    },
+    "tsdb2503319": {
+      "post_id": "1468199799703948_122124789873541129",
+      "deleted": false,
+      "created_at": "2027-01-02T17:30:26.250120+00:00"
+    },
+    "tsdb2495328": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2027-01-02T17:30:26.250120+00:00"
     }
   },
   "live_posts": [
-    {
-      "post_id": "1468199799703948_122124784029541129",
-      "created_at": "2027-01-02T17:10:44.260680+00:00",
-      "expire_at": "2027-01-02T17:25:44.260680+00:00"
-    },
     {
       "post_id": "1468199799703948_122124786039541129",
       "created_at": "2027-01-02T17:15:22.908789+00:00",
@@ -2647,6 +2657,11 @@
       "post_id": "1468199799703948_122124788973541129",
       "created_at": "2027-01-02T17:25:14.954515+00:00",
       "expire_at": "2027-01-02T17:54:14.954515+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122124789747541129",
+      "created_at": "2027-01-02T17:30:23.629255+00:00",
+      "expire_at": "2027-01-02T17:46:23.629255+00:00"
     }
   ],
   "live_seen": [
@@ -2662,23 +2677,18 @@
     "tsdb2974626",
     "tsdb2657247",
     "tsdb2662006",
-    "tsdb2503319",
-    "tsdb2495328",
-    "tsdb3000922",
     "tsdb2999421",
     "tsdb3000920",
     "tsdb3000921",
+    "tsdb3000922",
     "tsdb3001001",
     "tsdb2582955",
     "tsdb2582949",
     "tsdb2611453"
   ],
   "ft_hold": {
-    "401883075": "2027-01-02T17:25:22.908686+00:00",
-    "tsdb2542811": "2027-01-02T17:25:22.908686+00:00",
-    "tsdb2543940": "2027-01-02T17:25:22.908686+00:00",
-    "tsdb2542370": "2027-01-02T17:25:22.908686+00:00",
-    "tsdb2494708": "2027-01-02T17:25:22.908686+00:00"
+    "tsdb2503319": "2027-01-02T17:40:23.629133+00:00",
+    "tsdb2495328": "2027-01-02T17:40:23.629133+00:00"
   },
   "tsdb_live": {
     "2548774": {
@@ -2702,17 +2712,6 @@
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xvb50y1674614677.png",
       "strLeague": "Moroccan Botola 2",
       "strTimestamp": "2027-01-02T17:00:00"
-    },
-    "3000922": {
-      "idEvent": "3000922",
-      "idHomeTeam": "139292",
-      "idAwayTeam": "139291",
-      "strHomeTeam": "Pikine",
-      "strAwayTeam": "Diambars",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xgrkyp1720157272.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/6jrusg1788217677.png",
-      "strLeague": "Senegal Ligue 1",
-      "strTimestamp": "2027-01-02T16:30:00"
     },
     "2999421": {
       "idEvent": "2999421",
@@ -2769,28 +2768,6 @@
       "strLeague": "UAE Pro League",
       "strTimestamp": "2027-01-02T16:00:00"
     },
-    "2495328": {
-      "idEvent": "2495328",
-      "idHomeTeam": "134137",
-      "idAwayTeam": "134220",
-      "strHomeTeam": "Clyde",
-      "strAwayTeam": "Stranraer",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/uqo01o1512571087.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/3s5xcb1627845187.png",
-      "strLeague": "Scottish League 2",
-      "strTimestamp": "2027-01-02T15:00:00"
-    },
-    "2503319": {
-      "idEvent": "2503319",
-      "idHomeTeam": "134078",
-      "idAwayTeam": "133964",
-      "strHomeTeam": "Crusaders",
-      "strAwayTeam": "Linfield",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/qmld3x1717396833.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/ltysm01595013702.png",
-      "strLeague": "Northern Irish Premiership",
-      "strTimestamp": "2027-01-02T15:00:00"
-    },
     "2974626": {
       "idEvent": "2974626",
       "idHomeTeam": "152895",
@@ -2832,6 +2809,17 @@
       "strAwayTeam": "Jaraaf",
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/29obtf1788217740.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/p25tdp1720157205.png",
+      "strLeague": "Senegal Ligue 1",
+      "strTimestamp": "2027-01-02T16:30:00"
+    },
+    "3000922": {
+      "idEvent": "3000922",
+      "idHomeTeam": "139292",
+      "idAwayTeam": "139291",
+      "strHomeTeam": "Pikine",
+      "strAwayTeam": "Diambars",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xgrkyp1720157272.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/6jrusg1788217677.png",
       "strLeague": "Senegal Ligue 1",
       "strTimestamp": "2027-01-02T16:30:00"
     },
