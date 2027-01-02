@@ -1,5 +1,7 @@
 {
-  "goals": {},
+  "goals": {
+    "401874986": 0
+  },
   "ht": {
     "401879182": [
       3,
@@ -2415,14 +2417,15 @@
       "post_id": "1468199799703948_122124817503541129",
       "deleted": false,
       "created_at": "2027-01-02T19:30:30.736411+00:00"
+    },
+    "tsdb2582044": {
+      "post_id": null,
+      "deleted": true,
+      "skipped": true,
+      "created_at": "2027-01-02T19:50:22.588780+00:00"
     }
   },
   "live_posts": [
-    {
-      "post_id": "1468199799703948_122124817461541129",
-      "created_at": "2027-01-02T19:30:27.561174+00:00",
-      "expire_at": "2027-01-02T19:47:27.561174+00:00"
-    },
     {
       "post_id": "1468199799703948_122124818955541129",
       "created_at": "2027-01-02T19:35:17.378102+00:00",
@@ -2437,9 +2440,15 @@
       "post_id": "1468199799703948_122124822039541129",
       "created_at": "2027-01-02T19:45:41.850663+00:00",
       "expire_at": "2027-01-02T20:08:41.850663+00:00"
+    },
+    {
+      "post_id": "1468199799703948_122124823053541129",
+      "created_at": "2027-01-02T19:50:19.922054+00:00",
+      "expire_at": "2027-01-02T20:20:19.922054+00:00"
     }
   ],
   "live_seen": [
+    "401874986",
     "401876663",
     "401876662",
     "401876661",
@@ -2451,10 +2460,11 @@
     "tsdb2662010",
     "tsdb2662012",
     "tsdb2503321",
-    "tsdb2582047",
-    "tsdb2582044"
+    "tsdb2582047"
   ],
-  "ft_hold": {},
+  "ft_hold": {
+    "tsdb2582044": "2027-01-02T20:00:19.921993+00:00"
+  },
   "tsdb_live": {
     "2654222": {
       "idEvent": "2654222",
@@ -2519,17 +2529,6 @@
       "strAwayTeam": "Pontevedra",
       "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/js3j841783013173.png",
       "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/sndafh1578852533.png",
-      "strLeague": "Spanish Primera Federación Group 1",
-      "strTimestamp": "2027-01-02T17:45:00"
-    },
-    "2582044": {
-      "idEvent": "2582044",
-      "idHomeTeam": "137758",
-      "idAwayTeam": "137591",
-      "strHomeTeam": "Unionistas de Salamanca",
-      "strAwayTeam": "UD Logroñés",
-      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/gq2sls1578745068.png",
-      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/pj3z291751177699.png",
       "strLeague": "Spanish Primera Federación Group 1",
       "strTimestamp": "2027-01-02T17:45:00"
     }
